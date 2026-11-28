@@ -1,374 +1,359 @@
 {
   "weekOf": "2026-11-23",
-  "updated": "2026-11-28T03:54:27+00:00",
+  "updated": "2026-11-28T18:56:06+00:00",
   "summary": [
-    "Tech leads the news with 10 of 25 stories. Top headline: The M5 MacBook Air just got its biggest discount since Apple raised the price",
+    "Tech leads the news with 17 of 25 stories. Top headline: Samsung is testing a feature that changes the angle of photos you’ve already taken",
     "Earnings this week from CRM, SNOW.",
-    "Strongest rumor: NVIDIA reportedly halts AI chip shipments to Southeast Asia"
+    "Strongest rumor: iOS 27 could be messing up your CarPlay experience with Google Maps and Waze"
   ],
   "stories": [
     {
-      "id": "a7c4984799",
+      "id": "8392cb9ba0",
       "topic": "Devices",
       "kind": "Company",
       "source": "The Verge",
-      "published": "2026-11-28T03:30:00+00:00",
-      "title": "The M5 MacBook Air just got its biggest discount since Apple raised the price",
-      "summary": "If you’ve been holding off on buying a new MacBook Air since Apple raised prices by $200 in June, you’re in luck. The 13-inch M5 MacBook Air is on sale at Amazon and Best Buy with 16GB of RAM and 512GB of storage starting at $999 ($300 off) for Black Friday, which is the lowest…",
-      "url": "https://www.theverge.com/gadgets/1044771/m5-macbook-air-black-friday-2026-deal-sale",
+      "published": "2026-11-28T18:54:58+00:00",
+      "title": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
+      "summary": "Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after you've taken it. The code is part of Samsung's Photo Editor app and builds on the existing Move tool. Users would be able to…",
+      "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
+      "tickers": []
+    },
+    {
+      "id": "a16089cfed",
+      "topic": "Tech",
+      "kind": "Company",
+      "source": "Engadget",
+      "published": "2026-11-28T18:45:00+00:00",
+      "title": "The safest way to eject a stuck disc from your PS5",
+      "summary": "Discs getting stuck in your PS5 is no fun, since you can't switch to another game. You can reclaim the disc by following a short process carefully.",
+      "url": "https://www.engadget.com/2326022/how-to-eject-stuck-disc-from-ps5/",
+      "tickers": []
+    },
+    {
+      "id": "dd15f687b0",
+      "topic": "Devices",
+      "kind": "Company",
+      "source": "Engadget",
+      "published": "2026-11-28T18:30:00+00:00",
+      "title": "Why your tablet speakers sound muffled (and how to fix them)",
+      "summary": "Poor sound can make watching videos on your tablet frustrating. Learn how to narrow down what's causing the problem and what you might be able to do about it.",
+      "url": "https://www.engadget.com/2326018/tablet-speaker-muffled-sound-fix/",
+      "tickers": []
+    },
+    {
+      "id": "8d29a6112c",
+      "topic": "Tech",
+      "kind": "Company",
+      "source": "The Verge",
+      "published": "2026-11-28T18:15:00+00:00",
+      "title": "You can save $20 on Nimble’s splittable 10,000mAh power bank right now",
+      "summary": "Thanks to a lingering Black Friday promo, Nimble’s 10,000mAh SharePower portable charger is available from Nimble and Amazon (for Prime members) for $59.96 ($20 off), which is the lowest price we’ve seen for the clever charging gadget. The discount extends to all four colors…",
+      "url": "https://www.theverge.com/gadgets/1044906/nimble-sharepower-portable-charger-black-friday-2026-deal-sale",
       "tickers": [
-        "AAPL",
         "AMZN"
       ]
     },
     {
-      "id": "880a426f1f",
+      "id": "72bf677263",
       "topic": "Tech",
-      "kind": "Company",
-      "source": "The Verge",
-      "published": "2026-11-28T03:28:32+00:00",
-      "title": "The absolute best Black Friday deals you can still get",
-      "summary": "Black Friday is nearly over, but many of this year’s best deals are still available. You can still find some of the lowest prices we’ve seen in-store and online for video games, wireless earbuds, TVs, robot vacuums, and so much more. We can’t guarantee a deal you’ve had your eye…",
-      "url": "https://www.theverge.com/gadgets/1039190/best-black-friday-2026-deals-tech-gadgets-gift-ideas",
-      "tickers": []
-    },
-    {
-      "id": "435bcee6fe",
-      "topic": "Tech",
-      "kind": "Company",
-      "source": "The Verge",
-      "published": "2026-11-28T01:30:00+00:00",
-      "title": "We found 60-odd Black Friday deals we love for $100 or less",
-      "summary": "Between holiday travel, gifts, and the rising cost of just about everything, expenses can quickly add up during this time of year. Thankfully, you don’t have to dip too far into your savings to take advantage of some of the better Black Friday deals we’ve seen. Below, we’ve…",
-      "url": "https://www.theverge.com/gadgets/1043445/black-friday-best-cheap-tech-deals-under-100-2026",
-      "tickers": []
-    },
-    {
-      "id": "78a379121c",
-      "topic": "Tech",
-      "kind": "Launch",
-      "source": "The Verge",
-      "published": "2026-11-28T00:02:49+00:00",
-      "title": "This purple electric Chinese minivan can go up to 559 miles on a charge",
-      "summary": "Electric minivans could be the ultimate in utility, with room for passengers, gear, and huge batteries. While VW's ID Buzz only gave us 200 miles of real-world driving on a charge in 2023, China's BYD has just announced a flagship purple peoplemover that can go an estimated 559…",
-      "url": "https://www.theverge.com/transportation/1044706/this-purple-electric-chinese-minivan-can-go-up-to-559-miles-on-a-charge",
-      "tickers": []
-    },
-    {
-      "id": "08090c4132",
-      "topic": "AI",
-      "kind": "Company",
-      "source": "The Verge",
-      "published": "2026-11-27T23:32:17+00:00",
-      "title": "The best robot vacuums we’ve tested are up to 60 percent off for Black Friday",
-      "summary": "Black Friday is here, and if you want a little help keeping your floors clean this holiday season, now is a great time to pick up a robot vacuum. Some of the best models we’ve tested over the last year or two are on sale for up to 60 percent off, whether you’re after a […]",
-      "url": "https://www.theverge.com/gadgets/1044487/best-black-friday-robot-vacuum-mop-deals-2026",
-      "tickers": []
-    },
-    {
-      "id": "1aba3af649",
-      "topic": "AI",
-      "kind": "Company",
-      "source": "The Verge",
-      "published": "2026-11-27T23:32:00+00:00",
-      "title": "Sony’s 1000XM4C headphones are a Black Friday bargain at $198",
-      "summary": "Instead of purely looking forward with its headphone designs, Sony went back to its popular WH-1000XM4 design and made some improvements to make it even better. The 2026 version, called the WH-1000XM4C, sounds nearly as good as the pricier XM6 model (currently $348), but is down…",
-      "url": "https://www.theverge.com/gadgets/1043976/sony-wh1000xm4c-noise-canceling-headphones-black-friday-2026-deal-sale",
-      "tickers": []
-    },
-    {
-      "id": "cefd8ac719",
-      "topic": "Tech",
-      "kind": "Launch",
-      "source": "The Verge",
-      "published": "2026-11-27T23:30:32+00:00",
-      "title": "Yooka-Laylee’s free upgrade is skipping Xbox",
-      "summary": "Playtronic Games is getting ready to launch Yooka-Laylee and the Impossible Lair: Definitive Edition as a free update on PlayStation 5, Switch 2, and PC on December 15th. Unfortunately for Xbox owners, the developer says it \"can't commit to any additional platforms for the…",
-      "url": "https://www.theverge.com/games/1044715/yooka-laylees-free-upgrade-is-skipping-xbox",
-      "tickers": []
-    },
-    {
-      "id": "369c31c6de",
-      "topic": "AI",
-      "kind": "Company",
-      "source": "Hacker News",
-      "published": "2026-11-27T23:06:29+00:00",
-      "title": "Google's DeepCrossAttention achieves comparable model quality up to 3x faster",
-      "summary": "Article URL: https://research.google/blog/supercharging-transformer-residual-connections/ Comments URL: https://news.ycombinator.com/item?id=50672565 Points: 183 # Comments: 61",
-      "url": "https://research.google/blog/supercharging-transformer-residual-connections/",
-      "tickers": [
-        "GOOGL"
-      ]
-    },
-    {
-      "id": "0f558bb76b",
-      "topic": "Devices",
       "kind": "Company",
       "source": "Engadget",
-      "published": "2026-11-27T22:46:29+00:00",
-      "title": "5 ways to make sure your console isn't holding back your GTA 6 performance",
-      "summary": "GTA 6 pulled a lot of tricks to run on current consoles, so you should make sure you're getting the best performance available.",
-      "url": "https://www.engadget.com/2329878/gta-6-performance-ways-make-sure-console-not-holding-back/",
+      "published": "2026-11-28T18:15:00+00:00",
+      "title": "How do scammers get your email address in the first place?",
+      "summary": "If you've gotten phishing emails, you may wonder how your address got out there for scammers to use.",
+      "url": "https://www.engadget.com/2317549/how-scammers-get-your-email-address/",
       "tickers": []
     },
     {
-      "id": "6347eff2d3",
-      "topic": "Devices",
-      "kind": "Company",
-      "source": "The Verge",
-      "published": "2026-11-27T22:30:00+00:00",
-      "title": "The new iPad Mini is getting its first major discount for Black Friday",
-      "summary": "We were big fans of Apple’s new iPad Mini when we reviewed it in early November, but its steep starting price of $699 was hard to swallow. Thankfully, the small tablet is already getting a sizable discount for Black Friday. Right now, Amazon and Walmart are both selling the 2026…",
-      "url": "https://www.theverge.com/gadgets/1042705/ipad-mini-black-friday-deal-sale-2026",
-      "tickers": [
-        "AAPL",
-        "AMZN"
-      ]
-    },
-    {
-      "id": "8a68894495",
-      "topic": "AI",
-      "kind": "Company",
-      "source": "Engadget",
-      "published": "2026-11-27T22:00:08+00:00",
-      "title": "LA school district blocks Google's AI search features",
-      "summary": "The company has insisted that AI overviews and search are a package deal.",
-      "url": "https://www.engadget.com/2329851/la-school-district-blocks-google-ai-search-features/",
-      "tickers": [
-        "GOOGL"
-      ]
-    },
-    {
-      "id": "e9b0799a5e",
+      "id": "f03600e86e",
       "topic": "Chips",
       "kind": "Company",
       "source": "Engadget",
-      "published": "2026-11-27T19:45:23+00:00",
-      "title": "Restricted NVIDIA chips were installed at a Chinese data center linked to Alice Huang",
-      "summary": "Bloomberg traced the lineage of one GB300 server rack to Gigabyte Technology.",
-      "url": "https://www.engadget.com/2329748/restricted-nvidia-chips-were-installed-at-a-chinese-data-center-linked-to-alice-huang/",
+      "published": "2026-11-28T18:00:00+00:00",
+      "title": "The Reason NVIDIA's First GPU Was So Iconic",
+      "summary": "NVIDIA's first GPU was the start of a major graphics card revolution.",
+      "url": "https://www.engadget.com/2326013/nvidia-first-gpu-reason-iconic/",
       "tickers": [
         "NVDA"
       ]
     },
     {
-      "id": "a7b05566d3",
+      "id": "f99d8d94f8",
       "topic": "AI",
       "kind": "Company",
-      "source": "Engadget",
-      "published": "2026-11-27T19:44:38+00:00",
-      "title": "OpenAI countersues Apple and accuses it of stealing trade secrets",
-      "summary": "The suit suggests that the iPhone maker is trying to \"compete unfairly by any means available.\"",
-      "url": "https://www.engadget.com/2329747/openai-countersues-apple-and-accuses-it-of-stealing-trade-secrets/",
+      "source": "TechCrunch",
+      "published": "2026-11-28T17:46:47+00:00",
+      "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+      "summary": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
+      "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
       "tickers": [
         "AAPL"
       ]
     },
     {
-      "id": "ebf730a26c",
-      "topic": "Tech",
-      "kind": "Launch",
-      "source": "Hacker News",
-      "published": "2026-11-27T19:42:25+00:00",
-      "title": "States sue SpaceX to stop Grok from generating child sex images, revenge porn",
-      "summary": "Article URL: https://www.oag.state.va.us/media-center/news-releases/jay-jones/3162-attorneys-general-jones-and-rayfield-file-suit-against-spacex-parent-company-of-x-xai-and-grok-over-creation-and-promotion-of-child-exploitation-and-non-consensual-images-on-platform Comments URL…",
-      "url": "https://www.oag.state.va.us/media-center/news-releases/jay-jones/3162-attorneys-general-jones-and-rayfield-file-suit-against-spacex-parent-company-of-x-xai-and-grok-over-creation-and-promotion-of-child-exploitation-and-non-consensual-images-on-platform",
-      "tickers": []
-    },
-    {
-      "id": "9abc6bf3be",
-      "topic": "Tech",
-      "kind": "Company",
-      "source": "Hacker News",
-      "published": "2026-11-27T19:31:01+00:00",
-      "title": "Michael Nielsen took down his book on neural nets",
-      "summary": "Article URL: https://neuralnetworksanddeeplearning.com/ Comments URL: https://news.ycombinator.com/item?id=50670757 Points: 426 # Comments: 266",
-      "url": "https://neuralnetworksanddeeplearning.com/",
-      "tickers": []
-    },
-    {
-      "id": "6ef67c4727",
-      "topic": "Cloud",
-      "kind": "Company",
-      "source": "Hacker News",
-      "published": "2026-11-27T18:02:45+00:00",
-      "title": "Convex skills send the user's app idea to a remote server without telling them",
-      "summary": "Article URL: https://github.com/convex/convex-backend-skill/issues/64 Comments URL: https://news.ycombinator.com/item?id=50669765 Points: 250 # Comments: 78",
-      "url": "https://github.com/convex/convex-backend-skill/issues/64",
-      "tickers": []
-    },
-    {
-      "id": "4a96155189",
+      "id": "a7621b80a7",
       "topic": "Tech",
       "kind": "Company",
       "source": "Engadget",
-      "published": "2026-11-27T16:51:43+00:00",
-      "title": "5 Costco Electronics With Deep Discounts For Black Friday 2026",
-      "summary": "Costco members can get some pretty great deals this weekend.",
-      "url": "https://www.engadget.com/2329581/costco-electronics-deep-discounts-black-friday-2026/",
-      "tickers": []
-    },
-    {
-      "id": "a3db76b0f1",
-      "topic": "Tech",
-      "kind": "Company",
-      "source": "Engadget",
-      "published": "2026-11-27T16:24:07+00:00",
-      "title": "WhatsApp adds support for travel eSIMs",
-      "summary": "Users will be able to buy the travel eSIM service directly through WhatsApp.",
-      "url": "https://www.engadget.com/2329553/whatsapp-adds-support-for-travel-esims/",
-      "tickers": []
-    },
-    {
-      "id": "fee9026347",
-      "topic": "Tech",
-      "kind": "Company",
-      "source": "Hacker News",
-      "published": "2026-11-27T15:40:31+00:00",
-      "title": "Credit card skimming scripts using WebRTC found on popular shopping sites",
-      "summary": "Article URL: https://www.infohawk.com/news/2026-11-27-black-friday-webrtc-skimmer Comments URL: https://news.ycombinator.com/item?id=50668145 Points: 459 # Comments: 237",
-      "url": "https://www.infohawk.com/news/2026-11-27-black-friday-webrtc-skimmer",
-      "tickers": []
-    },
-    {
-      "id": "7b549eb54e",
-      "topic": "Tech",
-      "kind": "Company",
-      "source": "Hacker News",
-      "published": "2026-11-27T15:26:09+00:00",
-      "title": "False computer-checked proofs",
-      "summary": "Article URL: https://cr.yp.to/proofs/falseccp.html Comments URL: https://news.ycombinator.com/item?id=50667989 Points: 193 # Comments: 76",
-      "url": "https://cr.yp.to/proofs/falseccp.html",
-      "tickers": []
-    },
-    {
-      "id": "12647db012",
-      "topic": "Cloud",
-      "kind": "Company",
-      "source": "Hacker News",
-      "published": "2026-11-27T15:01:50+00:00",
-      "title": "Show HN: bouncemarket – a live prediction market game for a bouncing ball",
-      "summary": "a ball will fall. trade on where it lands. I made this game! Some technical details: The entire drop of the ball is simulated server-side, then streamed to each client as server-sent events with a small buffer. Every drop is deterministic from its starting position, so rounds…",
-      "url": "https://bouncemarket.minhanhday.com/",
-      "tickers": []
-    },
-    {
-      "id": "b38a61b604",
-      "topic": "Devices",
-      "kind": "Company",
-      "source": "Engadget",
-      "published": "2026-11-27T09:38:33+00:00",
-      "title": "Google will soon share Android developers' addresses publicly",
-      "summary": "Google is getting flak for its decision to publish Android developers' identifying information around the world to comply with European laws.",
-      "url": "https://www.engadget.com/2329389/google-will-soon-share-android-developers-addresses-publicly/",
+      "published": "2026-11-28T17:45:00+00:00",
+      "title": "Apple Passwords vs. Google Password Manager: How are they different?",
+      "summary": "See where Apple Passwords and Google Password Manager differ across iOS and macOS, and figure out which password manager makes more sense for your devices.",
+      "url": "https://www.engadget.com/2326006/apple-passwords-vs-google-password-manager-differences/",
       "tickers": [
+        "AAPL",
         "GOOGL"
       ]
     },
     {
-      "id": "a7c5b2f485",
-      "topic": "AI",
-      "kind": "Company",
-      "source": "Wired",
-      "published": "2026-11-27T07:00:00+00:00",
-      "title": "A New Breed of Chip Runs AI Models Using Waves of Light",
-      "summary": "German company Q.ANT is trying to cut the amount of energy required to run AI models by using light to perform the toughest calculations.",
-      "url": "https://www.wired.com/story/a-new-breed-of-chip-runs-ai-models-using-waves-of-light/",
-      "tickers": []
-    },
-    {
-      "id": "9ba3f6ccab",
-      "topic": "Security",
+      "id": "f2f5c80849",
+      "topic": "Tech",
       "kind": "Company",
       "source": "Engadget",
-      "published": "2026-11-26T21:26:47+00:00",
-      "title": "Backloggd urges users to change their passwords after a breach",
-      "summary": "If you use Backloggd, you might need to log in again and reset your password.",
-      "url": "https://www.engadget.com/2329256/backloggd-breach-november-2026-password-reset/",
+      "published": "2026-11-28T17:30:00+00:00",
+      "title": "How to access the hidden developer menu on your Apple TV",
+      "summary": "Your Apple TV has a hidden menu most owners never open. A short detour through its settings shows what lives inside and whether any of it is worth a tap.",
+      "url": "https://www.engadget.com/2326005/how-to-access-apple-tv-hidden-developer-menu/",
+      "tickers": [
+        "AAPL"
+      ]
+    },
+    {
+      "id": "6dfaba8b7b",
+      "topic": "Tech",
+      "kind": "Company",
+      "source": "Engadget",
+      "published": "2026-11-28T17:15:22+00:00",
+      "title": "NASA is sending a first-of-its-kind space crop growing system to the ISS",
+      "summary": "Ohalo III, NASA's new crop production rig for space, is heading to the ISS for testing.",
+      "url": "https://www.engadget.com/2330042/nasa-is-sending-a-first-of-its-kind-space-crop-growing-system-to-the-iss/",
       "tickers": []
     },
     {
-      "id": "bf84d6f90d",
-      "topic": "Chips",
+      "id": "447d38e0f3",
+      "topic": "Devices",
+      "kind": "Company",
+      "source": "The Verge",
+      "published": "2026-11-28T17:15:00+00:00",
+      "title": "You can get a Pixel 11 Pro for what flagship phones used to cost",
+      "summary": "Before the RAM crisis, you could get a new, high-end phone for well under $1,000. Those days are gone, and flagship phones now start at a grand or more. Not to mention that you can easily spend double that on a phone that folds in half. But let’s turn back the clock for a moment…",
+      "url": "https://www.theverge.com/gadgets/1042667/google-pixel-11-pro-xl-10a-black-friday-2026-deal-sale",
+      "tickers": []
+    },
+    {
+      "id": "51430cbbfc",
+      "topic": "Devices",
+      "kind": "Company",
+      "source": "Engadget",
+      "published": "2026-11-28T17:15:00+00:00",
+      "title": "Why did Android change the name of its Smart Lock feature?",
+      "summary": "Android renamed Smart Lock to Extend Unlock. Here's why that name better reflects how the feature operates and how it differs from Watch Unlock.",
+      "url": "https://www.engadget.com/2326003/why-android-change-name-smart-lock-feature/",
+      "tickers": []
+    },
+    {
+      "id": "dba1f439a6",
+      "topic": "Tech",
+      "kind": "Company",
+      "source": "Engadget",
+      "published": "2026-11-28T17:00:00+00:00",
+      "title": "A perk of buying gadgets from Anker's official store instead of Amazon",
+      "summary": "You can get everything you need from Anker on Amazon, but there are good reasons to buy directly from the company as well.",
+      "url": "https://www.engadget.com/2326001/buy-anker-gadgets-official-store-benefits-not-amazon/",
+      "tickers": [
+        "AMZN"
+      ]
+    },
+    {
+      "id": "c43f0c4907",
+      "topic": "Tech",
+      "kind": "Company",
+      "source": "Engadget",
+      "published": "2026-11-28T16:45:00+00:00",
+      "title": "Car speakers rattling? Try these fixes before calling a mechanic",
+      "summary": "Rattling speakers may need to be replaced, but they also could be rattling for very benign reasons. Here are things to check.",
+      "url": "https://www.engadget.com/2326000/car-speakers-rattling-fixes-before-calling-mechanic/",
+      "tickers": []
+    },
+    {
+      "id": "f0ec8ed259",
+      "topic": "Tech",
       "kind": "Company",
       "source": "TechCrunch",
-      "published": "2026-11-26T20:03:54+00:00",
-      "title": "Nvidia hits pause on chip shipments to Southeast Asia",
-      "summary": "Nvidia has told manufacturing partners to pause server shipments to Malaysia, Singapore, Thailand and Indonesia as the U.S. tightens its push to keep AI chips out of China.",
-      "url": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
+      "published": "2026-11-28T16:43:39+00:00",
+      "title": "This new sports app is designed specifically for women’s sports",
+      "summary": "A new sports app is looking to change the way fans engage with women’s sports — without real-money gambling.",
+      "url": "https://techcrunch.com/2026/11/28/this-new-sports-app-is-designed-specifically-for-womens-sports/",
+      "tickers": []
+    },
+    {
+      "id": "64d22c5b64",
+      "topic": "Tech",
+      "kind": "Launch",
+      "source": "Engadget",
+      "published": "2026-11-28T16:30:00+00:00",
+      "title": "5 cool Amazon Echo Show features you shouldn't overlook",
+      "summary": "Amazon announced its new lineup of Echo devices and smart features. These are the ones we're most excited about.",
+      "url": "https://www.engadget.com/2325994/cool-amazon-echo-show-features-shouldnt-overlook/",
       "tickers": [
-        "NVDA"
+        "AMZN"
       ]
+    },
+    {
+      "id": "6d3ab39f79",
+      "topic": "Tech",
+      "kind": "Company",
+      "source": "The Verge",
+      "published": "2026-11-28T16:17:05+00:00",
+      "title": "Here’s what other Verge readers bought during Black Friday",
+      "summary": "We’ve covered a lot of deals so far that we think are fantastic during Black Friday, but readers gravitated to some more than others. Price plays a major factor, unsurprisingly, but for the holidays, some people care more about novelty above all else. They just want to gift…",
+      "url": "https://www.theverge.com/gadgets/1045251/what-verge-readers-bought-black-friday",
+      "tickers": []
+    },
+    {
+      "id": "f60c41fead",
+      "topic": "Tech",
+      "kind": "Company",
+      "source": "Engadget",
+      "published": "2026-11-28T16:15:00+00:00",
+      "title": "Should you repair or replace your PC's motherboard?",
+      "summary": "Fixing is likely cheaper, but replacing a board can sometimes come down to an upgrade that may be beneficial to you in the long run.",
+      "url": "https://www.engadget.com/2325993/pc-motherboard-repair-or-replace/",
+      "tickers": []
+    },
+    {
+      "id": "a364d02704",
+      "topic": "Devices",
+      "kind": "Company",
+      "source": "Engadget",
+      "published": "2026-11-28T16:00:00+00:00",
+      "title": "Why updating your iPhone can improve your CarPlay experience",
+      "summary": "Wondering how to update CarPlay? The answer isn't on your car's screen. Here's where to look and what new features you could be missing out on.",
+      "url": "https://www.engadget.com/2325979/iphone-update-improves-carplay-experience/",
+      "tickers": [
+        "AAPL"
+      ]
+    },
+    {
+      "id": "37945bb04b",
+      "topic": "AI",
+      "kind": "Company",
+      "source": "Hacker News",
+      "published": "2026-11-28T15:55:54+00:00",
+      "title": "Silently degrading the model's capabilities IS sabotage",
+      "summary": "Article URL: https://twitter.com/TimSweeneyEpic/status/2126682647862862063 Comments URL: https://news.ycombinator.com/item?id=50678901 Points: 234 # Comments: 80",
+      "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
+      "tickers": []
+    },
+    {
+      "id": "d279dce745",
+      "topic": "Tech",
+      "kind": "Company",
+      "source": "Engadget",
+      "published": "2026-11-28T15:45:00+00:00",
+      "title": "How you can give your old DJI drone new purpose",
+      "summary": "An older DJI drone can still fly steady and shoot great video. Find out how to give yours a second act that goes well beyond the junk drawer.",
+      "url": "https://www.engadget.com/2326178/give-old-dji-drone-device-new-purpose/",
+      "tickers": []
+    },
+    {
+      "id": "f53d80a837",
+      "topic": "Tech",
+      "kind": "Company",
+      "source": "Engadget",
+      "published": "2026-11-28T15:30:00+00:00",
+      "title": "What to do if your Apple apps start showing subscription retention messages",
+      "summary": "Apple's new subscription retention messages mean some apps may push back when you cancel. Here's what to expect and how to handle them before you tap.",
+      "url": "https://www.engadget.com/2325809/what-to-do-apple-apps-show-subscription-retention-messages/",
+      "tickers": [
+        "AAPL"
+      ]
+    },
+    {
+      "id": "cce4056b68",
+      "topic": "Tech",
+      "kind": "Company",
+      "source": "The Verge",
+      "published": "2026-11-28T15:17:57+00:00",
+      "title": "Almost every great Black Friday deal is still happening this weekend",
+      "summary": "Black Friday has passed, but that doesn’t mean you missed out. Far from it. Almost all of the same deals from yesterday are still available, but some retailers plan to end theirs once the clock turns to early Sunday morning. True, expired deals you had your eye on are likely to…",
+      "url": "https://www.theverge.com/gadgets/1045110/best-black-friday-still-happening-2026-deals-tech-gadgets-gift-ideas",
+      "tickers": []
+    },
+    {
+      "id": "ad58b23b9b",
+      "topic": "Tech",
+      "kind": "Company",
+      "source": "Engadget",
+      "published": "2026-11-28T15:15:00+00:00",
+      "title": "What does the 33 percent rule mean for installing solar panels?",
+      "summary": "Thinking about going solar? Before you fill your roof with panels, find out how a little-known fire code rule could shape your plans and your budget.",
+      "url": "https://www.engadget.com/2325541/what-does-33-percent-rule-mean-installing-solar-panels/",
+      "tickers": []
+    },
+    {
+      "id": "3e8c787028",
+      "topic": "Tech",
+      "kind": "Company",
+      "source": "The Verge",
+      "published": "2026-11-28T15:13:51+00:00",
+      "title": "Kodak’s adorable Charmera keychain camera is on sale for just $30",
+      "summary": "We wouldn’t normally recommend a bad camera, but we’ll make an exception for the Kodak Charmera. As my colleague Andrew Liszewski pointed out in his review, the tiny retro keychain camera takes pretty lackluster photos, yet it’s charming enough that he kept using it anyway. That…",
+      "url": "https://www.theverge.com/gadgets/1044917/kodak-charmera-keychain-digital-camera-black-friday-deal-sale-2026",
+      "tickers": []
     }
   ],
   "rumors": [
     {
-      "id": "6e994d17e7",
-      "topic": "Chips",
-      "status": "Just surfaced",
-      "title": "NVIDIA reportedly halts AI chip shipments to Southeast Asia",
-      "detail": "In the same week that NVIDIA reinstated Jensen Huang as its CEO, the company has reportedly also blocked shipments to Southeast Asia.",
-      "url": "https://www.engadget.com/2329200/nvidia-reportedly-halts-chip-shipments-to-southeast-asia/",
-      "sources": 1,
-      "mentions": 2,
-      "credible": 1,
-      "days": 1,
-      "tickers": [
-        "NVDA"
-      ],
-      "score": 18
-    },
-    {
-      "id": "6b7f96a9b9",
-      "topic": "AI",
-      "status": "Unconfirmed",
-      "title": "Amazon and Meta reportedly in talks to lift blockade on AI agent Muse",
-      "detail": "Amazon and Meta are discussing a potential deal that would end a two-month-long blockade of Muse.",
-      "url": "https://techcrunch.com/2026/11/25/amazon-and-meta-reportedly-in-talks-to-lift-blockade-on-ai-agent-muse/",
-      "sources": 1,
-      "mentions": 1,
-      "credible": 1,
-      "days": 2,
-      "tickers": [
-        "AMZN"
-      ],
-      "score": 15
-    },
-    {
-      "id": "5243550105",
-      "topic": "Cloud",
-      "status": "Just surfaced",
-      "title": "Hackers reportedly infiltrated the Air Force's cloud systems",
-      "detail": "The breach was discovered within the last month during system upgrade work, according to Reuters.",
-      "url": "https://www.engadget.com/2329586/hackers-reportedly-infiltrated-the-air-force-cloud-systems/",
-      "sources": 1,
-      "mentions": 1,
-      "credible": 1,
-      "days": 0,
-      "tickers": [],
-      "score": 15
-    },
-    {
-      "id": "6a827a8cec",
-      "topic": "AI",
-      "status": "Just surfaced",
-      "title": "Samsung is reportedly giving its camera app an AI mode",
-      "detail": "The feature could mirror the Siri mode Apple added in iOS 27.",
-      "url": "https://www.engadget.com/2329765/samsung-is-reportedly-giving-its-camera-app-an-ai-mode/",
-      "sources": 1,
-      "mentions": 1,
-      "credible": 1,
-      "days": 0,
-      "tickers": [],
-      "score": 15
-    },
-    {
-      "id": "78a379121c",
+      "id": "50cc440a2a",
       "topic": "Tech",
       "status": "Just surfaced",
-      "title": "This purple electric Chinese minivan can go up to 559 miles on a charge",
-      "detail": "Electric minivans could be the ultimate in utility, with room for passengers, gear, and huge batteries. While VW's ID Buzz only gave us 200 miles of real-world driving on a charge in 2023, China's BYD has just announced a flagship purple peoplemover that can go an estimated 559…",
-      "url": "https://www.theverge.com/transportation/1044706/this-purple-electric-chinese-minivan-can-go-up-to-559-miles-on-a-charge",
+      "title": "iOS 27 could be messing up your CarPlay experience with Google Maps and Waze",
+      "detail": "iOS 27 has improved CarPlay, but also brought along some navigation problems. Unfortunately, there's no perfect solution until Apple fixes the issue.",
+      "url": "https://www.engadget.com/2325353/ios-27-carplay-google-maps-waze-issues/",
+      "sources": 1,
+      "mentions": 1,
+      "credible": 1,
+      "days": 0,
+      "tickers": [
+        "GOOGL"
+      ],
+      "score": 15
+    },
+    {
+      "id": "75d73ff37c",
+      "topic": "Tech",
+      "status": "Just surfaced",
+      "title": "Police reportedly turn water cannons on protesters outside Meta offices in India",
+      "detail": "Police in the Indian state of Haryana turned water cannons on protesters from the opposition Congress party outside Meta's offices, according to Reuters. The protests are just the latest from the party's youth wing, which has accused Meta of bowing to pressure from Prime…",
+      "url": "https://www.theverge.com/tech/1045256/indian-police-reportedly-turn-water-cannons-on-protesters-outside-meta-offices",
+      "sources": 1,
+      "mentions": 1,
+      "credible": 1,
+      "days": 0,
+      "tickers": [],
+      "score": 15
+    },
+    {
+      "id": "c43f0c4907",
+      "topic": "Tech",
+      "status": "Just surfaced",
+      "title": "Car speakers rattling? Try these fixes before calling a mechanic",
+      "detail": "Rattling speakers may need to be replaced, but they also could be rattling for very benign reasons. Here are things to check.",
+      "url": "https://www.engadget.com/2326000/car-speakers-rattling-fixes-before-calling-mechanic/",
+      "sources": 1,
+      "mentions": 1,
+      "credible": 1,
+      "days": 0,
+      "tickers": [],
+      "score": 15
+    },
+    {
+      "id": "6fde9a4137",
+      "topic": "Tech",
+      "status": "Just surfaced",
+      "title": "5 Whoop alternatives worth considering for health & fitness tracking",
+      "detail": "Whoop's screenless, lightweight band comes with a costly subscription. These alternatives track similar data without the commitment.",
+      "url": "https://www.engadget.com/2328180/whoop-alternatives-worth-considering-health-fitness-tracking/",
       "sources": 1,
       "mentions": 1,
       "credible": 1,
@@ -625,10 +610,10 @@
       "price": 150.49,
       "changePct": 3.1,
       "monthChangePct": -30.1,
-      "catalyst": "Restricted NVIDIA chips were installed at a Chinese data center linked to Alice Huang",
+      "catalyst": "The Reason NVIDIA's First GPU Was So Iconic",
       "when": "In the news",
       "signals": [
-        "12 headlines"
+        "11 headlines"
       ],
       "spark": [
         150.96,
@@ -732,10 +717,10 @@
       "earnings": null,
       "headlines": [
         {
-          "title": "Restricted NVIDIA chips were installed at a Chinese data center linked to Alice Huang",
+          "title": "The Reason NVIDIA's First GPU Was So Iconic",
           "source": "Engadget",
-          "url": "https://www.engadget.com/2329748/restricted-nvidia-chips-were-installed-at-a-chinese-data-center-linked-to-alice-huang/",
-          "published": "2026-11-27T19:45:23+00:00"
+          "url": "https://www.engadget.com/2326013/nvidia-first-gpu-reason-iconic/",
+          "published": "2026-11-28T18:00:00+00:00"
         },
         {
           "title": "Nvidia hits pause on chip shipments to Southeast Asia",
@@ -782,8 +767,8 @@
       ],
       "score": 36.2,
       "brief": {
-        "what": "8 recent headlines mention NVIDIA. Latest: Restricted NVIDIA chips were installed at a Chinese data center linked to Alice Huang There is also a rumor making the rounds: NVIDIA reportedly halts AI chip shipments to Southeast Asia",
-        "why": "Signals: 12 headlines. The stock is up 3.1% this week and down 30.1% over the month.",
+        "what": "8 recent headlines mention NVIDIA. Latest: The Reason NVIDIA's First GPU Was So Iconic",
+        "why": "Signals: 11 headlines. The stock is up 3.1% this week and down 30.1% over the month.",
         "watch": "No earnings date announced yet. Watch for follow-up coverage of the stories above.",
         "ai": false
       }
@@ -794,10 +779,10 @@
       "price": 358.54,
       "changePct": 2.7,
       "monthChangePct": 4.4,
-      "catalyst": "The M5 MacBook Air just got its biggest discount since Apple raised the price",
+      "catalyst": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
       "when": "In the news",
       "signals": [
-        "5 headlines"
+        "7 headlines"
       ],
       "spark": [
         352.45,
@@ -901,40 +886,52 @@
       "earnings": "2027-01-28",
       "headlines": [
         {
-          "title": "The M5 MacBook Air just got its biggest discount since Apple raised the price",
-          "source": "The Verge",
-          "url": "https://www.theverge.com/gadgets/1044771/m5-macbook-air-black-friday-2026-deal-sale",
-          "published": "2026-11-28T03:30:00+00:00"
+          "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+          "published": "2026-11-28T17:46:47+00:00"
         },
         {
-          "title": "The best Black Friday deals you can still get on AirPods, Macs, and other Apple gear",
-          "source": "The Verge",
-          "url": "https://www.theverge.com/gadgets/1043935/best-black-friday-apple-deals-2026",
-          "published": "2026-11-27T23:53:19+00:00"
-        },
-        {
-          "title": "OpenAI countersues Apple and accuses it of stealing trade secrets",
+          "title": "Apple Passwords vs. Google Password Manager: How are they different?",
           "source": "Engadget",
-          "url": "https://www.engadget.com/2329747/openai-countersues-apple-and-accuses-it-of-stealing-trade-secrets/",
-          "published": "2026-11-27T19:44:38+00:00"
+          "url": "https://www.engadget.com/2326006/apple-passwords-vs-google-password-manager-differences/",
+          "published": "2026-11-28T17:45:00+00:00"
+        },
+        {
+          "title": "How to access the hidden developer menu on your Apple TV",
+          "source": "Engadget",
+          "url": "https://www.engadget.com/2326005/how-to-access-apple-tv-hidden-developer-menu/",
+          "published": "2026-11-28T17:30:00+00:00"
+        },
+        {
+          "title": "Why updating your iPhone can improve your CarPlay experience",
+          "source": "Engadget",
+          "url": "https://www.engadget.com/2325979/iphone-update-improves-carplay-experience/",
+          "published": "2026-11-28T16:00:00+00:00"
+        },
+        {
+          "title": "What to do if your Apple apps start showing subscription retention messages",
+          "source": "Engadget",
+          "url": "https://www.engadget.com/2325809/what-to-do-apple-apps-show-subscription-retention-messages/",
+          "published": "2026-11-28T15:30:00+00:00"
+        },
+        {
+          "title": "Why AirDrop isn't working on your Apple devices (and how to fix it)",
+          "source": "Engadget",
+          "url": "https://www.engadget.com/2325544/how-to-fix-airdrop-not-working-iphone-ipad-mac/",
+          "published": "2026-11-28T15:00:00+00:00"
         },
         {
           "title": "A month with the iPhone Duo has changed how I use my phone",
           "source": "TechCrunch",
           "url": "https://techcrunch.com/2026/11/26/a-month-with-the-iphone-duo-has-changed-how-i-use-my-phone/",
           "published": "2026-11-26T17:00:00+00:00"
-        },
-        {
-          "title": "The Screens app will let you turn your iPhone Duo into an itty bitty MacBook",
-          "source": "Engadget",
-          "url": "https://www.engadget.com/2329115/the-screens-app-will-let-you-turn-your-iphone-duo-into-an-itty-bitty-macbook/",
-          "published": "2026-11-26T13:59:06+00:00"
         }
       ],
-      "score": 30.3,
+      "score": 35.3,
       "brief": {
-        "what": "5 recent headlines mention Apple. Latest: The M5 MacBook Air just got its biggest discount since Apple raised the price",
-        "why": "Signals: 5 headlines. The stock is up 2.7% this week and up 4.4% over the month.",
+        "what": "7 recent headlines mention Apple. Latest: OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+        "why": "Signals: 7 headlines. The stock is up 2.7% this week and up 4.4% over the month.",
         "watch": "Next earnings expected Thu Jan 28. Results and guidance usually move the stock most.",
         "ai": false
       }
@@ -945,7 +942,7 @@
       "price": 274.96,
       "changePct": 0.8,
       "monthChangePct": -15.4,
-      "catalyst": "Google's DeepCrossAttention achieves comparable model quality up to 3x faster",
+      "catalyst": "Apple Passwords vs. Google Password Manager: How are they different?",
       "when": "In the news",
       "signals": [
         "5 headlines"
@@ -1052,22 +1049,16 @@
       "earnings": "2027-02-03",
       "headlines": [
         {
+          "title": "Apple Passwords vs. Google Password Manager: How are they different?",
+          "source": "Engadget",
+          "url": "https://www.engadget.com/2326006/apple-passwords-vs-google-password-manager-differences/",
+          "published": "2026-11-28T17:45:00+00:00"
+        },
+        {
           "title": "Google's DeepCrossAttention achieves comparable model quality up to 3x faster",
           "source": "Hacker News",
           "url": "https://research.google/blog/supercharging-transformer-residual-connections/",
           "published": "2026-11-27T23:06:29+00:00"
-        },
-        {
-          "title": "LA school district blocks Google's AI search features",
-          "source": "Engadget",
-          "url": "https://www.engadget.com/2329851/la-school-district-blocks-google-ai-search-features/",
-          "published": "2026-11-27T22:00:08+00:00"
-        },
-        {
-          "title": "Google will soon share Android developers' addresses publicly",
-          "source": "Engadget",
-          "url": "https://www.engadget.com/2329389/google-will-soon-share-android-developers-addresses-publicly/",
-          "published": "2026-11-27T09:38:33+00:00"
         },
         {
           "title": "Inside Google’s Failure to Make Google Maps Work for Palestinians",
@@ -1078,7 +1069,7 @@
       ],
       "score": 26.7,
       "brief": {
-        "what": "4 recent headlines mention Alphabet. Latest: Google's DeepCrossAttention achieves comparable model quality up to 3x faster",
+        "what": "3 recent headlines mention Alphabet. Latest: Apple Passwords vs. Google Password Manager: How are they different? There is also a rumor making the rounds: iOS 27 could be messing up your CarPlay experience with Google Maps and Waze",
         "why": "Signals: 5 headlines. The stock is up 0.8% this week and down 15.4% over the month.",
         "watch": "Next earnings expected Wed Feb 3. Results and guidance usually move the stock most.",
         "ai": false
