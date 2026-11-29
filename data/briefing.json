@@ -1,344 +1,330 @@
 {
   "weekOf": "2026-11-23",
-  "updated": "2026-11-29T03:02:02+00:00",
+  "updated": "2026-11-29T19:14:06+00:00",
   "summary": [
-    "Tech leads the news with 14 of 25 stories. Top headline: 5 charging mistakes that could ruin your phone's battery life",
+    "Tech leads the news with 13 of 25 stories. Top headline: How to set an iPhone charging limit to 80% (and why you might want to)",
     "Earnings this week from CRM, SNOW.",
-    "Strongest rumor: Police reportedly turn water cannons on protesters outside Meta offices in India"
+    "Strongest rumor: Iran reportedly used Starlink in war with US"
   ],
   "stories": [
     {
-      "id": "616ef5aaa0",
+      "id": "1952e7edbb",
+      "topic": "Devices",
+      "kind": "Company",
+      "source": "Engadget",
+      "published": "2026-11-29T19:00:00+00:00",
+      "title": "How to set an iPhone charging limit to 80% (and why you might want to)",
+      "summary": "Charging your iPhone to 100 percent all the time isn't good for its long-term health, but Apple gives you options to work around this.",
+      "url": "https://www.engadget.com/2326545/set-iphone-charging-limit-to-80-percent/",
+      "tickers": [
+        "AAPL"
+      ]
+    },
+    {
+      "id": "75bb021f45",
       "topic": "Tech",
       "kind": "Company",
       "source": "Engadget",
-      "published": "2026-11-29T01:30:00+00:00",
-      "title": "5 charging mistakes that could ruin your phone's battery life",
-      "summary": "Avoid these habits to get the most out of your phone's battery.",
-      "url": "https://www.engadget.com/2326074/charging-mistakes-ruin-phone-battery-life/",
+      "published": "2026-11-29T18:45:00+00:00",
+      "title": "11 Googlebook settings you may want to change after setting it up",
+      "summary": "There are so many ways to make your new Googlebook yours and ease transition from other platforms. Start with these settings.",
+      "url": "https://www.engadget.com/2326411/googlebook-settings-to-change-after-setup/",
       "tickers": []
     },
     {
-      "id": "593fdece8d",
+      "id": "3dfb61b99b",
       "topic": "Tech",
       "kind": "Company",
-      "source": "Engadget",
-      "published": "2026-11-29T01:00:00+00:00",
-      "title": "The pros and cons of using mechanical vs. membrane keyboards",
-      "summary": "Mechanical keyboards have certain advantages over membrane keyboards, but each has its strengths, and what works best for you depends on what you need.",
-      "url": "https://www.engadget.com/2326073/mechanical-vs-membrane-keyboards-pros-cons/",
+      "source": "TechCrunch",
+      "published": "2026-11-29T18:38:49+00:00",
+      "title": "Trump-backed crypto token takes another dive",
+      "summary": "The WLFI token has fallen more than 90% from its all-time high.",
+      "url": "https://techcrunch.com/2026/11/29/trump-backed-crypto-token-takes-another-dive/",
       "tickers": []
     },
     {
-      "id": "315c8f0e8d",
-      "topic": "Tech",
-      "kind": "Company",
-      "source": "Engadget",
-      "published": "2026-11-29T00:45:00+00:00",
-      "title": "How long is a new smart TV actually supposed to last?",
-      "summary": "If you're spending your hard-earned cash on a smart TV, you may want to have an idea how long it will last.",
-      "url": "https://www.engadget.com/2326070/how-long-new-smart-tv-last-lifespan/",
-      "tickers": []
-    },
-    {
-      "id": "56784a940e",
+      "id": "c7e3ac321f",
       "topic": "Chips",
       "kind": "Launch",
-      "source": "Engadget",
-      "published": "2026-11-29T00:30:00+00:00",
-      "title": "Are Intel Arc GPUs still worth buying in 2026?",
-      "summary": "When Intel first launched Arc in 2022, it was rightfully criticized for the poor drivers, system instabilities and performance penalties.",
-      "url": "https://www.engadget.com/2326068/intel-arc-gpu-still-worth-buying-2026/",
-      "tickers": [
-        "INTC"
-      ]
-    },
-    {
-      "id": "e99175fd07",
-      "topic": "Tech",
-      "kind": "Company",
       "source": "The Verge",
-      "published": "2026-11-29T00:29:18+00:00",
-      "title": "Almost every great Black Friday deal is still available",
-      "summary": "Black Friday has passed, but that doesn’t mean you missed out. Far from it. Almost all of the same deals from yesterday are still available, but some retailers plan to end theirs once the clock turns to early Sunday morning. True, expired deals you had your eye on are likely to…",
-      "url": "https://www.theverge.com/gadgets/1045110/best-black-friday-still-happening-2026-deals-tech-gadgets-gift-ideas",
-      "tickers": []
-    },
-    {
-      "id": "47c1c05d8f",
-      "topic": "Tech",
-      "kind": "Company",
-      "source": "Engadget",
-      "published": "2026-11-29T00:15:00+00:00",
-      "title": "11 handy ways you can reuse your old iPad",
-      "summary": "An old iPad can do a lot more than collect dust and play a game every once in a while. It can even stand in for other costly gadgets.",
-      "url": "https://www.engadget.com/2324755/handy-ways-reuse-old-ipad/",
-      "tickers": []
-    },
-    {
-      "id": "74f770280f",
-      "topic": "Tech",
-      "kind": "Company",
-      "source": "Engadget",
-      "published": "2026-11-29T00:00:00+00:00",
-      "title": "Here's how much it would cost to build a PC similar to the PlayStation 5 Pro",
-      "summary": "The PlayStation 5 Pro isn't exactly cheap, so you may be wondering if building a comparable gaming PC would be cheaper. Let's find out.",
-      "url": "https://www.engadget.com/2326065/how-much-build-pc-similar-playstation-5-pro/",
-      "tickers": []
-    },
-    {
-      "id": "8e9649a886",
-      "topic": "Tech",
-      "kind": "Company",
-      "source": "Engadget",
-      "published": "2026-11-28T23:45:00+00:00",
-      "title": "Why you should consider using your old phone as a smart home remote",
-      "summary": "Sick of juggling multiple smart home apps and voice commands? Learn how to turn an old phone into a dedicated smart home remote, complete with camera feeds.",
-      "url": "https://www.engadget.com/2326063/use-old-phone-as-smart-home-remote/",
-      "tickers": []
-    },
-    {
-      "id": "19e30ebce3",
-      "topic": "Devices",
-      "kind": "Company",
-      "source": "Engadget",
-      "published": "2026-11-28T23:30:00+00:00",
-      "title": "Your iPhone's camera can do a lot more than take pictures",
-      "summary": "The iPhone camera app has some surprisingly handy tricks that go beyond taking pictures. Here are a few lesser-known capabilities worth knowing about.",
-      "url": "https://www.engadget.com/2326062/iphone-camera-can-do-more-than-take-pictures/",
+      "published": "2026-11-29T18:33:42+00:00",
+      "title": "These early Cyber Monday gaming laptop deals offer the most GPU for the least money",
+      "summary": "Buying a new gaming laptop is tricky right now. Nvidia hasn’t launched new GPUs since 2025, so 2026 models are pretty much all CPU chip bumps, but with higher prices because of RAMageddon. And adding insult to injury, we don’t even know how long we’ll have to wait to play Grand…",
+      "url": "https://www.theverge.com/gadgets/1045627/black-friday-cyber-monday-gaming-laptop-deals-nvidia-rtx-hp-asus-acer",
       "tickers": [
-        "AAPL"
+        "NVDA"
       ]
     },
     {
-      "id": "590250001d",
+      "id": "c3278b7043",
       "topic": "Tech",
       "kind": "Company",
       "source": "Engadget",
-      "published": "2026-11-28T23:00:00+00:00",
-      "title": "Common reasons your Apple AirTag will randomly beep",
-      "summary": "Sometimes, your AirTag could randomly chime even if you're not making it a play a sound through Find My.",
-      "url": "https://www.engadget.com/2326061/apple-airtag-random-beeping-common-reasons/",
-      "tickers": [
-        "AAPL"
-      ]
+      "published": "2026-11-29T18:30:00+00:00",
+      "title": "How to change the default browser on your Mac and stop any reverts",
+      "summary": "If your chosen browser isn't sticking, here are a few things you can try.",
+      "url": "https://www.engadget.com/2326408/how-to-change-default-browser-mac-stop-reverts/",
+      "tickers": []
     },
     {
-      "id": "3cd501aee8",
-      "topic": "Devices",
-      "kind": "Company",
-      "source": "Engadget",
-      "published": "2026-11-28T22:30:00+00:00",
-      "title": "How to get warnings about speed cameras in Android Auto",
-      "summary": "These are the settings to look for in Google Maps and Waze.",
-      "url": "https://www.engadget.com/2326059/how-get-warnings-speed-cameras-android-auto/",
-      "tickers": [
-        "GOOGL"
-      ]
-    },
-    {
-      "id": "bd0d50f9a1",
-      "topic": "Devices",
-      "kind": "Company",
-      "source": "Engadget",
-      "published": "2026-11-28T22:15:00+00:00",
-      "title": "iOS 27 has automatic subtitles, but you can simply turn them off",
-      "summary": "iOS 27 turns on automatic subtitles but you can switch them off in seconds. Learn how to disable captions and take control of your iPhone experience.",
-      "url": "https://www.engadget.com/2317988/ios-27-automatic-subtitles-simply-turn-off/",
-      "tickers": [
-        "AAPL"
-      ]
-    },
-    {
-      "id": "e21e2c44fc",
+      "id": "1f8e2df419",
       "topic": "Tech",
       "kind": "Company",
-      "source": "Hacker News",
-      "published": "2026-11-28T22:12:15+00:00",
-      "title": "PocketBase has moved off GitHub",
-      "summary": "Article URL: https://github.com/pocketbase/pocketbase/issues/7872 Comments URL: https://news.ycombinator.com/item?id=50682659 Points: 200 # Comments: 87",
-      "url": "https://github.com/pocketbase/pocketbase/issues/7872",
+      "source": "Engadget",
+      "published": "2026-11-29T18:15:00+00:00",
+      "title": "When is it worth investing in a graphics card repair vs. buying a new one?",
+      "summary": "A problematic graphics card doesn't necessarily mean you have to rush out and buy a replacement, as some issues are reasonably easy and cheap to fix.",
+      "url": "https://www.engadget.com/2326228/graphics-card-repair-vs-new-purchase/",
       "tickers": []
     },
     {
-      "id": "8afa6d4b2d",
-      "topic": "Security",
+      "id": "955e1553b7",
+      "topic": "Tech",
       "kind": "Company",
-      "source": "Engadget",
-      "published": "2026-11-28T22:00:00+00:00",
-      "title": "The important iCloud security settings you should be using",
-      "summary": "iCloud is the key to your digital life, if you're an Apple user. Here's how to make sure only you can use it.",
-      "url": "https://www.engadget.com/2326056/icloud-security-settings-most-important-use/",
-      "tickers": [
-        "AAPL"
-      ]
-    },
-    {
-      "id": "83151135cf",
-      "topic": "Devices",
-      "kind": "Company",
-      "source": "Engadget",
-      "published": "2026-11-28T21:45:00+00:00",
-      "title": "The risks of using alcohol wipes on your laptop screen",
-      "summary": "Fingerprints on your laptop screen are a pain to clean. Before you reach for an alcohol wipe, see what the top laptop makers recommend and what to avoid.",
-      "url": "https://www.engadget.com/2326053/using-alcohol-wipes-on-laptop-screen-risks/",
+      "source": "TechCrunch",
+      "published": "2026-11-29T18:00:00+00:00",
+      "title": "QuietOn 4 noise cancellation buds work well in India’s loud surroundings, but I have one big gripe",
+      "summary": "At over $300, the QuietOn are a pricey purchase.",
+      "url": "https://techcrunch.com/2026/11/29/quieton-4-noise-cancellation-buds-work-well-in-indias-loud-surroundings-but-i-have-one-big-gripe/",
       "tickers": []
     },
     {
-      "id": "3cbb61343a",
+      "id": "54b15c4be3",
       "topic": "AI",
       "kind": "Company",
       "source": "Engadget",
-      "published": "2026-11-28T21:30:00+00:00",
-      "title": "How far can you track a Samsung SmartTag?",
-      "summary": "Samsung's SmartTag3 promises a longer tracking range than past models. Here's what that means when your stuff is nearby and when it's long gone.",
-      "url": "https://www.engadget.com/2326052/how-far-track-samsung-smart-tag/",
-      "tickers": []
-    },
-    {
-      "id": "001e7d4160",
-      "topic": "Tech",
-      "kind": "Company",
-      "source": "The Verge",
-      "published": "2026-11-28T21:15:00+00:00",
-      "title": "Govee’s smart outdoor lights are 30 percent off just in time for the holidays",
-      "summary": "If you’re starting to decorate for the holidays, Govee’s 50-foot Permanent Outdoor Lights 2 are currently on sale at Amazon and Govee for $125.99 ($54 off) for Black Friday, matching their lowest price to date. If you need a longer strand, the 100-foot string is down to $179.99…",
-      "url": "https://www.theverge.com/gadgets/1044073/govee-permanent-outdoor-lights-2-black-friday-2026-deal-sale",
+      "published": "2026-11-29T18:00:00+00:00",
+      "title": "Which Amazon Kindle models are good for reading manga and comics?",
+      "summary": "The rise of color E Ink screens has made reading comics on a Kindle better than ever.",
+      "url": "https://www.engadget.com/2326387/amazon-kindle-models-good-for-reading-magna-comics/",
       "tickers": [
         "AMZN"
       ]
     },
     {
-      "id": "f3ca3e65fc",
-      "topic": "Cloud",
-      "kind": "Company",
-      "source": "Engadget",
-      "published": "2026-11-28T21:15:00+00:00",
-      "title": "These budget-friendly security cameras don't have a monthly subscription fee",
-      "summary": "There are lots of options if you don't to pay for monthly cloud storage.",
-      "url": "https://www.engadget.com/2326050/budget-friendly-home-security-cameras-dont-have-monthly-subscription-fee/",
-      "tickers": []
-    },
-    {
-      "id": "a2c8f2a465",
-      "topic": "Tech",
-      "kind": "Company",
-      "source": "Engadget",
-      "published": "2026-11-28T21:00:00+00:00",
-      "title": "Infinity Vision vs. IMAX: what's the difference?",
-      "summary": "Infinity Vision is a theater certification program rather than a specific camera or film type.",
-      "url": "https://www.engadget.com/2326046/infinity-vision-vs-imax-whats-the-difference-comparison/",
-      "tickers": []
-    },
-    {
-      "id": "22ec09c3be",
+      "id": "1d9537b690",
       "topic": "AI",
       "kind": "Company",
-      "source": "TechCrunch",
-      "published": "2026-11-28T20:45:00+00:00",
-      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
-      "summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
-      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+      "source": "The Verge",
+      "published": "2026-11-29T17:53:06+00:00",
+      "title": "These Cyber Monday deals help take some of the sting out of buying a laptop",
+      "summary": "Laptop prices have been a hot-button topic all year long thanks to RAMageddon. We’ve seen existing models get more expensive and new models arrive at higher prices than last gen — sometimes with lower specs, too. 2026 in general has been a bad time to buy a computer. Thankfully…",
+      "url": "https://www.theverge.com/gadgets/1042512/best-black-friday-laptop-notebook-deals-2026",
       "tickers": []
     },
     {
-      "id": "e34bbfb03f",
-      "topic": "Tech",
-      "kind": "Company",
-      "source": "Engadget",
-      "published": "2026-11-28T20:45:00+00:00",
-      "title": "6 emergency gadgets you should keep in your car this winter",
-      "summary": "Having your car break down in the winter is never fun. Here are some things to keep in your ride to keep things charged, inflated, safe and warm.",
-      "url": "https://www.engadget.com/2326043/emergency-car-gadgets-winter-essentials/",
-      "tickers": []
-    },
-    {
-      "id": "edd9bd1a9e",
+      "id": "fc75705206",
       "topic": "Devices",
       "kind": "Company",
-      "source": "Engadget",
-      "published": "2026-11-28T20:30:00+00:00",
-      "title": "What is the globe icon on your MacBook keyboard used for?",
-      "summary": "Wondering what the Globe key on your MacBook keyboard actually does? Learn how to use this powerful button for window tiling, emojis and hidden Mac shortcuts.",
-      "url": "https://www.engadget.com/2326040/what-is-macbook-keyboard-globe-icon/",
+      "source": "The Verge",
+      "published": "2026-11-29T17:46:36+00:00",
+      "title": "Some of our favorite Sony, LG, and TCL TVs are over 50 percent off for Cyber Monday",
+      "summary": "Most of us spend a lot of time with our TVs, be it watching movies, TV shows, and the news or playing games. It’s part of being a fan of technology. And while they’re big purchases, they can last for years. But eventually, the time comes when we need a new one. Has that time […]",
+      "url": "https://www.theverge.com/gadgets/1042744/best-black-friday-tv-deals-2026",
       "tickers": []
     },
     {
-      "id": "e9eb3fcd57",
+      "id": "16bfc266e8",
       "topic": "Tech",
       "kind": "Company",
-      "source": "Hacker News",
-      "published": "2026-11-28T20:19:37+00:00",
-      "title": "Show HN: I made a tiny live replica of SFO",
-      "summary": "Hey all! For the past few weeks, I've been working on a tiny replica of SFO that runs in the browser. It has live planes, real ATC, custom liveries, AirTrain, BART, and a TON of easter eggs! I grew up in the bay area and have spent a lot of time at this airport, so it felt like…",
-      "url": "https://tinysfo.com/",
+      "source": "Engadget",
+      "published": "2026-11-29T17:45:00+00:00",
+      "title": "How to tell if a USB-C port is damaged",
+      "summary": "Learn how to tell if your USB-C port is damaged, spot common warning signs and rule out cables and debris as the cause of charging and connection issues.",
+      "url": "https://www.engadget.com/2326375/how-to-tell-usb-c-port-damaged/",
       "tickers": []
     },
     {
-      "id": "0396cbe54a",
+      "id": "eeb6c0a441",
+      "topic": "Tech",
+      "kind": "Company",
+      "source": "TechCrunch",
+      "published": "2026-11-29T17:35:00+00:00",
+      "title": "The Cadillac Vistiq is a luxuriously good deal, but maybe not for long",
+      "summary": "The Cadillac Vistiq is an excellent luxury EV SUV with a surprisingly reasonable price tag. But that advantage may not last.",
+      "url": "https://techcrunch.com/2026/11/29/the-cadillac-vistiq-is-a-luxuriously-good-deal-but-maybe-not-for-long/",
+      "tickers": []
+    },
+    {
+      "id": "55e8fe836b",
+      "topic": "Tech",
+      "kind": "Company",
+      "source": "Engadget",
+      "published": "2026-11-29T17:30:00+00:00",
+      "title": "You can save and store your Snapchat memories for free – here's how",
+      "summary": "Learn how to download Snapchat Memories, save future Snaps to your phone and back up photos and videos before you exceed Snapchat's 5GB storage limit.",
+      "url": "https://www.engadget.com/2326372/save-and-store-snapchat-memories-for-free/",
+      "tickers": []
+    },
+    {
+      "id": "600316d99e",
+      "topic": "Tech",
+      "kind": "Company",
+      "source": "Engadget",
+      "published": "2026-11-29T17:15:00+00:00",
+      "title": "Why your desktop PC keeps waking up by itself (and how to make it stop)",
+      "summary": "Random PC wakeups are annoying, but they usually have a clear cause. Windows can help you identify what needs to change.",
+      "url": "https://www.engadget.com/2326115/desktop-pc-keeps-waking-up-how-to-stop/",
+      "tickers": []
+    },
+    {
+      "id": "ac1d58ed67",
+      "topic": "Tech",
+      "kind": "Company",
+      "source": "Engadget",
+      "published": "2026-11-29T17:15:00+00:00",
+      "title": "10 uses for NFC tags in and around your home",
+      "summary": "NFC tags offer tons of great uses around your house, whether that's in the kitchen, your bedroom or attached to appliances.",
+      "url": "https://www.engadget.com/2328181/nfc-tags-practical-home-use/",
+      "tickers": []
+    },
+    {
+      "id": "0737ea7a5d",
       "topic": "Tech",
       "kind": "Company",
       "source": "The Verge",
-      "published": "2026-11-28T20:15:00+00:00",
-      "title": "A tech girlie’s Black Friday guide to fabulous nails",
-      "summary": "You may have noticed some chic press-on nails in The Verge’s product photography over the last few years. I say this because some of you have commented on posts asking where I get these nails. The answer: I buy them in bulk on various shopping holidays like Black Friday, Cyber…",
-      "url": "https://www.theverge.com/gadgets/1045324/tech-girlies-press-on-nail-sets-accessories-black-friday",
+      "published": "2026-11-29T17:14:57+00:00",
+      "title": "How GoPro built a better action camera at the exact right time",
+      "summary": "The early days of GoPro are a prototypical Silicon Valley tale. One guy - Nick Woodman - gets obsessed with a new technology, and with a combination of smart ideas and sheer force of will builds a generational company. GoPro came along right as the internet became a mainstream…",
+      "url": "https://www.theverge.com/podcast/1045768/gopro-action-camera-version-history",
       "tickers": []
     },
     {
-      "id": "87d9f01344",
-      "topic": "AI",
-      "kind": "Launch",
-      "source": "Engadget",
-      "published": "2026-11-28T20:15:00+00:00",
-      "title": "The Steam Deck's price in 2022 vs. 2026 has nearly doubled: here's why",
-      "summary": "The Steam Deck was a great deal when it launched, but even the entry-level model comes at a steep price now.",
-      "url": "https://www.engadget.com/2326036/steam-deck-price-comparison-2022-vs-2026/",
+      "id": "1fd57f6046",
+      "topic": "Devices",
+      "kind": "Company",
+      "source": "The Verge",
+      "published": "2026-11-29T17:12:12+00:00",
+      "title": "Disney Plus, Hulu, and HBO Max are all over 50 percent off for Cyber Monday",
+      "summary": "Black Friday and Cyber Monday aren’t just a good time to save on a big-screen 4K TV; they’re a chance to spend less on what you watch on it. The four-day shopping holiday often brings steep streaming discounts, and this year is no exception, with some streamers offering more…",
+      "url": "https://www.theverge.com/gadgets/1041762/best-black-friday-streaming-deals-2026",
       "tickers": []
+    },
+    {
+      "id": "e8617c5536",
+      "topic": "AI",
+      "kind": "Company",
+      "source": "TechCrunch",
+      "published": "2026-11-29T17:06:00+00:00",
+      "title": "TechCrunch Mobility: Uber and Nuro enter Waymo’s turf",
+      "summary": "Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it.",
+      "url": "https://techcrunch.com/2026/11/29/techcrunch-mobility-uber-and-nuro-enter-waymos-turf/",
+      "tickers": [
+        "UBER"
+      ]
+    },
+    {
+      "id": "049f2eb353",
+      "topic": "Devices",
+      "kind": "Company",
+      "source": "Engadget",
+      "published": "2026-11-29T17:00:00+00:00",
+      "title": "How to block bad ads on your Android phone with an ad blocker",
+      "summary": "Tired of ads on your Android phone? Learn how to cut down on them using browser settings, ad blockers and Private DNS, plus what to know before getting started.",
+      "url": "https://www.engadget.com/2326110/how-to-block-bad-ads-android-phone/",
+      "tickers": []
+    },
+    {
+      "id": "f501ca0f63",
+      "topic": "Devices",
+      "kind": "Company",
+      "source": "Engadget",
+      "published": "2026-11-29T16:45:00+00:00",
+      "title": "Here's how much it would cost to build a PC similar to the standard PlayStation 5",
+      "summary": "Thinking about building a gaming PC to replace the PS5? Find out exactly how much it costs to match the console's performance using new and used parts.",
+      "url": "https://www.engadget.com/2326315/how-much-build-pc-similar-standard-playstation-5/",
+      "tickers": []
+    },
+    {
+      "id": "9c7a3bc691",
+      "topic": "Tech",
+      "kind": "Company",
+      "source": "The Verge",
+      "published": "2026-11-29T16:30:00+00:00",
+      "title": "The Shokz OpenRun Pro 2 are nearly $60 off ahead of Cyber Monday",
+      "summary": "Whenever runners ask me what non-earbud headphones they should buy, I always recommend the Shokz OpenRun Pro 2. And good news. They’re down to $124.95 ($55 off) at Amazon, Best Buy, and Walmart for Black Friday / Cyber Monday, which matches their lowest price to date. You can…",
+      "url": "https://www.theverge.com/gadgets/1045395/shokz-openrun-pro-2-earbuds-cyber-monday-2026-deal-sale",
+      "tickers": [
+        "AMZN"
+      ]
+    },
+    {
+      "id": "5e69cc36f9",
+      "topic": "Tech",
+      "kind": "Company",
+      "source": "Engadget",
+      "published": "2026-11-29T16:30:00+00:00",
+      "title": "You don't have to let TSA scan your face — here's what happens if you refuse",
+      "summary": "A facial scan at the airport might seem inevitable, but that's far from the case. You can opt out, almost certainly without any major repercussions.",
+      "url": "https://www.engadget.com/2326222/tsa-facial-recognition-scan-opt-out-what-happens/",
+      "tickers": []
+    },
+    {
+      "id": "2acb59a1cf",
+      "topic": "Devices",
+      "kind": "Company",
+      "source": "Engadget",
+      "published": "2026-11-29T16:15:00+00:00",
+      "title": "The overlooked Samsung One UI setting that cleans up your screenshots",
+      "summary": "Learn how to hide the status and navigation bars in One UI screenshots on your Samsung Galaxy phone for cleaner images without manually cropping.",
+      "url": "https://www.engadget.com/2326367/overlooked-samsung-one-ui-setting-cleans-up-screenshots/",
+      "tickers": []
+    },
+    {
+      "id": "682e3ef49d",
+      "topic": "Devices",
+      "kind": "Company",
+      "source": "Engadget",
+      "published": "2026-11-29T16:00:00+00:00",
+      "title": "How to block spam texts on iPhone and Android",
+      "summary": "Tired of fake delivery alerts and job spam texts? Built-in filters and carrier reporting tools help block messages and protect your data.",
+      "url": "https://www.engadget.com/2326322/block-spam-texts-on-iphone-and-android/",
+      "tickers": [
+        "AAPL"
+      ]
+    },
+    {
+      "id": "24c68120ea",
+      "topic": "Devices",
+      "kind": "Company",
+      "source": "Engadget",
+      "published": "2026-11-29T15:45:00+00:00",
+      "title": "How to disable the suggestions in Messages feature for iPhone",
+      "summary": "Apple Intelligence provides \"helpful\" suggestions for actions to take and what to type in messages, but they aren't mandatory.",
+      "url": "https://www.engadget.com/2326106/disable-suggestions-in-messages-feature-iphone/",
+      "tickers": [
+        "AAPL"
+      ]
     }
   ],
   "rumors": [
     {
-      "id": "75d73ff37c",
+      "id": "6659eab53a",
       "topic": "Tech",
       "status": "Just surfaced",
-      "title": "Police reportedly turn water cannons on protesters outside Meta offices in India",
-      "detail": "Police in the Indian state of Haryana turned water cannons on protesters from the opposition Congress party outside Meta's offices, according to Reuters. The protests are just the latest from the party's youth wing, which has accused Meta of bowing to pressure from Prime…",
-      "url": "https://www.theverge.com/tech/1045256/indian-police-reportedly-turn-water-cannons-on-protesters-outside-meta-offices",
+      "title": "Iran reportedly used Starlink in war with US",
+      "detail": "According to The Washington Post, Iran used Starlink satellites to aid in strikes on American military bases across the Middle East during the early days of the war with the US. The incident reportedly \"enraged\" CEO Elon Musk, and SpaceX imposed strict identity-verification…",
+      "url": "https://www.theverge.com/science/1045688/iran-starlink-war",
+      "sources": 2,
+      "mentions": 2,
+      "credible": 2,
+      "days": 0,
+      "tickers": [],
+      "score": 29
+    },
+    {
+      "id": "6e345e5e56",
+      "topic": "Tech",
+      "status": "Just surfaced",
+      "title": "Samsung will reportedly reveal its first humanoid robot at CES",
+      "detail": "The debut will follow up on the company's recently-created robotics division.",
+      "url": "https://www.engadget.com/2330261/samsung-will-reportedly-reveal-its-first-humanoid-robot-at-ces/",
       "sources": 1,
       "mentions": 1,
       "credible": 1,
       "days": 0,
       "tickers": [],
       "score": 15
-    },
-    {
-      "id": "30db7afdc3",
-      "topic": "Tech",
-      "status": "Just surfaced",
-      "title": "Iran reportedly used Starlink in military operations against U.S.",
-      "detail": "Sounds like SpaceX CEO Elon Musk was not happy when he found out.",
-      "url": "https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
-      "sources": 1,
-      "mentions": 1,
-      "credible": 1,
-      "days": 0,
-      "tickers": [],
-      "score": 15
-    },
-    {
-      "id": "43b00bee74",
-      "topic": "Tech",
-      "status": "Just surfaced",
-      "title": "Leaked Rosstat data reveals 500k Russian war dead",
-      "detail": "Article URL: https://en.zona.media/article/2026/11/23/rosstat_leaked Comments URL: https://news.ycombinator.com/item?id=50682862 Points: 114 # Comments: 118",
-      "url": "https://en.zona.media/article/2026/11/23/rosstat_leaked",
-      "sources": 1,
-      "mentions": 1,
-      "credible": 0,
-      "days": 0,
-      "tickers": [],
-      "score": 8
     }
   ],
   "watchlist": [
@@ -589,10 +575,10 @@
       "price": 150.49,
       "changePct": 3.1,
       "monthChangePct": -30.1,
-      "catalyst": "Nvidia hits pause on chip shipments to Southeast Asia",
+      "catalyst": "Nvidia Seeded Pirated Books and Shared Them with Adobe, Authors Allege",
       "when": "In the news",
       "signals": [
-        "10 headlines"
+        "11 headlines"
       ],
       "spark": [
         150.96,
@@ -741,7 +727,7 @@
       "score": 36.2,
       "brief": {
         "what": "7 recent headlines mention NVIDIA. Latest: Nvidia hits pause on chip shipments to Southeast Asia",
-        "why": "Signals: 10 headlines. The stock is up 3.1% this week and down 30.1% over the month.",
+        "why": "Signals: 11 headlines. The stock is up 3.1% this week and down 30.1% over the month.",
         "watch": "No earnings date announced yet. Watch for follow-up coverage of the stories above.",
         "ai": false
       }
@@ -752,10 +738,10 @@
       "price": 358.54,
       "changePct": 2.7,
       "monthChangePct": 4.4,
-      "catalyst": "Your iPhone's camera can do a lot more than take pictures",
+      "catalyst": "How to set an iPhone charging limit to 80% (and why you might want to)",
       "when": "In the news",
       "signals": [
-        "4 headlines"
+        "5 headlines"
       ],
       "spark": [
         352.45,
@@ -859,16 +845,22 @@
       "earnings": "2027-01-28",
       "headlines": [
         {
-          "title": "Your iPhone's camera can do a lot more than take pictures",
+          "title": "How to set an iPhone charging limit to 80% (and why you might want to)",
           "source": "Engadget",
-          "url": "https://www.engadget.com/2326062/iphone-camera-can-do-more-than-take-pictures/",
-          "published": "2026-11-28T23:30:00+00:00"
+          "url": "https://www.engadget.com/2326545/set-iphone-charging-limit-to-80-percent/",
+          "published": "2026-11-29T19:00:00+00:00"
         },
         {
-          "title": "Common reasons your Apple AirTag will randomly beep",
+          "title": "How to block spam texts on iPhone and Android",
           "source": "Engadget",
-          "url": "https://www.engadget.com/2326061/apple-airtag-random-beeping-common-reasons/",
-          "published": "2026-11-28T23:00:00+00:00"
+          "url": "https://www.engadget.com/2326322/block-spam-texts-on-iphone-and-android/",
+          "published": "2026-11-29T16:00:00+00:00"
+        },
+        {
+          "title": "How to disable the suggestions in Messages feature for iPhone",
+          "source": "Engadget",
+          "url": "https://www.engadget.com/2326106/disable-suggestions-in-messages-feature-iphone/",
+          "published": "2026-11-29T15:45:00+00:00"
         },
         {
           "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
@@ -883,150 +875,144 @@
           "published": "2026-11-26T17:00:00+00:00"
         }
       ],
-      "score": 25.3,
+      "score": 30.3,
       "brief": {
-        "what": "4 recent headlines mention Apple. Latest: Your iPhone's camera can do a lot more than take pictures",
-        "why": "Signals: 4 headlines. The stock is up 2.7% this week and up 4.4% over the month.",
+        "what": "5 recent headlines mention Apple. Latest: How to set an iPhone charging limit to 80% (and why you might want to)",
+        "why": "Signals: 5 headlines. The stock is up 2.7% this week and up 4.4% over the month.",
         "watch": "Next earnings expected Thu Jan 28. Results and guidance usually move the stock most.",
         "ai": false
       }
     },
     {
-      "ticker": "INTC",
-      "name": "Intel",
-      "price": 57.4,
-      "changePct": 3.0,
-      "monthChangePct": -39.9,
-      "catalyst": "Are Intel Arc GPUs still worth buying in 2026?",
+      "ticker": "GOOGL",
+      "name": "Alphabet",
+      "price": 274.96,
+      "changePct": 0.8,
+      "monthChangePct": -15.4,
+      "catalyst": "Google account banned due to Gemini usage?",
       "when": "In the news",
       "signals": [
-        "3 headlines"
+        "4 headlines"
       ],
       "spark": [
-        54.67,
-        55.72,
-        51.28,
-        59.66,
-        54.8,
-        54.47,
-        57.4
+        282.44,
+        272.66,
+        265.29,
+        282.1,
+        279.05,
+        273.1,
+        274.96
       ],
       "history": [
         {
           "d": "2026-10-28",
-          "c": 95.53
+          "c": 324.89
         },
         {
           "d": "2026-10-29",
-          "c": 92.07
+          "c": 283.82
         },
         {
           "d": "2026-10-30",
-          "c": 65.76
+          "c": 279.84
         },
         {
           "d": "2026-11-02",
-          "c": 59.97
+          "c": 278.99
         },
         {
           "d": "2026-11-03",
-          "c": 60.55
+          "c": 280.03
         },
         {
           "d": "2026-11-04",
-          "c": 58.27
+          "c": 288.93
         },
         {
           "d": "2026-11-05",
-          "c": 52.25
+          "c": 282.57
         },
         {
           "d": "2026-11-06",
-          "c": 56.28
+          "c": 284.78
         },
         {
           "d": "2026-11-09",
-          "c": 59.37
+          "c": 288.15
         },
         {
           "d": "2026-11-10",
-          "c": 58.13
+          "c": 287.38
         },
         {
           "d": "2026-11-11",
-          "c": 62.5
+          "c": 293.45
         },
         {
           "d": "2026-11-12",
-          "c": 61.2
+          "c": 298.7
         },
         {
           "d": "2026-11-13",
-          "c": 59.66
+          "c": 295.77
         },
         {
           "d": "2026-11-16",
-          "c": 55.47
+          "c": 283.72
         },
         {
           "d": "2026-11-17",
-          "c": 55.17
+          "c": 280.2
         },
         {
           "d": "2026-11-18",
-          "c": 54.67
+          "c": 282.44
         },
         {
           "d": "2026-11-19",
-          "c": 55.72
+          "c": 272.66
         },
         {
           "d": "2026-11-20",
-          "c": 51.28
+          "c": 265.29
         },
         {
           "d": "2026-11-23",
-          "c": 59.66
+          "c": 282.1
         },
         {
           "d": "2026-11-24",
-          "c": 54.8
+          "c": 279.05
         },
         {
           "d": "2026-11-25",
-          "c": 54.47
+          "c": 273.1
         },
         {
           "d": "2026-11-27",
-          "c": 57.4
+          "c": 274.96
         }
       ],
-      "earnings": "2027-01-28",
+      "earnings": "2027-02-03",
       "headlines": [
         {
-          "title": "Are Intel Arc GPUs still worth buying in 2026?",
-          "source": "Engadget",
-          "url": "https://www.engadget.com/2326068/intel-arc-gpu-still-worth-buying-2026/",
-          "published": "2026-11-29T00:30:00+00:00"
+          "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+          "source": "Hacker News",
+          "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+          "published": "2026-11-29T10:46:31+00:00"
         },
         {
-          "title": "Not Just Nvidia: Inside Team Trump’s Takeover of Intel",
+          "title": "Inside Google’s Failure to Make Google Maps Work for Palestinians",
           "source": "Wired",
-          "url": "https://www.wired.com/story/inside-trumps-demands-to-another-chips-ceo/",
-          "published": "2026-11-25T10:00:00+00:00"
-        },
-        {
-          "title": "Shareholders sue Intel, its CEO, and CFO after stock drops 28.6 percent in one day",
-          "source": "Ars Technica",
-          "url": "https://arstechnica.com/tech-policy/2026/11/shareholders-sue-intel-its-ceo-and-cfo-after-stock-drops-28-6-percent-in-one-day/",
-          "published": "2026-11-16T20:37:47+00:00"
+          "url": "https://www.wired.com/story/inside-googles-failure-to-make-google-maps-work-for-palestinians/",
+          "published": "2026-11-23T10:30:00+00:00"
         }
       ],
-      "score": 21.0,
+      "score": 21.7,
       "brief": {
-        "what": "3 recent headlines mention Intel. Latest: Are Intel Arc GPUs still worth buying in 2026?",
-        "why": "Signals: 3 headlines. The stock is up 3.0% this week and down 39.9% over the month.",
-        "watch": "Next earnings expected Thu Jan 28. Results and guidance usually move the stock most.",
+        "what": "2 recent headlines mention Alphabet. Latest: Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+        "why": "Signals: 4 headlines. The stock is up 0.8% this week and down 15.4% over the month.",
+        "watch": "Next earnings expected Wed Feb 3. Results and guidance usually move the stock most.",
         "ai": false
       }
     }
