@@ -1,297 +1,299 @@
 {
-  "weekOf": "2026-11-23",
-  "updated": "2026-11-29T19:14:06+00:00",
+  "weekOf": "2026-11-30",
+  "updated": "2026-11-30T03:25:59+00:00",
   "summary": [
-    "Tech leads the news with 13 of 25 stories. Top headline: How to set an iPhone charging limit to 80% (and why you might want to)",
+    "Tech leads the news with 13 of 25 stories. Top headline: How to find your Roku remote using its built-in finder",
     "Earnings this week from CRM, SNOW.",
-    "Strongest rumor: Iran reportedly used Starlink in war with US"
+    "Strongest rumor: Leaked Gemini API Key Could Lead to Entire Google Account Suspension"
   ],
   "stories": [
     {
-      "id": "1952e7edbb",
+      "id": "fec02f48ab",
+      "topic": "Tech",
+      "kind": "Company",
+      "source": "Engadget",
+      "published": "2026-11-30T01:30:00+00:00",
+      "title": "How to find your Roku remote using its built-in finder",
+      "summary": "Losing your remote is a lot less aggravating when it can easily be located. Rokus with newer remotes can emit sounds to help you find them.",
+      "url": "https://www.engadget.com/2328800/how-to-find-roku-remote/",
+      "tickers": []
+    },
+    {
+      "id": "4392ea7958",
       "topic": "Devices",
       "kind": "Company",
       "source": "Engadget",
-      "published": "2026-11-29T19:00:00+00:00",
-      "title": "How to set an iPhone charging limit to 80% (and why you might want to)",
-      "summary": "Charging your iPhone to 100 percent all the time isn't good for its long-term health, but Apple gives you options to work around this.",
-      "url": "https://www.engadget.com/2326545/set-iphone-charging-limit-to-80-percent/",
+      "published": "2026-11-30T01:00:00+00:00",
+      "title": "What the little speedometer icon means on your Samsung Galaxy",
+      "summary": "The small speedometer icon on your Galaxy means Enhanced Processing is on. Here's what it means.",
+      "url": "https://www.engadget.com/2328742/what-speedometer-icon-means-samsung-galaxy-enhanced-processing/",
+      "tickers": []
+    },
+    {
+      "id": "46c17fb592",
+      "topic": "Tech",
+      "kind": "Company",
+      "source": "Engadget",
+      "published": "2026-11-30T00:45:00+00:00",
+      "title": "6 common issues with smart home hubs",
+      "summary": "Smart hubs can be helpful if your internet connection is sketchy, but they're not without their flaws. Here are some common issues.",
+      "url": "https://www.engadget.com/2327188/common-issues-smart-home-hub/",
+      "tickers": []
+    },
+    {
+      "id": "67bb154137",
+      "topic": "Devices",
+      "kind": "Company",
+      "source": "Engadget",
+      "published": "2026-11-30T00:30:00+00:00",
+      "title": "How to use Safari's Distraction Control feature to get rid of annoying pop-ups and ads",
+      "summary": "Safari's Distraction Control can clean up cluttered web pages on iPhone, iPad and Mac, but it has some big limits. Here's what to know before you try it.",
+      "url": "https://www.engadget.com/2327158/how-to-use-safari-hide-distractions-feature/",
       "tickers": [
         "AAPL"
       ]
     },
     {
-      "id": "75bb021f45",
+      "id": "d2fbb4fffb",
       "topic": "Tech",
       "kind": "Company",
       "source": "Engadget",
-      "published": "2026-11-29T18:45:00+00:00",
-      "title": "11 Googlebook settings you may want to change after setting it up",
-      "summary": "There are so many ways to make your new Googlebook yours and ease transition from other platforms. Start with these settings.",
-      "url": "https://www.engadget.com/2326411/googlebook-settings-to-change-after-setup/",
+      "published": "2026-11-30T00:15:00+00:00",
+      "title": "10 cool 3D printer projects that could upgrade your home",
+      "summary": "The right 3D printing project can save the money you'd spend on a dedicated device, upgrade your desk setup and much more.",
+      "url": "https://www.engadget.com/2324757/cool-3d-printer-project-could-upgrade-home/",
       "tickers": []
     },
     {
-      "id": "3dfb61b99b",
+      "id": "beda499f57",
+      "topic": "Startups",
+      "kind": "Launch",
+      "source": "TechCrunch",
+      "published": "2026-11-30T00:00:00+00:00",
+      "title": "India’s Astrobase raises $75M to build SpaceX-style reusable rockets",
+      "summary": "The Bengaluru-based startup is targeting its first orbital launch in 2029 with a rocket powered by an engine using the same combustion cycle as SpaceX's Raptor.",
+      "url": "https://techcrunch.com/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets/",
+      "tickers": []
+    },
+    {
+      "id": "77e0b82ebe",
+      "topic": "Devices",
+      "kind": "Founder",
+      "source": "Engadget",
+      "published": "2026-11-30T00:00:00+00:00",
+      "title": "How to clean your Xbox Series X without damaging it",
+      "summary": "Dust can hurt your Xbox Series X, but so can cleaning it the wrong way. Here's how to keep your console in top shape without taking any big risks.",
+      "url": "https://www.engadget.com/2327044/how-to-clean-xbox-series-x/",
+      "tickers": []
+    },
+    {
+      "id": "796a64968b",
       "topic": "Tech",
       "kind": "Company",
-      "source": "TechCrunch",
-      "published": "2026-11-29T18:38:49+00:00",
-      "title": "Trump-backed crypto token takes another dive",
-      "summary": "The WLFI token has fallen more than 90% from its all-time high.",
-      "url": "https://techcrunch.com/2026/11/29/trump-backed-crypto-token-takes-another-dive/",
+      "source": "Engadget",
+      "published": "2026-11-29T23:45:00+00:00",
+      "title": "Don't fall for a scam — Here's what Apple's Threat Notifications actually look like",
+      "summary": "Legitimate Apple warnings don't ask you to run tests or open links.",
+      "url": "https://www.engadget.com/2326970/what-apple-threat-notifications-look-like/",
+      "tickers": [
+        "AAPL"
+      ]
+    },
+    {
+      "id": "b268118ae7",
+      "topic": "Tech",
+      "kind": "Company",
+      "source": "Hacker News",
+      "published": "2026-11-29T23:39:37+00:00",
+      "title": "Claude and I found a dwarf planet candidate",
+      "summary": "https://www.scientificamerican.com/article/amateur-astronome... Comments URL: https://news.ycombinator.com/item?id=50693649 Points: 179 # Comments: 86",
+      "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
       "tickers": []
     },
     {
-      "id": "c7e3ac321f",
-      "topic": "Chips",
-      "kind": "Launch",
+      "id": "a8c8ecdc94",
+      "topic": "Tech",
+      "kind": "Company",
+      "source": "Engadget",
+      "published": "2026-11-29T23:30:00+00:00",
+      "title": "The pros and cons of using Bose headphones",
+      "summary": "Bose is an excellent option in this wireless era of listening and the brand has some of the best active noise canceling headphones in the business.",
+      "url": "https://www.engadget.com/2326954/using-bose-headphones-pros-cons/",
+      "tickers": []
+    },
+    {
+      "id": "d41858297e",
+      "topic": "Tech",
+      "kind": "Company",
+      "source": "Hacker News",
+      "published": "2026-11-29T23:02:27+00:00",
+      "title": "Banned from Google?",
+      "summary": "Article URL: https://bannedfromgoogle.com/ Comments URL: https://news.ycombinator.com/item?id=50693315 Points: 317 # Comments: 141",
+      "url": "https://bannedfromgoogle.com/",
+      "tickers": [
+        "GOOGL"
+      ]
+    },
+    {
+      "id": "1fbccc11dd",
+      "topic": "Tech",
+      "kind": "Company",
+      "source": "Engadget",
+      "published": "2026-11-29T23:00:00+00:00",
+      "title": "Here's what you need to know before buying an Amazon Fire TV Stick",
+      "summary": "Amazon doesn't make it easy to know which Fire TV Stick is best for you.",
+      "url": "https://www.engadget.com/2326927/amazon-fire-tv-stick-what-to-know-before-buying/",
+      "tickers": [
+        "AMZN"
+      ]
+    },
+    {
+      "id": "4a2fb4c15d",
+      "topic": "Devices",
+      "kind": "Company",
+      "source": "Engadget",
+      "published": "2026-11-29T22:30:00+00:00",
+      "title": "Why does the iPhone Duo have two battery health values in Settings?",
+      "summary": "Two battery health values on your iPhone Duo might look like a glitch. Here's what they actually tell you and when you should start paying attention.",
+      "url": "https://www.engadget.com/2326880/iphone-settings-two-battery-health-values-reason/",
+      "tickers": [
+        "AAPL"
+      ]
+    },
+    {
+      "id": "f479387186",
+      "topic": "Tech",
+      "kind": "Company",
       "source": "The Verge",
-      "published": "2026-11-29T18:33:42+00:00",
-      "title": "These early Cyber Monday gaming laptop deals offer the most GPU for the least money",
-      "summary": "Buying a new gaming laptop is tricky right now. Nvidia hasn’t launched new GPUs since 2025, so 2026 models are pretty much all CPU chip bumps, but with higher prices because of RAMageddon. And adding insult to injury, we don’t even know how long we’ll have to wait to play Grand…",
-      "url": "https://www.theverge.com/gadgets/1045627/black-friday-cyber-monday-gaming-laptop-deals-nvidia-rtx-hp-asus-acer",
+      "published": "2026-11-29T22:21:43+00:00",
+      "title": "The best Cyber Monday deals you can already shop",
+      "summary": "Cyber Monday is just around the corner, giving you one last chance to save big on our favorite goods and gear before the holidays. We’ve been monitoring the deal landscape since Black Friday kicked off in earnest, and the good news is that not much has changed since then. Many…",
+      "url": "https://www.theverge.com/gadgets/1045423/best-early-cyber-monday-2026-deals-tech-gadgets-gift-ideas",
+      "tickers": []
+    },
+    {
+      "id": "a88f9842fd",
+      "topic": "Tech",
+      "kind": "Company",
+      "source": "Engadget",
+      "published": "2026-11-29T22:15:00+00:00",
+      "title": "Can you play GTA 6 on your Xbox One?",
+      "summary": "Grand Theft Auto 6 is here, but your Xbox One may not be invited. Find out if you can still play it and what it could cost you before you buy.",
+      "url": "https://www.engadget.com/2326790/xbox-one-owners-play-gta-6/",
+      "tickers": []
+    },
+    {
+      "id": "03d5c6dc4e",
+      "topic": "Security",
+      "kind": "Company",
+      "source": "Engadget",
+      "published": "2026-11-29T22:00:00+00:00",
+      "title": "This important Apple Mail security setting makes you harder to track",
+      "summary": "It hides your IP address and privately accesses remote content.",
+      "url": "https://www.engadget.com/2326749/important-apple-mail-security-setting-harder-to-track/",
+      "tickers": [
+        "AAPL"
+      ]
+    },
+    {
+      "id": "41be7816f6",
+      "topic": "Startups",
+      "kind": "Founder",
+      "source": "TechCrunch",
+      "published": "2026-11-29T21:54:57+00:00",
+      "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
+      "summary": "Two startups are exploring the next frontier of wearable technology, bringing electronics directly onto the human eye and skin.",
+      "url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
+      "tickers": []
+    },
+    {
+      "id": "dd548e54b0",
+      "topic": "Tech",
+      "kind": "Company",
+      "source": "Engadget",
+      "published": "2026-11-29T21:45:00+00:00",
+      "title": "Why the iOS 27 MiniPlayer is a game changer for CarPlay users",
+      "summary": "CarPlay's Now Playing screen has never been the most elegant solution, and iOS 27 has thankfully brought improvements to it.",
+      "url": "https://www.engadget.com/2326748/ios-27-miniplayer-carplay-game-changer/",
+      "tickers": []
+    },
+    {
+      "id": "07f9056c8e",
+      "topic": "Chips",
+      "kind": "Founder",
+      "source": "The Verge",
+      "published": "2026-11-29T21:43:48+00:00",
+      "title": "Jensen Huang scheduled to testify before Congress this week",
+      "summary": "Nvidia's on-again, off-again CEO is scheduled to testify before both houses of Congress this week. Nvidia General Counsel Tim Teter will also face questioning from members of select House committees in a closed-door session on Wednesday. On Tuesday, members of three different…",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
       "tickers": [
         "NVDA"
       ]
     },
     {
-      "id": "c3278b7043",
-      "topic": "Tech",
+      "id": "e7bd288e8e",
+      "topic": "Security",
       "kind": "Company",
       "source": "Engadget",
-      "published": "2026-11-29T18:30:00+00:00",
-      "title": "How to change the default browser on your Mac and stop any reverts",
-      "summary": "If your chosen browser isn't sticking, here are a few things you can try.",
-      "url": "https://www.engadget.com/2326408/how-to-change-default-browser-mac-stop-reverts/",
+      "published": "2026-11-29T21:30:00+00:00",
+      "title": "Why you probably shouldn't put security cameras behind a window",
+      "summary": "Security cameras can through windows, but there reasons to avoid doing so. Recent cameras, which attach to windows, solve some, but not all of these issues.",
+      "url": "https://www.engadget.com/2326736/why-you-shouldnt-put-security-cameras-behind-window/",
       "tickers": []
     },
     {
-      "id": "1f8e2df419",
-      "topic": "Tech",
-      "kind": "Company",
-      "source": "Engadget",
-      "published": "2026-11-29T18:15:00+00:00",
-      "title": "When is it worth investing in a graphics card repair vs. buying a new one?",
-      "summary": "A problematic graphics card doesn't necessarily mean you have to rush out and buy a replacement, as some issues are reasonably easy and cheap to fix.",
-      "url": "https://www.engadget.com/2326228/graphics-card-repair-vs-new-purchase/",
-      "tickers": []
-    },
-    {
-      "id": "955e1553b7",
-      "topic": "Tech",
-      "kind": "Company",
-      "source": "TechCrunch",
-      "published": "2026-11-29T18:00:00+00:00",
-      "title": "QuietOn 4 noise cancellation buds work well in India’s loud surroundings, but I have one big gripe",
-      "summary": "At over $300, the QuietOn are a pricey purchase.",
-      "url": "https://techcrunch.com/2026/11/29/quieton-4-noise-cancellation-buds-work-well-in-indias-loud-surroundings-but-i-have-one-big-gripe/",
-      "tickers": []
-    },
-    {
-      "id": "54b15c4be3",
-      "topic": "AI",
-      "kind": "Company",
-      "source": "Engadget",
-      "published": "2026-11-29T18:00:00+00:00",
-      "title": "Which Amazon Kindle models are good for reading manga and comics?",
-      "summary": "The rise of color E Ink screens has made reading comics on a Kindle better than ever.",
-      "url": "https://www.engadget.com/2326387/amazon-kindle-models-good-for-reading-magna-comics/",
-      "tickers": [
-        "AMZN"
-      ]
-    },
-    {
-      "id": "1d9537b690",
-      "topic": "AI",
-      "kind": "Company",
-      "source": "The Verge",
-      "published": "2026-11-29T17:53:06+00:00",
-      "title": "These Cyber Monday deals help take some of the sting out of buying a laptop",
-      "summary": "Laptop prices have been a hot-button topic all year long thanks to RAMageddon. We’ve seen existing models get more expensive and new models arrive at higher prices than last gen — sometimes with lower specs, too. 2026 in general has been a bad time to buy a computer. Thankfully…",
-      "url": "https://www.theverge.com/gadgets/1042512/best-black-friday-laptop-notebook-deals-2026",
-      "tickers": []
-    },
-    {
-      "id": "fc75705206",
-      "topic": "Devices",
-      "kind": "Company",
-      "source": "The Verge",
-      "published": "2026-11-29T17:46:36+00:00",
-      "title": "Some of our favorite Sony, LG, and TCL TVs are over 50 percent off for Cyber Monday",
-      "summary": "Most of us spend a lot of time with our TVs, be it watching movies, TV shows, and the news or playing games. It’s part of being a fan of technology. And while they’re big purchases, they can last for years. But eventually, the time comes when we need a new one. Has that time […]",
-      "url": "https://www.theverge.com/gadgets/1042744/best-black-friday-tv-deals-2026",
-      "tickers": []
-    },
-    {
-      "id": "16bfc266e8",
-      "topic": "Tech",
-      "kind": "Company",
-      "source": "Engadget",
-      "published": "2026-11-29T17:45:00+00:00",
-      "title": "How to tell if a USB-C port is damaged",
-      "summary": "Learn how to tell if your USB-C port is damaged, spot common warning signs and rule out cables and debris as the cause of charging and connection issues.",
-      "url": "https://www.engadget.com/2326375/how-to-tell-usb-c-port-damaged/",
-      "tickers": []
-    },
-    {
-      "id": "eeb6c0a441",
-      "topic": "Tech",
-      "kind": "Company",
-      "source": "TechCrunch",
-      "published": "2026-11-29T17:35:00+00:00",
-      "title": "The Cadillac Vistiq is a luxuriously good deal, but maybe not for long",
-      "summary": "The Cadillac Vistiq is an excellent luxury EV SUV with a surprisingly reasonable price tag. But that advantage may not last.",
-      "url": "https://techcrunch.com/2026/11/29/the-cadillac-vistiq-is-a-luxuriously-good-deal-but-maybe-not-for-long/",
-      "tickers": []
-    },
-    {
-      "id": "55e8fe836b",
-      "topic": "Tech",
-      "kind": "Company",
-      "source": "Engadget",
-      "published": "2026-11-29T17:30:00+00:00",
-      "title": "You can save and store your Snapchat memories for free – here's how",
-      "summary": "Learn how to download Snapchat Memories, save future Snaps to your phone and back up photos and videos before you exceed Snapchat's 5GB storage limit.",
-      "url": "https://www.engadget.com/2326372/save-and-store-snapchat-memories-for-free/",
-      "tickers": []
-    },
-    {
-      "id": "600316d99e",
-      "topic": "Tech",
-      "kind": "Company",
-      "source": "Engadget",
-      "published": "2026-11-29T17:15:00+00:00",
-      "title": "Why your desktop PC keeps waking up by itself (and how to make it stop)",
-      "summary": "Random PC wakeups are annoying, but they usually have a clear cause. Windows can help you identify what needs to change.",
-      "url": "https://www.engadget.com/2326115/desktop-pc-keeps-waking-up-how-to-stop/",
-      "tickers": []
-    },
-    {
-      "id": "ac1d58ed67",
-      "topic": "Tech",
-      "kind": "Company",
-      "source": "Engadget",
-      "published": "2026-11-29T17:15:00+00:00",
-      "title": "10 uses for NFC tags in and around your home",
-      "summary": "NFC tags offer tons of great uses around your house, whether that's in the kitchen, your bedroom or attached to appliances.",
-      "url": "https://www.engadget.com/2328181/nfc-tags-practical-home-use/",
-      "tickers": []
-    },
-    {
-      "id": "0737ea7a5d",
-      "topic": "Tech",
-      "kind": "Company",
-      "source": "The Verge",
-      "published": "2026-11-29T17:14:57+00:00",
-      "title": "How GoPro built a better action camera at the exact right time",
-      "summary": "The early days of GoPro are a prototypical Silicon Valley tale. One guy - Nick Woodman - gets obsessed with a new technology, and with a combination of smart ideas and sheer force of will builds a generational company. GoPro came along right as the internet became a mainstream…",
-      "url": "https://www.theverge.com/podcast/1045768/gopro-action-camera-version-history",
-      "tickers": []
-    },
-    {
-      "id": "1fd57f6046",
-      "topic": "Devices",
-      "kind": "Company",
-      "source": "The Verge",
-      "published": "2026-11-29T17:12:12+00:00",
-      "title": "Disney Plus, Hulu, and HBO Max are all over 50 percent off for Cyber Monday",
-      "summary": "Black Friday and Cyber Monday aren’t just a good time to save on a big-screen 4K TV; they’re a chance to spend less on what you watch on it. The four-day shopping holiday often brings steep streaming discounts, and this year is no exception, with some streamers offering more…",
-      "url": "https://www.theverge.com/gadgets/1041762/best-black-friday-streaming-deals-2026",
-      "tickers": []
-    },
-    {
-      "id": "e8617c5536",
+      "id": "810c829ac2",
       "topic": "AI",
       "kind": "Company",
       "source": "TechCrunch",
-      "published": "2026-11-29T17:06:00+00:00",
-      "title": "TechCrunch Mobility: Uber and Nuro enter Waymo’s turf",
-      "summary": "Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it.",
-      "url": "https://techcrunch.com/2026/11/29/techcrunch-mobility-uber-and-nuro-enter-waymos-turf/",
-      "tickers": [
-        "UBER"
-      ]
-    },
-    {
-      "id": "049f2eb353",
-      "topic": "Devices",
-      "kind": "Company",
-      "source": "Engadget",
-      "published": "2026-11-29T17:00:00+00:00",
-      "title": "How to block bad ads on your Android phone with an ad blocker",
-      "summary": "Tired of ads on your Android phone? Learn how to cut down on them using browser settings, ad blockers and Private DNS, plus what to know before getting started.",
-      "url": "https://www.engadget.com/2326110/how-to-block-bad-ads-android-phone/",
+      "published": "2026-11-29T21:29:31+00:00",
+      "title": "Whatever you do with AI, don’t use it to secretly record your dates",
+      "summary": "A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates.",
+      "url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
       "tickers": []
     },
     {
-      "id": "f501ca0f63",
-      "topic": "Devices",
+      "id": "6ca6df6481",
+      "topic": "Tech",
       "kind": "Company",
       "source": "Engadget",
-      "published": "2026-11-29T16:45:00+00:00",
-      "title": "Here's how much it would cost to build a PC similar to the standard PlayStation 5",
-      "summary": "Thinking about building a gaming PC to replace the PS5? Find out exactly how much it costs to match the console's performance using new and used parts.",
-      "url": "https://www.engadget.com/2326315/how-much-build-pc-similar-standard-playstation-5/",
+      "published": "2026-11-29T21:15:00+00:00",
+      "title": "Don't ditch your old home audio system — modernize it instead",
+      "summary": "Bringing older speakers online is a great way to extend their life.",
+      "url": "https://www.engadget.com/2326733/dont-ditch-old-home-audio-system-modernize-instead/",
       "tickers": []
     },
     {
-      "id": "9c7a3bc691",
+      "id": "0848d8022f",
       "topic": "Tech",
       "kind": "Company",
       "source": "The Verge",
-      "published": "2026-11-29T16:30:00+00:00",
-      "title": "The Shokz OpenRun Pro 2 are nearly $60 off ahead of Cyber Monday",
-      "summary": "Whenever runners ask me what non-earbud headphones they should buy, I always recommend the Shokz OpenRun Pro 2. And good news. They’re down to $124.95 ($55 off) at Amazon, Best Buy, and Walmart for Black Friday / Cyber Monday, which matches their lowest price to date. You can…",
-      "url": "https://www.theverge.com/gadgets/1045395/shokz-openrun-pro-2-earbuds-cyber-monday-2026-deal-sale",
-      "tickers": [
-        "AMZN"
-      ]
-    },
-    {
-      "id": "5e69cc36f9",
-      "topic": "Tech",
-      "kind": "Company",
-      "source": "Engadget",
-      "published": "2026-11-29T16:30:00+00:00",
-      "title": "You don't have to let TSA scan your face — here's what happens if you refuse",
-      "summary": "A facial scan at the airport might seem inevitable, but that's far from the case. You can opt out, almost certainly without any major repercussions.",
-      "url": "https://www.engadget.com/2326222/tsa-facial-recognition-scan-opt-out-what-happens/",
+      "published": "2026-11-29T21:01:01+00:00",
+      "title": "Lip Critic’s Theft World is a thrilling blast of electro-punk",
+      "summary": "I won't lie, I do feel like this weekend's pick is cheating. I did recommend it when it dropped in May in a Bandcamp Friday thread. But for those who missed it - go listen to Theft World by Lip Critic. Their 2024 album, Hex Dealer, is a chaotic mashup of dance music, hardcore…",
+      "url": "https://www.theverge.com/entertainment/1045986/lip-critic-theft-world-review",
       "tickers": []
     },
     {
-      "id": "2acb59a1cf",
-      "topic": "Devices",
+      "id": "f89ae8a847",
+      "topic": "AI",
       "kind": "Company",
       "source": "Engadget",
-      "published": "2026-11-29T16:15:00+00:00",
-      "title": "The overlooked Samsung One UI setting that cleans up your screenshots",
-      "summary": "Learn how to hide the status and navigation bars in One UI screenshots on your Samsung Galaxy phone for cleaner images without manually cropping.",
-      "url": "https://www.engadget.com/2326367/overlooked-samsung-one-ui-setting-cleans-up-screenshots/",
+      "published": "2026-11-29T21:00:00+00:00",
+      "title": "How do AI note-taking earbuds work?",
+      "summary": "Plaud and Anker's latest earbuds double as recorders, and one doesn't even need a smartphone.",
+      "url": "https://www.engadget.com/2326117/how-do-ai-note-taking-earbuds-work/",
       "tickers": []
     },
     {
-      "id": "682e3ef49d",
-      "topic": "Devices",
+      "id": "c19c431ba9",
+      "topic": "AI",
       "kind": "Company",
       "source": "Engadget",
-      "published": "2026-11-29T16:00:00+00:00",
-      "title": "How to block spam texts on iPhone and Android",
-      "summary": "Tired of fake delivery alerts and job spam texts? Built-in filters and carrier reporting tools help block messages and protect your data.",
-      "url": "https://www.engadget.com/2326322/block-spam-texts-on-iphone-and-android/",
-      "tickers": [
-        "AAPL"
-      ]
-    },
-    {
-      "id": "24c68120ea",
-      "topic": "Devices",
-      "kind": "Company",
-      "source": "Engadget",
-      "published": "2026-11-29T15:45:00+00:00",
-      "title": "How to disable the suggestions in Messages feature for iPhone",
-      "summary": "Apple Intelligence provides \"helpful\" suggestions for actions to take and what to type in messages, but they aren't mandatory.",
-      "url": "https://www.engadget.com/2326106/disable-suggestions-in-messages-feature-iphone/",
+      "published": "2026-11-29T20:45:00+00:00",
+      "title": "How to use Gemini on Apple's CarPlay",
+      "summary": "Since iOS 27, Apple has been more willing to let other AI assistants in, both on devices and services like CarPlay.",
+      "url": "https://www.engadget.com/2326731/how-to-use-gemini-app-apple-carplay/",
       "tickers": [
         "AAPL"
       ]
@@ -299,32 +301,36 @@
   ],
   "rumors": [
     {
-      "id": "6659eab53a",
-      "topic": "Tech",
+      "id": "dc23d8854a",
+      "topic": "AI",
       "status": "Just surfaced",
-      "title": "Iran reportedly used Starlink in war with US",
-      "detail": "According to The Washington Post, Iran used Starlink satellites to aid in strikes on American military bases across the Middle East during the early days of the war with the US. The incident reportedly \"enraged\" CEO Elon Musk, and SpaceX imposed strict identity-verification…",
-      "url": "https://www.theverge.com/science/1045688/iran-starlink-war",
-      "sources": 2,
-      "mentions": 2,
-      "credible": 2,
-      "days": 0,
-      "tickers": [],
-      "score": 29
-    },
-    {
-      "id": "6e345e5e56",
-      "topic": "Tech",
-      "status": "Just surfaced",
-      "title": "Samsung will reportedly reveal its first humanoid robot at CES",
-      "detail": "The debut will follow up on the company's recently-created robotics division.",
-      "url": "https://www.engadget.com/2330261/samsung-will-reportedly-reveal-its-first-humanoid-robot-at-ces/",
+      "title": "Leaked Gemini API Key Could Lead to Entire Google Account Suspension",
+      "detail": "Article URL: https://twitter.com/edandersen/status/2127012038471987306 Comments URL: https://news.ycombinator.com/item?id=50691211 Points: 41 # Comments: 4",
+      "url": "https://twitter.com/edandersen/status/2127012038471987306",
       "sources": 1,
       "mentions": 1,
-      "credible": 1,
+      "credible": 0,
       "days": 0,
-      "tickers": [],
-      "score": 15
+      "tickers": [
+        "GOOGL"
+      ],
+      "score": 8
+    },
+    {
+      "id": "51cb980806",
+      "topic": "Chips",
+      "status": "Just surfaced",
+      "title": "Nvidia reportedly cuts gaming GPU supply by another 20-30% for Q4",
+      "detail": "Article URL: https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4 Comments URL: https://news.ycombinator.com/item?id=50694304 Points: 63 # Comments: 22",
+      "url": "https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4",
+      "sources": 1,
+      "mentions": 1,
+      "credible": 0,
+      "days": 0,
+      "tickers": [
+        "NVDA"
+      ],
+      "score": 8
     }
   ],
   "watchlist": [
@@ -575,7 +581,7 @@
       "price": 150.49,
       "changePct": 3.1,
       "monthChangePct": -30.1,
-      "catalyst": "Nvidia Seeded Pirated Books and Shared Them with Adobe, Authors Allege",
+      "catalyst": "Nvidia reportedly cuts gaming GPU supply by another 20-30% for Q4",
       "when": "In the news",
       "signals": [
         "11 headlines"
@@ -682,22 +688,16 @@
       "earnings": null,
       "headlines": [
         {
+          "title": "Four federal cases trace $974M in Nvidia chips and servers to China",
+          "source": "Hacker News",
+          "url": "https://ailately.com/articles/chip-smuggling-route-to-china",
+          "published": "2026-11-29T18:28:11+00:00"
+        },
+        {
           "title": "Nvidia hits pause on chip shipments to Southeast Asia",
           "source": "TechCrunch",
           "url": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
           "published": "2026-11-26T20:03:54+00:00"
-        },
-        {
-          "title": "S&P considers Nvidia credit downgrade over governance and ‘key man’ risks",
-          "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/11/25/sp-considers-nvidia-credit-downgrade-over-governance-and-key-man-risks/",
-          "published": "2026-11-25T22:44:32+00:00"
-        },
-        {
-          "title": "Jensen Huang broke Nvidia’s code of conduct, and his employees may not forget it",
-          "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/11/25/jensen-huang-broke-nvidias-code-of-conduct-and-his-employees-may-not-forget-it/",
-          "published": "2026-11-25T19:54:57+00:00"
         },
         {
           "title": "Not Just Nvidia: Inside Team Trump’s Takeover of Intel",
@@ -726,7 +726,7 @@
       ],
       "score": 36.2,
       "brief": {
-        "what": "7 recent headlines mention NVIDIA. Latest: Nvidia hits pause on chip shipments to Southeast Asia",
+        "what": "6 recent headlines mention NVIDIA. Latest: Four federal cases trace $974M in Nvidia chips and servers to China There is also a rumor making the rounds: Nvidia reportedly cuts gaming GPU supply by another 20-30% for Q4",
         "why": "Signals: 11 headlines. The stock is up 3.1% this week and down 30.1% over the month.",
         "watch": "No earnings date announced yet. Watch for follow-up coverage of the stories above.",
         "ai": false
@@ -738,10 +738,10 @@
       "price": 358.54,
       "changePct": 2.7,
       "monthChangePct": 4.4,
-      "catalyst": "How to set an iPhone charging limit to 80% (and why you might want to)",
+      "catalyst": "Don't fall for a scam — Here's what Apple's Threat Notifications actually look like",
       "when": "In the news",
       "signals": [
-        "5 headlines"
+        "6 headlines"
       ],
       "spark": [
         352.45,
@@ -845,22 +845,28 @@
       "earnings": "2027-01-28",
       "headlines": [
         {
-          "title": "How to set an iPhone charging limit to 80% (and why you might want to)",
+          "title": "Don't fall for a scam — Here's what Apple's Threat Notifications actually look like",
           "source": "Engadget",
-          "url": "https://www.engadget.com/2326545/set-iphone-charging-limit-to-80-percent/",
-          "published": "2026-11-29T19:00:00+00:00"
+          "url": "https://www.engadget.com/2326970/what-apple-threat-notifications-look-like/",
+          "published": "2026-11-29T23:45:00+00:00"
         },
         {
-          "title": "How to block spam texts on iPhone and Android",
+          "title": "Why does the iPhone Duo have two battery health values in Settings?",
           "source": "Engadget",
-          "url": "https://www.engadget.com/2326322/block-spam-texts-on-iphone-and-android/",
-          "published": "2026-11-29T16:00:00+00:00"
+          "url": "https://www.engadget.com/2326880/iphone-settings-two-battery-health-values-reason/",
+          "published": "2026-11-29T22:30:00+00:00"
         },
         {
-          "title": "How to disable the suggestions in Messages feature for iPhone",
+          "title": "This important Apple Mail security setting makes you harder to track",
           "source": "Engadget",
-          "url": "https://www.engadget.com/2326106/disable-suggestions-in-messages-feature-iphone/",
-          "published": "2026-11-29T15:45:00+00:00"
+          "url": "https://www.engadget.com/2326749/important-apple-mail-security-setting-harder-to-track/",
+          "published": "2026-11-29T22:00:00+00:00"
+        },
+        {
+          "title": "How to use Gemini on Apple's CarPlay",
+          "source": "Engadget",
+          "url": "https://www.engadget.com/2326731/how-to-use-gemini-app-apple-carplay/",
+          "published": "2026-11-29T20:45:00+00:00"
         },
         {
           "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
@@ -875,10 +881,10 @@
           "published": "2026-11-26T17:00:00+00:00"
         }
       ],
-      "score": 30.3,
+      "score": 35.3,
       "brief": {
-        "what": "5 recent headlines mention Apple. Latest: How to set an iPhone charging limit to 80% (and why you might want to)",
-        "why": "Signals: 5 headlines. The stock is up 2.7% this week and up 4.4% over the month.",
+        "what": "6 recent headlines mention Apple. Latest: Don't fall for a scam — Here's what Apple's Threat Notifications actually look like",
+        "why": "Signals: 6 headlines. The stock is up 2.7% this week and up 4.4% over the month.",
         "watch": "Next earnings expected Thu Jan 28. Results and guidance usually move the stock most.",
         "ai": false
       }
@@ -889,7 +895,7 @@
       "price": 274.96,
       "changePct": 0.8,
       "monthChangePct": -15.4,
-      "catalyst": "Google account banned due to Gemini usage?",
+      "catalyst": "Banned from Google?",
       "when": "In the news",
       "signals": [
         "4 headlines"
@@ -996,10 +1002,10 @@
       "earnings": "2027-02-03",
       "headlines": [
         {
-          "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+          "title": "Banned from Google?",
           "source": "Hacker News",
-          "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
-          "published": "2026-11-29T10:46:31+00:00"
+          "url": "https://bannedfromgoogle.com/",
+          "published": "2026-11-29T23:02:27+00:00"
         },
         {
           "title": "Inside Google’s Failure to Make Google Maps Work for Palestinians",
@@ -1010,7 +1016,7 @@
       ],
       "score": 21.7,
       "brief": {
-        "what": "2 recent headlines mention Alphabet. Latest: Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+        "what": "2 recent headlines mention Alphabet. Latest: Banned from Google? There is also a rumor making the rounds: Leaked Gemini API Key Could Lead to Entire Google Account Suspension",
         "why": "Signals: 4 headlines. The stock is up 0.8% this week and down 15.4% over the month.",
         "watch": "Next earnings expected Wed Feb 3. Results and guidance usually move the stock most.",
         "ai": false
