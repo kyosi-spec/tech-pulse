@@ -1,485 +1,420 @@
 {
   "weekOf": "2026-11-30",
-  "updated": "2026-11-30T03:25:59+00:00",
+  "updated": "2026-12-01T00:04:16+00:00",
   "summary": [
-    "Tech leads the news with 13 of 25 stories. Top headline: How to find your Roku remote using its built-in finder",
-    "Earnings this week from CRM, SNOW.",
-    "Strongest rumor: Leaked Gemini API Key Could Lead to Entire Google Account Suspension"
+    "Tech leads the news with 12 of 25 stories. Top headline: 8BitDo’s Ultimate 2 is a Verge-favorite controller that’s rarely under $50 dollars",
+    "Earnings this week from SNOW, CRM.",
+    "Strongest rumor: Nvidia is reportedly considering ‘sweeping changes’ to its board following the Jensen Huang crisis"
   ],
   "stories": [
     {
-      "id": "fec02f48ab",
+      "id": "b9b47f2dd1",
       "topic": "Tech",
       "kind": "Company",
-      "source": "Engadget",
-      "published": "2026-11-30T01:30:00+00:00",
-      "title": "How to find your Roku remote using its built-in finder",
-      "summary": "Losing your remote is a lot less aggravating when it can easily be located. Rokus with newer remotes can emit sounds to help you find them.",
-      "url": "https://www.engadget.com/2328800/how-to-find-roku-remote/",
-      "tickers": []
-    },
-    {
-      "id": "4392ea7958",
-      "topic": "Devices",
-      "kind": "Company",
-      "source": "Engadget",
-      "published": "2026-11-30T01:00:00+00:00",
-      "title": "What the little speedometer icon means on your Samsung Galaxy",
-      "summary": "The small speedometer icon on your Galaxy means Enhanced Processing is on. Here's what it means.",
-      "url": "https://www.engadget.com/2328742/what-speedometer-icon-means-samsung-galaxy-enhanced-processing/",
-      "tickers": []
-    },
-    {
-      "id": "46c17fb592",
-      "topic": "Tech",
-      "kind": "Company",
-      "source": "Engadget",
-      "published": "2026-11-30T00:45:00+00:00",
-      "title": "6 common issues with smart home hubs",
-      "summary": "Smart hubs can be helpful if your internet connection is sketchy, but they're not without their flaws. Here are some common issues.",
-      "url": "https://www.engadget.com/2327188/common-issues-smart-home-hub/",
-      "tickers": []
-    },
-    {
-      "id": "67bb154137",
-      "topic": "Devices",
-      "kind": "Company",
-      "source": "Engadget",
-      "published": "2026-11-30T00:30:00+00:00",
-      "title": "How to use Safari's Distraction Control feature to get rid of annoying pop-ups and ads",
-      "summary": "Safari's Distraction Control can clean up cluttered web pages on iPhone, iPad and Mac, but it has some big limits. Here's what to know before you try it.",
-      "url": "https://www.engadget.com/2327158/how-to-use-safari-hide-distractions-feature/",
-      "tickers": [
-        "AAPL"
-      ]
-    },
-    {
-      "id": "d2fbb4fffb",
-      "topic": "Tech",
-      "kind": "Company",
-      "source": "Engadget",
-      "published": "2026-11-30T00:15:00+00:00",
-      "title": "10 cool 3D printer projects that could upgrade your home",
-      "summary": "The right 3D printing project can save the money you'd spend on a dedicated device, upgrade your desk setup and much more.",
-      "url": "https://www.engadget.com/2324757/cool-3d-printer-project-could-upgrade-home/",
-      "tickers": []
-    },
-    {
-      "id": "beda499f57",
-      "topic": "Startups",
-      "kind": "Launch",
-      "source": "TechCrunch",
-      "published": "2026-11-30T00:00:00+00:00",
-      "title": "India’s Astrobase raises $75M to build SpaceX-style reusable rockets",
-      "summary": "The Bengaluru-based startup is targeting its first orbital launch in 2029 with a rocket powered by an engine using the same combustion cycle as SpaceX's Raptor.",
-      "url": "https://techcrunch.com/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets/",
-      "tickers": []
-    },
-    {
-      "id": "77e0b82ebe",
-      "topic": "Devices",
-      "kind": "Founder",
-      "source": "Engadget",
-      "published": "2026-11-30T00:00:00+00:00",
-      "title": "How to clean your Xbox Series X without damaging it",
-      "summary": "Dust can hurt your Xbox Series X, but so can cleaning it the wrong way. Here's how to keep your console in top shape without taking any big risks.",
-      "url": "https://www.engadget.com/2327044/how-to-clean-xbox-series-x/",
-      "tickers": []
-    },
-    {
-      "id": "796a64968b",
-      "topic": "Tech",
-      "kind": "Company",
-      "source": "Engadget",
-      "published": "2026-11-29T23:45:00+00:00",
-      "title": "Don't fall for a scam — Here's what Apple's Threat Notifications actually look like",
-      "summary": "Legitimate Apple warnings don't ask you to run tests or open links.",
-      "url": "https://www.engadget.com/2326970/what-apple-threat-notifications-look-like/",
-      "tickers": [
-        "AAPL"
-      ]
-    },
-    {
-      "id": "b268118ae7",
-      "topic": "Tech",
-      "kind": "Company",
-      "source": "Hacker News",
-      "published": "2026-11-29T23:39:37+00:00",
-      "title": "Claude and I found a dwarf planet candidate",
-      "summary": "https://www.scientificamerican.com/article/amateur-astronome... Comments URL: https://news.ycombinator.com/item?id=50693649 Points: 179 # Comments: 86",
-      "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
-      "tickers": []
-    },
-    {
-      "id": "a8c8ecdc94",
-      "topic": "Tech",
-      "kind": "Company",
-      "source": "Engadget",
-      "published": "2026-11-29T23:30:00+00:00",
-      "title": "The pros and cons of using Bose headphones",
-      "summary": "Bose is an excellent option in this wireless era of listening and the brand has some of the best active noise canceling headphones in the business.",
-      "url": "https://www.engadget.com/2326954/using-bose-headphones-pros-cons/",
-      "tickers": []
-    },
-    {
-      "id": "d41858297e",
-      "topic": "Tech",
-      "kind": "Company",
-      "source": "Hacker News",
-      "published": "2026-11-29T23:02:27+00:00",
-      "title": "Banned from Google?",
-      "summary": "Article URL: https://bannedfromgoogle.com/ Comments URL: https://news.ycombinator.com/item?id=50693315 Points: 317 # Comments: 141",
-      "url": "https://bannedfromgoogle.com/",
-      "tickers": [
-        "GOOGL"
-      ]
-    },
-    {
-      "id": "1fbccc11dd",
-      "topic": "Tech",
-      "kind": "Company",
-      "source": "Engadget",
-      "published": "2026-11-29T23:00:00+00:00",
-      "title": "Here's what you need to know before buying an Amazon Fire TV Stick",
-      "summary": "Amazon doesn't make it easy to know which Fire TV Stick is best for you.",
-      "url": "https://www.engadget.com/2326927/amazon-fire-tv-stick-what-to-know-before-buying/",
+      "source": "The Verge",
+      "published": "2026-12-01T00:00:00+00:00",
+      "title": "8BitDo’s Ultimate 2 is a Verge-favorite controller that’s rarely under $50 dollars",
+      "summary": "Looking for a compact, capable gaming controller at an excellent price? The 8BitDo Ultimate 2 Bluetooth is currently on sale for between $45 and $48 at Amazon, depending on color, and $52.49 at Best Buy, a nice discount from its usual price of $69.99. With TMR joysticks…",
+      "url": "https://www.theverge.com/gadgets/1046779/8bitdo-ultimate-2-bluetooth-controller-cyber-monday-2026-deal-sale",
       "tickers": [
         "AMZN"
       ]
     },
     {
-      "id": "4a2fb4c15d",
+      "id": "7f49b5174e",
+      "topic": "Tech",
+      "kind": "Company",
+      "source": "Engadget",
+      "published": "2026-11-30T23:30:00+00:00",
+      "title": "Apple's Spotlight can do a lot more than just search for apps",
+      "summary": "Spotlight can search the corners of your Apple devices quickly and fetch information online, all in one place.",
+      "url": "https://www.engadget.com/2328187/apple-spotlight-search-capabilities/",
+      "tickers": [
+        "AAPL"
+      ]
+    },
+    {
+      "id": "daf990f5b4",
+      "topic": "Tech",
+      "kind": "Company",
+      "source": "Ars Technica",
+      "published": "2026-11-30T23:29:26+00:00",
+      "title": "VMware migration reduces Romanoff Renovations IT costs by 40 percent",
+      "summary": "\"We made our accounting folks extremely ecstatic.\"",
+      "url": "https://arstechnica.com/information-technology/2026/11/vmware-migration-reduces-romanoff-renovations-it-costs-by-40-percent/",
+      "tickers": []
+    },
+    {
+      "id": "65e3542885",
+      "topic": "Tech",
+      "kind": "Company",
+      "source": "TechCrunch",
+      "published": "2026-11-30T23:27:25+00:00",
+      "title": "Allstate’s tech outage enters second week as some systems come back online",
+      "summary": "Employees are turning to Reddit for tech support as the insurer has yet to publicly explain what caused the outage.",
+      "url": "https://techcrunch.com/2026/11/30/allstates-tech-outage-enters-second-week-as-some-systems-come-back-online/",
+      "tickers": []
+    },
+    {
+      "id": "dd931c5370",
       "topic": "Devices",
       "kind": "Company",
-      "source": "Engadget",
-      "published": "2026-11-29T22:30:00+00:00",
-      "title": "Why does the iPhone Duo have two battery health values in Settings?",
-      "summary": "Two battery health values on your iPhone Duo might look like a glitch. Here's what they actually tell you and when you should start paying attention.",
-      "url": "https://www.engadget.com/2326880/iphone-settings-two-battery-health-values-reason/",
+      "source": "The Verge",
+      "published": "2026-11-30T23:10:39+00:00",
+      "title": "I love this gaming ‘laptop,’ and now that it’s $500 off for Cyber Monday, you can too",
+      "summary": "I have an unhealthy love for the Asus ROG Flow Z13. I was so intrigued by the chunky “Surface Pro for gamers” tablet / laptop hybrid when I reviewed it that it’s lived rent-free in my head ever since. It’s a pricey Windows tablet built for gaming, and it uses a specialized AMD…",
+      "url": "https://www.theverge.com/games/1047177/asus-rog-flow-z13-gaming-laptop-tablet-cyber-monday-2026-deal-sale",
       "tickers": [
-        "AAPL"
+        "AMD"
       ]
     },
     {
-      "id": "f479387186",
-      "topic": "Tech",
+      "id": "57fd82c760",
+      "topic": "AI",
       "kind": "Company",
       "source": "The Verge",
-      "published": "2026-11-29T22:21:43+00:00",
-      "title": "The best Cyber Monday deals you can already shop",
-      "summary": "Cyber Monday is just around the corner, giving you one last chance to save big on our favorite goods and gear before the holidays. We’ve been monitoring the deal landscape since Black Friday kicked off in earnest, and the good news is that not much has changed since then. Many…",
-      "url": "https://www.theverge.com/gadgets/1045423/best-early-cyber-monday-2026-deals-tech-gadgets-gift-ideas",
+      "published": "2026-11-30T23:06:28+00:00",
+      "title": "A mystery cybersecurity paper is sowing panic in the AI world",
+      "summary": "Early Sunday morning (or late Saturday night), Anthropic software engineer Steve Weis posted a cryptic message on X: \"Cryptography Incident Review Group,\" followed by a link to a bare-bones website. The site listed \"a group of cryptographers\" from institutions like Stanford…",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world",
       "tickers": []
     },
     {
-      "id": "a88f9842fd",
+      "id": "2ec8004ed7",
       "topic": "Tech",
       "kind": "Company",
       "source": "Engadget",
-      "published": "2026-11-29T22:15:00+00:00",
-      "title": "Can you play GTA 6 on your Xbox One?",
-      "summary": "Grand Theft Auto 6 is here, but your Xbox One may not be invited. Find out if you can still play it and what it could cost you before you buy.",
-      "url": "https://www.engadget.com/2326790/xbox-one-owners-play-gta-6/",
+      "published": "2026-11-30T23:00:00+00:00",
+      "title": "When are solar panels worth the investment in your home?",
+      "summary": "It's worth doing the math before making the switch to solar.",
+      "url": "https://www.engadget.com/2328186/when-home-solar-panels-worth-investment/",
       "tickers": []
     },
     {
-      "id": "03d5c6dc4e",
-      "topic": "Security",
+      "id": "8ae4e6ad91",
+      "topic": "AI",
       "kind": "Company",
-      "source": "Engadget",
-      "published": "2026-11-29T22:00:00+00:00",
-      "title": "This important Apple Mail security setting makes you harder to track",
-      "summary": "It hides your IP address and privately accesses remote content.",
-      "url": "https://www.engadget.com/2326749/important-apple-mail-security-setting-harder-to-track/",
-      "tickers": [
-        "AAPL"
-      ]
+      "source": "Hacker News",
+      "published": "2026-11-30T22:55:32+00:00",
+      "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography (CIRG)",
+      "summary": "Article URL: https://cirg.org/statements/1/?dedupe Comments URL: https://news.ycombinator.com/item?id=50707834 Points: 150 # Comments: 80",
+      "url": "https://cirg.org/statements/1/?dedupe",
+      "tickers": []
     },
     {
-      "id": "41be7816f6",
-      "topic": "Startups",
-      "kind": "Founder",
+      "id": "10eb0b837b",
+      "topic": "Tech",
+      "kind": "Company",
       "source": "TechCrunch",
-      "published": "2026-11-29T21:54:57+00:00",
-      "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
-      "summary": "Two startups are exploring the next frontier of wearable technology, bringing electronics directly onto the human eye and skin.",
-      "url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
+      "published": "2026-11-30T22:40:40+00:00",
+      "title": "Nine European gadgets worth gifting this holiday season",
+      "summary": "While browsing the aisles of consumer gadgets show IFA Berlin, we found some very cool European gadgets that would make great gifts for the tech lovers in your life.",
+      "url": "https://techcrunch.com/2026/11/30/nine-european-gadgets-worth-gifting-this-holiday-season/",
       "tickers": []
     },
     {
-      "id": "dd548e54b0",
+      "id": "317c5cddce",
       "topic": "Tech",
       "kind": "Company",
       "source": "Engadget",
-      "published": "2026-11-29T21:45:00+00:00",
-      "title": "Why the iOS 27 MiniPlayer is a game changer for CarPlay users",
-      "summary": "CarPlay's Now Playing screen has never been the most elegant solution, and iOS 27 has thankfully brought improvements to it.",
-      "url": "https://www.engadget.com/2326748/ios-27-miniplayer-carplay-game-changer/",
+      "published": "2026-11-30T22:10:30+00:00",
+      "title": "These TVs are selling for less than half price this Cyber Monday, with up to $1,200 off",
+      "summary": "Still looking for deals? Samsung's 65-inch S84H OLED and a 50-inch Toshiba Fire TV have both dropped below half price.",
+      "url": "https://www.engadget.com/2331653/cyber-monday-2026-tv-deals/",
       "tickers": []
     },
     {
-      "id": "07f9056c8e",
-      "topic": "Chips",
-      "kind": "Founder",
+      "id": "fd14a18f44",
+      "topic": "AI",
+      "kind": "Company",
+      "source": "Engadget",
+      "published": "2026-11-30T22:01:43+00:00",
+      "title": "Cursor has been officially Grok-ified",
+      "summary": "Cursor is now Grok Build, but retains the agent harness that made it popular.",
+      "url": "https://www.engadget.com/2331630/cursor-has-been-officially-grok-ified/",
+      "tickers": []
+    },
+    {
+      "id": "6820326113",
+      "topic": "Tech",
+      "kind": "Company",
       "source": "The Verge",
-      "published": "2026-11-29T21:43:48+00:00",
-      "title": "Jensen Huang scheduled to testify before Congress this week",
-      "summary": "Nvidia's on-again, off-again CEO is scheduled to testify before both houses of Congress this week. Nvidia General Counsel Tim Teter will also face questioning from members of select House committees in a closed-door session on Wednesday. On Tuesday, members of three different…",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
+      "published": "2026-11-30T21:58:49+00:00",
+      "title": "The best Cyber Monday deals we’ve found so far",
+      "summary": "Cyber Monday is here, capping off the weekend full of holiday deals and discounts with one final round of offers. Only a few of the best deals expired over the course of the last few days, though in most cases, it’s simply a case of one retailer no longer offering a deal while…",
+      "url": "https://www.theverge.com/gadgets/1046057/best-cyber-monday-deals-2026-tech-gadgets-gift-ideas",
+      "tickers": []
+    },
+    {
+      "id": "f05e40f14c",
+      "topic": "Tech",
+      "kind": "Company",
+      "source": "The Verge",
+      "published": "2026-11-30T21:30:00+00:00",
+      "title": "Ugreen’s 240W USB-C cable with a built-in screen is a Cyber Monday bargain at $16",
+      "summary": "If you search for “USB-C cables with display” on Amazon, you’ll get countless results of varying quality. The thing is, these cables rule, and everyone should have at least one to make sure they’re getting the advertised charging speeds. So, if you’re shopping for one, I’ll make…",
+      "url": "https://www.theverge.com/gadgets/1046974/ugreen-usb-c-cable-with-screen-240w-cyber-monday-2026-deal-sale",
+      "tickers": [
+        "AMZN"
+      ]
+    },
+    {
+      "id": "f32bfc2547",
+      "topic": "AI",
+      "kind": "Company",
+      "source": "TechCrunch",
+      "published": "2026-11-30T21:17:40+00:00",
+      "title": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
+      "summary": "A few hours after Anthropic's Dario Amodei proposed laws to pace AI, OpenAI's Sam Altman and Greg Brockman called for limits on superintelligence but offered no government role or enforcement.",
+      "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
+      "tickers": []
+    },
+    {
+      "id": "d9ed84b035",
+      "topic": "AI",
+      "kind": "Company",
+      "source": "Engadget",
+      "published": "2026-11-30T21:00:00+00:00",
+      "title": "Apple Calendar users are getting two new features with iOS 27.3",
+      "summary": "The update moves Calendar's main buttons and expands what Siri AI can do with it.",
+      "url": "https://www.engadget.com/2328106/apple-calendar-ios-27-3-new-features/",
+      "tickers": [
+        "AAPL"
+      ]
+    },
+    {
+      "id": "4aa0a60475",
+      "topic": "AI",
+      "kind": "Company",
+      "source": "Engadget",
+      "published": "2026-11-30T20:57:05+00:00",
+      "title": "Google is adding a new way to opt out of its AI training programs",
+      "summary": "Keep your search history without giving Google yet more data.",
+      "url": "https://www.engadget.com/2331512/google-is-adding-a-new-way-to-opt-out-of-its-ai-training-programs/",
+      "tickers": [
+        "GOOGL"
+      ]
+    },
+    {
+      "id": "04d710e7cd",
+      "topic": "Tech",
+      "kind": "Company",
+      "source": "Engadget",
+      "published": "2026-11-30T20:40:00+00:00",
+      "title": "Paramount+ Premium's Cyber Monday deal drops its monthly fee to $2.99 for two months",
+      "summary": "Paramount+ is offering a steep Cyber Monday discount, but it ends today. Here's what to know before you sign up and a few codes worth trying.",
+      "url": "https://www.engadget.com/2331475/paramount-plus-premium-cyber-monday-savings-2026/",
+      "tickers": []
+    },
+    {
+      "id": "de1edb2653",
+      "topic": "Chips",
+      "kind": "Launch",
+      "source": "The Verge",
+      "published": "2026-11-30T20:38:00+00:00",
+      "title": "These gaming laptop Cyber Monday deals offer much better prices for the latest Nvidia GPUs",
+      "summary": "Buying a new gaming laptop is tricky right now. Nvidia hasn’t launched new GPUs since 2025, so 2026 models are pretty much all CPU chip bumps, but with higher prices because of RAMageddon. And adding insult to injury, we don’t even know how long we’ll have to wait to play Grand…",
+      "url": "https://www.theverge.com/gadgets/1045627/black-friday-cyber-monday-gaming-laptop-deals-nvidia-rtx-hp-asus-acer",
       "tickers": [
         "NVDA"
       ]
     },
     {
-      "id": "e7bd288e8e",
+      "id": "7eb5239671",
+      "topic": "Tech",
+      "kind": "Company",
+      "source": "Hacker News",
+      "published": "2026-11-30T20:35:08+00:00",
+      "title": "Behringer shuts down its German development center after 37 Years",
+      "summary": "Article URL: https://synthanatomy.com/2026/11/behringer-shuts-down-its-german-development-center-after-37-years.html Comments URL: https://news.ycombinator.com/item?id=50705876 Points: 200 # Comments: 107",
+      "url": "https://synthanatomy.com/2026/11/behringer-shuts-down-its-german-development-center-after-37-years.html",
+      "tickers": []
+    },
+    {
+      "id": "7e8fa99b44",
       "topic": "Security",
       "kind": "Company",
-      "source": "Engadget",
-      "published": "2026-11-29T21:30:00+00:00",
-      "title": "Why you probably shouldn't put security cameras behind a window",
-      "summary": "Security cameras can through windows, but there reasons to avoid doing so. Recent cameras, which attach to windows, solve some, but not all of these issues.",
-      "url": "https://www.engadget.com/2326736/why-you-shouldnt-put-security-cameras-behind-window/",
+      "source": "The Verge",
+      "published": "2026-11-30T20:32:52+00:00",
+      "title": "The College Board says SAT test taker data was breached with help from AI",
+      "summary": "The College Board says it suffered a data breach that exposed the names and email addresses belonging to students and professionals connected to its SAT and Advanced Placement tests, as reported earlier by NPR. In a blog post, the College Board says the attacker may have used…",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach",
       "tickers": []
     },
     {
-      "id": "810c829ac2",
-      "topic": "AI",
-      "kind": "Company",
-      "source": "TechCrunch",
-      "published": "2026-11-29T21:29:31+00:00",
-      "title": "Whatever you do with AI, don’t use it to secretly record your dates",
-      "summary": "A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates.",
-      "url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
-      "tickers": []
-    },
-    {
-      "id": "6ca6df6481",
-      "topic": "Tech",
-      "kind": "Company",
-      "source": "Engadget",
-      "published": "2026-11-29T21:15:00+00:00",
-      "title": "Don't ditch your old home audio system — modernize it instead",
-      "summary": "Bringing older speakers online is a great way to extend their life.",
-      "url": "https://www.engadget.com/2326733/dont-ditch-old-home-audio-system-modernize-instead/",
-      "tickers": []
-    },
-    {
-      "id": "0848d8022f",
-      "topic": "Tech",
+      "id": "21ee36d051",
+      "topic": "Chips",
       "kind": "Company",
       "source": "The Verge",
-      "published": "2026-11-29T21:01:01+00:00",
-      "title": "Lip Critic’s Theft World is a thrilling blast of electro-punk",
-      "summary": "I won't lie, I do feel like this weekend's pick is cheating. I did recommend it when it dropped in May in a Bandcamp Friday thread. But for those who missed it - go listen to Theft World by Lip Critic. Their 2024 album, Hex Dealer, is a chaotic mashup of dance music, hardcore…",
-      "url": "https://www.theverge.com/entertainment/1045986/lip-critic-theft-world-review",
-      "tickers": []
-    },
-    {
-      "id": "f89ae8a847",
-      "topic": "AI",
-      "kind": "Company",
-      "source": "Engadget",
-      "published": "2026-11-29T21:00:00+00:00",
-      "title": "How do AI note-taking earbuds work?",
-      "summary": "Plaud and Anker's latest earbuds double as recorders, and one doesn't even need a smartphone.",
-      "url": "https://www.engadget.com/2326117/how-do-ai-note-taking-earbuds-work/",
-      "tickers": []
-    },
-    {
-      "id": "c19c431ba9",
-      "topic": "AI",
-      "kind": "Company",
-      "source": "Engadget",
-      "published": "2026-11-29T20:45:00+00:00",
-      "title": "How to use Gemini on Apple's CarPlay",
-      "summary": "Since iOS 27, Apple has been more willing to let other AI assistants in, both on devices and services like CarPlay.",
-      "url": "https://www.engadget.com/2326731/how-to-use-gemini-app-apple-carplay/",
+      "published": "2026-11-30T20:30:00+00:00",
+      "title": "The best Mac Mini deal during Cyber Monday isn’t on the M6 version",
+      "summary": "In a surprise twist, Best Buy is currently offering a doorbuster deal for Apple’s last-gen Mac Mini with the M4 Pro processor, 24GB of memory, and 512GB of storage. Originally $1,599.99, it’s now on sale for $1,099.99 for the rest of Cyber Monday, beating other retailers — even…",
+      "url": "https://www.theverge.com/gadgets/1046543/mac-mini-m4-pro-cyber-monday-deal-2026-sale",
       "tickers": [
         "AAPL"
       ]
+    },
+    {
+      "id": "c68ce85b24",
+      "topic": "AI",
+      "kind": "Company",
+      "source": "Ars Technica",
+      "published": "2026-11-30T20:13:36+00:00",
+      "title": "Amazon takes another shot at productivity software, this time with AI agents",
+      "summary": "AI agents can make edits, leave comments on documents, spreadsheets, presentations.",
+      "url": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/",
+      "tickers": [
+        "AMZN"
+      ]
+    },
+    {
+      "id": "ca674ceae1",
+      "topic": "AI",
+      "kind": "Company",
+      "source": "TechCrunch",
+      "published": "2026-11-30T20:09:28+00:00",
+      "title": "OpenAI’s latest model cracked a historical mystery. That’s a warning for the future.",
+      "summary": "OpenAI's latest model found the obscure French nobleman behind an anonymous 1808 sketchbook.",
+      "url": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
+      "tickers": []
+    },
+    {
+      "id": "5608fa3107",
+      "topic": "Tech",
+      "kind": "Company",
+      "source": "Engadget",
+      "published": "2026-11-30T20:08:08+00:00",
+      "title": "Our favorite headphones are down $112 for Cyber Monday",
+      "summary": "Cyber Monday has our favorite Sony noise-canceling headphones at a lower price than usual.",
+      "url": "https://www.engadget.com/2331420/sony-wh-1000xm6-cyber-monday-headphone-deal/",
+      "tickers": []
+    },
+    {
+      "id": "213e31cd0b",
+      "topic": "AI",
+      "kind": "Company",
+      "source": "Hacker News",
+      "published": "2026-11-30T19:48:01+00:00",
+      "title": "CrowdGPT – A Collaboratively Trained AI",
+      "summary": "Article URL: https://www.crowdgpt.net/ Comments URL: https://news.ycombinator.com/item?id=50705136 Points: 250 # Comments: 98",
+      "url": "https://www.crowdgpt.net/",
+      "tickers": []
     }
   ],
   "rumors": [
     {
-      "id": "dc23d8854a",
-      "topic": "AI",
-      "status": "Just surfaced",
-      "title": "Leaked Gemini API Key Could Lead to Entire Google Account Suspension",
-      "detail": "Article URL: https://twitter.com/edandersen/status/2127012038471987306 Comments URL: https://news.ycombinator.com/item?id=50691211 Points: 41 # Comments: 4",
-      "url": "https://twitter.com/edandersen/status/2127012038471987306",
-      "sources": 1,
-      "mentions": 1,
-      "credible": 0,
-      "days": 0,
-      "tickers": [
-        "GOOGL"
-      ],
-      "score": 8
-    },
-    {
-      "id": "51cb980806",
+      "id": "ec1f6f5dc7",
       "topic": "Chips",
       "status": "Just surfaced",
-      "title": "Nvidia reportedly cuts gaming GPU supply by another 20-30% for Q4",
-      "detail": "Article URL: https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4 Comments URL: https://news.ycombinator.com/item?id=50694304 Points: 63 # Comments: 22",
-      "url": "https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4",
+      "title": "Nvidia is reportedly considering ‘sweeping changes’ to its board following the Jensen Huang crisis",
+      "detail": "The chipmaker's reported decision to make big changes to its board takes place in the wake of the scandal involving its CEO and Alice Huang, a woman accused of being a Chinese spy.",
+      "url": "https://techcrunch.com/2026/11/30/nvidia-is-reportedly-considering-sweeping-changes-to-its-board-following-the-jensen-huang-crisis/",
       "sources": 1,
-      "mentions": 1,
-      "credible": 0,
+      "mentions": 7,
+      "credible": 1,
       "days": 0,
       "tickers": [
         "NVDA"
       ],
+      "score": 24
+    },
+    {
+      "id": "087c01c5a4",
+      "topic": "Chips",
+      "status": "Just surfaced",
+      "title": "Taiwan’s Gigabyte says Nvidia servers reportedly in China were shipped to Malaysia",
+      "detail": "Gigabyte says an Nvidia AI servers reportedly found in China were originally shipped to a Malaysian customer.",
+      "url": "https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia/",
+      "sources": 1,
+      "mentions": 1,
+      "credible": 1,
+      "days": 0,
+      "tickers": [
+        "NVDA"
+      ],
+      "score": 15
+    },
+    {
+      "id": "5f0b290bdc",
+      "topic": "AI",
+      "status": "Just surfaced",
+      "title": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
+      "detail": "Anthropic has delayed pretraining its next model six weeks, but critics say the company's lobbying and leaked draft bill tell a different story.",
+      "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+      "sources": 1,
+      "mentions": 1,
+      "credible": 1,
+      "days": 0,
+      "tickers": [],
+      "score": 15
+    },
+    {
+      "id": "b458b41f96",
+      "topic": "Tech",
+      "status": "Just surfaced",
+      "title": "Automattic’s troubles continue with more layoffs, sources say",
+      "detail": "Sources tell TechCrunch that Automattic let go of north of 30 employees in November, following an earlier round of cuts in October.",
+      "url": "https://techcrunch.com/2026/11/30/automattics-troubles-continue-with-more-layoffs-sources-say/",
+      "sources": 1,
+      "mentions": 1,
+      "credible": 1,
+      "days": 0,
+      "tickers": [],
+      "score": 15
+    },
+    {
+      "id": "5e3b78b804",
+      "topic": "Tech",
+      "status": "Just surfaced",
+      "title": "A spyware app was reportedly on the App Store for six months",
+      "detail": "UltraMob could access an iPhone's mic, photos, videos and even WhatsApp chats.",
+      "url": "https://www.engadget.com/2331602/a-government-spyware-app-was-reportedly-on-the-app-store-for-six-months/",
+      "sources": 1,
+      "mentions": 1,
+      "credible": 1,
+      "days": 0,
+      "tickers": [],
+      "score": 15
+    },
+    {
+      "id": "b4777d617e",
+      "topic": "AI",
+      "status": "Just surfaced",
+      "title": "Cryptanalytic result from Anthropic: paper title leaked",
+      "detail": "See also https://www.theguardian.com/technology/2026/nov/30/anthropic... https://scottaaronson.blog/?p=10405 Comments URL: https://news.ycombinator.com/item?id=50701252 Points: 490 # Comments: 677",
+      "url": "https://twitter.com/justalexoki/status/2127397764250456277",
+      "sources": 1,
+      "mentions": 1,
+      "credible": 0,
+      "days": 0,
+      "tickers": [],
       "score": 8
     }
   ],
   "watchlist": [
     {
-      "ticker": "CRM",
-      "name": "Salesforce",
-      "price": 198.21,
-      "changePct": 8.1,
-      "monthChangePct": -18.1,
+      "ticker": "SNOW",
+      "name": "Snowflake",
+      "price": 291.21,
+      "changePct": 14.3,
+      "monthChangePct": -11.8,
       "catalyst": "Earnings report",
       "when": "Wed",
       "signals": [
         "Earnings",
-        "Big price move"
+        "Big price move",
+        "Volume up"
       ],
       "spark": [
-        190.4,
-        183.31,
-        180.62,
-        185.46,
-        193.26,
-        197.21,
-        198.21
-      ],
-      "history": [
-        {
-          "d": "2026-10-28",
-          "c": 242.11
-        },
-        {
-          "d": "2026-10-29",
-          "c": 230.9
-        },
-        {
-          "d": "2026-10-30",
-          "c": 229.17
-        },
-        {
-          "d": "2026-11-02",
-          "c": 226.18
-        },
-        {
-          "d": "2026-11-03",
-          "c": 222.2
-        },
-        {
-          "d": "2026-11-04",
-          "c": 227.11
-        },
-        {
-          "d": "2026-11-05",
-          "c": 222.41
-        },
-        {
-          "d": "2026-11-06",
-          "c": 213.65
-        },
-        {
-          "d": "2026-11-09",
-          "c": 214.94
-        },
-        {
-          "d": "2026-11-10",
-          "c": 213.48
-        },
-        {
-          "d": "2026-11-11",
-          "c": 218.01
-        },
-        {
-          "d": "2026-11-12",
-          "c": 217.57
-        },
-        {
-          "d": "2026-11-13",
-          "c": 217.84
-        },
-        {
-          "d": "2026-11-16",
-          "c": 214.83
-        },
-        {
-          "d": "2026-11-17",
-          "c": 194.52
-        },
-        {
-          "d": "2026-11-18",
-          "c": 190.4
-        },
-        {
-          "d": "2026-11-19",
-          "c": 183.31
-        },
-        {
-          "d": "2026-11-20",
-          "c": 180.62
-        },
-        {
-          "d": "2026-11-23",
-          "c": 185.46
-        },
-        {
-          "d": "2026-11-24",
-          "c": 193.26
-        },
-        {
-          "d": "2026-11-25",
-          "c": 197.21
-        },
-        {
-          "d": "2026-11-27",
-          "c": 198.21
-        }
-      ],
-      "earnings": "2026-12-02",
-      "headlines": [],
-      "score": 56.3,
-      "brief": {
-        "what": "No major headlines about Salesforce in the last two weeks.",
-        "why": "Signals: earnings, big price move. The stock is up 8.1% this week and down 18.1% over the month.",
-        "watch": "Next earnings expected Wed Dec 2. Results and guidance usually move the stock most.",
-        "ai": false
-      }
-    },
-    {
-      "ticker": "SNOW",
-      "name": "Snowflake",
-      "price": 276.29,
-      "changePct": 2.9,
-      "monthChangePct": -18.7,
-      "catalyst": "Earnings report",
-      "when": "Wed",
-      "signals": [
-        "Earnings"
-      ],
-      "spark": [
-        279.62,
         268.59,
         254.82,
         271.27,
         271.09,
         267.72,
-        276.29
+        276.29,
+        291.21
       ],
       "history": [
-        {
-          "d": "2026-10-28",
-          "c": 339.91
-        },
         {
           "d": "2026-10-29",
           "c": 330.27
@@ -563,14 +498,140 @@
         {
           "d": "2026-11-27",
           "c": 276.29
+        },
+        {
+          "d": "2026-11-30",
+          "c": 291.21
         }
       ],
       "earnings": "2026-12-02",
       "headlines": [],
-      "score": 45.7,
+      "score": 66.5,
       "brief": {
         "what": "No major headlines about Snowflake in the last two weeks.",
-        "why": "Signals: earnings. The stock is up 2.9% this week and down 18.7% over the month.",
+        "why": "Signals: earnings, big price move, volume up. The stock is up 14.3% this week and down 11.8% over the month.",
+        "watch": "Next earnings expected Wed Dec 2. Results and guidance usually move the stock most.",
+        "ai": false
+      }
+    },
+    {
+      "ticker": "CRM",
+      "name": "Salesforce",
+      "price": 193.56,
+      "changePct": 7.2,
+      "monthChangePct": -16.2,
+      "catalyst": "Earnings report",
+      "when": "Wed",
+      "signals": [
+        "Earnings",
+        "Big price move",
+        "Volume up"
+      ],
+      "spark": [
+        183.31,
+        180.62,
+        185.46,
+        193.26,
+        197.21,
+        198.21,
+        193.56
+      ],
+      "history": [
+        {
+          "d": "2026-10-29",
+          "c": 230.9
+        },
+        {
+          "d": "2026-10-30",
+          "c": 229.17
+        },
+        {
+          "d": "2026-11-02",
+          "c": 226.18
+        },
+        {
+          "d": "2026-11-03",
+          "c": 222.2
+        },
+        {
+          "d": "2026-11-04",
+          "c": 227.11
+        },
+        {
+          "d": "2026-11-05",
+          "c": 222.41
+        },
+        {
+          "d": "2026-11-06",
+          "c": 213.65
+        },
+        {
+          "d": "2026-11-09",
+          "c": 214.94
+        },
+        {
+          "d": "2026-11-10",
+          "c": 213.48
+        },
+        {
+          "d": "2026-11-11",
+          "c": 218.01
+        },
+        {
+          "d": "2026-11-12",
+          "c": 217.57
+        },
+        {
+          "d": "2026-11-13",
+          "c": 217.84
+        },
+        {
+          "d": "2026-11-16",
+          "c": 214.83
+        },
+        {
+          "d": "2026-11-17",
+          "c": 194.52
+        },
+        {
+          "d": "2026-11-18",
+          "c": 190.4
+        },
+        {
+          "d": "2026-11-19",
+          "c": 183.31
+        },
+        {
+          "d": "2026-11-20",
+          "c": 180.62
+        },
+        {
+          "d": "2026-11-23",
+          "c": 185.46
+        },
+        {
+          "d": "2026-11-24",
+          "c": 193.26
+        },
+        {
+          "d": "2026-11-25",
+          "c": 197.21
+        },
+        {
+          "d": "2026-11-27",
+          "c": 198.21
+        },
+        {
+          "d": "2026-11-30",
+          "c": 193.56
+        }
+      ],
+      "earnings": "2026-12-02",
+      "headlines": [],
+      "score": 57.5,
+      "brief": {
+        "what": "No major headlines about Salesforce in the last two weeks.",
+        "why": "Signals: earnings, big price move, volume up. The stock is up 7.2% this week and down 16.2% over the month.",
         "watch": "Next earnings expected Wed Dec 2. Results and guidance usually move the stock most.",
         "ai": false
       }
@@ -578,28 +639,25 @@
     {
       "ticker": "NVDA",
       "name": "NVIDIA",
-      "price": 150.49,
-      "changePct": 3.1,
-      "monthChangePct": -30.1,
-      "catalyst": "Nvidia reportedly cuts gaming GPU supply by another 20-30% for Q4",
+      "price": 152.55,
+      "changePct": 21.5,
+      "monthChangePct": -28.6,
+      "catalyst": "Nvidia is reportedly considering ‘sweeping changes’ to its board following the Jensen Huang crisis",
       "when": "In the news",
       "signals": [
-        "11 headlines"
+        "12 headlines",
+        "Big price move"
       ],
       "spark": [
-        150.96,
         145.98,
         125.53,
         165.05,
         155.38,
         149.3,
-        150.49
+        150.49,
+        152.55
       ],
       "history": [
-        {
-          "d": "2026-10-28",
-          "c": 215.38
-        },
         {
           "d": "2026-10-29",
           "c": 213.66
@@ -683,21 +741,31 @@
         {
           "d": "2026-11-27",
           "c": 150.49
-        }
-      ],
-      "earnings": null,
-      "headlines": [
-        {
-          "title": "Four federal cases trace $974M in Nvidia chips and servers to China",
-          "source": "Hacker News",
-          "url": "https://ailately.com/articles/chip-smuggling-route-to-china",
-          "published": "2026-11-29T18:28:11+00:00"
         },
         {
-          "title": "Nvidia hits pause on chip shipments to Southeast Asia",
+          "d": "2026-11-30",
+          "c": 152.55
+        }
+      ],
+      "earnings": "2027-02-24",
+      "headlines": [
+        {
+          "title": "These gaming laptop Cyber Monday deals offer much better prices for the latest Nvidia GPUs",
+          "source": "The Verge",
+          "url": "https://www.theverge.com/gadgets/1045627/black-friday-cyber-monday-gaming-laptop-deals-nvidia-rtx-hp-asus-acer",
+          "published": "2026-11-30T20:38:00+00:00"
+        },
+        {
+          "title": "Nvidia tightens chip controls with new hires and tracking requirements",
           "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
-          "published": "2026-11-26T20:03:54+00:00"
+          "url": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/",
+          "published": "2026-11-30T16:15:45+00:00"
+        },
+        {
+          "title": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
+          "source": "Hacker News",
+          "url": "https://github.com/QuixiAI/nvdriver",
+          "published": "2026-11-30T12:24:47+00:00"
         },
         {
           "title": "Not Just Nvidia: Inside Team Trump’s Takeover of Intel",
@@ -724,196 +792,37 @@
           "published": "2026-11-20T19:52:21+00:00"
         }
       ],
-      "score": 36.2,
+      "score": 50.0,
       "brief": {
-        "what": "6 recent headlines mention NVIDIA. Latest: Four federal cases trace $974M in Nvidia chips and servers to China There is also a rumor making the rounds: Nvidia reportedly cuts gaming GPU supply by another 20-30% for Q4",
-        "why": "Signals: 11 headlines. The stock is up 3.1% this week and down 30.1% over the month.",
-        "watch": "No earnings date announced yet. Watch for follow-up coverage of the stories above.",
-        "ai": false
-      }
-    },
-    {
-      "ticker": "AAPL",
-      "name": "Apple",
-      "price": 358.54,
-      "changePct": 2.7,
-      "monthChangePct": 4.4,
-      "catalyst": "Don't fall for a scam — Here's what Apple's Threat Notifications actually look like",
-      "when": "In the news",
-      "signals": [
-        "6 headlines"
-      ],
-      "spark": [
-        352.45,
-        349.21,
-        342.56,
-        349.08,
-        354.07,
-        355.58,
-        358.54
-      ],
-      "history": [
-        {
-          "d": "2026-10-28",
-          "c": 343.57
-        },
-        {
-          "d": "2026-10-29",
-          "c": 348.65
-        },
-        {
-          "d": "2026-10-30",
-          "c": 344.37
-        },
-        {
-          "d": "2026-11-02",
-          "c": 338.06
-        },
-        {
-          "d": "2026-11-03",
-          "c": 331.65
-        },
-        {
-          "d": "2026-11-04",
-          "c": 349.24
-        },
-        {
-          "d": "2026-11-05",
-          "c": 343.91
-        },
-        {
-          "d": "2026-11-06",
-          "c": 342.11
-        },
-        {
-          "d": "2026-11-09",
-          "c": 350.42
-        },
-        {
-          "d": "2026-11-10",
-          "c": 348.25
-        },
-        {
-          "d": "2026-11-11",
-          "c": 355.36
-        },
-        {
-          "d": "2026-11-12",
-          "c": 354.88
-        },
-        {
-          "d": "2026-11-13",
-          "c": 356.27
-        },
-        {
-          "d": "2026-11-16",
-          "c": 352.78
-        },
-        {
-          "d": "2026-11-17",
-          "c": 351.91
-        },
-        {
-          "d": "2026-11-18",
-          "c": 352.45
-        },
-        {
-          "d": "2026-11-19",
-          "c": 349.21
-        },
-        {
-          "d": "2026-11-20",
-          "c": 342.56
-        },
-        {
-          "d": "2026-11-23",
-          "c": 349.08
-        },
-        {
-          "d": "2026-11-24",
-          "c": 354.07
-        },
-        {
-          "d": "2026-11-25",
-          "c": 355.58
-        },
-        {
-          "d": "2026-11-27",
-          "c": 358.54
-        }
-      ],
-      "earnings": "2027-01-28",
-      "headlines": [
-        {
-          "title": "Don't fall for a scam — Here's what Apple's Threat Notifications actually look like",
-          "source": "Engadget",
-          "url": "https://www.engadget.com/2326970/what-apple-threat-notifications-look-like/",
-          "published": "2026-11-29T23:45:00+00:00"
-        },
-        {
-          "title": "Why does the iPhone Duo have two battery health values in Settings?",
-          "source": "Engadget",
-          "url": "https://www.engadget.com/2326880/iphone-settings-two-battery-health-values-reason/",
-          "published": "2026-11-29T22:30:00+00:00"
-        },
-        {
-          "title": "This important Apple Mail security setting makes you harder to track",
-          "source": "Engadget",
-          "url": "https://www.engadget.com/2326749/important-apple-mail-security-setting-harder-to-track/",
-          "published": "2026-11-29T22:00:00+00:00"
-        },
-        {
-          "title": "How to use Gemini on Apple's CarPlay",
-          "source": "Engadget",
-          "url": "https://www.engadget.com/2326731/how-to-use-gemini-app-apple-carplay/",
-          "published": "2026-11-29T20:45:00+00:00"
-        },
-        {
-          "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
-          "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
-          "published": "2026-11-28T17:46:47+00:00"
-        },
-        {
-          "title": "A month with the iPhone Duo has changed how I use my phone",
-          "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/11/26/a-month-with-the-iphone-duo-has-changed-how-i-use-my-phone/",
-          "published": "2026-11-26T17:00:00+00:00"
-        }
-      ],
-      "score": 35.3,
-      "brief": {
-        "what": "6 recent headlines mention Apple. Latest: Don't fall for a scam — Here's what Apple's Threat Notifications actually look like",
-        "why": "Signals: 6 headlines. The stock is up 2.7% this week and up 4.4% over the month.",
-        "watch": "Next earnings expected Thu Jan 28. Results and guidance usually move the stock most.",
+        "what": "7 recent headlines mention NVIDIA. Latest: These gaming laptop Cyber Monday deals offer much better prices for the latest Nvidia GPUs There is also a rumor making the rounds: Nvidia is reportedly considering ‘sweeping changes’ to its board following the Jensen Huang crisis",
+        "why": "Signals: 12 headlines, big price move. The stock is up 21.5% this week and down 28.6% over the month.",
+        "watch": "Next earnings expected Wed Feb 24. Results and guidance usually move the stock most.",
         "ai": false
       }
     },
     {
       "ticker": "GOOGL",
       "name": "Alphabet",
-      "price": 274.96,
-      "changePct": 0.8,
-      "monthChangePct": -15.4,
-      "catalyst": "Banned from Google?",
+      "price": 295.16,
+      "changePct": 11.3,
+      "monthChangePct": 4.0,
+      "catalyst": "Google is adding a new way to opt out of its AI training programs",
       "when": "In the news",
       "signals": [
-        "4 headlines"
+        "5 headlines",
+        "Big price move",
+        "Volume up"
       ],
       "spark": [
-        282.44,
         272.66,
         265.29,
         282.1,
         279.05,
         273.1,
-        274.96
+        274.96,
+        295.16
       ],
       "history": [
-        {
-          "d": "2026-10-28",
-          "c": 324.89
-        },
         {
           "d": "2026-10-29",
           "c": 283.82
@@ -997,15 +906,37 @@
         {
           "d": "2026-11-27",
           "c": 274.96
+        },
+        {
+          "d": "2026-11-30",
+          "c": 295.16
         }
       ],
       "earnings": "2027-02-03",
       "headlines": [
         {
-          "title": "Banned from Google?",
-          "source": "Hacker News",
-          "url": "https://bannedfromgoogle.com/",
-          "published": "2026-11-29T23:02:27+00:00"
+          "title": "Google is adding a new way to opt out of its AI training programs",
+          "source": "Engadget",
+          "url": "https://www.engadget.com/2331512/google-is-adding-a-new-way-to-opt-out-of-its-ai-training-programs/",
+          "published": "2026-11-30T20:57:05+00:00"
+        },
+        {
+          "title": "Google backtracks on controversial AI training policy",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
+          "published": "2026-11-30T16:44:41+00:00"
+        },
+        {
+          "title": "Google to roll out SMS verification to resolve automated account locks",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/30/google-to-roll-out-sms-verification-to-resolve-automated-account-locks/",
+          "published": "2026-11-30T14:07:49+00:00"
+        },
+        {
+          "title": "Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
+          "published": "2026-11-30T13:47:50+00:00"
         },
         {
           "title": "Inside Google’s Failure to Make Google Maps Work for Palestinians",
@@ -1014,11 +945,174 @@
           "published": "2026-11-23T10:30:00+00:00"
         }
       ],
-      "score": 21.7,
+      "score": 48.7,
       "brief": {
-        "what": "2 recent headlines mention Alphabet. Latest: Banned from Google? There is also a rumor making the rounds: Leaked Gemini API Key Could Lead to Entire Google Account Suspension",
-        "why": "Signals: 4 headlines. The stock is up 0.8% this week and down 15.4% over the month.",
+        "what": "5 recent headlines mention Alphabet. Latest: Google is adding a new way to opt out of its AI training programs",
+        "why": "Signals: 5 headlines, big price move, volume up. The stock is up 11.3% this week and up 4.0% over the month.",
         "watch": "Next earnings expected Wed Feb 3. Results and guidance usually move the stock most.",
+        "ai": false
+      }
+    },
+    {
+      "ticker": "AAPL",
+      "name": "Apple",
+      "price": 354.0,
+      "changePct": 3.3,
+      "monthChangePct": 1.5,
+      "catalyst": "Apple's Spotlight can do a lot more than just search for apps",
+      "when": "In the news",
+      "signals": [
+        "7 headlines"
+      ],
+      "spark": [
+        349.21,
+        342.56,
+        349.08,
+        354.07,
+        355.58,
+        358.54,
+        354.0
+      ],
+      "history": [
+        {
+          "d": "2026-10-29",
+          "c": 348.65
+        },
+        {
+          "d": "2026-10-30",
+          "c": 344.37
+        },
+        {
+          "d": "2026-11-02",
+          "c": 338.06
+        },
+        {
+          "d": "2026-11-03",
+          "c": 331.65
+        },
+        {
+          "d": "2026-11-04",
+          "c": 349.24
+        },
+        {
+          "d": "2026-11-05",
+          "c": 343.91
+        },
+        {
+          "d": "2026-11-06",
+          "c": 342.11
+        },
+        {
+          "d": "2026-11-09",
+          "c": 350.42
+        },
+        {
+          "d": "2026-11-10",
+          "c": 348.25
+        },
+        {
+          "d": "2026-11-11",
+          "c": 355.36
+        },
+        {
+          "d": "2026-11-12",
+          "c": 354.88
+        },
+        {
+          "d": "2026-11-13",
+          "c": 356.27
+        },
+        {
+          "d": "2026-11-16",
+          "c": 352.78
+        },
+        {
+          "d": "2026-11-17",
+          "c": 351.91
+        },
+        {
+          "d": "2026-11-18",
+          "c": 352.45
+        },
+        {
+          "d": "2026-11-19",
+          "c": 349.21
+        },
+        {
+          "d": "2026-11-20",
+          "c": 342.56
+        },
+        {
+          "d": "2026-11-23",
+          "c": 349.08
+        },
+        {
+          "d": "2026-11-24",
+          "c": 354.07
+        },
+        {
+          "d": "2026-11-25",
+          "c": 355.58
+        },
+        {
+          "d": "2026-11-27",
+          "c": 358.54
+        },
+        {
+          "d": "2026-11-30",
+          "c": 354.0
+        }
+      ],
+      "earnings": "2027-01-28",
+      "headlines": [
+        {
+          "title": "Apple's Spotlight can do a lot more than just search for apps",
+          "source": "Engadget",
+          "url": "https://www.engadget.com/2328187/apple-spotlight-search-capabilities/",
+          "published": "2026-11-30T23:30:00+00:00"
+        },
+        {
+          "title": "Apple Calendar users are getting two new features with iOS 27.3",
+          "source": "Engadget",
+          "url": "https://www.engadget.com/2328106/apple-calendar-ios-27-3-new-features/",
+          "published": "2026-11-30T21:00:00+00:00"
+        },
+        {
+          "title": "Wine gets native Apple Silicon support for all of your Windows emulation needs",
+          "source": "Engadget",
+          "url": "https://www.engadget.com/2331352/wine-gets-native-apple-silicon-support-for-all-of-your-windows-emulation-needs/",
+          "published": "2026-11-30T19:31:06+00:00"
+        },
+        {
+          "title": "Five useful features you will only find on Apple devices",
+          "source": "Engadget",
+          "url": "https://www.engadget.com/2328000/apple-devices-exclusive-features/",
+          "published": "2026-11-30T19:00:00+00:00"
+        },
+        {
+          "title": "Apple Music Replay '26 is here, along with your all-time listening stats",
+          "source": "Engadget",
+          "url": "https://www.engadget.com/2331057/apple-music-replay-26-is-here-along-with-all-time-listening-stats/",
+          "published": "2026-11-30T17:16:55+00:00"
+        },
+        {
+          "title": "Apple Music’s Replay 2026 launches alongside new ‘Replay All Time’ dashboard",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/30/apple-musics-replay-2026-launches-alongside-new-replay-all-time-dashboard/",
+          "published": "2026-11-30T15:30:00+00:00"
+        },
+        {
+          "title": "Apple strikes deals with news publishers to make Siri AI more useful",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/",
+          "published": "2026-11-30T15:05:53+00:00"
+        }
+      ],
+      "score": 37.7,
+      "brief": {
+        "what": "7 recent headlines mention Apple. Latest: Apple's Spotlight can do a lot more than just search for apps",
+        "why": "Signals: 7 headlines. The stock is up 3.3% this week and up 1.5% over the month.",
+        "watch": "Next earnings expected Thu Jan 28. Results and guidance usually move the stock most.",
         "ai": false
       }
     }
