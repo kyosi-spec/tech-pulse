@@ -1,344 +1,348 @@
 {
   "weekOf": "2026-11-30",
-  "updated": "2026-12-03T13:20:53+00:00",
+  "updated": "2026-12-04T11:03:03+00:00",
   "summary": [
-    "Tech leads the news with 9 of 25 stories. Top headline: Inertia Enterprises needs 100M laser diodes for a single fusion power plant. Here’s how it will build one.",
+    "AI leads the news with 7 of 25 stories. Top headline: DoorDash confirms user data was lost in AI-enabled data breach",
     "Earnings this week from AVGO, ADBE.",
-    "Strongest rumor: Instagram cracks down on undisclosed realistic AI-generated content"
+    "Strongest rumor: Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling"
   ],
   "stories": [
     {
-      "id": "db62501bd7",
+      "id": "e85df1785d",
+      "topic": "AI",
+      "kind": "Company",
+      "source": "Engadget",
+      "published": "2026-12-04T09:20:18+00:00",
+      "title": "DoorDash confirms user data was lost in AI-enabled data breach",
+      "summary": "It's the latest big organization to lose user data thanks to an AI-enabled hack.",
+      "url": "https://www.engadget.com/2335781/doordash-confirms-user-data-was-lost-in-ai-enabled-data-breach/",
+      "tickers": []
+    },
+    {
+      "id": "023ac1dc6c",
       "topic": "Tech",
       "kind": "Company",
       "source": "TechCrunch",
-      "published": "2026-12-03T13:00:00+00:00",
-      "title": "Inertia Enterprises needs 100M laser diodes for a single fusion power plant. Here’s how it will build one.",
-      "summary": "Inertia Enterprises wants to build a power plant with 1,000 lasers, but first it needs to build one. Here's how that will happen.",
-      "url": "https://techcrunch.com/2026/12/03/inertia-enterprises-needs-100m-laser-diodes-for-a-single-fusion-power-plant-heres-how-it-will-build-one/",
+      "published": "2026-12-04T08:50:43+00:00",
+      "title": "A former textile factory in Lithuania aims to become Europe’s largest tech campus",
+      "summary": "Tech Zity Vilnius, a tech campus that has ambitions to become Europe’s largest, officially opened its doors as Lithuania's burgeoning tech scene is scaling up.",
+      "url": "https://techcrunch.com/2026/12/04/a-former-textile-factory-in-lithuania-aims-to-become-europes-largest-tech-campus/",
       "tickers": []
     },
     {
-      "id": "95d65c2eab",
-      "topic": "AI",
-      "kind": "Company",
-      "source": "Engadget",
-      "published": "2026-12-03T12:31:32+00:00",
-      "title": "Character.AI reaches a deal to sell what's left of its brand and business",
-      "summary": "After going into bankruptcy, Character.AI has sold itself off to a mystery company called Smirks and Pangs Acquisition LLC.",
-      "url": "https://www.engadget.com/2334587/characterai-reaches-a-deal-to-sell-whats-left-of-its-brand-and-business/",
-      "tickers": []
-    },
-    {
-      "id": "f8146f83af",
-      "topic": "Tech",
-      "kind": "Launch",
-      "source": "The Verge",
-      "published": "2026-12-03T12:00:00+00:00",
-      "title": "2026 showed that Windows cannot be Xbox",
-      "summary": "One year ago, Microsoft said it would make Windows \"the best place to play.\" The company had just recently released its first \"Xbox\" handhelds, marketing the new Ally portables as the way to \"#playALLYourgames.\" While the handhelds technically were Windows PCs, the company kept…",
-      "url": "https://www.theverge.com/games/1048947/windows-is-not-future-of-xbox-editorial-2026-helix-ally",
-      "tickers": [
-        "MSFT"
-      ]
-    },
-    {
-      "id": "6059b513c4",
-      "topic": "Chips",
-      "kind": "Company",
-      "source": "Engadget",
-      "published": "2026-12-03T11:37:02+00:00",
-      "title": "US lawmakers say NVIDIA lawyer 'absolutely' contradicted Jensen Huang's testimony",
-      "summary": "NVIDIA lawyer's revelations will make Jensen Huang's televised testimony today extra spicy.",
-      "url": "https://www.engadget.com/2334570/us-lawmakers-say-nvidia-lawyer-absolutely-contradicted-jensen-huangs-testimony/",
-      "tickers": [
-        "NVDA"
-      ]
-    },
-    {
-      "id": "32f6270f75",
-      "topic": "Cloud",
-      "kind": "Founder",
-      "source": "TechCrunch",
-      "published": "2026-12-03T11:00:00+00:00",
-      "title": "This geothermal startup is betting lasers can slash drilling costs 95%",
-      "summary": "Superhot rock geothermal could end debates about data center power, and TerraWave says its lasers could cut drilling costs by 20x.",
-      "url": "https://techcrunch.com/2026/12/03/this-geothermal-startup-is-betting-lasers-can-slash-drilling-costs-95/",
-      "tickers": []
-    },
-    {
-      "id": "39150fc4f1",
-      "topic": "AI",
-      "kind": "Company",
-      "source": "The Verge",
-      "published": "2026-12-03T10:28:30+00:00",
-      "title": "Anthropic, OpenAI, and others push for urgent upgrade to advanced encryption",
-      "summary": "An alliance of major US tech giants is calling for organizations to swiftly adopt advanced encryption standards across their systems, backing US government ‌guidance for bolstering protections in light of evolving threats posed by AI. The joint statement - issued by Amazon…",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement",
-      "tickers": [
-        "AMZN"
-      ]
-    },
-    {
-      "id": "0f665c6895",
-      "topic": "Tech",
-      "kind": "Launch",
-      "source": "Engadget",
-      "published": "2026-12-03T10:15:29+00:00",
-      "title": "Nikon's new flagship Z70 DX camera offers 41MP and 8K 60 fps RAW video",
-      "summary": "Nikon has unveiled the Z70, its new flagship APS-C mirrorless camera with a 41-megapixel sensor.",
-      "url": "https://www.engadget.com/2334546/nikons-new-flagship-z70-dx-camera-offers-41mp-and-8k-60-fps-raw-video/",
-      "tickers": []
-    },
-    {
-      "id": "df9c825935",
-      "topic": "Chips",
-      "kind": "Founder",
-      "source": "Wired",
-      "published": "2026-12-03T10:00:00+00:00",
-      "title": "The Jensen Huang Scandal Has Only Gotten Worse",
-      "summary": "As the Nvidia CEO spends his week testifying before Congress, more information has emerged about his and Nvidia’s alleged entanglements.",
-      "url": "https://www.wired.com/story/the-jensen-huang-scandal-has-only-gotten-worse-since-his-return/",
-      "tickers": [
-        "NVDA"
-      ]
-    },
-    {
-      "id": "8b42547833",
-      "topic": "AI",
-      "kind": "Company",
-      "source": "Engadget",
-      "published": "2026-12-03T08:32:47+00:00",
-      "title": "Tech giants advise shift to new encryption methods over impending AI threat",
-      "summary": "Tech companies and US security agencies are sounding a warning about vulnerabilities in current encryption standards.",
-      "url": "https://www.engadget.com/2334508/tech-giants-advise-shift-to-new-encryption-methods-over-impending-ai-threat/",
-      "tickers": []
-    },
-    {
-      "id": "dfdb9bd73f",
+      "id": "9b7bf1c32b",
       "topic": "AI",
       "kind": "Company",
       "source": "Hacker News",
-      "published": "2026-12-03T08:18:38+00:00",
-      "title": "Anatomy of an AI Kill Chain",
-      "summary": "Article URL: https://ai-killchain.airwars.org Comments URL: https://news.ycombinator.com/item?id=50742477 Points: 294 # Comments: 207",
-      "url": "https://ai-killchain.airwars.org",
+      "published": "2026-12-04T07:24:44+00:00",
+      "title": "Intellectual Debt After Generative AI",
+      "summary": "Article URL: https://www.noemamag.com/intellectual-debt-after-generative-ai/ Comments URL: https://news.ycombinator.com/item?id=50757517 Points: 180 # Comments: 156",
+      "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
       "tickers": []
     },
     {
-      "id": "c129b62e30",
-      "topic": "AI",
+      "id": "5e16f94f13",
+      "topic": "Security",
       "kind": "Company",
       "source": "Hacker News",
-      "published": "2026-12-03T03:58:00+00:00",
-      "title": "Joint statement on transition to post-quantum cryptography",
-      "summary": "Article URL: https://openai.com/index/joint-statement-post-quantum-cryptography/ Comments URL: https://news.ycombinator.com/item?id=50740554 Points: 394 # Comments: 372",
-      "url": "https://openai.com/index/joint-statement-post-quantum-cryptography/",
-      "tickers": []
-    },
-    {
-      "id": "3c54e7235e",
-      "topic": "AI",
-      "kind": "Company",
-      "source": "Hacker News",
-      "published": "2026-12-03T03:55:54+00:00",
-      "title": "Agent harnesses need their eBPF",
-      "summary": "Article URL: https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/ Comments URL: https://news.ycombinator.com/item?id=50740535 Points: 205 # Comments: 50",
-      "url": "https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/",
-      "tickers": []
-    },
-    {
-      "id": "add568c13f",
-      "topic": "Chips",
-      "kind": "Founder",
-      "source": "The Verge",
-      "published": "2026-12-03T02:27:25+00:00",
-      "title": "Nvidia’s head lawyer just made Jensen Huang look even worse",
-      "summary": "Compared to Nvidia CEO Jensen Huang's frustrating 11-hour interview, House committee leaders seemed to get far more answers from general counsel Tim Teter on Wednesday. But the answers they got only seemed to raise more questions about Nvidia's impact on US national security -…",
-      "url": "https://www.theverge.com/policy/1049204/tim-teter-jensen-huang-congress-interview",
-      "tickers": [
-        "NVDA"
-      ]
-    },
-    {
-      "id": "1bbcf3e643",
-      "topic": "AI",
-      "kind": "Company",
-      "source": "TechCrunch",
-      "published": "2026-12-03T02:10:36+00:00",
-      "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
-      "summary": "Despite the long and rocky history of the leaders of these two companies, OpenAI has decided not to ditch Cursor after all.",
-      "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
-      "tickers": []
-    },
-    {
-      "id": "0627323ae8",
-      "topic": "Tech",
-      "kind": "Company",
-      "source": "Engadget",
-      "published": "2026-12-02T23:28:42+00:00",
-      "title": "California is suing Kalshi for, you guessed it, running 'an illegal sports gambling platform'",
-      "summary": "The golden state says Kalshi's prediction market is gambling by another name.",
-      "url": "https://www.engadget.com/2334382/california-is-suing-kalshi-for-illegal-sports-gambling-platform/",
-      "tickers": []
-    },
-    {
-      "id": "f31f0d1c35",
-      "topic": "Tech",
-      "kind": "Launch",
-      "source": "The Verge",
-      "published": "2026-12-02T23:27:44+00:00",
-      "title": "GameStop is auctioning off the ‘Game Informer Vault’",
-      "summary": "GameStop, which shut down Game Informer in 2024 (though the magazine has since returned under new ownership), announced today that it's auctioning off the \"Game Informer Vault,\" a collection that the company says includes \"more than 14,000 cataloged items spanning generations of…",
-      "url": "https://www.theverge.com/games/1049178/gamestop-game-informer-vault-auction",
-      "tickers": []
-    },
-    {
-      "id": "7e50eda07f",
-      "topic": "Devices",
-      "kind": "Company",
-      "source": "The Verge",
-      "published": "2026-12-02T23:04:30+00:00",
-      "title": "The iPhone Duo might have more hinge issues",
-      "summary": "Some early iPhone Duo buyers reported cracks to the inner screen that was seemingly due to a hinge problem, with Apple acknowledging an \"issue\" impacting the inner display and recommending that affected users contact Apple for a replacement for their $1,999 and up foldable…",
-      "url": "https://www.theverge.com/tech/1049165/iphone-duo-hinge-issues-repairs",
-      "tickers": [
-        "AAPL"
-      ]
-    },
-    {
-      "id": "96c71fbe8c",
-      "topic": "Devices",
-      "kind": "Launch",
-      "source": "TechCrunch",
-      "published": "2026-12-02T22:44:41+00:00",
-      "title": "Apple’s rocky iPhone Duo rollout continues with screen shortage at retail stores",
-      "summary": "The iPhone Duo's launch hasn't always been smooth, and a reported shortage of replacement parts for phones with cracked screens is the latest hiccup. Still, the Duo is a huge seller, and continues to gain traction in the foldables market.",
-      "url": "https://techcrunch.com/2026/12/02/apples-rocky-iphone-duo-rollout-continues-with-screen-shortage-at-retail-stores/",
-      "tickers": [
-        "AAPL"
-      ]
-    },
-    {
-      "id": "e3ace91d1e",
-      "topic": "Tech",
-      "kind": "Company",
-      "source": "The Verge",
-      "published": "2026-12-02T22:02:39+00:00",
-      "title": "Google Meet’s new ‘Capturing’ badge shows a call is being recorded",
-      "summary": "Google is adding a big new \"Capturing\" badge to Meet calls to indicate when features like recording or transcription are in use. As detailed in a blog post: To make it clearer when a meeting is being captured, Google Meet on the web is introducing a consolidated Capturing badge…",
-      "url": "https://www.theverge.com/tech/1049126/google-meet-capturing-badge-call-recorded-transcribed",
+      "published": "2026-12-04T05:16:56+00:00",
+      "title": "Keeping HTTPS Connections Safe in Chrome",
+      "summary": "Article URL: https://blog.google/security/keeping-https-connections-safe-in-chrome/ Comments URL: https://news.ycombinator.com/item?id=50756729 Points: 266 # Comments: 143",
+      "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
       "tickers": [
         "GOOGL"
       ]
     },
     {
-      "id": "706bc020b6",
-      "topic": "Tech",
-      "kind": "Company",
-      "source": "Hacker News",
-      "published": "2026-12-02T21:52:43+00:00",
-      "title": "After a year of tinkering, my factory is finally running smoothly",
-      "summary": "Article URL: https://twitter.com/Steve_Yegge/status/2127977854944288923 Comments URL: https://news.ycombinator.com/item?id=50736864 Points: 255 # Comments: 324",
-      "url": "https://twitter.com/Steve_Yegge/status/2127977854944288923",
-      "tickers": []
-    },
-    {
-      "id": "54164a7033",
-      "topic": "Tech",
-      "kind": "Company",
-      "source": "Engadget",
-      "published": "2026-12-02T21:43:33+00:00",
-      "title": "Flock cuts over a quarter of its workforce after many cities ditch its contentious cameras",
-      "summary": "\"The past year has been the most challenging we've faced,\" Flock's leaders told employees.",
-      "url": "https://www.engadget.com/2334277/flock-cuts-over-a-quarter-of-its-workforce-after-many-cities-ditch-its-despised-cameras/",
-      "tickers": []
-    },
-    {
-      "id": "f32c2bfeef",
-      "topic": "Startups",
-      "kind": "Founder",
-      "source": "TechCrunch",
-      "published": "2026-12-02T21:42:03+00:00",
-      "title": "Jeff Dean’s new startup Discovery Loop raises whopping $1.2B seed",
-      "summary": "The famed founder didn't divulge details on the products Discover Loop hopes to sell, but did say the team built all of its own infrastructure from scratch using agents.",
-      "url": "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/",
-      "tickers": []
-    },
-    {
-      "id": "43a136663a",
-      "topic": "Tech",
-      "kind": "Company",
-      "source": "TechCrunch",
-      "published": "2026-12-02T21:41:32+00:00",
-      "title": "Waymo is opening its robotaxi services to teens in 6 more cities",
-      "summary": "Teens can now hail Waymo robotaxis in eight cities total.",
-      "url": "https://techcrunch.com/2026/12/02/waymo-is-opening-its-robotaxi-services-to-teens-in-six-more-cities/",
-      "tickers": []
-    },
-    {
-      "id": "2ece2bde50",
-      "topic": "Policy",
-      "kind": "Company",
-      "source": "Engadget",
-      "published": "2026-12-02T21:29:51+00:00",
-      "title": "Amazon will pay $20 million to settle California lawsuit over trash",
-      "summary": "The company was accused of improperly disposing of hazardous and medical waste.",
-      "url": "https://www.engadget.com/2334256/amazon-will-pay-20-million-to-settle-california-lawsuit-over-trash/",
-      "tickers": [
-        "AMZN"
-      ]
-    },
-    {
-      "id": "bf420aef51",
+      "id": "2697d13df9",
       "topic": "AI",
       "kind": "Company",
       "source": "Hacker News",
-      "published": "2026-12-02T21:26:00+00:00",
-      "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
-      "summary": "Article URL: https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html Comments URL: https://news.ycombinator.com/item?id=50736464 Points: 880 # Comments: 199",
-      "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+      "published": "2026-12-04T04:14:12+00:00",
+      "title": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
+      "summary": "Article URL: https://futurism.com/artificial-intelligence/openai-financial-trouble Comments URL: https://news.ycombinator.com/item?id=50756365 Points: 228 # Comments: 189",
+      "url": "https://futurism.com/artificial-intelligence/openai-financial-trouble",
       "tickers": []
+    },
+    {
+      "id": "a88ca56bf5",
+      "topic": "AI",
+      "kind": "Company",
+      "source": "Hacker News",
+      "published": "2026-12-04T02:12:12+00:00",
+      "title": "Qwen4-35B-A3B",
+      "summary": "https://artificialanalysis.ai/models/qwen4-35b-a3b Comments URL: https://news.ycombinator.com/item?id=50755448 Points: 738 # Comments: 166",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "tickers": []
+    },
+    {
+      "id": "85c8ef080a",
+      "topic": "AI",
+      "kind": "Company",
+      "source": "Hacker News",
+      "published": "2026-12-04T00:55:48+00:00",
+      "title": "I quit big tech to build with AI",
+      "summary": "Author here. I’m a career mechanical/product-design engineer (23 years in hardware, first real software build) who left Big Tech in April to build a first-principles engineering physics engine solo with coding agents (LLMs formulate symbolic residual equations R(x) = 0), and an…",
+      "url": "https://drawsolve.com/blog/building-with-ai",
+      "tickers": []
+    },
+    {
+      "id": "5b4b864495",
+      "topic": "Startups",
+      "kind": "Founder",
+      "source": "TechCrunch",
+      "published": "2026-12-04T00:38:56+00:00",
+      "title": "T. Rowe Price raises $880M for late-stage startups",
+      "summary": "T. Rowe Price, the 89-year-old firm best known for mutual funds, just raised about $880 million to buy into big startups like Anthropic and Databricks before they go public.",
+      "url": "https://techcrunch.com/2026/12/03/t-rowe-price-raises-880m-for-late-stage-startups/",
+      "tickers": []
+    },
+    {
+      "id": "2f90a63170",
+      "topic": "Chips",
+      "kind": "Founder",
+      "source": "TechCrunch",
+      "published": "2026-12-04T00:35:52+00:00",
+      "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
+      "summary": "Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive.",
+      "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+      "tickers": [
+        "NVDA"
+      ]
+    },
+    {
+      "id": "332e8a623b",
+      "topic": "Policy",
+      "kind": "Company",
+      "source": "TechCrunch",
+      "published": "2026-12-04T00:14:12+00:00",
+      "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
+      "summary": "The Senate Banking Committee's top Democrat said she would talk with colleagues about referring Huang to the Justice Department for possible criminal prosecution.",
+      "url": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
+      "tickers": []
+    },
+    {
+      "id": "fc207d3015",
+      "topic": "Tech",
+      "kind": "Company",
+      "source": "The Verge",
+      "published": "2026-12-04T00:06:25+00:00",
+      "title": "Tesla shareholders lavish praise on Elon Musk and his robots — and avoid SpaceX merger talks",
+      "summary": "At Tesla's annual meeting in Austin on Thursday, shareholders spent 90 minutes fawning over Elon Musk's sci-fi roadmap - robotaxis, humanoid armies, and an \"abundant\" future - while dutifully ignoring the $3.7 trillion elephant in the room: a potential merger with SpaceX. The…",
+      "url": "https://www.theverge.com/transportation/1049833/tesla-shareholder-meeting-spacex-merger-silence",
+      "tickers": [
+        "TSLA"
+      ]
+    },
+    {
+      "id": "2be0d68cda",
+      "topic": "Devices",
+      "kind": "Company",
+      "source": "Engadget",
+      "published": "2026-12-03T23:54:54+00:00",
+      "title": "Sony will now let you pre-order a refurbished PlayStation 5",
+      "summary": "Any version of the six-year-old console is all but impossible to find in stores right now.",
+      "url": "https://www.engadget.com/2335689/sony-will-now-let-you-pre-order-a-refurbished-playstation-5/",
+      "tickers": []
+    },
+    {
+      "id": "2a1e7c9de1",
+      "topic": "Startups",
+      "kind": "Founder",
+      "source": "TechCrunch",
+      "published": "2026-12-03T23:49:46+00:00",
+      "title": "Inference startup Baseten raises $3B at $30B valuation",
+      "summary": "This latest raise comes just six months after its last mega raise and represents more than double a bump in valuation.",
+      "url": "https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/",
+      "tickers": []
+    },
+    {
+      "id": "a17c7457e5",
+      "topic": "AI",
+      "kind": "Company",
+      "source": "The Verge",
+      "published": "2026-12-03T23:15:00+00:00",
+      "title": "Silicon Valley, is this your king?",
+      "summary": "You know, I was told by a lot of AI-boosters that Jensen Huang was an indispensable genius, that Nvidia - no, the entire AI industry - couldn't possibly do without him, that he was ferociously competent and had negotiated supply chain deals no one else possibly could. And what I…",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
+      "tickers": [
+        "NVDA"
+      ]
+    },
+    {
+      "id": "5fc0cfe453",
+      "topic": "Chips",
+      "kind": "Company",
+      "source": "Hacker News",
+      "published": "2026-12-03T23:09:47+00:00",
+      "title": "Jensen Huang’s defiant approach during appearance before Senate committee",
+      "summary": "https://www.reuters.com/world/china/us-senators-grill-nvidia... https://www.nytimes.com/2026/12/03/business/jensen-huang-sec... , https://archive.ph/6Yopp Comments URL: https://news.ycombinator.com/item?id=50753804 Points: 236 # Comments: 667",
+      "url": "https://www.politico.com/news/2026/12/03/jensen-huang-senate-testimony-01192031",
+      "tickers": [
+        "NVDA"
+      ]
+    },
+    {
+      "id": "ef20a9329b",
+      "topic": "Startups",
+      "kind": "Founder",
+      "source": "TechCrunch",
+      "published": "2026-12-03T22:22:38+00:00",
+      "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
+      "summary": "Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers.",
+      "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
+      "tickers": [
+        "GOOGL"
+      ]
+    },
+    {
+      "id": "4406ee610a",
+      "topic": "Chips",
+      "kind": "Founder",
+      "source": "Wired",
+      "published": "2026-12-03T22:13:08+00:00",
+      "title": "Jensen Huang’s Story Keeps Changing",
+      "summary": "The Nvidia CEO spent three hours on Thursday trying to convince US senators that he is neither dishonest nor dangerously naive.",
+      "url": "https://www.wired.com/story/jensen-huangs-story-keeps-changing/",
+      "tickers": [
+        "NVDA"
+      ]
+    },
+    {
+      "id": "6dc97511a9",
+      "topic": "Security",
+      "kind": "Company",
+      "source": "TechCrunch",
+      "published": "2026-12-03T22:10:01+00:00",
+      "title": "US banks are sharing Social Security numbers with advertising giants Reddit and X",
+      "summary": "One bank removed the offending data-collecting code after researchers found that it shared the Social Security number and personal information of bank account applicants with tech and advertising companies.",
+      "url": "https://techcrunch.com/2026/12/03/us-banks-are-sharing-social-security-numbers-with-advertising-giants-reddit-and-x/",
+      "tickers": []
+    },
+    {
+      "id": "def03e1b50",
+      "topic": "Tech",
+      "kind": "Company",
+      "source": "Engadget",
+      "published": "2026-12-03T21:58:26+00:00",
+      "title": "Dune 3 is getting an IMAX projector-shaped popcorn bucket",
+      "summary": "If only the real ones were this easy to make.",
+      "url": "https://www.engadget.com/2335582/dune-3-is-getting-an-imax-projector-shaped-popcorn-bucket/",
+      "tickers": []
+    },
+    {
+      "id": "1c336a0455",
+      "topic": "Tech",
+      "kind": "Company",
+      "source": "TechCrunch",
+      "published": "2026-12-03T21:58:21+00:00",
+      "title": "Tesla and SpaceX aren’t merging yet: ‘We cannot guarantee that we will’",
+      "summary": "Tesla and SpaceX aren't close to reaching a deal to merge, Tesla board chair Robyn Denholm said.",
+      "url": "https://techcrunch.com/2026/12/03/tesla-and-spacex-arent-merging-yet-we-cannot-guarantee-that-we-will/",
+      "tickers": [
+        "TSLA"
+      ]
+    },
+    {
+      "id": "3e0d8c4124",
+      "topic": "Chips",
+      "kind": "Founder",
+      "source": "The Verge",
+      "published": "2026-12-03T21:47:18+00:00",
+      "title": "9 big moments from Jensen Huang’s hearing",
+      "summary": "Nvidia CEO Jensen Huang just spent around three hours before the Senate Banking Committee, where lawmakers grilled him on national security concerns and AI chip smuggling to China. They also questioned him about his affairs with former Megaspeed executive and alleged Chinese spy…",
+      "url": "https://www.theverge.com/tech/1049951/jensen-huang-congress-testimony-biggest-moments",
+      "tickers": [
+        "NVDA"
+      ]
+    },
+    {
+      "id": "ec4450fb3c",
+      "topic": "Startups",
+      "kind": "Company",
+      "source": "TechCrunch",
+      "published": "2026-12-03T21:43:28+00:00",
+      "title": "Cognition reaches $78B valuation just 3 months after hitting $48B",
+      "summary": "Every few months in 2026, Cognition has raised a mega-round at a giant leap in valuation. The company says its annualized revenue run rate is now pacing at $1.4 billion.",
+      "url": "https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/",
+      "tickers": []
+    },
+    {
+      "id": "3c79548d61",
+      "topic": "Tech",
+      "kind": "Company",
+      "source": "Hacker News",
+      "published": "2026-12-03T21:41:18+00:00",
+      "title": "macOS 27.3: New \"Accessibility\" Permission Warning",
+      "summary": "Article URL: https://wojciechkulik.pl/blog/macos-27-3-new-accessibility-permission-warning-is-beyond-ridiculous/ Comments URL: https://news.ycombinator.com/item?id=50752861 Points: 313 # Comments: 223",
+      "url": "https://wojciechkulik.pl/blog/macos-27-3-new-accessibility-permission-warning-is-beyond-ridiculous/",
+      "tickers": []
+    },
+    {
+      "id": "9f1f598ba4",
+      "topic": "Chips",
+      "kind": "Founder",
+      "source": "The Verge",
+      "published": "2026-12-03T21:36:56+00:00",
+      "title": "Congress to Jensen: Seriously?",
+      "summary": "In his first public hearing since his affair with a suspected Chinese spy came to light, Nvidia CEO Jensen Huang presented himself as a chastened man. For the last several years, he's led one of the most valuable companies in the world at the forefront of a rapidly developing…",
+      "url": "https://www.theverge.com/policy/1049918/jensen-huang-nvidia-senate-banking-hearing",
+      "tickers": [
+        "NVDA"
+      ]
+    },
+    {
+      "id": "a483d6c147",
+      "topic": "AI",
+      "kind": "Founder",
+      "source": "Wired",
+      "published": "2026-12-03T21:35:43+00:00",
+      "title": "Jensen Huang’s ‘I Don’t Recall’ Testimony",
+      "summary": "This week on “Uncanny Valley,” we tackle the Nvidia CEO’s congressional hearings, the false rumors that Anthropic broke encryption, and the earthquakes and storms that hit LA.",
+      "url": "https://www.wired.com/story/uncanny-valley-podcast-jensen-huangs-i-dont-recall-testimony/",
+      "tickers": [
+        "NVDA"
+      ]
     }
   ],
   "rumors": [
     {
-      "id": "a3a8521935",
-      "topic": "AI",
+      "id": "05d41e5160",
+      "topic": "Chips",
       "status": "Just surfaced",
-      "title": "Instagram cracks down on undisclosed realistic AI-generated content",
-      "detail": "AI-generated content that could be mistaken for an authentic photo needs to have an AI disclosure, the company says.",
-      "url": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
-      "sources": 1,
-      "mentions": 1,
-      "credible": 1,
+      "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
+      "detail": "Nvidia CEO Jensen Huang testified in a Senate hearing Thursday that it couldn't reliably track its chips if its customers sold them.",
+      "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
+      "sources": 2,
+      "mentions": 9,
+      "credible": 2,
       "days": 0,
       "tickers": [
-        "META"
+        "NVDA"
       ],
-      "score": 15
+      "score": 37
     },
     {
-      "id": "17134ac8d5",
-      "topic": "AI",
+      "id": "a483d6c147",
+      "topic": "Tech",
       "status": "Just surfaced",
-      "title": "AI legal startup Manifest buys a boutique law firm, launching what could be a bigger roll-up trend",
-      "detail": "AI has swooped into the legal industry in a major way. And now AI law firm Manifest, which raised a Series A in April, has bought a 14-year-old, established New York law firm.",
-      "url": "https://techcrunch.com/2026/12/02/ai-legal-startup-manifest-buys-a-boutique-law-firm-launching-what-could-be-a-bigger-roll-up-trend/",
+      "title": "Jensen Huang’s ‘I Don’t Recall’ Testimony",
+      "detail": "This week on “Uncanny Valley,” we tackle the Nvidia CEO’s congressional hearings, the false rumors that Anthropic broke encryption, and the earthquakes and storms that hit LA.",
+      "url": "https://www.wired.com/story/uncanny-valley-podcast-jensen-huangs-i-dont-recall-testimony/",
       "sources": 1,
-      "mentions": 1,
+      "mentions": 4,
       "credible": 1,
       "days": 0,
       "tickers": [],
-      "score": 15
+      "score": 21
     },
     {
-      "id": "d9959ad68b",
-      "topic": "Startups",
+      "id": "2e3e1bf116",
+      "topic": "AI",
       "status": "Just surfaced",
-      "title": "Tiger Global in talks to back India’s BharatPe at a steep valuation cut",
-      "detail": "BharatPe is seeking around $100 million in fresh funding at different valuations for existing and new investors.",
-      "url": "https://techcrunch.com/2026/12/02/tiger-global-in-talks-to-back-indias-bharatpe-at-a-steep-valuation-cut/",
+      "title": "Rumors of the encryption AI apocalypse keep coming",
+      "detail": "The warnings have become dire. \"Do not ignore this. Do not underestimate it,\" Cloudflare CEO Matthew Prince wrote on X. \"hearing … it's probably over for [Bitcoin],\" read a popular X post. More advanced encryption standards are needed \"as soon as possible,\" declared a group of…",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors",
       "sources": 1,
       "mentions": 1,
       "credible": 1,
@@ -351,9 +355,9 @@
     {
       "ticker": "AVGO",
       "name": "Broadcom",
-      "price": 340.36,
-      "changePct": 13.0,
-      "monthChangePct": 5.6,
+      "price": 344.08,
+      "changePct": 14.4,
+      "monthChangePct": 3.6,
       "catalyst": "Earnings report",
       "when": "Wed",
       "signals": [
@@ -361,19 +365,15 @@
         "Big price move"
       ],
       "spark": [
-        313.55,
         301.08,
         300.86,
         312.34,
         324.3,
         341.86,
-        340.36
+        340.36,
+        344.08
       ],
       "history": [
-        {
-          "d": "2026-11-02",
-          "c": 322.23
-        },
         {
           "d": "2026-11-03",
           "c": 332.13
@@ -457,6 +457,10 @@
         {
           "d": "2026-12-02",
           "c": 340.36
+        },
+        {
+          "d": "2026-12-03",
+          "c": 344.08
         }
       ],
       "earnings": "2026-12-09",
@@ -464,7 +468,7 @@
       "score": 60.0,
       "brief": {
         "what": "No major headlines about Broadcom in the last two weeks.",
-        "why": "Signals: earnings, big price move. The stock is up 13.0% this week and up 5.6% over the month.",
+        "why": "Signals: earnings, big price move. The stock is up 14.4% this week and up 3.6% over the month.",
         "watch": "Next earnings expected Wed Dec 9. Results and guidance usually move the stock most.",
         "ai": false
       }
@@ -472,28 +476,25 @@
     {
       "ticker": "ADBE",
       "name": "Adobe",
-      "price": 222.81,
-      "changePct": -4.0,
-      "monthChangePct": -11.4,
+      "price": 217.81,
+      "changePct": -6.5,
+      "monthChangePct": -11.5,
       "catalyst": "Earnings report",
       "when": "Wed",
       "signals": [
-        "Earnings"
+        "Earnings",
+        "Big price move"
       ],
       "spark": [
-        223.98,
         232.08,
         232.83,
         234.79,
         226.43,
         223.14,
-        222.81
+        222.81,
+        217.81
       ],
       "history": [
-        {
-          "d": "2026-11-02",
-          "c": 251.47
-        },
         {
           "d": "2026-11-03",
           "c": 246.14
@@ -577,43 +578,335 @@
         {
           "d": "2026-12-02",
           "c": 222.81
+        },
+        {
+          "d": "2026-12-03",
+          "c": 217.81
         }
       ],
       "earnings": "2026-12-09",
       "headlines": [],
-      "score": 48.0,
+      "score": 53.1,
       "brief": {
         "what": "No major headlines about Adobe in the last two weeks.",
-        "why": "Signals: earnings. The stock is down 4.0% this week and down 11.4% over the month.",
+        "why": "Signals: earnings, big price move. The stock is down 6.5% this week and down 11.5% over the month.",
         "watch": "Next earnings expected Wed Dec 9. Results and guidance usually move the stock most.",
+        "ai": false
+      }
+    },
+    {
+      "ticker": "AMZN",
+      "name": "Amazon",
+      "price": 258.78,
+      "changePct": 5.9,
+      "monthChangePct": 3.2,
+      "catalyst": "Amazon and Best Buy are running ‘buy two get one free’ video game sales",
+      "when": "In the news",
+      "signals": [
+        "5 headlines",
+        "Big price move"
+      ],
+      "spark": [
+        252.29,
+        244.43,
+        254.12,
+        258.74,
+        262.48,
+        262.47,
+        258.78
+      ],
+      "history": [
+        {
+          "d": "2026-11-03",
+          "c": 250.69
+        },
+        {
+          "d": "2026-11-04",
+          "c": 266.03
+        },
+        {
+          "d": "2026-11-05",
+          "c": 260.21
+        },
+        {
+          "d": "2026-11-06",
+          "c": 259.3
+        },
+        {
+          "d": "2026-11-09",
+          "c": 266.93
+        },
+        {
+          "d": "2026-11-10",
+          "c": 270.87
+        },
+        {
+          "d": "2026-11-11",
+          "c": 266.17
+        },
+        {
+          "d": "2026-11-12",
+          "c": 267.44
+        },
+        {
+          "d": "2026-11-13",
+          "c": 266.66
+        },
+        {
+          "d": "2026-11-16",
+          "c": 257.75
+        },
+        {
+          "d": "2026-11-17",
+          "c": 257.89
+        },
+        {
+          "d": "2026-11-18",
+          "c": 267.74
+        },
+        {
+          "d": "2026-11-19",
+          "c": 257.37
+        },
+        {
+          "d": "2026-11-20",
+          "c": 246.82
+        },
+        {
+          "d": "2026-11-23",
+          "c": 255.39
+        },
+        {
+          "d": "2026-11-24",
+          "c": 252.29
+        },
+        {
+          "d": "2026-11-25",
+          "c": 244.43
+        },
+        {
+          "d": "2026-11-27",
+          "c": 254.12
+        },
+        {
+          "d": "2026-11-30",
+          "c": 258.74
+        },
+        {
+          "d": "2026-12-01",
+          "c": 262.48
+        },
+        {
+          "d": "2026-12-02",
+          "c": 262.47
+        },
+        {
+          "d": "2026-12-03",
+          "c": 258.78
+        }
+      ],
+      "earnings": "2027-02-04",
+      "headlines": [
+        {
+          "title": "Amazon and Best Buy are running ‘buy two get one free’ video game sales",
+          "source": "The Verge",
+          "url": "https://www.theverge.com/gadgets/1048206/amazon-best-buy-buy-two-get-one-game-deal-sale",
+          "published": "2026-12-03T18:42:42+00:00"
+        },
+        {
+          "title": "Amazon will pay $20 million to settle California lawsuit over trash",
+          "source": "Engadget",
+          "url": "https://www.engadget.com/2334256/amazon-will-pay-20-million-to-settle-california-lawsuit-over-trash/",
+          "published": "2026-12-02T21:29:51+00:00"
+        },
+        {
+          "title": "Amazon Says Its Open-Weight Ergo AI Model Is the ‘Most Capable’ to Date",
+          "source": "Wired",
+          "url": "https://www.wired.com/story/amazon-says-its-open-weight-ergo-ai-model-is-the-most-capable-to-date/",
+          "published": "2026-12-01T17:35:16+00:00"
+        },
+        {
+          "title": "Amazon takes another shot at productivity software, this time with AI agents",
+          "source": "Ars Technica",
+          "url": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/",
+          "published": "2026-11-30T20:13:36+00:00"
+        },
+        {
+          "title": "Amazon says hackers' AI agents found and exploited 0-day with little human input",
+          "source": "Ars Technica",
+          "url": "https://arstechnica.com/security/2026/11/amazon-says-hackers-ai-agents-found-and-exploited-0-day-with-little-human-input/",
+          "published": "2026-11-24T12:30:05+00:00"
+        }
+      ],
+      "score": 36.7,
+      "brief": {
+        "what": "5 recent headlines mention Amazon. Latest: Amazon and Best Buy are running ‘buy two get one free’ video game sales",
+        "why": "Signals: 5 headlines, big price move. The stock is up 5.9% this week and up 3.2% over the month.",
+        "watch": "Next earnings expected Thu Feb 4. Results and guidance usually move the stock most.",
+        "ai": false
+      }
+    },
+    {
+      "ticker": "TSLA",
+      "name": "Tesla",
+      "price": 424.76,
+      "changePct": 11.7,
+      "monthChangePct": 6.6,
+      "catalyst": "Tesla shareholders lavish praise on Elon Musk and his robots — and avoid SpaceX merger talks",
+      "when": "In the news",
+      "signals": [
+        "3 headlines",
+        "Big price move"
+      ],
+      "spark": [
+        384.68,
+        380.14,
+        400.0,
+        413.73,
+        424.46,
+        424.59,
+        424.76
+      ],
+      "history": [
+        {
+          "d": "2026-11-03",
+          "c": 398.5
+        },
+        {
+          "d": "2026-11-04",
+          "c": 385.19
+        },
+        {
+          "d": "2026-11-05",
+          "c": 343.69
+        },
+        {
+          "d": "2026-11-06",
+          "c": 358.22
+        },
+        {
+          "d": "2026-11-09",
+          "c": 378.05
+        },
+        {
+          "d": "2026-11-10",
+          "c": 379.78
+        },
+        {
+          "d": "2026-11-11",
+          "c": 390.84
+        },
+        {
+          "d": "2026-11-12",
+          "c": 397.45
+        },
+        {
+          "d": "2026-11-13",
+          "c": 390.22
+        },
+        {
+          "d": "2026-11-16",
+          "c": 379.74
+        },
+        {
+          "d": "2026-11-17",
+          "c": 380.11
+        },
+        {
+          "d": "2026-11-18",
+          "c": 383.72
+        },
+        {
+          "d": "2026-11-19",
+          "c": 374.41
+        },
+        {
+          "d": "2026-11-20",
+          "c": 345.82
+        },
+        {
+          "d": "2026-11-23",
+          "c": 385.46
+        },
+        {
+          "d": "2026-11-24",
+          "c": 384.68
+        },
+        {
+          "d": "2026-11-25",
+          "c": 380.14
+        },
+        {
+          "d": "2026-11-27",
+          "c": 400.0
+        },
+        {
+          "d": "2026-11-30",
+          "c": 413.73
+        },
+        {
+          "d": "2026-12-01",
+          "c": 424.46
+        },
+        {
+          "d": "2026-12-02",
+          "c": 424.59
+        },
+        {
+          "d": "2026-12-03",
+          "c": 424.76
+        }
+      ],
+      "earnings": "2027-01-27",
+      "headlines": [
+        {
+          "title": "Tesla shareholders lavish praise on Elon Musk and his robots — and avoid SpaceX merger talks",
+          "source": "The Verge",
+          "url": "https://www.theverge.com/transportation/1049833/tesla-shareholder-meeting-spacex-merger-silence",
+          "published": "2026-12-04T00:06:25+00:00"
+        },
+        {
+          "title": "Tesla and SpaceX aren’t merging yet: ‘We cannot guarantee that we will’",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/03/tesla-and-spacex-arent-merging-yet-we-cannot-guarantee-that-we-will/",
+          "published": "2026-12-03T21:58:21+00:00"
+        },
+        {
+          "title": "Tesla is revamping service centers for the Cybercab, and existing customers might feel the pain",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/03/tesla-is-revamping-service-centers-for-the-cybercab-and-existing-customers-might-feel-the-pain/",
+          "published": "2026-12-03T19:02:41+00:00"
+        }
+      ],
+      "score": 35.0,
+      "brief": {
+        "what": "3 recent headlines mention Tesla. Latest: Tesla shareholders lavish praise on Elon Musk and his robots — and avoid SpaceX merger talks",
+        "why": "Signals: 3 headlines, big price move. The stock is up 11.7% this week and up 6.6% over the month.",
+        "watch": "Next earnings expected Wed Jan 27. Results and guidance usually move the stock most.",
         "ai": false
       }
     },
     {
       "ticker": "NVDA",
       "name": "NVIDIA",
-      "price": 151.72,
-      "changePct": -2.2,
-      "monthChangePct": -24.8,
-      "catalyst": "US lawmakers say NVIDIA lawyer 'absolutely' contradicted Jensen Huang's testimony",
+      "price": 150.57,
+      "changePct": 1.0,
+      "monthChangePct": -27.0,
+      "catalyst": "NVIDIA CEO Jensen Huang reportedly had high-level US security clearance",
       "when": "In the news",
       "signals": [
         "12 headlines"
       ],
       "spark": [
-        164.79,
         155.13,
         149.06,
         150.25,
         152.31,
         156.42,
-        151.72
+        151.72,
+        150.57
       ],
       "history": [
-        {
-          "d": "2026-11-02",
-          "c": 201.74
-        },
         {
           "d": "2026-11-03",
           "c": 206.36
@@ -697,39 +990,31 @@
         {
           "d": "2026-12-02",
           "c": 151.72
+        },
+        {
+          "d": "2026-12-03",
+          "c": 150.57
         }
       ],
       "earnings": "2027-02-24",
       "headlines": [
         {
+          "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+          "published": "2026-12-04T00:35:52+00:00"
+        },
+        {
+          "title": "Huang explains why Nvidia banned Megaspeed in June 2025",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/",
+          "published": "2026-12-03T16:40:08+00:00"
+        },
+        {
           "title": "US lawmakers say NVIDIA lawyer 'absolutely' contradicted Jensen Huang's testimony",
           "source": "Engadget",
           "url": "https://www.engadget.com/2334570/us-lawmakers-say-nvidia-lawyer-absolutely-contradicted-jensen-huangs-testimony/",
           "published": "2026-12-03T11:37:02+00:00"
-        },
-        {
-          "title": "Nvidia’s head lawyer just made Jensen Huang look even worse",
-          "source": "The Verge",
-          "url": "https://www.theverge.com/policy/1049204/tim-teter-jensen-huang-congress-interview",
-          "published": "2026-12-03T02:27:25+00:00"
-        },
-        {
-          "title": "Nvidia CEO Jensen Huang’s hearing in a word: Yikes",
-          "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
-          "published": "2026-12-02T16:55:23+00:00"
-        },
-        {
-          "title": "Nvidia partners with SpaceX to launch datacenters into space",
-          "source": "Hacker News",
-          "url": "https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880",
-          "published": "2026-12-02T15:41:51+00:00"
-        },
-        {
-          "title": "Jensen Huang admits NVIDIA AI chips were shipped to China",
-          "source": "Engadget",
-          "url": "https://www.engadget.com/2333270/jensen-huang-admits-nvidia-ai-chips-were-shipped-to-china/",
-          "published": "2026-12-02T10:44:40+00:00"
         },
         {
           "title": "Not Just Nvidia: Inside Team Trump’s Takeover of Intel",
@@ -750,273 +1035,11 @@
           "published": "2026-11-24T01:35:38+00:00"
         }
       ],
-      "score": 34.4,
+      "score": 32.0,
       "brief": {
-        "what": "8 recent headlines mention NVIDIA. Latest: US lawmakers say NVIDIA lawyer 'absolutely' contradicted Jensen Huang's testimony",
-        "why": "Signals: 12 headlines. The stock is down 2.2% this week and down 24.8% over the month.",
+        "what": "6 recent headlines mention NVIDIA. Latest: Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate There is also a rumor making the rounds: Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
+        "why": "Signals: 12 headlines. The stock is up 1.0% this week and down 27.0% over the month.",
         "watch": "Next earnings expected Wed Feb 24. Results and guidance usually move the stock most.",
-        "ai": false
-      }
-    },
-    {
-      "ticker": "INTC",
-      "name": "Intel",
-      "price": 60.5,
-      "changePct": 10.4,
-      "monthChangePct": 0.9,
-      "catalyst": "Not Just Nvidia: Inside Team Trump’s Takeover of Intel",
-      "when": "In the news",
-      "signals": [
-        "2 headlines",
-        "Big price move"
-      ],
-      "spark": [
-        59.66,
-        54.8,
-        54.47,
-        57.4,
-        59.2,
-        62.54,
-        60.5
-      ],
-      "history": [
-        {
-          "d": "2026-11-02",
-          "c": 59.97
-        },
-        {
-          "d": "2026-11-03",
-          "c": 60.55
-        },
-        {
-          "d": "2026-11-04",
-          "c": 58.27
-        },
-        {
-          "d": "2026-11-05",
-          "c": 52.25
-        },
-        {
-          "d": "2026-11-06",
-          "c": 56.28
-        },
-        {
-          "d": "2026-11-09",
-          "c": 59.37
-        },
-        {
-          "d": "2026-11-10",
-          "c": 58.13
-        },
-        {
-          "d": "2026-11-11",
-          "c": 62.5
-        },
-        {
-          "d": "2026-11-12",
-          "c": 61.2
-        },
-        {
-          "d": "2026-11-13",
-          "c": 59.66
-        },
-        {
-          "d": "2026-11-16",
-          "c": 55.47
-        },
-        {
-          "d": "2026-11-17",
-          "c": 55.17
-        },
-        {
-          "d": "2026-11-18",
-          "c": 54.67
-        },
-        {
-          "d": "2026-11-19",
-          "c": 55.72
-        },
-        {
-          "d": "2026-11-20",
-          "c": 51.28
-        },
-        {
-          "d": "2026-11-23",
-          "c": 59.66
-        },
-        {
-          "d": "2026-11-24",
-          "c": 54.8
-        },
-        {
-          "d": "2026-11-25",
-          "c": 54.47
-        },
-        {
-          "d": "2026-11-27",
-          "c": 57.4
-        },
-        {
-          "d": "2026-11-30",
-          "c": 59.2
-        },
-        {
-          "d": "2026-12-01",
-          "c": 62.54
-        },
-        {
-          "d": "2026-12-02",
-          "c": 60.5
-        }
-      ],
-      "earnings": "2027-01-28",
-      "headlines": [
-        {
-          "title": "Not Just Nvidia: Inside Team Trump’s Takeover of Intel",
-          "source": "Wired",
-          "url": "https://www.wired.com/story/inside-trumps-demands-to-another-chips-ceo/",
-          "published": "2026-11-25T10:00:00+00:00"
-        }
-      ],
-      "score": 30.0,
-      "brief": {
-        "what": "1 recent headline mentions Intel. Latest: Not Just Nvidia: Inside Team Trump’s Takeover of Intel",
-        "why": "Signals: 2 headlines, big price move. The stock is up 10.4% this week and up 0.9% over the month.",
-        "watch": "Next earnings expected Thu Jan 28. Results and guidance usually move the stock most.",
-        "ai": false
-      }
-    },
-    {
-      "ticker": "META",
-      "name": "Meta",
-      "price": 646.3,
-      "changePct": 9.6,
-      "monthChangePct": 6.5,
-      "catalyst": "Instagram cracks down on undisclosed realistic AI-generated content",
-      "when": "In the news",
-      "signals": [
-        "2 headlines",
-        "Big price move"
-      ],
-      "spark": [
-        597.6,
-        589.82,
-        609.89,
-        628.96,
-        633.47,
-        647.97,
-        646.3
-      ],
-      "history": [
-        {
-          "d": "2026-11-02",
-          "c": 606.73
-        },
-        {
-          "d": "2026-11-03",
-          "c": 621.03
-        },
-        {
-          "d": "2026-11-04",
-          "c": 630.0
-        },
-        {
-          "d": "2026-11-05",
-          "c": 605.08
-        },
-        {
-          "d": "2026-11-06",
-          "c": 610.15
-        },
-        {
-          "d": "2026-11-09",
-          "c": 641.37
-        },
-        {
-          "d": "2026-11-10",
-          "c": 641.39
-        },
-        {
-          "d": "2026-11-11",
-          "c": 628.77
-        },
-        {
-          "d": "2026-11-12",
-          "c": 623.61
-        },
-        {
-          "d": "2026-11-13",
-          "c": 641.69
-        },
-        {
-          "d": "2026-11-16",
-          "c": 626.41
-        },
-        {
-          "d": "2026-11-17",
-          "c": 618.87
-        },
-        {
-          "d": "2026-11-18",
-          "c": 616.38
-        },
-        {
-          "d": "2026-11-19",
-          "c": 596.22
-        },
-        {
-          "d": "2026-11-20",
-          "c": 560.84
-        },
-        {
-          "d": "2026-11-23",
-          "c": 597.6
-        },
-        {
-          "d": "2026-11-24",
-          "c": 589.82
-        },
-        {
-          "d": "2026-11-25",
-          "c": 609.89
-        },
-        {
-          "d": "2026-11-27",
-          "c": 628.96
-        },
-        {
-          "d": "2026-11-30",
-          "c": 633.47
-        },
-        {
-          "d": "2026-12-01",
-          "c": 647.97
-        },
-        {
-          "d": "2026-12-02",
-          "c": 646.3
-        }
-      ],
-      "earnings": "2027-01-27",
-      "headlines": [
-        {
-          "title": "Instagram cracks down on undisclosed realistic AI-generated content",
-          "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
-          "published": "2026-12-02T16:00:00+00:00"
-        },
-        {
-          "title": "Facebook adds Messenger support to CarPlay",
-          "source": "Engadget",
-          "url": "https://www.engadget.com/2333368/facebook-adds-messenger-support-to-carplay/",
-          "published": "2026-12-02T14:13:02+00:00"
-        }
-      ],
-      "score": 29.2,
-      "brief": {
-        "what": "2 recent headlines mention Meta. Latest: Instagram cracks down on undisclosed realistic AI-generated content There is also a rumor making the rounds: Instagram cracks down on undisclosed realistic AI-generated content",
-        "why": "Signals: 2 headlines, big price move. The stock is up 9.6% this week and up 6.5% over the month.",
-        "watch": "Next earnings expected Wed Jan 27. Results and guidance usually move the stock most.",
         "ai": false
       }
     }
