@@ -1,325 +1,301 @@
 {
   "weekOf": "2026-11-30",
-  "updated": "2026-12-05T03:38:27+00:00",
+  "updated": "2026-12-05T19:14:47+00:00",
   "summary": [
-    "Tech leads the news with 12 of 25 stories. Top headline: In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+    "Tech leads the news with 14 of 25 stories. Top headline: What you should look for when buying workout headphones",
     "Earnings this week from ADBE, AVGO.",
-    "Strongest rumor: NVIDIA CEO Jensen Huang reportedly had high-level US security clearance"
+    "Strongest rumor: Jensen Huang’s ‘I Don’t Recall’ Testimony"
   ],
   "stories": [
     {
-      "id": "d3ad836878",
-      "topic": "Chips",
+      "id": "1c917b32d3",
+      "topic": "Tech",
+      "kind": "Company",
+      "source": "Engadget",
+      "published": "2026-12-05T19:00:00+00:00",
+      "title": "What you should look for when buying workout headphones",
+      "summary": "AirPods may not be the most secure choice for your daily run.",
+      "url": "https://www.engadget.com/2331684/workout-headphones-buying-guide/",
+      "tickers": []
+    },
+    {
+      "id": "8f17b37823",
+      "topic": "AI",
       "kind": "Company",
       "source": "TechCrunch",
-      "published": "2026-12-05T01:29:08+00:00",
-      "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
-      "summary": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
-      "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+      "published": "2026-12-05T18:51:03+00:00",
+      "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+      "summary": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
+      "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+      "tickers": []
+    },
+    {
+      "id": "57446ce222",
+      "topic": "Tech",
+      "kind": "Founder",
+      "source": "Engadget",
+      "published": "2026-12-05T18:45:00+00:00",
+      "title": "6 products and services Microsoft discontinued in 2026",
+      "summary": "Publisher, Windows 11 SE and the 2TB Xbox Series X all reached the end of the line this year.",
+      "url": "https://www.engadget.com/2331681/microsoft-products-services-discontinued-2026/",
       "tickers": [
-        "NVDA"
+        "MSFT"
       ]
     },
     {
-      "id": "8a3e78fad2",
-      "topic": "AI",
-      "kind": "Company",
-      "source": "Hacker News",
-      "published": "2026-12-05T00:32:42+00:00",
-      "title": "My OpenAI Dot made a discovery without me asking",
-      "summary": "Article URL: https://echo.ls/dots-cwc/ Comments URL: https://news.ycombinator.com/item?id=50768834 Points: 256 # Comments: 106",
-      "url": "https://echo.ls/dots-cwc/",
-      "tickers": []
-    },
-    {
-      "id": "93d954e818",
-      "topic": "AI",
+      "id": "9af4eb094a",
+      "topic": "Tech",
       "kind": "Company",
       "source": "Engadget",
-      "published": "2026-12-04T23:38:51+00:00",
-      "title": "YouTube is cutting off AI music from subscription revenue",
-      "summary": "YouTube isn't banning AI music, but it is taking a step down that path.",
-      "url": "https://www.engadget.com/2336963/youtube-is-cutting-off-ai-music-from-subscription-revenue/",
+      "published": "2026-12-05T18:30:00+00:00",
+      "title": "How to set up X-Mouse Button Control on your Windows PC",
+      "summary": "Your mouse can do far more than point and click. Learn how a free Windows utility lets you customize your buttons and make everyday tasks faster.",
+      "url": "https://www.engadget.com/2331680/how-to-set-up-x-mouse-button-controls-windows-pc/",
       "tickers": []
     },
     {
-      "id": "bdffb77f4c",
-      "topic": "AI",
+      "id": "f0e6c2d7eb",
+      "topic": "Tech",
       "kind": "Company",
-      "source": "The Verge",
-      "published": "2026-12-04T23:32:35+00:00",
-      "title": "Chamberlain is giving itself a permanent license to your data and may use it to train AI",
-      "summary": "Chamberlain Group, the company behind the vast majority of garage door openers in the United States through its LiftMaster, MyQ, and Chamberlain brands, seems to be giving itself the right to reach into your home and do anything it likes with what it sees. On January 6th, 2027…",
-      "url": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license",
+      "source": "Engadget",
+      "published": "2026-12-05T18:15:00+00:00",
+      "title": "What is the 80-20 charging rule for your phone battery?",
+      "summary": "Keeping your phone fully charged seems like the safe move, but your battery may disagree. Here's what the 80-20 rule means and why it matters.",
+      "url": "https://www.engadget.com/2331678/phone-battery-80-20-charging-rule-meaning/",
       "tickers": []
     },
     {
-      "id": "00b52da6b9",
-      "topic": "Chips",
-      "kind": "Founder",
-      "source": "The Verge",
-      "published": "2026-12-04T22:57:28+00:00",
-      "title": "TSMC breaks ground on fifth Arizona chipmaking plant",
-      "summary": "Taiwan Semiconductor Manufacturing Company (TSMC) broke ground on its fifth chipmaking facility in Arizona on Friday, CNBC and the Associated Press report. President Donald Trump joined major tech leaders, including former Apple CEO Tim Cook, AMD CEO Lisa Su, Broadcom CEO Hock…",
-      "url": "https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm",
+      "id": "36f859b8e6",
+      "topic": "Devices",
+      "kind": "Company",
+      "source": "Engadget",
+      "published": "2026-12-05T18:00:00+00:00",
+      "title": "The pros and cons of using a Fitbit instead of a full smartwatch",
+      "summary": "Is a Fitbit enough, or do you really need a smartwatch? We break down what each one does best so you can pick the right wearable for your wrist.",
+      "url": "https://www.engadget.com/2331676/pros-and-cons-using-fitbit-instead-of-full-smartwatch/",
+      "tickers": []
+    },
+    {
+      "id": "42e4b5a2a5",
+      "topic": "Tech",
+      "kind": "Company",
+      "source": "Engadget",
+      "published": "2026-12-05T17:45:00+00:00",
+      "title": "5 useful apps you can use on your new Mac mini",
+      "summary": "Your new Mac mini comes with great apps out of the box, but some of macOS's most handy tools are third-party downloads.",
+      "url": "https://www.engadget.com/2331674/useful-mac-mini-apps/",
+      "tickers": []
+    },
+    {
+      "id": "82f54b9f97",
+      "topic": "Tech",
+      "kind": "Company",
+      "source": "Engadget",
+      "published": "2026-12-05T17:31:58+00:00",
+      "title": "eBay shuts down GameStop's $100 million auction of the Game Informer Vault",
+      "summary": "The Vault is a trove of gaming history curated by Game Informer editors over three decades.",
+      "url": "https://www.engadget.com/2337104/ebay-shuts-down-gamestops-100-million-auction-of-the-game-informer-vault/",
+      "tickers": []
+    },
+    {
+      "id": "3ac0f19993",
+      "topic": "Tech",
+      "kind": "Launch",
+      "source": "Engadget",
+      "published": "2026-12-05T17:30:00+00:00",
+      "title": "How to get your Apple Music Replay 2026",
+      "summary": "It's that time of year again. Apple Music Replay 2026 is now available with a fresh look and some new features. Here's how to join in the fun.",
+      "url": "https://www.engadget.com/2334441/how-to-get-apple-music-replay-2026/",
       "tickers": [
-        "AMD",
-        "TSM",
-        "AVGO",
         "AAPL"
       ]
     },
     {
-      "id": "38ba90f913",
-      "topic": "Tech",
-      "kind": "Company",
-      "source": "The Verge",
-      "published": "2026-12-04T22:57:14+00:00",
-      "title": "Drugs aren’t good for everyone",
-      "summary": "You know, I had been hoping that someone else would write this, but it's been long enough and the field of journalism has contracted enough that it has occurred to me that I may be one of the few fuck-up party girls left. So, fine, I will say it: Some people should not do drugs.…",
-      "url": "https://www.theverge.com/tldr/1050779/dare-for-adults",
-      "tickers": []
-    },
-    {
-      "id": "b5ad5d7680",
-      "topic": "Tech",
+      "id": "d30df5da92",
+      "topic": "AI",
       "kind": "Company",
       "source": "Hacker News",
-      "published": "2026-12-04T22:28:51+00:00",
-      "title": "How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519",
-      "summary": "Article URL: https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys Comments URL: https://news.ycombinator.com/item?id=50767789 Points: 151 # Comments: 55",
-      "url": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys",
+      "published": "2026-12-05T17:22:31+00:00",
+      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "summary": "https://openai.com/index/joint-statement-recent-advances-cry... Comments URL: https://news.ycombinator.com/item?id=50775641 Points: 306 # Comments: 255",
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
       "tickers": []
     },
     {
-      "id": "8fbc1258a5",
+      "id": "24798fb580",
       "topic": "Tech",
-      "kind": "Company",
-      "source": "TechCrunch",
-      "published": "2026-12-04T22:22:13+00:00",
-      "title": "Yo is back to remind us of a time when the internet was fun",
-      "summary": "Yo, the once-viral one-word messenger from 2014 gets a modern reboot with end-to-end encryption, widgets, and more.",
-      "url": "https://techcrunch.com/2026/12/04/yo-is-back-to-remind-us-of-a-time-when-the-internet-was-fun/",
-      "tickers": []
-    },
-    {
-      "id": "58736f897f",
-      "topic": "Security",
       "kind": "Company",
       "source": "Engadget",
-      "published": "2026-12-04T22:16:37+00:00",
-      "title": "Paramount sued for allegedly failing to protect employees from a data breach",
-      "summary": "A new class-action lawsuit claims a group called Inception stole 5.9 terabytes of the company's employee data.",
-      "url": "https://www.engadget.com/2336894/paramount-sued-for-allegedly-failing-to-protect-employees-from-a-data-breach/",
+      "published": "2026-12-05T17:15:00+00:00",
+      "title": "How long and how far can the DJI Mini 4K drone fly?",
+      "summary": "For $299 it can do a lot more than you'd expect.",
+      "url": "https://www.engadget.com/2331669/dji-mini-4k-drone-how-long-far-can-fly/",
       "tickers": []
     },
     {
-      "id": "803e5de10c",
-      "topic": "Chips",
-      "kind": "Company",
-      "source": "TechCrunch",
-      "published": "2026-12-04T22:07:35+00:00",
-      "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
-      "summary": "You want chips? TSMC is going to pour another $100 billion into its new Arizona chip factory.",
-      "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
-      "tickers": [
-        "TSM"
-      ]
-    },
-    {
-      "id": "dcbd99c6f3",
+      "id": "c2d3b37b02",
       "topic": "Tech",
       "kind": "Company",
-      "source": "The Verge",
-      "published": "2026-12-04T21:42:36+00:00",
-      "title": "Ex-NASA contractor admits he tried to sell a stolen rover wheel on Facebook",
-      "summary": "Former NASA contractor Christopher Garcia pleaded guilty to theft of government property on Wednesday after stealing a rover wheel worth over $40,000, according to the US Attorney's Office for the Southern District of Texas. The wheel Garcia stole was from NASA's Volatiles…",
-      "url": "https://www.theverge.com/science/1050754/nasa-viper-moon-rover-stolen-wheel-facebook",
-      "tickers": [
-        "META"
-      ]
-    },
-    {
-      "id": "d7a01ca716",
-      "topic": "Tech",
-      "kind": "Company",
-      "source": "Hacker News",
-      "published": "2026-12-04T21:25:29+00:00",
-      "title": "I just heard from a reliable source that ECC P-256 was broken",
-      "summary": "Article URL: https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html Comments URL: https://news.ycombinator.com/item?id=50767100 Points: 318 # Comments: 145",
-      "url": "https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html",
-      "tickers": []
-    },
-    {
-      "id": "54b676983a",
-      "topic": "AI",
-      "kind": "Company",
-      "source": "TechCrunch",
-      "published": "2026-12-04T21:02:42+00:00",
-      "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
-      "summary": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
-      "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
-      "tickers": []
-    },
-    {
-      "id": "5f7e167039",
-      "topic": "Startups",
-      "kind": "Founder",
-      "source": "TechCrunch",
-      "published": "2026-12-04T20:51:06+00:00",
-      "title": "India gives global startup investors a clearer tax playbook after Tiger Global setback",
-      "summary": "Months of industry lobbying have led to clarity on how overseas investors claim tax treaty benefits in India.",
-      "url": "https://techcrunch.com/2026/12/04/india-gives-global-startup-investors-a-clearer-tax-playbook-after-tiger-global-setback/",
-      "tickers": []
-    },
-    {
-      "id": "ce5bc96a2e",
-      "topic": "AI",
-      "kind": "Company",
-      "source": "Hacker News",
-      "published": "2026-12-04T19:32:35+00:00",
-      "title": "Measuring model capabilities for pacing the frontier",
-      "summary": "Article URL: https://www.anthropic.com/research/measuring-capabilities-pacing-frontier Comments URL: https://news.ycombinator.com/item?id=50765700 Points: 150 # Comments: 71",
-      "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
-      "tickers": []
-    },
-    {
-      "id": "e5c1f07592",
-      "topic": "Tech",
-      "kind": "Company",
-      "source": "The Verge",
-      "published": "2026-12-04T19:27:07+00:00",
-      "title": "The Verge’s 2026 holiday gift guide",
-      "summary": "Gift-giving isn't just about grabbing something solid under a determined spending limit. It's an expression of love, a way to show someone how well you really know them. That doesn't mean you have to do it all on your own, though. Sometimes you just need a push in the right…",
-      "url": "https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026",
-      "tickers": []
-    },
-    {
-      "id": "127afc0e92",
-      "topic": "Chips",
-      "kind": "Company",
-      "source": "TechCrunch",
-      "published": "2026-12-04T18:52:15+00:00",
-      "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
-      "summary": "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story and it had the opposite effect.",
-      "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
-      "tickers": [
-        "NVDA"
-      ]
-    },
-    {
-      "id": "9bed99363f",
-      "topic": "Chips",
-      "kind": "Founder",
-      "source": "The Verge",
-      "published": "2026-12-04T18:45:03+00:00",
-      "title": "Trump is flip-flopping on Jensen Huang — or is he?",
-      "summary": "President Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now. Friday morning, after Huang's two-day grilling before the Senate Banking Committee, Trump told reporters that he came away from the hearings thinking there had been \"nothing criminal, certainly.\"…",
-      "url": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
-      "tickers": [
-        "NVDA"
-      ]
-    },
-    {
-      "id": "8df2a6a4e6",
-      "topic": "Tech",
-      "kind": "Launch",
       "source": "Engadget",
-      "published": "2026-12-04T18:31:49+00:00",
-      "title": "Commodore (yes that one) just launched an old-school flip phone and a cellular service plan",
-      "summary": "This is the same company behind some of the most iconic, though ancient, PCs of all time.",
-      "url": "https://www.engadget.com/2336387/commodore-yes-that-one-just-launched-an-old-school-flip-phone-and-a-cellular-service-plan/",
-      "tickers": []
-    },
-    {
-      "id": "6d8be1d3a0",
-      "topic": "Tech",
-      "kind": "Company",
-      "source": "Hacker News",
-      "published": "2026-12-04T18:12:51+00:00",
-      "title": "Our next chapter: Thunderbird Technologies Corporation",
-      "summary": "Article URL: https://blog.thunderbird.net/2026/12/our-next-chapter-thunderbird-technologies-corporation/ Comments URL: https://news.ycombinator.com/item?id=50764602 Points: 189 # Comments: 112",
-      "url": "https://blog.thunderbird.net/2026/12/our-next-chapter-thunderbird-technologies-corporation/",
-      "tickers": []
-    },
-    {
-      "id": "2679659e31",
-      "topic": "AI",
-      "kind": "Company",
-      "source": "Hacker News",
-      "published": "2026-12-04T18:03:19+00:00",
-      "title": "Claude still falls for old jailbreak exploits",
-      "summary": "Article URL: https://spectrum.ieee.org/anthropic-ipo-security Comments URL: https://news.ycombinator.com/item?id=50764475 Points: 321 # Comments: 181",
-      "url": "https://spectrum.ieee.org/anthropic-ipo-security",
-      "tickers": []
-    },
-    {
-      "id": "4f62248377",
-      "topic": "Tech",
-      "kind": "Company",
-      "source": "Hacker News",
-      "published": "2026-12-04T17:56:12+00:00",
-      "title": "Rare books destroyed in truck crash, upending Oakland man's future",
-      "summary": "https://oaklandside.org/2026/06/15/pratum-eviction-occult-bo... https://oaklandside.org/2026/07/29/sold-oakland-bookseller-e... Comments URL: https://news.ycombinator.com/item?id=50764364 Points: 219 # Comments: 67",
-      "url": "https://oaklandside.org/2026/11/25/pratum-rare-books-big-rig-crash-wuum/",
-      "tickers": []
-    },
-    {
-      "id": "7380239a33",
-      "topic": "Tech",
-      "kind": "Company",
-      "source": "The Verge",
-      "published": "2026-12-04T17:53:03+00:00",
-      "title": "Apple’s latest entry-level AirPods are on sale for just $99 today",
-      "summary": "Black Friday has come and gone, and with it, the excellent deal we saw on the AirPods Pro 3. However, if you missed your chance to pick up a set of wireless earbuds during the lengthy shopping holiday, the standard AirPods 5 are now on sale at Amazon, Best Buy, and Target for…",
-      "url": "https://www.theverge.com/gadgets/1050460/apple-airpods-5-earbuds-cyber-week-2026-deal-sale",
+      "published": "2026-12-05T17:15:00+00:00",
+      "title": "10 of the coolest Chinese gadgets you won't find in the US",
+      "summary": "China is producing a lot more tech than cheap toys on Amazon, including these wild innovations that haven't hit the States yet.",
+      "url": "https://www.engadget.com/2330822/coolest-chinese-gadgets-wont-find-in-us/",
       "tickers": [
-        "AAPL",
         "AMZN"
       ]
     },
     {
-      "id": "191169bf69",
+      "id": "ad1e503123",
       "topic": "Tech",
       "kind": "Company",
-      "source": "Hacker News",
-      "published": "2026-12-04T17:48:54+00:00",
-      "title": "Into which trinitarian heresy hath ye fallen?",
-      "summary": "Article URL: https://blesswrong.com Comments URL: https://news.ycombinator.com/item?id=50764235 Points: 391 # Comments: 299",
-      "url": "https://blesswrong.com",
+      "source": "TechCrunch",
+      "published": "2026-12-05T17:00:00+00:00",
+      "title": "XGIMI Elfin Flip 4K projector review: Impressive picture quality in a compact package",
+      "summary": "The Elfin Flip 4K is cheaper than most 4K triple-laser projectors, which I think makes it a great option for those just getting started with laser projectors.",
+      "url": "https://techcrunch.com/2026/12/05/xgimi-elfin-flip-4k-projector-review-impressive-picture-quality-in-a-compact-package/",
       "tickers": []
     },
     {
-      "id": "9144c63bd1",
+      "id": "ab3873127c",
+      "topic": "Security",
+      "kind": "Company",
+      "source": "Engadget",
+      "published": "2026-12-05T17:00:00+00:00",
+      "title": "If Chrome's built-in password manager is no longer right for you, use these instead",
+      "summary": "With multiple weak points and issues with overall security, Chrome's password manager doesn't measure up to other, more secure third-party options.",
+      "url": "https://www.engadget.com/2331667/google-chrome-password-manager-not-right-use-these-instead-alternatives/",
+      "tickers": []
+    },
+    {
+      "id": "9991238c63",
+      "topic": "Chips",
+      "kind": "Founder",
+      "source": "TechCrunch",
+      "published": "2026-12-05T16:45:11+00:00",
+      "title": "Jensen Huang does not recall",
+      "summary": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.",
+      "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+      "tickers": [
+        "NVDA"
+      ]
+    },
+    {
+      "id": "a99407e952",
+      "topic": "Devices",
+      "kind": "Company",
+      "source": "Engadget",
+      "published": "2026-12-05T16:45:00+00:00",
+      "title": "The charging mistakes that could ruin your laptop's battery life",
+      "summary": "Your laptop's battery could be wearing out faster than it should. Find out which charging habits to drop before it starts losing hours of use.",
+      "url": "https://www.engadget.com/2326929/charging-mistakes-could-ruin-laptop-battery-life/",
+      "tickers": []
+    },
+    {
+      "id": "81b8023012",
+      "topic": "Devices",
+      "kind": "Founder",
+      "source": "Engadget",
+      "published": "2026-12-05T16:30:00+00:00",
+      "title": "5 factors to consider before buying a used or refurbished Xbox Series X",
+      "summary": "Buying used or refurbished only saves you money if the console doesn't need repairs. Here are some things to look out for.",
+      "url": "https://www.engadget.com/2331659/used-refurbished-xbox-series-x-buying-factors/",
+      "tickers": []
+    },
+    {
+      "id": "7830d04fb5",
+      "topic": "AI",
+      "kind": "Company",
+      "source": "TechCrunch",
+      "published": "2026-12-05T16:15:00+00:00",
+      "title": "Pebble’s $75 ring puts AI agents at your fingertips",
+      "summary": "Pebble's Index 01 can take good notes and reminders, even if you don't use AI.",
+      "url": "https://techcrunch.com/2026/12/05/pebbles-75-ring-puts-ai-agents-at-your-fingertips/",
+      "tickers": []
+    },
+    {
+      "id": "0446ccb027",
+      "topic": "Devices",
+      "kind": "Company",
+      "source": "Engadget",
+      "published": "2026-12-05T16:15:00+00:00",
+      "title": "The pros and cons of putting a case on your MacBook",
+      "summary": "Thinking about a case for your MacBook? Cases can help with some risks but not others, and they come with a few catches. See if one makes sense for you.",
+      "url": "https://www.engadget.com/2331658/pros-cons-macbook-cases/",
+      "tickers": []
+    },
+    {
+      "id": "f5275ca005",
+      "topic": "Tech",
+      "kind": "Founder",
+      "source": "The Verge",
+      "published": "2026-12-05T16:00:00+00:00",
+      "title": "Telepathic Instruments co-founder Charl Laubscher feels ‘gross’ about how much he relies on Google",
+      "summary": "Charl Laubscher doesn't have the name recognition of Tame Impala's Kevin Parker. But without him, the viral sensation that is the Orchid synth would not exist. Fourteen years ago, Laubscher founded the design firm Love and Money, which eventually led him to become a cofounder of…",
+      "url": "https://www.theverge.com/tech/1050315/telepathic-instruments-charl-laubscher-interview",
+      "tickers": [
+        "GOOGL"
+      ]
+    },
+    {
+      "id": "11ef49d29e",
       "topic": "Tech",
       "kind": "Company",
       "source": "Engadget",
-      "published": "2026-12-04T17:04:48+00:00",
-      "title": "US teens, and only teens, can have a 'Following' feed as a default on Instagram",
-      "summary": "Meta made the change as part of its multibillion-dollar settlement with state attorneys general.",
-      "url": "https://www.engadget.com/2336210/us-teens-and-only-teens-can-now-opt-out-of-the-instagram-algorithm/",
+      "published": "2026-12-05T16:00:00+00:00",
+      "title": "Why it's important to regularly clean your PC",
+      "summary": "Ignoring dust and grime can cause your PC to overheat, drop frames and die prematurely. Find out why regular hardware and software cleaning is essential.",
+      "url": "https://www.engadget.com/2331655/why-important-regularly-clean-pc/",
+      "tickers": []
+    },
+    {
+      "id": "225a198501",
+      "topic": "Devices",
+      "kind": "Company",
+      "source": "The Verge",
+      "published": "2026-12-05T15:58:00+00:00",
+      "title": "Hallmark’s PlayStation ornament is a great console replica for just $20",
+      "summary": "As a child of the ’90s, I admittedly have a soft spot for Sony’s original PlayStation console, which hit store shelves in the halcyon days of ’95. That’s probably why Hallmark’s new-ish Keepsake ornament hits me as hard as it does, even if the MSRP of $28.99 has often…",
+      "url": "https://www.theverge.com/gadgets/1050844/hallmark-keepsake-sony-playstation-console-ornament-deal-sale",
+      "tickers": []
+    },
+    {
+      "id": "13bb15ccaf",
+      "topic": "Tech",
+      "kind": "Company",
+      "source": "Engadget",
+      "published": "2026-12-05T15:45:00+00:00",
+      "title": "Is it safe to use glass cleaner on solar panels?",
+      "summary": "Think twice before breaking out the glass cleaner on your home's solar panels.",
+      "url": "https://www.engadget.com/2331648/glass-cleaner-on-solar-panels/",
+      "tickers": []
+    },
+    {
+      "id": "744de437a6",
+      "topic": "Tech",
+      "kind": "Company",
+      "source": "Engadget",
+      "published": "2026-12-05T15:30:00+00:00",
+      "title": "How to get better answers from Perplexity",
+      "summary": "Perplexity sources every claim, but that doesn't make it right. Here's how to prompt it better and why you should still check the links yourself.",
+      "url": "https://www.engadget.com/2331643/how-get-better-answers-perplexity/",
+      "tickers": []
+    },
+    {
+      "id": "fcabc057e6",
+      "topic": "Devices",
+      "kind": "Company",
+      "source": "TechCrunch",
+      "published": "2026-12-05T15:18:36+00:00",
+      "title": "8 more iPhone Duo apps that put its foldable screen to good use",
+      "summary": "With 400,000 apps now optimized for the iPhone Duo, indie developers continue to surprise us with creative uses for Apple's foldable.",
+      "url": "https://techcrunch.com/2026/12/05/8-more-iphone-duo-apps-that-put-its-foldable-screen-to-good-use/",
       "tickers": [
-        "META"
+        "AAPL"
       ]
     }
   ],
   "rumors": [
-    {
-      "id": "502878eac3",
-      "topic": "Chips",
-      "status": "Just surfaced",
-      "title": "NVIDIA CEO Jensen Huang reportedly had high-level US security clearance",
-      "detail": "Jensen Huang was reportedly granted a highly restricted security clearance that gave him access to US nuclear secrets.",
-      "url": "https://www.engadget.com/2335797/nvidia-ceo-jensen-huang-reportedly-had-high-level-us-security-clearance/",
-      "sources": 1,
-      "mentions": 7,
-      "credible": 1,
-      "days": 0,
-      "tickers": [
-        "NVDA"
-      ],
-      "score": 24
-    },
     {
       "id": "a483d6c147",
       "topic": "Tech",
@@ -328,11 +304,11 @@
       "detail": "This week on “Uncanny Valley,” we tackle the Nvidia CEO’s congressional hearings, the false rumors that Anthropic broke encryption, and the earthquakes and storms that hit LA.",
       "url": "https://www.wired.com/story/uncanny-valley-podcast-jensen-huangs-i-dont-recall-testimony/",
       "sources": 1,
-      "mentions": 5,
+      "mentions": 4,
       "credible": 1,
       "days": 1,
       "tickers": [],
-      "score": 22
+      "score": 21
     },
     {
       "id": "8f7267cc79",
@@ -341,6 +317,20 @@
       "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
       "detail": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
       "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+      "sources": 1,
+      "mentions": 1,
+      "credible": 1,
+      "days": 0,
+      "tickers": [],
+      "score": 15
+    },
+    {
+      "id": "a99407e952",
+      "topic": "Devices",
+      "status": "Just surfaced",
+      "title": "The charging mistakes that could ruin your laptop's battery life",
+      "detail": "Your laptop's battery could be wearing out faster than it should. Find out which charging habits to drop before it starts losing hours of use.",
+      "url": "https://www.engadget.com/2326929/charging-mistakes-could-ruin-laptop-battery-life/",
       "sources": 1,
       "mentions": 1,
       "credible": 1,
@@ -480,7 +470,7 @@
       "catalyst": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
       "when": "In the news",
       "signals": [
-        "10 headlines",
+        "7 headlines",
         "Big price move"
       ],
       "spark": [
@@ -623,8 +613,8 @@
       ],
       "score": 45.2,
       "brief": {
-        "what": "6 recent headlines mention NVIDIA. Latest: In new SEC filing, Nvidia faults its own bosses as Huang probe continues There is also a rumor making the rounds: NVIDIA CEO Jensen Huang reportedly had high-level US security clearance",
-        "why": "Signals: 10 headlines, big price move. The stock is down 7.6% this week and down 30.5% over the month.",
+        "what": "6 recent headlines mention NVIDIA. Latest: In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+        "why": "Signals: 7 headlines, big price move. The stock is down 7.6% this week and down 30.5% over the month.",
         "watch": "Next earnings expected Wed Feb 24. Results and guidance usually move the stock most.",
         "ai": false
       }
@@ -871,123 +861,129 @@
       }
     },
     {
-      "ticker": "ORCL",
-      "name": "Oracle",
-      "price": 97.52,
-      "changePct": -9.0,
-      "monthChangePct": -21.2,
-      "catalyst": "Down 9% this week",
-      "when": "Price",
+      "ticker": "MSFT",
+      "name": "Microsoft",
+      "price": 450.0,
+      "changePct": -8.7,
+      "monthChangePct": -18.9,
+      "catalyst": "6 products and services Microsoft discontinued in 2026",
+      "when": "In the news",
       "signals": [
-        "Big price move",
-        "Volume up"
+        "Big price move"
       ],
       "spark": [
-        103.88,
-        107.13,
-        110.44,
-        109.23,
-        107.19,
-        107.69,
-        97.52
+        489.93,
+        492.85,
+        487.2,
+        475.46,
+        476.54,
+        467.11,
+        450.0
       ],
       "history": [
         {
           "d": "2026-11-04",
-          "c": 123.73
+          "c": 554.73
         },
         {
           "d": "2026-11-05",
-          "c": 115.16
+          "c": 534.9
         },
         {
           "d": "2026-11-06",
-          "c": 116.1
+          "c": 529.59
         },
         {
           "d": "2026-11-09",
-          "c": 119.79
+          "c": 544.13
         },
         {
           "d": "2026-11-10",
-          "c": 117.98
+          "c": 532.13
         },
         {
           "d": "2026-11-11",
-          "c": 128.38
+          "c": 520.13
         },
         {
           "d": "2026-11-12",
-          "c": 127.11
+          "c": 521.99
         },
         {
           "d": "2026-11-13",
-          "c": 125.35
+          "c": 522.87
         },
         {
           "d": "2026-11-16",
-          "c": 119.09
+          "c": 516.99
         },
         {
           "d": "2026-11-17",
-          "c": 115.0
+          "c": 505.26
         },
         {
           "d": "2026-11-18",
-          "c": 113.89
+          "c": 507.31
         },
         {
           "d": "2026-11-19",
-          "c": 110.57
+          "c": 498.3
         },
         {
           "d": "2026-11-20",
-          "c": 101.19
+          "c": 484.52
         },
         {
           "d": "2026-11-23",
-          "c": 113.68
+          "c": 492.5
         },
         {
           "d": "2026-11-24",
-          "c": 109.5
+          "c": 496.13
         },
         {
           "d": "2026-11-25",
-          "c": 103.88
+          "c": 489.93
         },
         {
           "d": "2026-11-27",
-          "c": 107.13
+          "c": 492.85
         },
         {
           "d": "2026-11-30",
-          "c": 110.44
+          "c": 487.2
         },
         {
           "d": "2026-12-01",
-          "c": 109.23
+          "c": 475.46
         },
         {
           "d": "2026-12-02",
-          "c": 107.19
+          "c": 476.54
         },
         {
           "d": "2026-12-03",
-          "c": 107.69
+          "c": 467.11
         },
         {
           "d": "2026-12-04",
-          "c": 97.52
+          "c": 450.0
         }
       ],
-      "earnings": "2026-12-14",
-      "headlines": [],
-      "score": 22.3,
+      "earnings": "2027-01-27",
+      "headlines": [
+        {
+          "title": "6 products and services Microsoft discontinued in 2026",
+          "source": "Engadget",
+          "url": "https://www.engadget.com/2331681/microsoft-products-services-discontinued-2026/",
+          "published": "2026-12-05T18:45:00+00:00"
+        }
+      ],
+      "score": 22.4,
       "brief": {
-        "what": "No major headlines about Oracle in the last two weeks.",
-        "why": "Signals: big price move, volume up. The stock is down 9.0% this week and down 21.2% over the month.",
-        "watch": "Next earnings expected Mon Dec 14. Results and guidance usually move the stock most.",
+        "what": "1 recent headline mentions Microsoft. Latest: 6 products and services Microsoft discontinued in 2026",
+        "why": "Signals: big price move. The stock is down 8.7% this week and down 18.9% over the month.",
+        "watch": "Next earnings expected Wed Jan 27. Results and guidance usually move the stock most.",
         "ai": false
       }
     }
