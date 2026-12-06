@@ -1,312 +1,310 @@
 {
   "weekOf": "2026-11-30",
-  "updated": "2026-12-05T19:14:47+00:00",
+  "updated": "2026-12-06T03:14:13+00:00",
   "summary": [
-    "Tech leads the news with 14 of 25 stories. Top headline: What you should look for when buying workout headphones",
+    "Tech leads the news with 14 of 25 stories. Top headline: How to rename a Bluetooth device on your iPhone, iPad and Mac",
     "Earnings this week from ADBE, AVGO.",
     "Strongest rumor: Jensen Huang’s ‘I Don’t Recall’ Testimony"
   ],
   "stories": [
     {
-      "id": "1c917b32d3",
-      "topic": "Tech",
-      "kind": "Company",
-      "source": "Engadget",
-      "published": "2026-12-05T19:00:00+00:00",
-      "title": "What you should look for when buying workout headphones",
-      "summary": "AirPods may not be the most secure choice for your daily run.",
-      "url": "https://www.engadget.com/2331684/workout-headphones-buying-guide/",
-      "tickers": []
-    },
-    {
-      "id": "8f17b37823",
-      "topic": "AI",
-      "kind": "Company",
-      "source": "TechCrunch",
-      "published": "2026-12-05T18:51:03+00:00",
-      "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
-      "summary": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
-      "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
-      "tickers": []
-    },
-    {
-      "id": "57446ce222",
-      "topic": "Tech",
-      "kind": "Founder",
-      "source": "Engadget",
-      "published": "2026-12-05T18:45:00+00:00",
-      "title": "6 products and services Microsoft discontinued in 2026",
-      "summary": "Publisher, Windows 11 SE and the 2TB Xbox Series X all reached the end of the line this year.",
-      "url": "https://www.engadget.com/2331681/microsoft-products-services-discontinued-2026/",
-      "tickers": [
-        "MSFT"
-      ]
-    },
-    {
-      "id": "9af4eb094a",
-      "topic": "Tech",
-      "kind": "Company",
-      "source": "Engadget",
-      "published": "2026-12-05T18:30:00+00:00",
-      "title": "How to set up X-Mouse Button Control on your Windows PC",
-      "summary": "Your mouse can do far more than point and click. Learn how a free Windows utility lets you customize your buttons and make everyday tasks faster.",
-      "url": "https://www.engadget.com/2331680/how-to-set-up-x-mouse-button-controls-windows-pc/",
-      "tickers": []
-    },
-    {
-      "id": "f0e6c2d7eb",
-      "topic": "Tech",
-      "kind": "Company",
-      "source": "Engadget",
-      "published": "2026-12-05T18:15:00+00:00",
-      "title": "What is the 80-20 charging rule for your phone battery?",
-      "summary": "Keeping your phone fully charged seems like the safe move, but your battery may disagree. Here's what the 80-20 rule means and why it matters.",
-      "url": "https://www.engadget.com/2331678/phone-battery-80-20-charging-rule-meaning/",
-      "tickers": []
-    },
-    {
-      "id": "36f859b8e6",
+      "id": "0b16e0c0ec",
       "topic": "Devices",
       "kind": "Company",
       "source": "Engadget",
-      "published": "2026-12-05T18:00:00+00:00",
-      "title": "The pros and cons of using a Fitbit instead of a full smartwatch",
-      "summary": "Is a Fitbit enough, or do you really need a smartwatch? We break down what each one does best so you can pick the right wearable for your wrist.",
-      "url": "https://www.engadget.com/2331676/pros-and-cons-using-fitbit-instead-of-full-smartwatch/",
-      "tickers": []
-    },
-    {
-      "id": "42e4b5a2a5",
-      "topic": "Tech",
-      "kind": "Company",
-      "source": "Engadget",
-      "published": "2026-12-05T17:45:00+00:00",
-      "title": "5 useful apps you can use on your new Mac mini",
-      "summary": "Your new Mac mini comes with great apps out of the box, but some of macOS's most handy tools are third-party downloads.",
-      "url": "https://www.engadget.com/2331674/useful-mac-mini-apps/",
-      "tickers": []
-    },
-    {
-      "id": "82f54b9f97",
-      "topic": "Tech",
-      "kind": "Company",
-      "source": "Engadget",
-      "published": "2026-12-05T17:31:58+00:00",
-      "title": "eBay shuts down GameStop's $100 million auction of the Game Informer Vault",
-      "summary": "The Vault is a trove of gaming history curated by Game Informer editors over three decades.",
-      "url": "https://www.engadget.com/2337104/ebay-shuts-down-gamestops-100-million-auction-of-the-game-informer-vault/",
-      "tickers": []
-    },
-    {
-      "id": "3ac0f19993",
-      "topic": "Tech",
-      "kind": "Launch",
-      "source": "Engadget",
-      "published": "2026-12-05T17:30:00+00:00",
-      "title": "How to get your Apple Music Replay 2026",
-      "summary": "It's that time of year again. Apple Music Replay 2026 is now available with a fresh look and some new features. Here's how to join in the fun.",
-      "url": "https://www.engadget.com/2334441/how-to-get-apple-music-replay-2026/",
+      "published": "2026-12-06T01:30:00+00:00",
+      "title": "How to rename a Bluetooth device on your iPhone, iPad and Mac",
+      "summary": "Long and confusing Bluetooth device names don't help anyone. Rename your devices on Apple hardware to keep track of what's connected.",
+      "url": "https://www.engadget.com/2333440/how-to-rename-bluetooth-device-on-iphone-ipad-mac/",
       "tickers": [
         "AAPL"
       ]
     },
     {
-      "id": "d30df5da92",
+      "id": "1363d7617c",
+      "topic": "Tech",
+      "kind": "Company",
+      "source": "Engadget",
+      "published": "2026-12-06T01:00:00+00:00",
+      "title": "How long do solar batteries usually last?",
+      "summary": "How many years can you really expect from a solar battery? Get the lowdown on lifespan, warranties and the signs it's time for a replacement.",
+      "url": "https://www.engadget.com/2332945/how-long-solar-batteries-last/",
+      "tickers": []
+    },
+    {
+      "id": "6961efad44",
+      "topic": "Tech",
+      "kind": "Company",
+      "source": "Engadget",
+      "published": "2026-12-06T00:45:00+00:00",
+      "title": "Common problems with Fitbit devices and how to fix them",
+      "summary": "Your Fitbit can hit snags at the worst possible moment. Learn about the most common trouble spots and what to try before you call it quits for good.",
+      "url": "https://www.engadget.com/2333051/fitbit-common-problems-how-to-fix-them/",
+      "tickers": []
+    },
+    {
+      "id": "58ea4d56e9",
+      "topic": "Devices",
+      "kind": "Company",
+      "source": "Engadget",
+      "published": "2026-12-06T00:30:00+00:00",
+      "title": "5 Android phones that outlast the iPhone 18 Pro on battery life",
+      "summary": "Apple's latest Pro iPhone is no slouch when it comes to battery life, but it's still no match for some Chinese flagships and one budget Motorola.",
+      "url": "https://www.engadget.com/2332127/androids-with-better-battery-life-than-iphone-18-pro/",
+      "tickers": [
+        "AAPL"
+      ]
+    },
+    {
+      "id": "7a6a777604",
+      "topic": "Tech",
+      "kind": "Company",
+      "source": "Engadget",
+      "published": "2026-12-06T00:15:00+00:00",
+      "title": "10 fun tiny gadgets you've probably never heard of",
+      "summary": "Tiny tech is great for saving space, and it's amazing what companies can pack into such small packages.",
+      "url": "https://www.engadget.com/2330826/tiny-gadgets-you-never-heard-of/",
+      "tickers": []
+    },
+    {
+      "id": "c350ae53db",
+      "topic": "Tech",
+      "kind": "Company",
+      "source": "Engadget",
+      "published": "2026-12-06T00:00:00+00:00",
+      "title": "What is a solar inverter and how does it work?",
+      "summary": "Your solar panels can't power your home on their own. Learn what a solar inverter does and why it matters for your system's output and safety.",
+      "url": "https://www.engadget.com/2332825/what-is-solar-inverter-how-works/",
+      "tickers": []
+    },
+    {
+      "id": "f0e4f52138",
+      "topic": "Tech",
+      "kind": "Company",
+      "source": "Engadget",
+      "published": "2026-12-05T23:45:00+00:00",
+      "title": "How to resize and annotate an image on Mac Preview",
+      "summary": "If you're using a Mac and need to do some basic image editing, it's likely that you can accomplish it right in the Preview app.",
+      "url": "https://www.engadget.com/2332637/resize-and-annotate-image-on-mac-preview/",
+      "tickers": []
+    },
+    {
+      "id": "bbeea6ac32",
+      "topic": "Devices",
+      "kind": "Company",
+      "source": "Engadget",
+      "published": "2026-12-05T23:30:00+00:00",
+      "title": "Clear cache vs. clear storage on Android: What's the difference?",
+      "summary": "You can clear data for Android apps in two different ways, but be sure you understand what you're erasing before you do.",
+      "url": "https://www.engadget.com/2332531/clear-cache-vs-clear-storage-android/",
+      "tickers": []
+    },
+    {
+      "id": "02344673c1",
+      "topic": "Chips",
+      "kind": "Company",
+      "source": "Engadget",
+      "published": "2026-12-05T23:00:00+00:00",
+      "title": "The pros and cons of overclocking your PC's GPU",
+      "summary": "One-click tools make GPU overclocking easy, letting more users enjoy the benefits of overclocking. But they haven't eliminated all of the downsides.",
+      "url": "https://www.engadget.com/2332453/gpu-overclocking-pros-cons-explained/",
+      "tickers": []
+    },
+    {
+      "id": "5973946742",
+      "topic": "Tech",
+      "kind": "Company",
+      "source": "The Verge",
+      "published": "2026-12-05T22:46:47+00:00",
+      "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
+      "summary": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including residents like DJ Haram, have spoken out against Pioneer Works. And it was forced to…",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
+      "tickers": [
+        "PLTR"
+      ]
+    },
+    {
+      "id": "f6fa454254",
+      "topic": "Tech",
+      "kind": "Company",
+      "source": "Engadget",
+      "published": "2026-12-05T22:30:00+00:00",
+      "title": "Here's where Samsung's One UI still has room to improve",
+      "summary": "There's a lot to like about One UI, including its sleek interface and exclusive features, but there are still some pain points Samsung should address.",
+      "url": "https://www.engadget.com/2332452/samsung-one-ui-still-room-to-improve/",
+      "tickers": []
+    },
+    {
+      "id": "515aa8d0d6",
+      "topic": "Tech",
+      "kind": "Company",
+      "source": "Engadget",
+      "published": "2026-12-05T22:15:00+00:00",
+      "title": "15 iMessage settings you might want to disable",
+      "summary": "iMessage offers lots of options that aren't ideal by default. Make messaging more private, less annoying and smoother by tweaking a few.",
+      "url": "https://www.engadget.com/2332448/imessage-iphone-settings-might-want-to-disable/",
+      "tickers": []
+    },
+    {
+      "id": "ba03ed2484",
+      "topic": "Tech",
+      "kind": "Company",
+      "source": "Engadget",
+      "published": "2026-12-05T22:00:00+00:00",
+      "title": "External vs. internal antenna: Does it really matter which your router uses?",
+      "summary": "External antennas aren't always the better choice.",
+      "url": "https://www.engadget.com/2332311/router-antenna-external-vs-internal-does-it-matter-comparison/",
+      "tickers": []
+    },
+    {
+      "id": "e270fbb08c",
+      "topic": "Devices",
+      "kind": "Company",
+      "source": "Engadget",
+      "published": "2026-12-05T21:45:00+00:00",
+      "title": "Android 17 lets you customize your phone's lock screen to your heart's desire – here's how",
+      "summary": "Every Android phone is a little different, but they all offer extensive customization options.",
+      "url": "https://www.engadget.com/2332186/android-17-phone-lock-screen-customization-guide/",
+      "tickers": []
+    },
+    {
+      "id": "f705159ff1",
+      "topic": "Tech",
+      "kind": "Company",
+      "source": "Hacker News",
+      "published": "2026-12-05T21:37:19+00:00",
+      "title": "RSS Still Works",
+      "summary": "Article URL: https://toolbox.rss.here.now/ Comments URL: https://news.ycombinator.com/item?id=50778105 Points: 264 # Comments: 89",
+      "url": "https://toolbox.rss.here.now/",
+      "tickers": []
+    },
+    {
+      "id": "b7789798ee",
+      "topic": "Tech",
+      "kind": "Company",
+      "source": "Hacker News",
+      "published": "2026-12-05T21:31:51+00:00",
+      "title": "OpenBridge, a modern standard for industrial UIs",
+      "summary": "Article URL: https://www.openbridge.no Comments URL: https://news.ycombinator.com/item?id=50778049 Points: 214 # Comments: 37",
+      "url": "https://www.openbridge.no",
+      "tickers": []
+    },
+    {
+      "id": "e630021c6f",
+      "topic": "Devices",
+      "kind": "Company",
+      "source": "Engadget",
+      "published": "2026-12-05T21:30:00+00:00",
+      "title": "Why you probably shouldn't put your laptop in airplane seat pockets",
+      "summary": "There are better places to store your laptop on a plane than the seatback pocket. A bit more effort will keep it clean and safe.",
+      "url": "https://www.engadget.com/2332330/why-not-put-laptop-in-airplane-seat-pocket/",
+      "tickers": []
+    },
+    {
+      "id": "fa22e8330d",
+      "topic": "Devices",
+      "kind": "Company",
+      "source": "Engadget",
+      "published": "2026-12-05T21:15:00+00:00",
+      "title": "Why iPhones hold their value better than most Android phones",
+      "summary": "Thanks to a combination of tech and branding, iPhones usually beat Android phones when it comes to resale value. And it's not particularly close.",
+      "url": "https://www.engadget.com/2332119/iphones-hold-value-better-than-most-android-phones-why/",
+      "tickers": [
+        "AAPL"
+      ]
+    },
+    {
+      "id": "c4f47c1898",
+      "topic": "Tech",
+      "kind": "Company",
+      "source": "Engadget",
+      "published": "2026-12-05T21:00:00+00:00",
+      "title": "Stop accidentally triggering Siri by changing these accessibility settings",
+      "summary": "Siri can be over-eager to help, but there are ways to make sure it only wakes up when you say the right phrase.",
+      "url": "https://www.engadget.com/2332136/reduce-siri-accidental-triggers-accessibility-settings/",
+      "tickers": []
+    },
+    {
+      "id": "5c9824d7c1",
+      "topic": "Tech",
+      "kind": "Launch",
+      "source": "The Verge",
+      "published": "2026-12-05T20:55:57+00:00",
+      "title": "Yo, one of the most pointless apps ever, is back",
+      "summary": "A decade after it originally shut down, Yo is back. In 2014, one of the silliest apps ever created, Yo, debuted. It allowed you to send a \"yo\" to a friend - literally just the word \"yo\" - and then they could send one back. That was it. It eventually added some actual features…",
+      "url": "https://www.theverge.com/tech/1050940/yo-social-app-back",
+      "tickers": []
+    },
+    {
+      "id": "e09149ce6c",
+      "topic": "AI",
+      "kind": "Launch",
+      "source": "Engadget",
+      "published": "2026-12-05T20:45:00+00:00",
+      "title": "Why the Raspberry Pi 5 now costs three times its launch price",
+      "summary": "Why the 16GB Raspberry Pi 5 costs over 3x its launch price after a year of rises driven by AI-fueled memory shortages that haven't eased.",
+      "url": "https://www.engadget.com/2332116/raspberry-pi-5-price-increase/",
+      "tickers": []
+    },
+    {
+      "id": "3f71fcf424",
       "topic": "AI",
       "kind": "Company",
       "source": "Hacker News",
-      "published": "2026-12-05T17:22:31+00:00",
-      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-      "summary": "https://openai.com/index/joint-statement-recent-advances-cry... Comments URL: https://news.ycombinator.com/item?id=50775641 Points: 306 # Comments: 255",
-      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "published": "2026-12-05T20:43:01+00:00",
+      "title": "Anthropic is not living up to its ideals",
+      "summary": "Article URL: https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals Comments URL: https://news.ycombinator.com/item?id=50777628 Points: 309 # Comments: 207",
+      "url": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
       "tickers": []
     },
     {
-      "id": "24798fb580",
+      "id": "e4200e32a6",
       "topic": "Tech",
-      "kind": "Company",
-      "source": "Engadget",
-      "published": "2026-12-05T17:15:00+00:00",
-      "title": "How long and how far can the DJI Mini 4K drone fly?",
-      "summary": "For $299 it can do a lot more than you'd expect.",
-      "url": "https://www.engadget.com/2331669/dji-mini-4k-drone-how-long-far-can-fly/",
-      "tickers": []
-    },
-    {
-      "id": "c2d3b37b02",
-      "topic": "Tech",
-      "kind": "Company",
-      "source": "Engadget",
-      "published": "2026-12-05T17:15:00+00:00",
-      "title": "10 of the coolest Chinese gadgets you won't find in the US",
-      "summary": "China is producing a lot more tech than cheap toys on Amazon, including these wild innovations that haven't hit the States yet.",
-      "url": "https://www.engadget.com/2330822/coolest-chinese-gadgets-wont-find-in-us/",
-      "tickers": [
-        "AMZN"
-      ]
-    },
-    {
-      "id": "ad1e503123",
-      "topic": "Tech",
-      "kind": "Company",
-      "source": "TechCrunch",
-      "published": "2026-12-05T17:00:00+00:00",
-      "title": "XGIMI Elfin Flip 4K projector review: Impressive picture quality in a compact package",
-      "summary": "The Elfin Flip 4K is cheaper than most 4K triple-laser projectors, which I think makes it a great option for those just getting started with laser projectors.",
-      "url": "https://techcrunch.com/2026/12/05/xgimi-elfin-flip-4k-projector-review-impressive-picture-quality-in-a-compact-package/",
-      "tickers": []
-    },
-    {
-      "id": "ab3873127c",
-      "topic": "Security",
-      "kind": "Company",
-      "source": "Engadget",
-      "published": "2026-12-05T17:00:00+00:00",
-      "title": "If Chrome's built-in password manager is no longer right for you, use these instead",
-      "summary": "With multiple weak points and issues with overall security, Chrome's password manager doesn't measure up to other, more secure third-party options.",
-      "url": "https://www.engadget.com/2331667/google-chrome-password-manager-not-right-use-these-instead-alternatives/",
-      "tickers": []
-    },
-    {
-      "id": "9991238c63",
-      "topic": "Chips",
-      "kind": "Founder",
-      "source": "TechCrunch",
-      "published": "2026-12-05T16:45:11+00:00",
-      "title": "Jensen Huang does not recall",
-      "summary": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.",
-      "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
-      "tickers": [
-        "NVDA"
-      ]
-    },
-    {
-      "id": "a99407e952",
-      "topic": "Devices",
-      "kind": "Company",
-      "source": "Engadget",
-      "published": "2026-12-05T16:45:00+00:00",
-      "title": "The charging mistakes that could ruin your laptop's battery life",
-      "summary": "Your laptop's battery could be wearing out faster than it should. Find out which charging habits to drop before it starts losing hours of use.",
-      "url": "https://www.engadget.com/2326929/charging-mistakes-could-ruin-laptop-battery-life/",
-      "tickers": []
-    },
-    {
-      "id": "81b8023012",
-      "topic": "Devices",
-      "kind": "Founder",
-      "source": "Engadget",
-      "published": "2026-12-05T16:30:00+00:00",
-      "title": "5 factors to consider before buying a used or refurbished Xbox Series X",
-      "summary": "Buying used or refurbished only saves you money if the console doesn't need repairs. Here are some things to look out for.",
-      "url": "https://www.engadget.com/2331659/used-refurbished-xbox-series-x-buying-factors/",
-      "tickers": []
-    },
-    {
-      "id": "7830d04fb5",
-      "topic": "AI",
-      "kind": "Company",
-      "source": "TechCrunch",
-      "published": "2026-12-05T16:15:00+00:00",
-      "title": "Pebble’s $75 ring puts AI agents at your fingertips",
-      "summary": "Pebble's Index 01 can take good notes and reminders, even if you don't use AI.",
-      "url": "https://techcrunch.com/2026/12/05/pebbles-75-ring-puts-ai-agents-at-your-fingertips/",
-      "tickers": []
-    },
-    {
-      "id": "0446ccb027",
-      "topic": "Devices",
-      "kind": "Company",
-      "source": "Engadget",
-      "published": "2026-12-05T16:15:00+00:00",
-      "title": "The pros and cons of putting a case on your MacBook",
-      "summary": "Thinking about a case for your MacBook? Cases can help with some risks but not others, and they come with a few catches. See if one makes sense for you.",
-      "url": "https://www.engadget.com/2331658/pros-cons-macbook-cases/",
-      "tickers": []
-    },
-    {
-      "id": "f5275ca005",
-      "topic": "Tech",
-      "kind": "Founder",
+      "kind": "Launch",
       "source": "The Verge",
-      "published": "2026-12-05T16:00:00+00:00",
-      "title": "Telepathic Instruments co-founder Charl Laubscher feels ‘gross’ about how much he relies on Google",
-      "summary": "Charl Laubscher doesn't have the name recognition of Tame Impala's Kevin Parker. But without him, the viral sensation that is the Orchid synth would not exist. Fourteen years ago, Laubscher founded the design firm Love and Money, which eventually led him to become a cofounder of…",
-      "url": "https://www.theverge.com/tech/1050315/telepathic-instruments-charl-laubscher-interview",
-      "tickers": [
-        "GOOGL"
-      ]
-    },
-    {
-      "id": "11ef49d29e",
-      "topic": "Tech",
-      "kind": "Company",
-      "source": "Engadget",
-      "published": "2026-12-05T16:00:00+00:00",
-      "title": "Why it's important to regularly clean your PC",
-      "summary": "Ignoring dust and grime can cause your PC to overheat, drop frames and die prematurely. Find out why regular hardware and software cleaning is essential.",
-      "url": "https://www.engadget.com/2331655/why-important-regularly-clean-pc/",
+      "published": "2026-12-05T20:33:04+00:00",
+      "title": "Fortnite launches its ‘next era’ with a new way to play",
+      "summary": "Epic Games is rebooting Fortnite once again, and the game's \"next era,\" called Fortnite Infinite, comes with a major change. If you win a battle royale match, you can appear in another live match with the loadout you had from your previous one. When you show up in the new match…",
+      "url": "https://www.theverge.com/games/1050746/fortnite-infinite-battle-royale-first-person",
       "tickers": []
     },
     {
-      "id": "225a198501",
+      "id": "490febf6e8",
       "topic": "Devices",
       "kind": "Company",
-      "source": "The Verge",
-      "published": "2026-12-05T15:58:00+00:00",
-      "title": "Hallmark’s PlayStation ornament is a great console replica for just $20",
-      "summary": "As a child of the ’90s, I admittedly have a soft spot for Sony’s original PlayStation console, which hit store shelves in the halcyon days of ’95. That’s probably why Hallmark’s new-ish Keepsake ornament hits me as hard as it does, even if the MSRP of $28.99 has often…",
-      "url": "https://www.theverge.com/gadgets/1050844/hallmark-keepsake-sony-playstation-console-ornament-deal-sale",
-      "tickers": []
-    },
-    {
-      "id": "13bb15ccaf",
-      "topic": "Tech",
-      "kind": "Company",
       "source": "Engadget",
-      "published": "2026-12-05T15:45:00+00:00",
-      "title": "Is it safe to use glass cleaner on solar panels?",
-      "summary": "Think twice before breaking out the glass cleaner on your home's solar panels.",
-      "url": "https://www.engadget.com/2331648/glass-cleaner-on-solar-panels/",
-      "tickers": []
-    },
-    {
-      "id": "744de437a6",
-      "topic": "Tech",
-      "kind": "Company",
-      "source": "Engadget",
-      "published": "2026-12-05T15:30:00+00:00",
-      "title": "How to get better answers from Perplexity",
-      "summary": "Perplexity sources every claim, but that doesn't make it right. Here's how to prompt it better and why you should still check the links yourself.",
-      "url": "https://www.engadget.com/2331643/how-get-better-answers-perplexity/",
-      "tickers": []
-    },
-    {
-      "id": "fcabc057e6",
-      "topic": "Devices",
-      "kind": "Company",
-      "source": "TechCrunch",
-      "published": "2026-12-05T15:18:36+00:00",
-      "title": "8 more iPhone Duo apps that put its foldable screen to good use",
-      "summary": "With 400,000 apps now optimized for the iPhone Duo, indie developers continue to surprise us with creative uses for Apple's foldable.",
-      "url": "https://techcrunch.com/2026/12/05/8-more-iphone-duo-apps-that-put-its-foldable-screen-to-good-use/",
+      "published": "2026-12-05T20:30:00+00:00",
+      "title": "5 iPhone 18 Pro Max features that can come in handy while traveling",
+      "summary": "There's more here than just a bigger battery.",
+      "url": "https://www.engadget.com/2331687/travel-handy-features-iphone-18-pro-max/",
       "tickers": [
         "AAPL"
       ]
+    },
+    {
+      "id": "4427e32586",
+      "topic": "AI",
+      "kind": "Launch",
+      "source": "TechCrunch",
+      "published": "2026-12-05T20:22:40+00:00",
+      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+      "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
+      "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+      "tickers": []
     }
   ],
   "rumors": [
     {
       "id": "a483d6c147",
       "topic": "Tech",
-      "status": "Just surfaced",
+      "status": "Unconfirmed",
       "title": "Jensen Huang’s ‘I Don’t Recall’ Testimony",
       "detail": "This week on “Uncanny Valley,” we tackle the Nvidia CEO’s congressional hearings, the false rumors that Anthropic broke encryption, and the earthquakes and storms that hit LA.",
       "url": "https://www.wired.com/story/uncanny-valley-podcast-jensen-huangs-i-dont-recall-testimony/",
       "sources": 1,
       "mentions": 4,
       "credible": 1,
-      "days": 1,
+      "days": 2,
       "tickers": [],
       "score": 21
     },
@@ -320,23 +318,23 @@
       "sources": 1,
       "mentions": 1,
       "credible": 1,
-      "days": 0,
+      "days": 1,
       "tickers": [],
       "score": 15
     },
     {
-      "id": "a99407e952",
-      "topic": "Devices",
+      "id": "fdfdb3efa9",
+      "topic": "Tech",
       "status": "Just surfaced",
-      "title": "The charging mistakes that could ruin your laptop's battery life",
-      "detail": "Your laptop's battery could be wearing out faster than it should. Find out which charging habits to drop before it starts losing hours of use.",
-      "url": "https://www.engadget.com/2326929/charging-mistakes-could-ruin-laptop-battery-life/",
+      "title": "Cryptography rumors are getting more specific",
+      "detail": "Article URL: https://www.johndcook.com/blog/2026/12/05/dlp-attack/ Comments URL: https://news.ycombinator.com/item?id=50777765 Points: 130 # Comments: 98",
+      "url": "https://www.johndcook.com/blog/2026/12/05/dlp-attack/",
       "sources": 1,
       "mentions": 1,
-      "credible": 1,
+      "credible": 0,
       "days": 0,
       "tickers": [],
-      "score": 15
+      "score": 8
     }
   ],
   "watchlist": [
@@ -740,250 +738,304 @@
       }
     },
     {
-      "ticker": "COIN",
-      "name": "Coinbase",
-      "price": 91.32,
-      "changePct": -14.7,
-      "monthChangePct": -39.7,
-      "catalyst": "Down 15% this week",
-      "when": "Price",
+      "ticker": "AAPL",
+      "name": "Apple",
+      "price": 345.87,
+      "changePct": -3.5,
+      "monthChangePct": -1.0,
+      "catalyst": "How to rename a Bluetooth device on your iPhone, iPad and Mac",
+      "when": "In the news",
       "signals": [
-        "Big price move",
-        "Volume up"
+        "5 headlines"
       ],
       "spark": [
-        103.72,
-        107.04,
-        103.91,
-        109.59,
-        108.1,
-        97.38,
-        91.32
+        355.58,
+        358.54,
+        354.0,
+        351.19,
+        350.95,
+        346.85,
+        345.87
       ],
       "history": [
         {
           "d": "2026-11-04",
-          "c": 151.5
+          "c": 349.24
         },
         {
           "d": "2026-11-05",
-          "c": 136.82
+          "c": 343.91
         },
         {
           "d": "2026-11-06",
-          "c": 134.76
+          "c": 342.11
         },
         {
           "d": "2026-11-09",
-          "c": 136.1
+          "c": 350.42
         },
         {
           "d": "2026-11-10",
-          "c": 132.13
+          "c": 348.25
         },
         {
           "d": "2026-11-11",
-          "c": 136.27
+          "c": 355.36
         },
         {
           "d": "2026-11-12",
-          "c": 130.67
+          "c": 354.88
         },
         {
           "d": "2026-11-13",
-          "c": 127.65
+          "c": 356.27
         },
         {
           "d": "2026-11-16",
-          "c": 119.84
+          "c": 352.78
         },
         {
           "d": "2026-11-17",
-          "c": 115.02
+          "c": 351.91
         },
         {
           "d": "2026-11-18",
-          "c": 110.51
+          "c": 352.45
         },
         {
           "d": "2026-11-19",
-          "c": 108.87
+          "c": 349.21
         },
         {
           "d": "2026-11-20",
-          "c": 101.97
+          "c": 342.56
         },
         {
           "d": "2026-11-23",
-          "c": 108.78
+          "c": 349.08
         },
         {
           "d": "2026-11-24",
-          "c": 102.35
+          "c": 354.07
         },
         {
           "d": "2026-11-25",
-          "c": 103.72
+          "c": 355.58
         },
         {
           "d": "2026-11-27",
-          "c": 107.04
+          "c": 358.54
         },
         {
           "d": "2026-11-30",
-          "c": 103.91
+          "c": 354.0
         },
         {
           "d": "2026-12-01",
-          "c": 109.59
+          "c": 351.19
         },
         {
           "d": "2026-12-02",
-          "c": 108.1
+          "c": 350.95
         },
         {
           "d": "2026-12-03",
-          "c": 97.38
+          "c": 346.85
         },
         {
           "d": "2026-12-04",
-          "c": 91.32
+          "c": 345.87
         }
       ],
-      "earnings": "2027-02-11",
-      "headlines": [],
-      "score": 23.2,
+      "earnings": "2027-01-28",
+      "headlines": [
+        {
+          "title": "How to rename a Bluetooth device on your iPhone, iPad and Mac",
+          "source": "Engadget",
+          "url": "https://www.engadget.com/2333440/how-to-rename-bluetooth-device-on-iphone-ipad-mac/",
+          "published": "2026-12-06T01:30:00+00:00"
+        },
+        {
+          "title": "5 Android phones that outlast the iPhone 18 Pro on battery life",
+          "source": "Engadget",
+          "url": "https://www.engadget.com/2332127/androids-with-better-battery-life-than-iphone-18-pro/",
+          "published": "2026-12-06T00:30:00+00:00"
+        },
+        {
+          "title": "Why iPhones hold their value better than most Android phones",
+          "source": "Engadget",
+          "url": "https://www.engadget.com/2332119/iphones-hold-value-better-than-most-android-phones-why/",
+          "published": "2026-12-05T21:15:00+00:00"
+        },
+        {
+          "title": "5 iPhone 18 Pro Max features that can come in handy while traveling",
+          "source": "Engadget",
+          "url": "https://www.engadget.com/2331687/travel-handy-features-iphone-18-pro-max/",
+          "published": "2026-12-05T20:30:00+00:00"
+        },
+        {
+          "title": "8 more iPhone Duo apps that put its foldable screen to good use",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/05/8-more-iphone-duo-apps-that-put-its-foldable-screen-to-good-use/",
+          "published": "2026-12-05T15:18:36+00:00"
+        }
+      ],
+      "score": 32.1,
       "brief": {
-        "what": "No major headlines about Coinbase in the last two weeks.",
-        "why": "Signals: big price move, volume up. The stock is down 14.7% this week and down 39.7% over the month.",
-        "watch": "Next earnings expected Thu Feb 11. Results and guidance usually move the stock most.",
+        "what": "5 recent headlines mention Apple. Latest: How to rename a Bluetooth device on your iPhone, iPad and Mac",
+        "why": "Signals: 5 headlines. The stock is down 3.5% this week and down 1.0% over the month.",
+        "watch": "Next earnings expected Thu Jan 28. Results and guidance usually move the stock most.",
         "ai": false
       }
     },
     {
-      "ticker": "MSFT",
-      "name": "Microsoft",
-      "price": 450.0,
-      "changePct": -8.7,
-      "monthChangePct": -18.9,
-      "catalyst": "6 products and services Microsoft discontinued in 2026",
+      "ticker": "AMZN",
+      "name": "Amazon",
+      "price": 254.52,
+      "changePct": 0.2,
+      "monthChangePct": -4.3,
+      "catalyst": "How is the Amazon Echo Time different from the rest of the lineup?",
       "when": "In the news",
       "signals": [
-        "Big price move"
+        "5 headlines"
       ],
       "spark": [
-        489.93,
-        492.85,
-        487.2,
-        475.46,
-        476.54,
-        467.11,
-        450.0
+        244.43,
+        254.12,
+        258.74,
+        262.48,
+        262.47,
+        258.78,
+        254.52
       ],
       "history": [
         {
           "d": "2026-11-04",
-          "c": 554.73
+          "c": 266.03
         },
         {
           "d": "2026-11-05",
-          "c": 534.9
+          "c": 260.21
         },
         {
           "d": "2026-11-06",
-          "c": 529.59
+          "c": 259.3
         },
         {
           "d": "2026-11-09",
-          "c": 544.13
+          "c": 266.93
         },
         {
           "d": "2026-11-10",
-          "c": 532.13
+          "c": 270.87
         },
         {
           "d": "2026-11-11",
-          "c": 520.13
+          "c": 266.17
         },
         {
           "d": "2026-11-12",
-          "c": 521.99
+          "c": 267.44
         },
         {
           "d": "2026-11-13",
-          "c": 522.87
+          "c": 266.66
         },
         {
           "d": "2026-11-16",
-          "c": 516.99
+          "c": 257.75
         },
         {
           "d": "2026-11-17",
-          "c": 505.26
+          "c": 257.89
         },
         {
           "d": "2026-11-18",
-          "c": 507.31
+          "c": 267.74
         },
         {
           "d": "2026-11-19",
-          "c": 498.3
+          "c": 257.37
         },
         {
           "d": "2026-11-20",
-          "c": 484.52
+          "c": 246.82
         },
         {
           "d": "2026-11-23",
-          "c": 492.5
+          "c": 255.39
         },
         {
           "d": "2026-11-24",
-          "c": 496.13
+          "c": 252.29
         },
         {
           "d": "2026-11-25",
-          "c": 489.93
+          "c": 244.43
         },
         {
           "d": "2026-11-27",
-          "c": 492.85
+          "c": 254.12
         },
         {
           "d": "2026-11-30",
-          "c": 487.2
+          "c": 258.74
         },
         {
           "d": "2026-12-01",
-          "c": 475.46
+          "c": 262.48
         },
         {
           "d": "2026-12-02",
-          "c": 476.54
+          "c": 262.47
         },
         {
           "d": "2026-12-03",
-          "c": 467.11
+          "c": 258.78
         },
         {
           "d": "2026-12-04",
-          "c": 450.0
+          "c": 254.52
         }
       ],
-      "earnings": "2027-01-27",
+      "earnings": "2027-02-04",
       "headlines": [
         {
-          "title": "6 products and services Microsoft discontinued in 2026",
+          "title": "How is the Amazon Echo Time different from the rest of the lineup?",
           "source": "Engadget",
-          "url": "https://www.engadget.com/2331681/microsoft-products-services-discontinued-2026/",
-          "published": "2026-12-05T18:45:00+00:00"
+          "url": "https://www.engadget.com/2332037/what-makes-amazon-echo-time-different/",
+          "published": "2026-12-05T20:00:00+00:00"
+        },
+        {
+          "title": "No, Amazon didn’t lay off Goodreads’ entire engineering team (just some of them)",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/04/no-amazon-didnt-lay-off-goodreads-entire-engineering-team-just-some-of-them/",
+          "published": "2026-12-04T14:29:53+00:00"
+        },
+        {
+          "title": "Amazon Says Its Open-Weight Ergo AI Model Is the ‘Most Capable’ to Date",
+          "source": "Wired",
+          "url": "https://www.wired.com/story/amazon-says-its-open-weight-ergo-ai-model-is-the-most-capable-to-date/",
+          "published": "2026-12-01T17:35:16+00:00"
+        },
+        {
+          "title": "Amazon takes another shot at productivity software, this time with AI agents",
+          "source": "Ars Technica",
+          "url": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/",
+          "published": "2026-11-30T20:13:36+00:00"
+        },
+        {
+          "title": "Amazon says hackers' AI agents found and exploited 0-day with little human input",
+          "source": "Ars Technica",
+          "url": "https://arstechnica.com/security/2026/11/amazon-says-hackers-ai-agents-found-and-exploited-0-day-with-little-human-input/",
+          "published": "2026-11-24T12:30:05+00:00"
         }
       ],
-      "score": 22.4,
+      "score": 25.3,
       "brief": {
-        "what": "1 recent headline mentions Microsoft. Latest: 6 products and services Microsoft discontinued in 2026",
-        "why": "Signals: big price move. The stock is down 8.7% this week and down 18.9% over the month.",
-        "watch": "Next earnings expected Wed Jan 27. Results and guidance usually move the stock most.",
+        "what": "5 recent headlines mention Amazon. Latest: How is the Amazon Echo Time different from the rest of the lineup?",
+        "why": "Signals: 5 headlines. The stock is up 0.2% this week and down 4.3% over the month.",
+        "watch": "Next earnings expected Thu Feb 4. Results and guidance usually move the stock most.",
         "ai": false
       }
     }
