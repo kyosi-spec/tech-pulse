@@ -1,318 +1,326 @@
 {
   "weekOf": "2026-12-07",
-  "updated": "2026-12-08T00:30:38+00:00",
+  "updated": "2026-12-08T22:23:19+00:00",
   "summary": [
-    "Tech leads the news with 12 of 25 stories. Top headline: Jensen Huang and Nvidia’s Top Lawyer Can’t Get Their Stories Straight",
-    "Earnings this week from ORCL, ADBE, AVGO.",
-    "Strongest rumor: DoorDash data breach leaks over 273M users’ addresses"
+    "Tech leads the news with 12 of 25 stories. Top headline: The photographer of the Windows XP Bliss wallpaper has died",
+    "Earnings this week from ORCL, AVGO, ADBE.",
+    "Strongest rumor: DOJ charges exec who worked with Megaspeed for allegedly redirecting NVIDIA chips to China"
   ],
   "stories": [
     {
-      "id": "7fc49f8e23",
-      "topic": "Chips",
-      "kind": "Launch",
-      "source": "Wired",
-      "published": "2026-12-08T00:15:08+00:00",
-      "title": "Jensen Huang and Nvidia’s Top Lawyer Can’t Get Their Stories Straight",
-      "summary": "In congressional testimony released Monday, Tim Teter offered a more cautious account than Jensen Huang of Nvidia’s efforts to comply with US export controls.",
-      "url": "https://www.wired.com/story/jensen-huang-and-nvidias-top-lawyer-cant-get-their-stories-straight/",
-      "tickers": [
-        "NVDA"
-      ]
-    },
-    {
-      "id": "e11869ca6b",
+      "id": "9f2f63cbf3",
       "topic": "Tech",
-      "kind": "Launch",
+      "kind": "Company",
       "source": "Engadget",
-      "published": "2026-12-08T00:01:40+00:00",
-      "title": "The first images from the Nancy Grace Roman Space Telescope are incredible",
-      "summary": "NASA originally said that there likely wouldn't be images to share until 2027, so today's release is a welcome surprise.",
-      "url": "https://www.engadget.com/2338864/the-first-images-from-the-nancy-grace-roman-space-telescope-are-incredible/",
+      "published": "2026-12-08T22:13:45+00:00",
+      "title": "The photographer of the Windows XP Bliss wallpaper has died",
+      "summary": "Charles O'Rear captured the famous image of Northern California in 1996.",
+      "url": "https://www.engadget.com/2340266/the-photographer-of-the-windows-xp-bliss-wallpaper-has-died/",
       "tickers": []
     },
     {
-      "id": "2d1762ef5f",
-      "topic": "Chips",
-      "kind": "Company",
-      "source": "Engadget",
-      "published": "2026-12-08T00:00:00+00:00",
-      "title": "Studio drivers vs. Game Ready drivers for your PC: What's the difference?",
-      "summary": "Game Ready and Studio drivers both come from NVIDIA but they aren't built for the same job. Find out which one really deserves a spot on your PC.",
-      "url": "https://www.engadget.com/2335465/studio-drivers-vs-game-ready-drivers-for-pc-differences/",
-      "tickers": [
-        "NVDA"
-      ]
-    },
-    {
-      "id": "1358fcfdf8",
+      "id": "0bca6bdc39",
       "topic": "AI",
-      "kind": "Company",
-      "source": "Engadget",
-      "published": "2026-12-07T23:53:28+00:00",
-      "title": "California bill would place third-party safety auditors in major AI companies",
-      "summary": "The Assure Act would also expand the state's AI regulations to cover more companies and model development.",
-      "url": "https://www.engadget.com/2338858/california-bill-would-place-third-party-safety-auditors-in-major-ai-companies/",
-      "tickers": []
-    },
-    {
-      "id": "1bd94a0900",
-      "topic": "Chips",
       "kind": "Company",
       "source": "The Verge",
-      "published": "2026-12-07T23:51:17+00:00",
-      "title": "Confirmed: Acer and Best Buy’s $1,300 gaming handheld price was too good to be true",
-      "summary": "Were you excited by the possibility of getting today's best handheld gaming processor for $1,300 from Acer, instead of the $1,800 you'd pay for an Intel G3 Extreme-equipped MSI? I'm afraid that's not in the cards - turns out only Acer's first shipment of the Acer Predator Atlas…",
-      "url": "https://www.theverge.com/games/1051715/acer-best-buy-atlas-8-handheld-price-hike",
-      "tickers": [
-        "INTC"
-      ]
-    },
-    {
-      "id": "ad60ce5d2d",
-      "topic": "Devices",
-      "kind": "Company",
-      "source": "Engadget",
-      "published": "2026-12-07T23:30:00+00:00",
-      "title": "5 handy gadgets you'll want to carry with your laptop",
-      "summary": "These laptop accessories can maximize your efficiency while you're on the go without adding too much bulk to your laptop bag.",
-      "url": "https://www.engadget.com/2335438/handy-gadgets-to-carry-with-laptop/",
+      "published": "2026-12-08T21:31:00+00:00",
+      "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
+      "summary": "Anthropic will now prevent Claude from developing new or improved ways to break cryptography - the backbone of internet security. In its announcement, Anthropic says it's updating its usage policy in light of recent advancements that led its AI models to find weaknesses in…",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
       "tickers": []
     },
     {
-      "id": "41b40d5833",
-      "topic": "AI",
+      "id": "a8370ae5e7",
+      "topic": "Tech",
       "kind": "Company",
       "source": "TechCrunch",
-      "published": "2026-12-07T23:21:34+00:00",
-      "title": "Instinct and DoorDash team up for agent-led deliveries",
-      "summary": "Want AI to order a burrito for you? A new partnership between Instinct and DoorDash threatens to bring a new level of automation to food delivery.",
-      "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
+      "published": "2026-12-08T21:26:35+00:00",
+      "title": "Vevo is shutting down in 2027",
+      "summary": "Artists’ music videos will continue to be accessible through their official YouTube channels.",
+      "url": "https://techcrunch.com/2026/12/08/vevo-is-shutting-down-in-2027/",
       "tickers": []
     },
     {
-      "id": "8301322c58",
+      "id": "a4f59dfcc5",
+      "topic": "Tech",
+      "kind": "Founder",
+      "source": "Engadget",
+      "published": "2026-12-08T21:26:13+00:00",
+      "title": "The Ghost of Tsushima anime's first trailer delivers brief brutality",
+      "summary": "The series is coming to Crunchyroll in 2028.",
+      "url": "https://www.engadget.com/2340207/the-ghost-of-tsushima-animes-first-trailer-delivers-brief-brutality/",
+      "tickers": []
+    },
+    {
+      "id": "658141f533",
+      "topic": "Tech",
+      "kind": "Launch",
+      "source": "The Verge",
+      "published": "2026-12-08T21:25:51+00:00",
+      "title": "Apple’s robot HomeView may launch next year",
+      "summary": "Apple launched its HomeView smart display earlier this year, and it's looking to release a robotic version in 2027, Bloomberg reports. The rumored robot version will share \"design elements\" with the currently-available HomeView, but it has a rectangular 9-inch screen attached to…",
+      "url": "https://www.theverge.com/tech/1052352/apple-robot-homeview",
+      "tickers": [
+        "AAPL"
+      ]
+    },
+    {
+      "id": "4e44e7e6b0",
+      "topic": "Tech",
+      "kind": "Company",
+      "source": "TechCrunch",
+      "published": "2026-12-08T21:20:00+00:00",
+      "title": "Making sense of Silicon Valley’s fears of broken web encryption",
+      "summary": "Terrible messaging and a vacuum of information sparked a flood of fears that online encryption was broken. The threat is far more nuanced, and still likely still a distance away.",
+      "url": "https://techcrunch.com/2026/12/08/making-sense-of-silicon-valleys-fears-of-broken-web-encryption/",
+      "tickers": []
+    },
+    {
+      "id": "f40934b62b",
+      "topic": "Tech",
+      "kind": "Founder",
+      "source": "Engadget",
+      "published": "2026-12-08T21:03:18+00:00",
+      "title": "Magic: The Gathering is getting a Star Wars collab in 2027",
+      "summary": "The new cards are the latest in Wizards of the Coast's Universes Beyond series adapting third-party IP.",
+      "url": "https://www.engadget.com/2340165/magic-the-gathering-is-getting-a-star-wars-collab-in-2027/",
+      "tickers": []
+    },
+    {
+      "id": "b95a8eb540",
       "topic": "Tech",
       "kind": "Company",
       "source": "Engadget",
-      "published": "2026-12-07T23:00:00+00:00",
-      "title": "You no longer need to brace yourself for a reboot after a Windows 11 update",
-      "summary": "Why does Windows 11 still force a reboot after major updates? Learn how Patch Tuesday, locked files and kernel changes work.",
-      "url": "https://www.engadget.com/2335263/no-long-brace-yourself-for-windows-11-reboot/",
+      "published": "2026-12-08T21:00:00+00:00",
+      "title": "Your old desktop PC is more useful than you might think",
+      "summary": "An old desktop may seem like nothing more than e-waste, but you can repurpose one to great effect - sometimes without spending even a single penny.",
+      "url": "https://www.engadget.com/2331622/old-desktop-pc-usefulness-explained/",
       "tickers": []
     },
     {
-      "id": "63410f595d",
+      "id": "8dd1256b80",
       "topic": "Tech",
-      "kind": "Company",
+      "kind": "Launch",
       "source": "The Verge",
-      "published": "2026-12-07T22:04:32+00:00",
-      "title": "The Verge’s 2026 fitness and wellness gift guide",
-      "summary": "We could all use a hand when it comes to being more mindful about our health and fitness. The holidays provide plenty of reasons to focus on wellness in body and mind, and a good gift can be just the thing to spur a new hobby or support healthy habits. With that in mind, we're…",
-      "url": "https://www.theverge.com/gadgets/1021241/best-fitness-wellness-gifts-2026",
+      "published": "2026-12-08T20:34:50+00:00",
+      "title": "Brand-new PS5 games can ship on disc in 2028",
+      "summary": "Sony announced in July that it would stop producing PlayStation discs for new games starting in January 2028, and it has informed publishers that they have to submit orders for discs for new games by December 1st, 2027, Game File reports. The deadline gives publishers a date to…",
+      "url": "https://www.theverge.com/games/1052315/sony-playstation-disc-games-order-deadline",
       "tickers": []
     },
     {
-      "id": "68e96e2585",
-      "topic": "Security",
+      "id": "32d00ef162",
+      "topic": "AI",
       "kind": "Founder",
       "source": "TechCrunch",
-      "published": "2026-12-07T21:52:18+00:00",
-      "title": "Allstate CEO says widespread tech outage was ‘necessary’ and done ‘intentionally’",
-      "summary": "In an internal video obtained by TechCrunch, Allstate’s leadership discussed security threats but stopped short of confirming a cyberattack.",
-      "url": "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/",
+      "published": "2026-12-08T20:32:13+00:00",
+      "title": "Concept raises $18M to teach AI agents how to be good coworkers",
+      "summary": "“When you imagine an employee joining a company or a business, they understand the company's mission, their goals, and their scope and role within the business,” Kong told TechCrunch. “And we think that's a huge missing link within agents today”",
+      "url": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
       "tickers": []
     },
     {
-      "id": "cb820e2212",
-      "topic": "Tech",
+      "id": "eacbbc32f7",
+      "topic": "Devices",
       "kind": "Company",
-      "source": "Engadget",
-      "published": "2026-12-07T21:34:05+00:00",
-      "title": "Amazon is beta testing Author Notes in the Kindle app",
-      "summary": "Think directors' commentaries in films, but for your ebooks.",
-      "url": "https://www.engadget.com/2338693/amazon-is-beta-testing-author-notes-in-the-kindle-app/",
+      "source": "The Verge",
+      "published": "2026-12-08T20:31:25+00:00",
+      "title": "With battery, MagSafe and kickstand, Mophie’s Juice Pack Extreme is the do-it-all iPhone case",
+      "summary": "When Mophie's famous Juice Pack returned in 2024, it had barely changed - still a boring black bumper with a big battery bump to extend your iPhone's day. Now, it's finally evolving with the new Juice Pack Extreme, a version with a built-in kickstand, better lens protection, an…",
+      "url": "https://www.theverge.com/gadgets/1052267/with-battery-magsafe-and-kickstand-mophies-juice-pack-extreme-is-the-do-it-all-iphone-case",
       "tickers": [
-        "AMZN"
+        "AAPL"
       ]
     },
     {
-      "id": "70ebbf3062",
+      "id": "b203687df3",
       "topic": "Tech",
       "kind": "Company",
-      "source": "The Verge",
-      "published": "2026-12-07T21:27:55+00:00",
-      "title": "The Verge’s favorite holiday gifts that cost $50 or less",
-      "summary": "You've got $50 to spend on a friend or loved one this shopping season, and you're not sure what to spend it on. First off, that's actually really generous of you. While this price tier can sometimes be challenging to shop for - caught between affordable accessories and…",
-      "url": "https://www.theverge.com/gadgets/1023471/best-gifts-under-50-2026",
+      "source": "Engadget",
+      "published": "2026-12-08T20:15:14+00:00",
+      "title": "Comic book legend Frank Miller has died",
+      "summary": "His major works include Batman: The Dark Knight Returns, Sin City and 300.",
+      "url": "https://www.engadget.com/2340010/comic-book-legend-frank-miller-has-died/",
       "tickers": []
     },
     {
-      "id": "e5f69093c6",
-      "topic": "AI",
+      "id": "e9e3ac7286",
+      "topic": "Chips",
       "kind": "Company",
       "source": "TechCrunch",
-      "published": "2026-12-07T21:23:35+00:00",
-      "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
-      "summary": "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024.",
-      "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+      "published": "2026-12-08T20:08:46+00:00",
+      "title": "Interesting fact: Nvidia took Enron’s place on the S&P 500",
+      "summary": "For those who can't help comparing the Nvidia scandal to the Enron scandal of yesteryear, there's an interesting intersection between the two companies.",
+      "url": "https://techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-the-sp-500/",
       "tickers": [
         "NVDA"
       ]
     },
     {
-      "id": "4b67ca58d9",
-      "topic": "Devices",
+      "id": "68654a03e2",
+      "topic": "Tech",
+      "kind": "Launch",
+      "source": "Engadget",
+      "published": "2026-12-08T19:54:59+00:00",
+      "title": "Rode just launched its first-ever wireless headphones",
+      "summary": "This take on the popular NTH-50 boasts \"studio-grade\" microphones.",
+      "url": "https://www.engadget.com/2339936/rode-just-launched-its-first-ever-wireless-headphones/",
+      "tickers": []
+    },
+    {
+      "id": "3cfb900396",
+      "topic": "AI",
+      "kind": "Launch",
+      "source": "Ars Technica",
+      "published": "2026-12-08T19:44:47+00:00",
+      "title": "Microsoft president says AI models converse using \"language\" humans don't understand",
+      "summary": "Executive floats pre-release testing or halting of models \"deemed too dangerous.\"",
+      "url": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/",
+      "tickers": [
+        "MSFT"
+      ]
+    },
+    {
+      "id": "caa2979385",
+      "topic": "Chips",
       "kind": "Company",
       "source": "The Verge",
-      "published": "2026-12-07T21:06:34+00:00",
-      "title": "The Fitbit Edge will now automatically turn off its screen when you’re asleep",
-      "summary": "The Fitbit Edge will now turn off its display when it detects you're asleep, disabling calls, notifications, and its tilt-to-wake feature automatically. \"Auto bedtime mode\" first appeared with the Pixel Watch 3 and will allow you to doze off without creating a dedicated sleep…",
-      "url": "https://www.theverge.com/gadgets/1051572/fitbit-edge-auto-bedtime-mode-update",
-      "tickers": []
+      "published": "2026-12-08T19:40:46+00:00",
+      "title": "DOJ links Megaspeed to alleged Nvidia chip smuggling",
+      "summary": "The US Department of Justice claims a Chinese tech executive worked on behalf of Megaspeed to divert Nvidia's powerful AI chips to China, as reported earlier by The Associated Press and The New York Times. The updated indictment, unsealed today, builds on a federal case against…",
+      "url": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
+      "tickers": [
+        "NVDA"
+      ]
     },
     {
-      "id": "0e73141fa5",
+      "id": "456a1a3689",
       "topic": "Tech",
-      "kind": "Company",
-      "source": "Hacker News",
-      "published": "2026-12-07T21:06:26+00:00",
-      "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
-      "summary": "https://agus.red/writeups/tcp-port-hijack/ Comments URL: https://news.ycombinator.com/item?id=50800677 Points: 325 # Comments: 66",
-      "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
-      "tickers": []
-    },
-    {
-      "id": "a63207b331",
-      "topic": "Devices",
       "kind": "Company",
       "source": "Engadget",
-      "published": "2026-12-07T21:00:00+00:00",
-      "title": "How to change the lock screen shortcuts on your Samsung Galaxy phone",
-      "summary": "Tired of your Samsung Galaxy phone's default lock screen shortcuts? Here's how to customize those corner buttons and add more options.",
-      "url": "https://www.engadget.com/2335282/how-to-change-samsung-galaxy-lock-screen-shortcuts/",
+      "published": "2026-12-08T19:30:00+00:00",
+      "title": "How easy is it to build your own speakers?",
+      "summary": "Speakers are, fundamentally, very simple devices. That makes it entirely possible to build your own, and it doesn't necessarily have to be hard.",
+      "url": "https://www.engadget.com/2331618/how-easy-to-build-speakers/",
       "tickers": []
     },
     {
-      "id": "9af7ff544a",
-      "topic": "Tech",
+      "id": "b7f99c1b4d",
+      "topic": "Cloud",
       "kind": "Company",
       "source": "The Verge",
-      "published": "2026-12-07T20:22:14+00:00",
-      "title": "Amazon’s Echo Time is back down to its Black Friday price",
-      "summary": "Amazon has brought back many Black Friday deals on its Echo smart speakers and displays, taking up to 59 percent off the Echo Spot smart alarm clock, the latest Echo Show 8, and other Alexa-enabled devices. One of the most notable discounts is on the new Echo Time, which is once…",
-      "url": "https://www.theverge.com/gadgets/1051416/amazon-echo-time-smart-alarm-clock-deal-sale",
+      "published": "2026-12-08T19:23:46+00:00",
+      "title": "Vampire Survivors is joining Netflix’s TV games lineup",
+      "summary": "Netflix is adding Vampire Survivors to its growing lineup of games that you can stream from the cloud and play on your TV (and other devices) by using your phone as a controller. Vampire Survivors: Netflix Edition includes the Legacy of the Moonspell, Tides of Foscari, and…",
+      "url": "https://www.theverge.com/games/1052220/netflix-vampire-survivors-tv-cloud-streaming-game",
       "tickers": [
-        "AMZN"
+        "NFLX"
       ]
     },
     {
-      "id": "90f61459b8",
-      "topic": "AI",
-      "kind": "Company",
-      "source": "TechCrunch",
-      "published": "2026-12-07T20:00:00+00:00",
-      "title": "Suno wants to redefine what counts as AI-generated music with new label",
-      "summary": "The new label doesn't indicate that there was no or minimal use of AI in the creation process.",
-      "url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
-      "tickers": []
-    },
-    {
-      "id": "be1a84c95e",
-      "topic": "Tech",
-      "kind": "Company",
-      "source": "The Verge",
-      "published": "2026-12-07T19:58:19+00:00",
-      "title": "Kindle books are getting author commentaries",
-      "summary": "Amazon's new Author Notes feature shows comments from the author in your Kindle books, like their favorite quotes or their inspiration for a scene. A few books that have the notes already include Verity by Colleen Hoover, The Silent Patient by Alex Michaelides, The Alchemist by…",
-      "url": "https://www.theverge.com/tech/1051506/amazon-kindle-author-notes-commentaries",
-      "tickers": [
-        "AMZN"
-      ]
-    },
-    {
-      "id": "b3603e06d4",
-      "topic": "Tech",
-      "kind": "Company",
-      "source": "TechCrunch",
-      "published": "2026-12-07T19:56:22+00:00",
-      "title": "Meet the quantum diamond microscope — it could soon peer inside your brain",
-      "summary": "Lucid Matter is developing a quantum diamond microscope capable of detecting electrical signals inside the brain with unprecedented speed.",
-      "url": "https://techcrunch.com/2026/12/07/meet-the-quantum-diamond-microscope-it-could-soon-peer-inside-your-brain/",
-      "tickers": []
-    },
-    {
-      "id": "3b8b3cb4f2",
-      "topic": "Tech",
-      "kind": "Company",
-      "source": "Hacker News",
-      "published": "2026-12-07T19:49:54+00:00",
-      "title": "Cohere Transcribe 2: Open-Weight Speech Recognition",
-      "summary": "Article URL: https://cohere.com/blog/transcribe-2 Comments URL: https://news.ycombinator.com/item?id=50799662 Points: 209 # Comments: 77",
-      "url": "https://cohere.com/blog/transcribe-2",
-      "tickers": []
-    },
-    {
-      "id": "b3d524da9a",
+      "id": "b967b1df26",
       "topic": "Chips",
       "kind": "Company",
       "source": "Engadget",
-      "published": "2026-12-07T19:30:00+00:00",
-      "title": "Buying a used GPU? Here's what you should look out for",
-      "summary": "Looking to save money on a high-end graphics card? Learn how to spot fake chipsets, check for warranty coverage and avoid heat-damaged GPUs.",
-      "url": "https://www.engadget.com/2335305/buying-used-gpu-what-to-look-for/",
-      "tickers": []
+      "published": "2026-12-08T19:22:20+00:00",
+      "title": "DOJ charges exec who worked with Megaspeed for allegedly redirecting NVIDIA chips to China",
+      "summary": "Meanwhile, Alice Huang reportedly wasn't the only Megaspeed executive in contact with China's spy agency.",
+      "url": "https://www.engadget.com/2339856/doj-charges-exec-who-worked-with-megaspeed-for-allegedly-redirecting-nvidia-chips-to-china/",
+      "tickers": [
+        "NVDA"
+      ]
     },
     {
-      "id": "db25910405",
-      "topic": "Devices",
-      "kind": "Launch",
-      "source": "The Verge",
-      "published": "2026-12-07T19:04:46+00:00",
-      "title": "The PlayStation 5 is back in stock",
-      "summary": "The monumental release of GTA VI has diminished the supply of consoles available at MSRP. Plenty of stores are happy to sell you one for hundreds more than they should cost. The digital edition console was back in stock at Sony's PS Direct site for $599.99, its current MSRP, but…",
-      "url": "https://www.theverge.com/games/1048488/playstation-5-restock-where-to-buy",
-      "tickers": []
-    },
-    {
-      "id": "e29a694f30",
+      "id": "6f6664871b",
       "topic": "Tech",
       "kind": "Company",
       "source": "Hacker News",
-      "published": "2026-12-07T18:46:09+00:00",
-      "title": "Thank You HN: Six Years of Mathematics",
-      "summary": "Six years ago, the HN comment https://news.ycombinator.com/item?id=22407624 inspired me to sign up for a mathematics module at the Open University, Milton Keynes, United Kingdom. I had a full-time job and had been away from formal education for 15 years. I took up the study of…",
-      "url": "https://news.ycombinator.com/item?id=50798828",
+      "published": "2026-12-08T19:19:10+00:00",
+      "title": "Vega",
+      "summary": "Article URL: https://www.nianticspatial.com/blog/vega Comments URL: https://news.ycombinator.com/item?id=50813095 Points: 179 # Comments: 35",
+      "url": "https://www.nianticspatial.com/blog/vega",
       "tickers": []
     },
     {
-      "id": "4dd4f4342d",
-      "topic": "Tech",
+      "id": "efed30fc04",
+      "topic": "Policy",
+      "kind": "Company",
+      "source": "Engadget",
+      "published": "2026-12-08T19:12:39+00:00",
+      "title": "UK to implement under-16 social media ban in May 2027",
+      "summary": "Companies could face fines of £18 million for violations.",
+      "url": "https://www.engadget.com/2339842/uk-to-implement-under-16-social-media-ban-in-may-2027/",
+      "tickers": []
+    },
+    {
+      "id": "397c16f912",
+      "topic": "Devices",
+      "kind": "Company",
+      "source": "Engadget",
+      "published": "2026-12-08T19:00:00+00:00",
+      "title": "How to download free ebooks on your iPad",
+      "summary": "From literary classics to romantasy hits, here's how to fill up your tablet's digital library.",
+      "url": "https://www.engadget.com/2335592/how-to-legally-download-free-ebooks-ipad/",
+      "tickers": []
+    },
+    {
+      "id": "66cf13ca0f",
+      "topic": "Cloud",
       "kind": "Launch",
-      "source": "TechCrunch",
-      "published": "2026-12-07T18:39:09+00:00",
-      "title": "Wing and DoorDash ramp up as drone delivery goes mainstream",
-      "summary": "Alphabet-owned Wing and DoorDash are expanding their drone delivery partnership once again — this time announcing plans to launch in 50 communities across 10 major U.S. metropolitan areas in 2027.",
-      "url": "https://techcrunch.com/2026/12/07/wing-and-doordash-ramp-up-as-drone-delivery-goes-mainstream/",
+      "source": "The Verge",
+      "published": "2026-12-08T18:46:52+00:00",
+      "title": "A data center trade group set new standards for companies",
+      "summary": "The Data Center Coalition released a set of six standards it will hold members accountable to, yet another move the industry is taking in response to the fury data centers have sparked in communities across the US. The coalition includes Amazon Web Services, Google, Microsoft…",
+      "url": "https://www.theverge.com/news/1052007/data-center-coalition-standards",
       "tickers": [
-        "GOOGL"
+        "MSFT",
+        "GOOGL",
+        "AMZN"
+      ]
+    },
+    {
+      "id": "e0cac33025",
+      "topic": "AI",
+      "kind": "Company",
+      "source": "The Verge",
+      "published": "2026-12-08T18:21:20+00:00",
+      "title": "Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it",
+      "summary": "Microsoft President Brad Smith delivered a stark warning to a crowd gathered in Washington, DC, on Tuesday: \"Humanity has lost control, collectively, over the AI we have created.\" The response, he said, should be swift legislative action as Congress' balance of power shifts.…",
+      "url": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
+      "tickers": [
+        "MSFT"
+      ]
+    },
+    {
+      "id": "2c517e095b",
+      "topic": "Devices",
+      "kind": "Founder",
+      "source": "The Verge",
+      "published": "2026-12-08T18:14:38+00:00",
+      "title": "Xbox brings GTA VI to Samsung’s smart TVs, no console required",
+      "summary": "Microsoft is expanding access to Grand Theft Auto VI on Xbox Cloud Gaming today to Samsung smart TVs. Millions of Samsung smart TVs will now be able to stream GTA VI without needing to own an Xbox One or Xbox Series S / X console. \"Samsung is expanding access to GTA VI on select…",
+      "url": "https://www.theverge.com/news/1052113/grand-theft-auto-6-xbox-cloud-gaming-samsung-smart-tvs",
+      "tickers": [
+        "MSFT"
       ]
     }
   ],
   "rumors": [
     {
-      "id": "f3e5372248",
-      "topic": "Security",
+      "id": "b967b1df26",
+      "topic": "Chips",
       "status": "Just surfaced",
-      "title": "DoorDash data breach leaks over 273M users’ addresses",
-      "detail": "Data breach notification service Have I Been Pwned received a copy of the stolen data, which contained names, home and email addresses, and phone numbers.",
-      "url": "https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/",
-      "sources": 2,
-      "mentions": 2,
-      "credible": 2,
+      "title": "DOJ charges exec who worked with Megaspeed for allegedly redirecting NVIDIA chips to China",
+      "detail": "Meanwhile, Alice Huang reportedly wasn't the only Megaspeed executive in contact with China's spy agency.",
+      "url": "https://www.engadget.com/2339856/doj-charges-exec-who-worked-with-megaspeed-for-allegedly-redirecting-nvidia-chips-to-china/",
+      "sources": 1,
+      "mentions": 3,
+      "credible": 1,
       "days": 0,
-      "tickers": [],
-      "score": 29
+      "tickers": [
+        "NVDA"
+      ],
+      "score": 20
     },
     {
       "id": "a483d6c147",
@@ -324,41 +332,22 @@
       "sources": 1,
       "mentions": 2,
       "credible": 1,
-      "days": 4,
+      "days": 5,
       "tickers": [],
       "score": 18
     },
     {
-      "id": "933725bca5",
-      "topic": "Chips",
+      "id": "553e5f88d2",
+      "topic": "Tech",
       "status": "Just surfaced",
-      "title": "Intel's rumored 52-core CPU could beat AMD at its own game",
-      "detail": "Rumors about Intel's Nova Lake desktop chips are heating up ahead of CES, and the leaked specs have PC gamers wondering what AMD will do next.",
-      "url": "https://www.engadget.com/2338132/intel-new-rumored-52-core-cpu-beat-amd/",
+      "title": "A Soldier Made $400,000 Betting on the Maduro Raid. Now He’s Going on Trial",
+      "detail": "A jury will decide if special forces soldier Gannon Ken Van Dyke broke insider trading laws by betting on military actions on Polymarket. Whatever the verdict, it’s a landmark trial.",
+      "url": "https://www.wired.com/story/the-first-prediction-market-insider-trading-trial-starts-today/",
       "sources": 1,
       "mentions": 1,
       "credible": 1,
       "days": 0,
-      "tickers": [
-        "AMD",
-        "INTC"
-      ],
-      "score": 15
-    },
-    {
-      "id": "87f86d8e7b",
-      "topic": "Chips",
-      "status": "Just surfaced",
-      "title": "NVIDIA's agreement with a Chinese regulator reportedly ran deeper than Huang's testimony let on",
-      "detail": "Huang repeatedly told Congress the US should have \"first and most\" access to NVIDIA's AI chips.",
-      "url": "https://www.engadget.com/2338835/nvidias-agreement-with-a-chinese-regulator-ran-deeper-than-huangs-testimony-let-on/",
-      "sources": 1,
-      "mentions": 1,
-      "credible": 1,
-      "days": 0,
-      "tickers": [
-        "NVDA"
-      ],
+      "tickers": [],
       "score": 15
     }
   ],
@@ -366,9 +355,9 @@
     {
       "ticker": "ORCL",
       "name": "Oracle",
-      "price": 94.8,
-      "changePct": -14.2,
-      "monthChangePct": -17.7,
+      "price": 97.18,
+      "changePct": -11.0,
+      "monthChangePct": -16.3,
       "catalyst": "Earnings report",
       "when": "Mon",
       "signals": [
@@ -376,19 +365,15 @@
         "Big price move"
       ],
       "spark": [
-        107.13,
         110.44,
         109.23,
         107.19,
         107.69,
         97.52,
-        94.8
+        94.8,
+        97.18
       ],
       "history": [
-        {
-          "d": "2026-11-05",
-          "c": 115.16
-        },
         {
           "d": "2026-11-06",
           "c": 116.1
@@ -472,24 +457,28 @@
         {
           "d": "2026-12-07",
           "c": 94.8
+        },
+        {
+          "d": "2026-12-08",
+          "c": 97.18
         }
       ],
       "earnings": "2026-12-14",
       "headlines": [],
-      "score": 61.1,
+      "score": 60.5,
       "brief": {
         "what": "No major headlines about Oracle in the last two weeks.",
-        "why": "Signals: earnings, big price move. The stock is down 14.2% this week and down 17.7% over the month.",
+        "why": "Signals: earnings, big price move. The stock is down 11.0% this week and down 16.3% over the month.",
         "watch": "Next earnings expected Mon Dec 14. Results and guidance usually move the stock most.",
         "ai": false
       }
     },
     {
-      "ticker": "ADBE",
-      "name": "Adobe",
-      "price": 214.91,
-      "changePct": -5.1,
-      "monthChangePct": -12.8,
+      "ticker": "AVGO",
+      "name": "Broadcom",
+      "price": 312.04,
+      "changePct": -8.7,
+      "monthChangePct": 6.2,
       "catalyst": "Earnings report",
       "when": "Wed",
       "signals": [
@@ -497,297 +486,15 @@
         "Big price move"
       ],
       "spark": [
-        234.79,
-        226.43,
-        223.14,
-        222.81,
-        217.81,
-        218.6,
-        214.91
-      ],
-      "history": [
-        {
-          "d": "2026-11-05",
-          "c": 246.44
-        },
-        {
-          "d": "2026-11-06",
-          "c": 239.3
-        },
-        {
-          "d": "2026-11-09",
-          "c": 237.32
-        },
-        {
-          "d": "2026-11-10",
-          "c": 236.7
-        },
-        {
-          "d": "2026-11-11",
-          "c": 237.6
-        },
-        {
-          "d": "2026-11-12",
-          "c": 238.54
-        },
-        {
-          "d": "2026-11-13",
-          "c": 243.08
-        },
-        {
-          "d": "2026-11-16",
-          "c": 246.0
-        },
-        {
-          "d": "2026-11-17",
-          "c": 235.55
-        },
-        {
-          "d": "2026-11-18",
-          "c": 226.2
-        },
-        {
-          "d": "2026-11-19",
-          "c": 221.68
-        },
-        {
-          "d": "2026-11-20",
-          "c": 217.71
-        },
-        {
-          "d": "2026-11-23",
-          "c": 223.98
-        },
-        {
-          "d": "2026-11-24",
-          "c": 232.08
-        },
-        {
-          "d": "2026-11-25",
-          "c": 232.83
-        },
-        {
-          "d": "2026-11-27",
-          "c": 234.79
-        },
-        {
-          "d": "2026-11-30",
-          "c": 226.43
-        },
-        {
-          "d": "2026-12-01",
-          "c": 223.14
-        },
-        {
-          "d": "2026-12-02",
-          "c": 222.81
-        },
-        {
-          "d": "2026-12-03",
-          "c": 217.81
-        },
-        {
-          "d": "2026-12-04",
-          "c": 218.6
-        },
-        {
-          "d": "2026-12-07",
-          "c": 214.91
-        }
-      ],
-      "earnings": "2026-12-09",
-      "headlines": [],
-      "score": 50.9,
-      "brief": {
-        "what": "No major headlines about Adobe in the last two weeks.",
-        "why": "Signals: earnings, big price move. The stock is down 5.1% this week and down 12.8% over the month.",
-        "watch": "Next earnings expected Wed Dec 9. Results and guidance usually move the stock most.",
-        "ai": false
-      }
-    },
-    {
-      "ticker": "NVDA",
-      "name": "NVIDIA",
-      "price": 130.87,
-      "changePct": -14.1,
-      "monthChangePct": -27.8,
-      "catalyst": "Jensen Huang and Nvidia’s Top Lawyer Can’t Get Their Stories Straight",
-      "when": "In the news",
-      "signals": [
-        "8 headlines",
-        "Big price move"
-      ],
-      "spark": [
-        150.25,
-        152.31,
-        156.42,
-        151.72,
-        150.57,
-        138.81,
-        130.87
-      ],
-      "history": [
-        {
-          "d": "2026-11-05",
-          "c": 181.31
-        },
-        {
-          "d": "2026-11-06",
-          "c": 186.34
-        },
-        {
-          "d": "2026-11-09",
-          "c": 178.38
-        },
-        {
-          "d": "2026-11-10",
-          "c": 168.62
-        },
-        {
-          "d": "2026-11-11",
-          "c": 173.45
-        },
-        {
-          "d": "2026-11-12",
-          "c": 165.92
-        },
-        {
-          "d": "2026-11-13",
-          "c": 162.59
-        },
-        {
-          "d": "2026-11-16",
-          "c": 155.89
-        },
-        {
-          "d": "2026-11-17",
-          "c": 155.21
-        },
-        {
-          "d": "2026-11-18",
-          "c": 150.72
-        },
-        {
-          "d": "2026-11-19",
-          "c": 145.75
-        },
-        {
-          "d": "2026-11-20",
-          "c": 125.33
-        },
-        {
-          "d": "2026-11-23",
-          "c": 164.79
-        },
-        {
-          "d": "2026-11-24",
-          "c": 155.13
-        },
-        {
-          "d": "2026-11-25",
-          "c": 149.06
-        },
-        {
-          "d": "2026-11-27",
-          "c": 150.25
-        },
-        {
-          "d": "2026-11-30",
-          "c": 152.31
-        },
-        {
-          "d": "2026-12-01",
-          "c": 156.42
-        },
-        {
-          "d": "2026-12-02",
-          "c": 151.72
-        },
-        {
-          "d": "2026-12-03",
-          "c": 150.57
-        },
-        {
-          "d": "2026-12-04",
-          "c": 138.81
-        },
-        {
-          "d": "2026-12-07",
-          "c": 130.87
-        }
-      ],
-      "earnings": "2027-02-24",
-      "headlines": [
-        {
-          "title": "Jensen Huang and Nvidia’s Top Lawyer Can’t Get Their Stories Straight",
-          "source": "Wired",
-          "url": "https://www.wired.com/story/jensen-huang-and-nvidias-top-lawyer-cant-get-their-stories-straight/",
-          "published": "2026-12-08T00:15:08+00:00"
-        },
-        {
-          "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
-          "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
-          "published": "2026-12-07T21:23:35+00:00"
-        },
-        {
-          "title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
-          "source": "The Verge",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
-          "published": "2026-12-07T18:26:12+00:00"
-        },
-        {
-          "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
-          "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
-          "published": "2026-12-06T20:29:22+00:00"
-        },
-        {
-          "title": "Not Just Nvidia: Inside Team Trump’s Takeover of Intel",
-          "source": "Wired",
-          "url": "https://www.wired.com/story/inside-trumps-demands-to-another-chips-ceo/",
-          "published": "2026-11-25T10:00:00+00:00"
-        },
-        {
-          "title": "11 Things Jensen Huang Actually Said at His First All-Hands Back at Nvidia",
-          "source": "Wired",
-          "url": "https://www.wired.com/story/11-things-jensen-huang-actually-said-at-his-first-all-hands-back-at-nvidia/",
-          "published": "2026-11-24T19:33:23+00:00"
-        }
-      ],
-      "score": 50.0,
-      "brief": {
-        "what": "6 recent headlines mention NVIDIA. Latest: Jensen Huang and Nvidia’s Top Lawyer Can’t Get Their Stories Straight There is also a rumor making the rounds: NVIDIA's agreement with a Chinese regulator reportedly ran deeper than Huang's testimony let on",
-        "why": "Signals: 8 headlines, big price move. The stock is down 14.1% this week and down 27.8% over the month.",
-        "watch": "Next earnings expected Wed Feb 24. Results and guidance usually move the stock most.",
-        "ai": false
-      }
-    },
-    {
-      "ticker": "AVGO",
-      "name": "Broadcom",
-      "price": 310.22,
-      "changePct": -4.3,
-      "monthChangePct": 6.4,
-      "catalyst": "Earnings report",
-      "when": "Wed",
-      "signals": [
-        "Earnings"
-      ],
-      "spark": [
-        312.34,
         324.3,
         341.86,
         340.36,
         344.08,
         317.18,
-        310.22
+        310.22,
+        312.04
       ],
       "history": [
-        {
-          "d": "2026-11-05",
-          "c": 291.53
-        },
         {
           "d": "2026-11-06",
           "c": 293.69
@@ -871,144 +578,431 @@
         {
           "d": "2026-12-07",
           "c": 310.22
+        },
+        {
+          "d": "2026-12-08",
+          "c": 312.04
         }
       ],
       "earnings": "2026-12-09",
       "headlines": [],
-      "score": 48.7,
+      "score": 57.4,
       "brief": {
         "what": "No major headlines about Broadcom in the last two weeks.",
-        "why": "Signals: earnings. The stock is down 4.3% this week and up 6.4% over the month.",
+        "why": "Signals: earnings, big price move. The stock is down 8.7% this week and up 6.2% over the month.",
         "watch": "Next earnings expected Wed Dec 9. Results and guidance usually move the stock most.",
         "ai": false
       }
     },
     {
-      "ticker": "TSLA",
-      "name": "Tesla",
-      "price": 368.12,
-      "changePct": -11.0,
-      "monthChangePct": 7.1,
-      "catalyst": "SpaceX and Tesla have ended those merger talks",
+      "ticker": "NVDA",
+      "name": "NVIDIA",
+      "price": 129.86,
+      "changePct": -17.0,
+      "monthChangePct": -30.3,
+      "catalyst": "Interesting fact: Nvidia took Enron’s place on the S&P 500",
       "when": "In the news",
       "signals": [
-        "3 headlines",
-        "Big price move",
-        "Volume up"
+        "7 headlines",
+        "Big price move"
       ],
       "spark": [
-        400.0,
-        413.73,
-        424.46,
-        424.59,
-        424.76,
-        410.65,
-        368.12
+        152.31,
+        156.42,
+        151.72,
+        150.57,
+        138.81,
+        130.87,
+        129.86
       ],
       "history": [
         {
-          "d": "2026-11-05",
-          "c": 343.69
-        },
-        {
           "d": "2026-11-06",
-          "c": 358.22
+          "c": 186.34
         },
         {
           "d": "2026-11-09",
-          "c": 378.05
+          "c": 178.38
         },
         {
           "d": "2026-11-10",
-          "c": 379.78
+          "c": 168.62
         },
         {
           "d": "2026-11-11",
-          "c": 390.84
+          "c": 173.45
         },
         {
           "d": "2026-11-12",
-          "c": 397.45
+          "c": 165.92
         },
         {
           "d": "2026-11-13",
-          "c": 390.22
+          "c": 162.59
         },
         {
           "d": "2026-11-16",
-          "c": 379.74
+          "c": 155.89
         },
         {
           "d": "2026-11-17",
-          "c": 380.11
+          "c": 155.21
         },
         {
           "d": "2026-11-18",
-          "c": 383.72
+          "c": 150.72
         },
         {
           "d": "2026-11-19",
-          "c": 374.41
+          "c": 145.75
         },
         {
           "d": "2026-11-20",
-          "c": 345.82
+          "c": 125.33
         },
         {
           "d": "2026-11-23",
-          "c": 385.46
+          "c": 164.79
         },
         {
           "d": "2026-11-24",
-          "c": 384.68
+          "c": 155.13
         },
         {
           "d": "2026-11-25",
-          "c": 380.14
+          "c": 149.06
         },
         {
           "d": "2026-11-27",
-          "c": 400.0
+          "c": 150.25
         },
         {
           "d": "2026-11-30",
-          "c": 413.73
+          "c": 152.31
         },
         {
           "d": "2026-12-01",
-          "c": 424.46
+          "c": 156.42
         },
         {
           "d": "2026-12-02",
-          "c": 424.59
+          "c": 151.72
         },
         {
           "d": "2026-12-03",
-          "c": 424.76
+          "c": 150.57
         },
         {
           "d": "2026-12-04",
-          "c": 410.65
+          "c": 138.81
         },
         {
           "d": "2026-12-07",
-          "c": 368.12
+          "c": 130.87
+        },
+        {
+          "d": "2026-12-08",
+          "c": 129.86
         }
       ],
-      "earnings": "2027-01-27",
+      "earnings": "2027-02-24",
       "headlines": [
         {
-          "title": "SpaceX and Tesla have ended those merger talks",
+          "title": "Interesting fact: Nvidia took Enron’s place on the S&P 500",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-the-sp-500/",
+          "published": "2026-12-08T20:08:46+00:00"
+        },
+        {
+          "title": "DOJ links Megaspeed to alleged Nvidia chip smuggling",
+          "source": "The Verge",
+          "url": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
+          "published": "2026-12-08T19:40:46+00:00"
+        },
+        {
+          "title": "DOJ charges exec who worked with Megaspeed for allegedly redirecting NVIDIA chips to China",
           "source": "Engadget",
-          "url": "https://www.engadget.com/2338102/spacex-and-tesla-have-ended-those-merger-talks/",
-          "published": "2026-12-07T17:13:57+00:00"
+          "url": "https://www.engadget.com/2339856/doj-charges-exec-who-worked-with-megaspeed-for-allegedly-redirecting-nvidia-chips-to-china/",
+          "published": "2026-12-08T19:22:20+00:00"
+        },
+        {
+          "title": "US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/",
+          "published": "2026-12-08T17:00:38+00:00"
+        },
+        {
+          "title": "Nvidia keeps finding out about chip diversion from journalists",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/08/nvidia-keeps-finding-out-about-chip-diversion-from-journalists/",
+          "published": "2026-12-08T15:47:40+00:00"
+        },
+        {
+          "title": "Jensen Huang and Nvidia’s Top Lawyer Can’t Get Their Stories Straight",
+          "source": "Wired",
+          "url": "https://www.wired.com/story/jensen-huang-and-nvidias-top-lawyer-cant-get-their-stories-straight/",
+          "published": "2026-12-08T00:15:08+00:00"
+        },
+        {
+          "title": "Not Just Nvidia: Inside Team Trump’s Takeover of Intel",
+          "source": "Wired",
+          "url": "https://www.wired.com/story/inside-trumps-demands-to-another-chips-ceo/",
+          "published": "2026-11-25T10:00:00+00:00"
         }
       ],
-      "score": 41.4,
+      "score": 50.0,
       "brief": {
-        "what": "1 recent headline mentions Tesla. Latest: SpaceX and Tesla have ended those merger talks",
-        "why": "Signals: 3 headlines, big price move, volume up. The stock is down 11.0% this week and up 7.1% over the month.",
-        "watch": "Next earnings expected Wed Jan 27. Results and guidance usually move the stock most.",
+        "what": "7 recent headlines mention NVIDIA. Latest: Interesting fact: Nvidia took Enron’s place on the S&P 500 There is also a rumor making the rounds: DOJ charges exec who worked with Megaspeed for allegedly redirecting NVIDIA chips to China",
+        "why": "Signals: 7 headlines, big price move. The stock is down 17.0% this week and down 30.3% over the month.",
+        "watch": "Next earnings expected Wed Feb 24. Results and guidance usually move the stock most.",
+        "ai": false
+      }
+    },
+    {
+      "ticker": "ADBE",
+      "name": "Adobe",
+      "price": 220.58,
+      "changePct": -1.1,
+      "monthChangePct": -7.8,
+      "catalyst": "Earnings report",
+      "when": "Wed",
+      "signals": [
+        "Earnings"
+      ],
+      "spark": [
+        226.43,
+        223.14,
+        222.81,
+        217.81,
+        218.6,
+        214.91,
+        220.58
+      ],
+      "history": [
+        {
+          "d": "2026-11-06",
+          "c": 239.3
+        },
+        {
+          "d": "2026-11-09",
+          "c": 237.32
+        },
+        {
+          "d": "2026-11-10",
+          "c": 236.7
+        },
+        {
+          "d": "2026-11-11",
+          "c": 237.6
+        },
+        {
+          "d": "2026-11-12",
+          "c": 238.54
+        },
+        {
+          "d": "2026-11-13",
+          "c": 243.08
+        },
+        {
+          "d": "2026-11-16",
+          "c": 246.0
+        },
+        {
+          "d": "2026-11-17",
+          "c": 235.55
+        },
+        {
+          "d": "2026-11-18",
+          "c": 226.2
+        },
+        {
+          "d": "2026-11-19",
+          "c": 221.68
+        },
+        {
+          "d": "2026-11-20",
+          "c": 217.71
+        },
+        {
+          "d": "2026-11-23",
+          "c": 223.98
+        },
+        {
+          "d": "2026-11-24",
+          "c": 232.08
+        },
+        {
+          "d": "2026-11-25",
+          "c": 232.83
+        },
+        {
+          "d": "2026-11-27",
+          "c": 234.79
+        },
+        {
+          "d": "2026-11-30",
+          "c": 226.43
+        },
+        {
+          "d": "2026-12-01",
+          "c": 223.14
+        },
+        {
+          "d": "2026-12-02",
+          "c": 222.81
+        },
+        {
+          "d": "2026-12-03",
+          "c": 217.81
+        },
+        {
+          "d": "2026-12-04",
+          "c": 218.6
+        },
+        {
+          "d": "2026-12-07",
+          "c": 214.91
+        },
+        {
+          "d": "2026-12-08",
+          "c": 220.58
+        }
+      ],
+      "earnings": "2026-12-09",
+      "headlines": [],
+      "score": 42.3,
+      "brief": {
+        "what": "No major headlines about Adobe in the last two weeks.",
+        "why": "Signals: earnings. The stock is down 1.1% this week and down 7.8% over the month.",
+        "watch": "Next earnings expected Wed Dec 9. Results and guidance usually move the stock most.",
+        "ai": false
+      }
+    },
+    {
+      "ticker": "INTC",
+      "name": "Intel",
+      "price": 55.35,
+      "changePct": -11.5,
+      "monthChangePct": -1.7,
+      "catalyst": "Not Just Nvidia: Inside Team Trump’s Takeover of Intel",
+      "when": "In the news",
+      "signals": [
+        "2 headlines",
+        "Big price move"
+      ],
+      "spark": [
+        59.2,
+        62.54,
+        60.5,
+        63.06,
+        58.51,
+        55.64,
+        55.35
+      ],
+      "history": [
+        {
+          "d": "2026-11-06",
+          "c": 56.28
+        },
+        {
+          "d": "2026-11-09",
+          "c": 59.37
+        },
+        {
+          "d": "2026-11-10",
+          "c": 58.13
+        },
+        {
+          "d": "2026-11-11",
+          "c": 62.5
+        },
+        {
+          "d": "2026-11-12",
+          "c": 61.2
+        },
+        {
+          "d": "2026-11-13",
+          "c": 59.66
+        },
+        {
+          "d": "2026-11-16",
+          "c": 55.47
+        },
+        {
+          "d": "2026-11-17",
+          "c": 55.17
+        },
+        {
+          "d": "2026-11-18",
+          "c": 54.67
+        },
+        {
+          "d": "2026-11-19",
+          "c": 55.72
+        },
+        {
+          "d": "2026-11-20",
+          "c": 51.28
+        },
+        {
+          "d": "2026-11-23",
+          "c": 59.66
+        },
+        {
+          "d": "2026-11-24",
+          "c": 54.8
+        },
+        {
+          "d": "2026-11-25",
+          "c": 54.47
+        },
+        {
+          "d": "2026-11-27",
+          "c": 57.4
+        },
+        {
+          "d": "2026-11-30",
+          "c": 59.2
+        },
+        {
+          "d": "2026-12-01",
+          "c": 62.54
+        },
+        {
+          "d": "2026-12-02",
+          "c": 60.5
+        },
+        {
+          "d": "2026-12-03",
+          "c": 63.06
+        },
+        {
+          "d": "2026-12-04",
+          "c": 58.51
+        },
+        {
+          "d": "2026-12-07",
+          "c": 55.64
+        },
+        {
+          "d": "2026-12-08",
+          "c": 55.35
+        }
+      ],
+      "earnings": "2027-01-28",
+      "headlines": [
+        {
+          "title": "Not Just Nvidia: Inside Team Trump’s Takeover of Intel",
+          "source": "Wired",
+          "url": "https://www.wired.com/story/inside-trumps-demands-to-another-chips-ceo/",
+          "published": "2026-11-25T10:00:00+00:00"
+        }
+      ],
+      "score": 30.0,
+      "brief": {
+        "what": "1 recent headline mentions Intel. Latest: Not Just Nvidia: Inside Team Trump’s Takeover of Intel",
+        "why": "Signals: 2 headlines, big price move. The stock is down 11.5% this week and down 1.7% over the month.",
+        "watch": "Next earnings expected Thu Jan 28. Results and guidance usually move the stock most.",
         "ai": false
       }
     }
