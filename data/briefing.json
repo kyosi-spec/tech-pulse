@@ -1,307 +1,319 @@
 {
   "weekOf": "2026-12-07",
-  "updated": "2026-12-07T03:28:57+00:00",
+  "updated": "2026-12-08T00:30:38+00:00",
   "summary": [
-    "Tech leads the news with 9 of 25 stories. Top headline: Why it's important to change your PC's thermal paste (and how to know it's time)",
+    "Tech leads the news with 12 of 25 stories. Top headline: Jensen Huang and Nvidia’s Top Lawyer Can’t Get Their Stories Straight",
     "Earnings this week from ORCL, ADBE, AVGO.",
-    "Strongest rumor: Jensen Huang’s ‘I Don’t Recall’ Testimony"
+    "Strongest rumor: DoorDash data breach leaks over 273M users’ addresses"
   ],
   "stories": [
     {
-      "id": "f3786cab61",
-      "topic": "Tech",
-      "kind": "Company",
-      "source": "Engadget",
-      "published": "2026-12-07T01:30:00+00:00",
-      "title": "Why it's important to change your PC's thermal paste (and how to know it's time)",
-      "summary": "One of your PC's most overlooked maintenance tasks can have a bigger impact than you might think, leading to costly repairs and a lot of headache if ignored.",
-      "url": "https://www.engadget.com/2335099/why-its-important-to-change-pc-thermal-paste/",
-      "tickers": []
-    },
-    {
-      "id": "e3d7cdca3c",
-      "topic": "Tech",
-      "kind": "Company",
-      "source": "Engadget",
-      "published": "2026-12-07T01:00:00+00:00",
-      "title": "What is screen discoloration and can it be fixed?",
-      "summary": "Tired of looking at a screen that's tinted yellow or pink? It's time to run some diagnostics to see if it's the display or something in your system's settings.",
-      "url": "https://www.engadget.com/2335037/what-is-screen-discoloration-fixes/",
-      "tickers": []
-    },
-    {
-      "id": "1e5addb620",
-      "topic": "Tech",
-      "kind": "Company",
-      "source": "Engadget",
-      "published": "2026-12-07T00:45:00+00:00",
-      "title": "The one PC part you should never buy used or refurbished",
-      "summary": "There is one PC part you should never buy used or refurbished because the risk is not worth the discount and it may cause long-term damage to your device.",
-      "url": "https://www.engadget.com/2334902/never-buy-used-refurbished-psu-pc-part/",
-      "tickers": []
-    },
-    {
-      "id": "864cfc1d5a",
-      "topic": "Devices",
-      "kind": "Company",
-      "source": "Engadget",
-      "published": "2026-12-07T00:30:00+00:00",
-      "title": "Google Pixel Tag vs. Galaxy SmartTag: How are these smart trackers different?",
-      "summary": "Choosing between the Google Pixel Tag and Samsung Galaxy SmartTag 3? We break down how their designs, battery life, alerts and prices stack up.",
-      "url": "https://www.engadget.com/2334722/google-pixel-tag-vs-galaxy-smarttag-differences/",
-      "tickers": [
-        "GOOGL"
-      ]
-    },
-    {
-      "id": "da6f418512",
-      "topic": "Devices",
-      "kind": "Company",
-      "source": "Engadget",
-      "published": "2026-12-07T00:15:00+00:00",
-      "title": "10 of the coolest Meta Quest apps that could change how you use the headset",
-      "summary": "The Meta Quest is popular for gaming, but it can also help you work out, get immersed in video, relax or even travel around the world with friends.",
-      "url": "https://www.engadget.com/2330846/coolest-meta-quest-apps-change-how-use-headset/",
-      "tickers": []
-    },
-    {
-      "id": "9693da5633",
+      "id": "7fc49f8e23",
       "topic": "Chips",
-      "kind": "Company",
-      "source": "Engadget",
-      "published": "2026-12-07T00:00:00+00:00",
-      "title": "This open-source alternative could give NVIDIA's DLSS a run for its money",
-      "summary": "NVIDIA's DLSS is generally the gold standard for AI-powered upscaling and frame generation, but this new open-source rival is gunning for its crown.",
-      "url": "https://www.engadget.com/2334455/nvidia-dlss-open-source-alternative-apex-compute/",
+      "kind": "Launch",
+      "source": "Wired",
+      "published": "2026-12-08T00:15:08+00:00",
+      "title": "Jensen Huang and Nvidia’s Top Lawyer Can’t Get Their Stories Straight",
+      "summary": "In congressional testimony released Monday, Tim Teter offered a more cautious account than Jensen Huang of Nvidia’s efforts to comply with US export controls.",
+      "url": "https://www.wired.com/story/jensen-huang-and-nvidias-top-lawyer-cant-get-their-stories-straight/",
       "tickers": [
         "NVDA"
       ]
     },
     {
-      "id": "19e757c909",
-      "topic": "Devices",
-      "kind": "Company",
+      "id": "e11869ca6b",
+      "topic": "Tech",
+      "kind": "Launch",
       "source": "Engadget",
-      "published": "2026-12-06T23:45:00+00:00",
-      "title": "4 under-the-radar Samsung Galaxy Watch features you might want to try",
-      "summary": "Samsung Galaxy Watches get new capabilities with every generation, so you may not realize all of the features yours has.",
-      "url": "https://www.engadget.com/2334657/under-the-radar-samsung-galaxy-watch-features-you-should-be-using/",
+      "published": "2026-12-08T00:01:40+00:00",
+      "title": "The first images from the Nancy Grace Roman Space Telescope are incredible",
+      "summary": "NASA originally said that there likely wouldn't be images to share until 2027, so today's release is a welcome surprise.",
+      "url": "https://www.engadget.com/2338864/the-first-images-from-the-nancy-grace-roman-space-telescope-are-incredible/",
       "tickers": []
     },
     {
-      "id": "f43f3fd681",
-      "topic": "Devices",
+      "id": "2d1762ef5f",
+      "topic": "Chips",
       "kind": "Company",
       "source": "Engadget",
-      "published": "2026-12-06T23:30:00+00:00",
-      "title": "iOS vs. Android: How their security approaches differ",
-      "summary": "Android and iOS take their own approaches to security, which affects what you can expect from your phone (and for how long).",
-      "url": "https://www.engadget.com/2335031/ios-vs-android-security-differences/",
-      "tickers": []
+      "published": "2026-12-08T00:00:00+00:00",
+      "title": "Studio drivers vs. Game Ready drivers for your PC: What's the difference?",
+      "summary": "Game Ready and Studio drivers both come from NVIDIA but they aren't built for the same job. Find out which one really deserves a spot on your PC.",
+      "url": "https://www.engadget.com/2335465/studio-drivers-vs-game-ready-drivers-for-pc-differences/",
+      "tickers": [
+        "NVDA"
+      ]
     },
     {
-      "id": "e23edbb6b0",
-      "topic": "Devices",
-      "kind": "Company",
-      "source": "Engadget",
-      "published": "2026-12-06T23:00:00+00:00",
-      "title": "Samsung's One UI 9 update may have slowed your phone down, but there's a fix",
-      "summary": "Did Samsung's One UI 9 update leave your Galaxy phone lagging? Find out why post-update slowdowns happen and how to restore smooth performance.",
-      "url": "https://www.engadget.com/2334559/samsung-one-ui-9-slowed-phone-down-fix/",
-      "tickers": []
-    },
-    {
-      "id": "3a3e2313c8",
+      "id": "1358fcfdf8",
       "topic": "AI",
       "kind": "Company",
-      "source": "Hacker News",
-      "published": "2026-12-06T22:53:09+00:00",
-      "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
-      "summary": "Article URL: https://twitter.com/game00dev/status/2129709935953076495 Comments URL: https://news.ycombinator.com/item?id=50788769 Points: 194 # Comments: 49",
-      "url": "https://twitter.com/game00dev/status/2129709935953076495",
+      "source": "Engadget",
+      "published": "2026-12-07T23:53:28+00:00",
+      "title": "California bill would place third-party safety auditors in major AI companies",
+      "summary": "The Assure Act would also expand the state's AI regulations to cover more companies and model development.",
+      "url": "https://www.engadget.com/2338858/california-bill-would-place-third-party-safety-auditors-in-major-ai-companies/",
       "tickers": []
     },
     {
-      "id": "66b1bd2892",
-      "topic": "Tech",
+      "id": "1bd94a0900",
+      "topic": "Chips",
       "kind": "Company",
-      "source": "Engadget",
-      "published": "2026-12-06T22:30:00+00:00",
-      "title": "4 ways to make your old iPad feel faster",
-      "summary": "Your older iPad might be a bit slower, but it doesn't have to be painfully slow when you put a few tips into practice.",
-      "url": "https://www.engadget.com/2334804/ways-make-old-ipad-feel-faster/",
-      "tickers": []
-    },
-    {
-      "id": "73f6e11393",
-      "topic": "Devices",
-      "kind": "Company",
-      "source": "Engadget",
-      "published": "2026-12-06T22:15:00+00:00",
-      "title": "5 cool apps you should try out on your iPhone Duo",
-      "summary": "Apple's first foldable is only as good as its software. These five iPhone Duo apps go beyond bigger layouts to make the most of the hinge and inner screen.",
-      "url": "https://www.engadget.com/2334619/iphone-duo-cool-apps-to-try/",
+      "source": "The Verge",
+      "published": "2026-12-07T23:51:17+00:00",
+      "title": "Confirmed: Acer and Best Buy’s $1,300 gaming handheld price was too good to be true",
+      "summary": "Were you excited by the possibility of getting today's best handheld gaming processor for $1,300 from Acer, instead of the $1,800 you'd pay for an Intel G3 Extreme-equipped MSI? I'm afraid that's not in the cards - turns out only Acer's first shipment of the Acer Predator Atlas…",
+      "url": "https://www.theverge.com/games/1051715/acer-best-buy-atlas-8-handheld-price-hike",
       "tickers": [
-        "AAPL"
+        "INTC"
       ]
     },
     {
-      "id": "a568e2b172",
+      "id": "ad60ce5d2d",
       "topic": "Devices",
       "kind": "Company",
       "source": "Engadget",
-      "published": "2026-12-06T22:00:00+00:00",
-      "title": "This Pixel Camera feature will make sure you look your best in every photo",
-      "summary": "Getting you or your friends to look your best in a photo can require a ton of retakes, but Google's Pixel phones have a clever AI-powered solution.",
-      "url": "https://www.engadget.com/2334468/google-pixel-best-take-camera-feature/",
-      "tickers": [
-        "GOOGL"
-      ]
-    },
-    {
-      "id": "2c2f0bb3a2",
-      "topic": "Tech",
-      "kind": "Company",
-      "source": "Engadget",
-      "published": "2026-12-06T21:45:00+00:00",
-      "title": "4 ways to test your PC's power supply and find out if it's failing",
-      "summary": "You can't always rely on symptoms to figure out whether you have a faulty PSU or some other component has failed, so these PSU tests can be very useful.",
-      "url": "https://www.engadget.com/2334454/how-to-test-your-pc-power-supply/",
+      "published": "2026-12-07T23:30:00+00:00",
+      "title": "5 handy gadgets you'll want to carry with your laptop",
+      "summary": "These laptop accessories can maximize your efficiency while you're on the go without adding too much bulk to your laptop bag.",
+      "url": "https://www.engadget.com/2335438/handy-gadgets-to-carry-with-laptop/",
       "tickers": []
     },
     {
-      "id": "65a7bc73dd",
-      "topic": "Startups",
+      "id": "41b40d5833",
+      "topic": "AI",
+      "kind": "Company",
+      "source": "TechCrunch",
+      "published": "2026-12-07T23:21:34+00:00",
+      "title": "Instinct and DoorDash team up for agent-led deliveries",
+      "summary": "Want AI to order a burrito for you? A new partnership between Instinct and DoorDash threatens to bring a new level of automation to food delivery.",
+      "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
+      "tickers": []
+    },
+    {
+      "id": "8301322c58",
+      "topic": "Tech",
+      "kind": "Company",
+      "source": "Engadget",
+      "published": "2026-12-07T23:00:00+00:00",
+      "title": "You no longer need to brace yourself for a reboot after a Windows 11 update",
+      "summary": "Why does Windows 11 still force a reboot after major updates? Learn how Patch Tuesday, locked files and kernel changes work.",
+      "url": "https://www.engadget.com/2335263/no-long-brace-yourself-for-windows-11-reboot/",
+      "tickers": []
+    },
+    {
+      "id": "63410f595d",
+      "topic": "Tech",
+      "kind": "Company",
+      "source": "The Verge",
+      "published": "2026-12-07T22:04:32+00:00",
+      "title": "The Verge’s 2026 fitness and wellness gift guide",
+      "summary": "We could all use a hand when it comes to being more mindful about our health and fitness. The holidays provide plenty of reasons to focus on wellness in body and mind, and a good gift can be just the thing to spur a new hobby or support healthy habits. With that in mind, we're…",
+      "url": "https://www.theverge.com/gadgets/1021241/best-fitness-wellness-gifts-2026",
+      "tickers": []
+    },
+    {
+      "id": "68e96e2585",
+      "topic": "Security",
       "kind": "Founder",
       "source": "TechCrunch",
-      "published": "2026-12-06T21:42:49+00:00",
-      "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
-      "summary": "Anything is recommending that its app-building customers migrate to rival Replit.",
-      "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+      "published": "2026-12-07T21:52:18+00:00",
+      "title": "Allstate CEO says widespread tech outage was ‘necessary’ and done ‘intentionally’",
+      "summary": "In an internal video obtained by TechCrunch, Allstate’s leadership discussed security threats but stopped short of confirming a cyberattack.",
+      "url": "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/",
       "tickers": []
     },
     {
-      "id": "2bbf3ab662",
+      "id": "cb820e2212",
       "topic": "Tech",
       "kind": "Company",
       "source": "Engadget",
-      "published": "2026-12-06T21:30:00+00:00",
-      "title": "Why do TVs use HDMI instead of DisplayPort?",
-      "summary": "Wondering why your new TV uses HDMI instead of DisplayPort? Here is why HDMI maintains its iron grip on the living room entertainment market.",
-      "url": "https://www.engadget.com/2334573/why-tvs-use-hdmi-not-displayport/",
-      "tickers": []
-    },
-    {
-      "id": "bcbab2ee92",
-      "topic": "AI",
-      "kind": "Company",
-      "source": "Engadget",
-      "published": "2026-12-06T21:15:00+00:00",
-      "title": "How Google Maps uses AI to forecast traffic",
-      "summary": "Google Maps' ability to predict traffic and suggest alternate routes on the fly unsurprisingly relies on the firm's AI smarts. Here's how it all comes together.",
-      "url": "https://www.engadget.com/2334483/how-google-maps-uses-ai-for-traffic/",
+      "published": "2026-12-07T21:34:05+00:00",
+      "title": "Amazon is beta testing Author Notes in the Kindle app",
+      "summary": "Think directors' commentaries in films, but for your ebooks.",
+      "url": "https://www.engadget.com/2338693/amazon-is-beta-testing-author-notes-in-the-kindle-app/",
       "tickers": [
-        "GOOGL"
+        "AMZN"
       ]
     },
     {
-      "id": "0c3692707f",
+      "id": "70ebbf3062",
       "topic": "Tech",
       "kind": "Company",
-      "source": "TechCrunch",
-      "published": "2026-12-06T21:03:40+00:00",
-      "title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
-      "summary": "This was probably inevitable.",
-      "url": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
+      "source": "The Verge",
+      "published": "2026-12-07T21:27:55+00:00",
+      "title": "The Verge’s favorite holiday gifts that cost $50 or less",
+      "summary": "You've got $50 to spend on a friend or loved one this shopping season, and you're not sure what to spend it on. First off, that's actually really generous of you. While this price tier can sometimes be challenging to shop for - caught between affordable accessories and…",
+      "url": "https://www.theverge.com/gadgets/1023471/best-gifts-under-50-2026",
       "tickers": []
     },
     {
-      "id": "7c30eb2587",
+      "id": "e5f69093c6",
+      "topic": "AI",
+      "kind": "Company",
+      "source": "TechCrunch",
+      "published": "2026-12-07T21:23:35+00:00",
+      "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
+      "summary": "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024.",
+      "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+      "tickers": [
+        "NVDA"
+      ]
+    },
+    {
+      "id": "4b67ca58d9",
+      "topic": "Devices",
+      "kind": "Company",
+      "source": "The Verge",
+      "published": "2026-12-07T21:06:34+00:00",
+      "title": "The Fitbit Edge will now automatically turn off its screen when you’re asleep",
+      "summary": "The Fitbit Edge will now turn off its display when it detects you're asleep, disabling calls, notifications, and its tilt-to-wake feature automatically. \"Auto bedtime mode\" first appeared with the Pixel Watch 3 and will allow you to doze off without creating a dedicated sleep…",
+      "url": "https://www.theverge.com/gadgets/1051572/fitbit-edge-auto-bedtime-mode-update",
+      "tickers": []
+    },
+    {
+      "id": "0e73141fa5",
+      "topic": "Tech",
+      "kind": "Company",
+      "source": "Hacker News",
+      "published": "2026-12-07T21:06:26+00:00",
+      "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
+      "summary": "https://agus.red/writeups/tcp-port-hijack/ Comments URL: https://news.ycombinator.com/item?id=50800677 Points: 325 # Comments: 66",
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
+      "tickers": []
+    },
+    {
+      "id": "a63207b331",
       "topic": "Devices",
       "kind": "Company",
       "source": "Engadget",
-      "published": "2026-12-06T21:00:00+00:00",
-      "title": "The downsides of switching from Fitbit to Apple Watch",
-      "summary": "The Apple Watch is an impressive, do-it-all smartwatch with fitness tracking features, but it might not be a straightforward replacement for your Fitbit.",
-      "url": "https://www.engadget.com/2334456/downsides-switching-from-fitbit-to-apple-watch/",
-      "tickers": [
-        "AAPL"
-      ]
-    },
-    {
-      "id": "de16a3eda4",
-      "topic": "Tech",
-      "kind": "Company",
-      "source": "Engadget",
-      "published": "2026-12-06T20:45:00+00:00",
-      "title": "Broadband speeds in 2001 vs 2026: How much faster are they 25 years later?",
-      "summary": "We're used to getting hundreds of megabits per second from our broadband internet now, but what were things like at the turn of the millennium?",
-      "url": "https://www.engadget.com/2331672/broadband-speeds-how-much-faster-2021-vs-2026/",
+      "published": "2026-12-07T21:00:00+00:00",
+      "title": "How to change the lock screen shortcuts on your Samsung Galaxy phone",
+      "summary": "Tired of your Samsung Galaxy phone's default lock screen shortcuts? Here's how to customize those corner buttons and add more options.",
+      "url": "https://www.engadget.com/2335282/how-to-change-samsung-galaxy-lock-screen-shortcuts/",
       "tickers": []
     },
     {
-      "id": "aff0e0e5e9",
+      "id": "9af7ff544a",
       "topic": "Tech",
       "kind": "Company",
-      "source": "Engadget",
-      "published": "2026-12-06T20:30:00+00:00",
-      "title": "How to clear the cache on Instagram",
-      "summary": "If unchecked long enough, Instagram can eat up many gigabytes of storage. Here's how to clear IG's cache and that of its built-in web browser.",
-      "url": "https://www.engadget.com/2334032/how-to-clear-cache-instagram/",
+      "source": "The Verge",
+      "published": "2026-12-07T20:22:14+00:00",
+      "title": "Amazon’s Echo Time is back down to its Black Friday price",
+      "summary": "Amazon has brought back many Black Friday deals on its Echo smart speakers and displays, taking up to 59 percent off the Echo Spot smart alarm clock, the latest Echo Show 8, and other Alexa-enabled devices. One of the most notable discounts is on the new Echo Time, which is once…",
+      "url": "https://www.theverge.com/gadgets/1051416/amazon-echo-time-smart-alarm-clock-deal-sale",
       "tickers": [
-        "META"
+        "AMZN"
       ]
     },
     {
-      "id": "066684ea89",
-      "topic": "Chips",
+      "id": "90f61459b8",
+      "topic": "AI",
       "kind": "Company",
       "source": "TechCrunch",
-      "published": "2026-12-06T20:29:22+00:00",
-      "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
-      "summary": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia.",
-      "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
-      "tickers": [
-        "NVDA"
-      ]
-    },
-    {
-      "id": "875aba72d2",
-      "topic": "AI",
-      "kind": "Company",
-      "source": "Hacker News",
-      "published": "2026-12-06T20:29:13+00:00",
-      "title": "NSA weighing restrictions on AI-powered cryptography work",
-      "summary": "Article URL: https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/ Comments URL: https://news.ycombinator.com/item?id=50787397 Points: 188 # Comments: 163",
-      "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
+      "published": "2026-12-07T20:00:00+00:00",
+      "title": "Suno wants to redefine what counts as AI-generated music with new label",
+      "summary": "The new label doesn't indicate that there was no or minimal use of AI in the creation process.",
+      "url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
       "tickers": []
     },
     {
-      "id": "708dc07e99",
+      "id": "be1a84c95e",
+      "topic": "Tech",
+      "kind": "Company",
+      "source": "The Verge",
+      "published": "2026-12-07T19:58:19+00:00",
+      "title": "Kindle books are getting author commentaries",
+      "summary": "Amazon's new Author Notes feature shows comments from the author in your Kindle books, like their favorite quotes or their inspiration for a scene. A few books that have the notes already include Verity by Colleen Hoover, The Silent Patient by Alex Michaelides, The Alchemist by…",
+      "url": "https://www.theverge.com/tech/1051506/amazon-kindle-author-notes-commentaries",
+      "tickers": [
+        "AMZN"
+      ]
+    },
+    {
+      "id": "b3603e06d4",
+      "topic": "Tech",
+      "kind": "Company",
+      "source": "TechCrunch",
+      "published": "2026-12-07T19:56:22+00:00",
+      "title": "Meet the quantum diamond microscope — it could soon peer inside your brain",
+      "summary": "Lucid Matter is developing a quantum diamond microscope capable of detecting electrical signals inside the brain with unprecedented speed.",
+      "url": "https://techcrunch.com/2026/12/07/meet-the-quantum-diamond-microscope-it-could-soon-peer-inside-your-brain/",
+      "tickers": []
+    },
+    {
+      "id": "3b8b3cb4f2",
+      "topic": "Tech",
+      "kind": "Company",
+      "source": "Hacker News",
+      "published": "2026-12-07T19:49:54+00:00",
+      "title": "Cohere Transcribe 2: Open-Weight Speech Recognition",
+      "summary": "Article URL: https://cohere.com/blog/transcribe-2 Comments URL: https://news.ycombinator.com/item?id=50799662 Points: 209 # Comments: 77",
+      "url": "https://cohere.com/blog/transcribe-2",
+      "tickers": []
+    },
+    {
+      "id": "b3d524da9a",
       "topic": "Chips",
       "kind": "Company",
-      "source": "Hacker News",
-      "published": "2026-12-06T20:21:36+00:00",
-      "title": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
-      "summary": "Article URL: https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi Comments URL: https://news.ycombinator.com/item?id=50787332 Points: 501 # Comments: 299",
-      "url": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
-      "tickers": [
-        "NVDA"
-      ]
+      "source": "Engadget",
+      "published": "2026-12-07T19:30:00+00:00",
+      "title": "Buying a used GPU? Here's what you should look out for",
+      "summary": "Looking to save money on a high-end graphics card? Learn how to spot fake chipsets, check for warranty coverage and avoid heat-damaged GPUs.",
+      "url": "https://www.engadget.com/2335305/buying-used-gpu-what-to-look-for/",
+      "tickers": []
     },
     {
-      "id": "4118a89515",
-      "topic": "AI",
-      "kind": "Company",
-      "source": "Engadget",
-      "published": "2026-12-06T20:15:00+00:00",
-      "title": "Why you should never dock your Nintendo Switch 2 without a screen protector",
-      "summary": "The Switch 2 is a big upgrade over the original model, but can still fall victim to scratches in a similar way.",
-      "url": "https://www.engadget.com/2334412/nintendo-switch-2-docking-without-screen-protector-warning/",
+      "id": "db25910405",
+      "topic": "Devices",
+      "kind": "Launch",
+      "source": "The Verge",
+      "published": "2026-12-07T19:04:46+00:00",
+      "title": "The PlayStation 5 is back in stock",
+      "summary": "The monumental release of GTA VI has diminished the supply of consoles available at MSRP. Plenty of stores are happy to sell you one for hundreds more than they should cost. The digital edition console was back in stock at Sony's PS Direct site for $599.99, its current MSRP, but…",
+      "url": "https://www.theverge.com/games/1048488/playstation-5-restock-where-to-buy",
       "tickers": []
+    },
+    {
+      "id": "e29a694f30",
+      "topic": "Tech",
+      "kind": "Company",
+      "source": "Hacker News",
+      "published": "2026-12-07T18:46:09+00:00",
+      "title": "Thank You HN: Six Years of Mathematics",
+      "summary": "Six years ago, the HN comment https://news.ycombinator.com/item?id=22407624 inspired me to sign up for a mathematics module at the Open University, Milton Keynes, United Kingdom. I had a full-time job and had been away from formal education for 15 years. I took up the study of…",
+      "url": "https://news.ycombinator.com/item?id=50798828",
+      "tickers": []
+    },
+    {
+      "id": "4dd4f4342d",
+      "topic": "Tech",
+      "kind": "Launch",
+      "source": "TechCrunch",
+      "published": "2026-12-07T18:39:09+00:00",
+      "title": "Wing and DoorDash ramp up as drone delivery goes mainstream",
+      "summary": "Alphabet-owned Wing and DoorDash are expanding their drone delivery partnership once again — this time announcing plans to launch in 50 communities across 10 major U.S. metropolitan areas in 2027.",
+      "url": "https://techcrunch.com/2026/12/07/wing-and-doordash-ramp-up-as-drone-delivery-goes-mainstream/",
+      "tickers": [
+        "GOOGL"
+      ]
     }
   ],
   "rumors": [
+    {
+      "id": "f3e5372248",
+      "topic": "Security",
+      "status": "Just surfaced",
+      "title": "DoorDash data breach leaks over 273M users’ addresses",
+      "detail": "Data breach notification service Have I Been Pwned received a copy of the stolen data, which contained names, home and email addresses, and phone numbers.",
+      "url": "https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/",
+      "sources": 2,
+      "mentions": 2,
+      "credible": 2,
+      "days": 0,
+      "tickers": [],
+      "score": 29
+    },
     {
       "id": "a483d6c147",
       "topic": "Tech",
@@ -310,83 +322,69 @@
       "detail": "This week on “Uncanny Valley,” we tackle the Nvidia CEO’s congressional hearings, the false rumors that Anthropic broke encryption, and the earthquakes and storms that hit LA.",
       "url": "https://www.wired.com/story/uncanny-valley-podcast-jensen-huangs-i-dont-recall-testimony/",
       "sources": 1,
-      "mentions": 4,
+      "mentions": 2,
       "credible": 1,
-      "days": 3,
+      "days": 4,
       "tickers": [],
-      "score": 21
+      "score": 18
     },
     {
-      "id": "8f7267cc79",
-      "topic": "AI",
-      "status": "Unconfirmed",
-      "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
-      "detail": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
-      "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
-      "sources": 1,
-      "mentions": 1,
-      "credible": 1,
-      "days": 2,
-      "tickers": [],
-      "score": 15
-    },
-    {
-      "id": "a4c11ad227",
-      "topic": "Tech",
+      "id": "933725bca5",
+      "topic": "Chips",
       "status": "Just surfaced",
-      "title": "Trump reportedly used TikTok settlement to fund DC arch and ballroom projects",
-      "detail": "The New York Times is reporting that the Trump administration used $300 million from the TikTok settlement to fund its dramatic remaking of DC, including the stalled arch project and the White House ballroom. The Times notes that these sorts of settlements are normally either…",
-      "url": "https://www.theverge.com/policy/1051105/trump-tiktok-settlement-fund-dc-makeover",
+      "title": "Intel's rumored 52-core CPU could beat AMD at its own game",
+      "detail": "Rumors about Intel's Nova Lake desktop chips are heating up ahead of CES, and the leaked specs have PC gamers wondering what AMD will do next.",
+      "url": "https://www.engadget.com/2338132/intel-new-rumored-52-core-cpu-beat-amd/",
       "sources": 1,
       "mentions": 1,
       "credible": 1,
       "days": 0,
-      "tickers": [],
+      "tickers": [
+        "AMD",
+        "INTC"
+      ],
       "score": 15
     },
     {
-      "id": "94e766f257",
-      "topic": "Tech",
+      "id": "87f86d8e7b",
+      "topic": "Chips",
       "status": "Just surfaced",
-      "title": "A Wave of Data Leaks in Japan Comes from a Single Marketing Tool",
-      "detail": "Article URL: https://unseen-japan.com/karte-data-leak-japan-banks/ Comments URL: https://news.ycombinator.com/item?id=50788834 Points: 44 # Comments: 8",
-      "url": "https://unseen-japan.com/karte-data-leak-japan-banks/",
+      "title": "NVIDIA's agreement with a Chinese regulator reportedly ran deeper than Huang's testimony let on",
+      "detail": "Huang repeatedly told Congress the US should have \"first and most\" access to NVIDIA's AI chips.",
+      "url": "https://www.engadget.com/2338835/nvidias-agreement-with-a-chinese-regulator-ran-deeper-than-huangs-testimony-let-on/",
       "sources": 1,
       "mentions": 1,
-      "credible": 0,
+      "credible": 1,
       "days": 0,
-      "tickers": [],
-      "score": 8
+      "tickers": [
+        "NVDA"
+      ],
+      "score": 15
     }
   ],
   "watchlist": [
     {
       "ticker": "ORCL",
       "name": "Oracle",
-      "price": 97.52,
-      "changePct": -9.0,
-      "monthChangePct": -21.2,
+      "price": 94.8,
+      "changePct": -14.2,
+      "monthChangePct": -17.7,
       "catalyst": "Earnings report",
       "when": "Mon",
       "signals": [
         "Earnings",
-        "Big price move",
-        "Volume up"
+        "Big price move"
       ],
       "spark": [
-        103.88,
         107.13,
         110.44,
         109.23,
         107.19,
         107.69,
-        97.52
+        97.52,
+        94.8
       ],
       "history": [
-        {
-          "d": "2026-11-04",
-          "c": 123.73
-        },
         {
           "d": "2026-11-05",
           "c": 115.16
@@ -470,14 +468,18 @@
         {
           "d": "2026-12-04",
           "c": 97.52
+        },
+        {
+          "d": "2026-12-07",
+          "c": 94.8
         }
       ],
       "earnings": "2026-12-14",
       "headlines": [],
-      "score": 62.3,
+      "score": 61.1,
       "brief": {
         "what": "No major headlines about Oracle in the last two weeks.",
-        "why": "Signals: earnings, big price move, volume up. The stock is down 9.0% this week and down 21.2% over the month.",
+        "why": "Signals: earnings, big price move. The stock is down 14.2% this week and down 17.7% over the month.",
         "watch": "Next earnings expected Mon Dec 14. Results and guidance usually move the stock most.",
         "ai": false
       }
@@ -485,9 +487,9 @@
     {
       "ticker": "ADBE",
       "name": "Adobe",
-      "price": 218.6,
-      "changePct": -6.9,
-      "monthChangePct": -12.0,
+      "price": 214.91,
+      "changePct": -5.1,
+      "monthChangePct": -12.8,
       "catalyst": "Earnings report",
       "when": "Wed",
       "signals": [
@@ -495,19 +497,15 @@
         "Big price move"
       ],
       "spark": [
-        232.83,
         234.79,
         226.43,
         223.14,
         222.81,
         217.81,
-        218.6
+        218.6,
+        214.91
       ],
       "history": [
-        {
-          "d": "2026-11-04",
-          "c": 248.48
-        },
         {
           "d": "2026-11-05",
           "c": 246.44
@@ -591,14 +589,18 @@
         {
           "d": "2026-12-04",
           "c": 218.6
+        },
+        {
+          "d": "2026-12-07",
+          "c": 214.91
         }
       ],
       "earnings": "2026-12-09",
       "headlines": [],
-      "score": 54.7,
+      "score": 50.9,
       "brief": {
         "what": "No major headlines about Adobe in the last two weeks.",
-        "why": "Signals: earnings, big price move. The stock is down 6.9% this week and down 12.0% over the month.",
+        "why": "Signals: earnings, big price move. The stock is down 5.1% this week and down 12.8% over the month.",
         "watch": "Next earnings expected Wed Dec 9. Results and guidance usually move the stock most.",
         "ai": false
       }
@@ -606,29 +608,25 @@
     {
       "ticker": "NVDA",
       "name": "NVIDIA",
-      "price": 138.81,
-      "changePct": -7.6,
-      "monthChangePct": -30.5,
-      "catalyst": "This open-source alternative could give NVIDIA's DLSS a run for its money",
+      "price": 130.87,
+      "changePct": -14.1,
+      "monthChangePct": -27.8,
+      "catalyst": "Jensen Huang and Nvidia’s Top Lawyer Can’t Get Their Stories Straight",
       "when": "In the news",
       "signals": [
-        "10 headlines",
+        "8 headlines",
         "Big price move"
       ],
       "spark": [
-        149.06,
         150.25,
         152.31,
         156.42,
         151.72,
         150.57,
-        138.81
+        138.81,
+        130.87
       ],
       "history": [
-        {
-          "d": "2026-11-04",
-          "c": 199.81
-        },
         {
           "d": "2026-11-05",
           "c": 181.31
@@ -712,39 +710,37 @@
         {
           "d": "2026-12-04",
           "c": 138.81
+        },
+        {
+          "d": "2026-12-07",
+          "c": 130.87
         }
       ],
       "earnings": "2027-02-24",
       "headlines": [
         {
-          "title": "This open-source alternative could give NVIDIA's DLSS a run for its money",
-          "source": "Engadget",
-          "url": "https://www.engadget.com/2334455/nvidia-dlss-open-source-alternative-apex-compute/",
-          "published": "2026-12-07T00:00:00+00:00"
+          "title": "Jensen Huang and Nvidia’s Top Lawyer Can’t Get Their Stories Straight",
+          "source": "Wired",
+          "url": "https://www.wired.com/story/jensen-huang-and-nvidias-top-lawyer-cant-get-their-stories-straight/",
+          "published": "2026-12-08T00:15:08+00:00"
+        },
+        {
+          "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+          "published": "2026-12-07T21:23:35+00:00"
+        },
+        {
+          "title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
+          "source": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+          "published": "2026-12-07T18:26:12+00:00"
         },
         {
           "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
           "source": "TechCrunch",
           "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
           "published": "2026-12-06T20:29:22+00:00"
-        },
-        {
-          "title": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
-          "source": "Hacker News",
-          "url": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
-          "published": "2026-12-06T20:21:36+00:00"
-        },
-        {
-          "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
-          "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
-          "published": "2026-12-05T01:29:08+00:00"
-        },
-        {
-          "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
-          "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
-          "published": "2026-12-04T18:52:15+00:00"
         },
         {
           "title": "Not Just Nvidia: Inside Team Trump’s Takeover of Intel",
@@ -757,18 +753,12 @@
           "source": "Wired",
           "url": "https://www.wired.com/story/11-things-jensen-huang-actually-said-at-his-first-all-hands-back-at-nvidia/",
           "published": "2026-11-24T19:33:23+00:00"
-        },
-        {
-          "title": "Inside Nvidia, Not Everyone Is Celebrating Jensen Huang’s Return",
-          "source": "Wired",
-          "url": "https://www.wired.com/story/inside-nvidia-not-everyone-is-celebrating-jensen-huangs-return/",
-          "published": "2026-11-24T01:35:38+00:00"
         }
       ],
-      "score": 45.2,
+      "score": 50.0,
       "brief": {
-        "what": "8 recent headlines mention NVIDIA. Latest: This open-source alternative could give NVIDIA's DLSS a run for its money",
-        "why": "Signals: 10 headlines, big price move. The stock is down 7.6% this week and down 30.5% over the month.",
+        "what": "6 recent headlines mention NVIDIA. Latest: Jensen Huang and Nvidia’s Top Lawyer Can’t Get Their Stories Straight There is also a rumor making the rounds: NVIDIA's agreement with a Chinese regulator reportedly ran deeper than Huang's testimony let on",
+        "why": "Signals: 8 headlines, big price move. The stock is down 14.1% this week and down 27.8% over the month.",
         "watch": "Next earnings expected Wed Feb 24. Results and guidance usually move the stock most.",
         "ai": false
       }
@@ -776,28 +766,24 @@
     {
       "ticker": "AVGO",
       "name": "Broadcom",
-      "price": 317.18,
-      "changePct": 1.5,
-      "monthChangePct": -2.6,
+      "price": 310.22,
+      "changePct": -4.3,
+      "monthChangePct": 6.4,
       "catalyst": "Earnings report",
       "when": "Wed",
       "signals": [
         "Earnings"
       ],
       "spark": [
-        300.86,
         312.34,
         324.3,
         341.86,
         340.36,
         344.08,
-        317.18
+        317.18,
+        310.22
       ],
       "history": [
-        {
-          "d": "2026-11-04",
-          "c": 325.48
-        },
         {
           "d": "2026-11-05",
           "c": 291.53
@@ -881,148 +867,148 @@
         {
           "d": "2026-12-04",
           "c": 317.18
+        },
+        {
+          "d": "2026-12-07",
+          "c": 310.22
         }
       ],
       "earnings": "2026-12-09",
       "headlines": [],
-      "score": 43.1,
+      "score": 48.7,
       "brief": {
         "what": "No major headlines about Broadcom in the last two weeks.",
-        "why": "Signals: earnings. The stock is up 1.5% this week and down 2.6% over the month.",
+        "why": "Signals: earnings. The stock is down 4.3% this week and up 6.4% over the month.",
         "watch": "Next earnings expected Wed Dec 9. Results and guidance usually move the stock most.",
         "ai": false
       }
     },
     {
-      "ticker": "GOOGL",
-      "name": "Alphabet",
-      "price": 285.39,
-      "changePct": 3.8,
-      "monthChangePct": -1.2,
-      "catalyst": "Google Pixel Tag vs. Galaxy SmartTag: How are these smart trackers different?",
+      "ticker": "TSLA",
+      "name": "Tesla",
+      "price": 368.12,
+      "changePct": -11.0,
+      "monthChangePct": 7.1,
+      "catalyst": "SpaceX and Tesla have ended those merger talks",
       "when": "In the news",
       "signals": [
-        "4 headlines"
+        "3 headlines",
+        "Big price move",
+        "Volume up"
       ],
       "spark": [
-        273.1,
-        274.96,
-        295.16,
-        299.98,
-        291.63,
-        291.71,
-        285.39
+        400.0,
+        413.73,
+        424.46,
+        424.59,
+        424.76,
+        410.65,
+        368.12
       ],
       "history": [
         {
-          "d": "2026-11-04",
-          "c": 288.93
-        },
-        {
           "d": "2026-11-05",
-          "c": 282.57
+          "c": 343.69
         },
         {
           "d": "2026-11-06",
-          "c": 284.78
+          "c": 358.22
         },
         {
           "d": "2026-11-09",
-          "c": 288.15
+          "c": 378.05
         },
         {
           "d": "2026-11-10",
-          "c": 287.38
+          "c": 379.78
         },
         {
           "d": "2026-11-11",
-          "c": 293.45
+          "c": 390.84
         },
         {
           "d": "2026-11-12",
-          "c": 298.7
+          "c": 397.45
         },
         {
           "d": "2026-11-13",
-          "c": 295.77
+          "c": 390.22
         },
         {
           "d": "2026-11-16",
-          "c": 283.72
+          "c": 379.74
         },
         {
           "d": "2026-11-17",
-          "c": 280.2
+          "c": 380.11
         },
         {
           "d": "2026-11-18",
-          "c": 282.44
+          "c": 383.72
         },
         {
           "d": "2026-11-19",
-          "c": 272.66
+          "c": 374.41
         },
         {
           "d": "2026-11-20",
-          "c": 265.29
+          "c": 345.82
         },
         {
           "d": "2026-11-23",
-          "c": 282.1
+          "c": 385.46
         },
         {
           "d": "2026-11-24",
-          "c": 279.05
+          "c": 384.68
         },
         {
           "d": "2026-11-25",
-          "c": 273.1
+          "c": 380.14
         },
         {
           "d": "2026-11-27",
-          "c": 274.96
+          "c": 400.0
         },
         {
           "d": "2026-11-30",
-          "c": 295.16
+          "c": 413.73
         },
         {
           "d": "2026-12-01",
-          "c": 299.98
+          "c": 424.46
         },
         {
           "d": "2026-12-02",
-          "c": 291.63
+          "c": 424.59
         },
         {
           "d": "2026-12-03",
-          "c": 291.71
+          "c": 424.76
         },
         {
           "d": "2026-12-04",
-          "c": 285.39
-        }
-      ],
-      "earnings": "2027-02-03",
-      "headlines": [
-        {
-          "title": "Google Pixel Tag vs. Galaxy SmartTag: How are these smart trackers different?",
-          "source": "Engadget",
-          "url": "https://www.engadget.com/2334722/google-pixel-tag-vs-galaxy-smarttag-differences/",
-          "published": "2026-12-07T00:30:00+00:00"
+          "c": 410.65
         },
         {
-          "title": "How Google Maps uses AI to forecast traffic",
-          "source": "Engadget",
-          "url": "https://www.engadget.com/2334483/how-google-maps-uses-ai-for-traffic/",
-          "published": "2026-12-06T21:15:00+00:00"
+          "d": "2026-12-07",
+          "c": 368.12
         }
       ],
-      "score": 27.6,
+      "earnings": "2027-01-27",
+      "headlines": [
+        {
+          "title": "SpaceX and Tesla have ended those merger talks",
+          "source": "Engadget",
+          "url": "https://www.engadget.com/2338102/spacex-and-tesla-have-ended-those-merger-talks/",
+          "published": "2026-12-07T17:13:57+00:00"
+        }
+      ],
+      "score": 41.4,
       "brief": {
-        "what": "2 recent headlines mention Alphabet. Latest: Google Pixel Tag vs. Galaxy SmartTag: How are these smart trackers different?",
-        "why": "Signals: 4 headlines. The stock is up 3.8% this week and down 1.2% over the month.",
-        "watch": "Next earnings expected Wed Feb 3. Results and guidance usually move the stock most.",
+        "what": "1 recent headline mentions Tesla. Latest: SpaceX and Tesla have ended those merger talks",
+        "why": "Signals: 3 headlines, big price move, volume up. The stock is down 11.0% this week and up 7.1% over the month.",
+        "watch": "Next earnings expected Wed Jan 27. Results and guidance usually move the stock most.",
         "ai": false
       }
     }
