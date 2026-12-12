@@ -1,307 +1,304 @@
 {
   "weekOf": "2026-12-07",
-  "updated": "2026-12-11T04:23:30+00:00",
+  "updated": "2026-12-12T04:10:46+00:00",
   "summary": [
-    "Tech leads the news with 9 of 25 stories. Top headline: Big Walk developer says ‘Free Palestine’ and calls for Xbox boycott at The Game Awards",
-    "Earnings this week from ORCL, MU.",
+    "Tech leads the news with 16 of 25 stories. Top headline: Zoox co-founder’s newest project is a shape-shifting delivery robot",
+    "Earnings this week from MU, ORCL.",
     "Strongest rumor: Jensen Huang tells lawmakers what NVIDIA plans to do about chips being diverted to China"
   ],
   "stories": [
     {
-      "id": "b584f71948",
-      "topic": "Tech",
-      "kind": "Company",
-      "source": "The Verge",
-      "published": "2026-12-11T02:57:18+00:00",
-      "title": "Big Walk developer says ‘Free Palestine’ and calls for Xbox boycott at The Game Awards",
-      "summary": "Big Walk games studio House House just won the Games for Impact award at The Game Awards, and developer Jake Strasser had a message for the crowd that received 25 seconds of applause: \"Free Palestine.\" After giving the audience nearly half a minute to clap and shout, he added a…",
-      "url": "https://www.theverge.com/news/1054482/big-walk-developer-says-free-palestine-and-calls-for-xbox-boycott-at-the-game-awards",
-      "tickers": []
-    },
-    {
-      "id": "2813dd6d67",
-      "topic": "Tech",
-      "kind": "Launch",
-      "source": "The Verge",
-      "published": "2026-12-11T01:59:20+00:00",
-      "title": "Fallout season 3 streams in the summer",
-      "summary": "It's looking like a post-apocalyptic summer in 2027. Amazon revealed that season 3 of its live-action Fallout series will debut next summer, and we also got a very brief teaser trailer hinting at what's in store. It's less than a minute long, but the clip shows the main cast of…",
-      "url": "https://www.theverge.com/entertainment/1054431/fallout-season-3-trailer-amazon-prime-video",
-      "tickers": [
-        "AMZN"
-      ]
-    },
-    {
-      "id": "bae0ce97d7",
-      "topic": "Tech",
-      "kind": "Launch",
-      "source": "The Verge",
-      "published": "2026-12-11T01:29:29+00:00",
-      "title": "The next BioShock is a new shooter called Memento Mori",
-      "summary": "BioShock is back in a big way. At The Game Awards, 2K announced details about two upcoming BioShock titles: a new game called BioShock Memento Mori and a remake of the original that kicked off the franchise. Memento Mori doesn't have a release window, but the remake is set to…",
-      "url": "https://www.theverge.com/games/1054313/bioshock-memento-mori-remake",
-      "tickers": []
-    },
-    {
-      "id": "d9d656b6b6",
-      "topic": "Chips",
-      "kind": "Company",
-      "source": "TechCrunch",
-      "published": "2026-12-11T00:55:42+00:00",
-      "title": "Nvidia’s stock gives back its Huang bump entirely",
-      "summary": "Jensen Huang received a hero's welcome on Nov. 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it.",
-      "url": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
-      "tickers": [
-        "NVDA"
-      ]
-    },
-    {
-      "id": "7ec766921a",
-      "topic": "Tech",
-      "kind": "Company",
-      "source": "The Verge",
-      "published": "2026-12-11T00:30:00+00:00",
-      "title": "The Game Awards 2026: All the biggest news and trailers",
-      "summary": "The beginning of December is a time for holiday shopping, prepping for some well-earned time off, and a multihour show full of video game reveals. That’s right, it’s The Game Awards. Geoff Keighley’s annual extravaganza is ostensibly a place to celebrate the last year in games…",
-      "url": "https://www.theverge.com/entertainment/1053900/the-game-awards-2026-news-trailers-announcements",
-      "tickers": []
-    },
-    {
-      "id": "dc29c84f23",
-      "topic": "Chips",
-      "kind": "Company",
-      "source": "Wired",
-      "published": "2026-12-11T00:00:13+00:00",
-      "title": "The Real Questions About America’s Chip War With China Are Getting Lost in the Nvidia Spectacle",
-      "summary": "Washington is outraged that advanced AI chips are being smuggled into China. But there’s far less debate happening about why keeping them out matters.",
-      "url": "https://www.wired.com/story/the-nvidia-scandal-is-derailing-the-debate-over-us-chip-controls-on-china/",
-      "tickers": [
-        "NVDA"
-      ]
-    },
-    {
-      "id": "69eb0604c7",
-      "topic": "Chips",
-      "kind": "Founder",
-      "source": "Wired",
-      "published": "2026-12-10T23:21:20+00:00",
-      "title": "Jensen Huang’s Classified Testimony Enrages Members of House Intel Committee",
-      "summary": "“There are days in this job where you get sick to your stomach,” said Republican Pat Fallon following the Nvidia CEO’s closed-door testimony.",
-      "url": "https://www.wired.com/story/jensen-huangs-classified-testimony-enrages-members-of-house-intel-committee/",
-      "tickers": [
-        "NVDA",
-        "INTC"
-      ]
-    },
-    {
-      "id": "24c9c0a216",
-      "topic": "Tech",
-      "kind": "Launch",
-      "source": "TechCrunch",
-      "published": "2026-12-10T23:08:36+00:00",
-      "title": "It shouldn’t be this easy to launch an online smear campaign",
-      "summary": "The weird beef between Bitcoiners and Cloudflare on X has had some real-world consequences. It really should not be so easy to fabricate a panic like this.",
-      "url": "https://techcrunch.com/2026/12/10/it-shouldnt-be-this-easy-to-launch-an-online-smear-campaign/",
-      "tickers": [
-        "NET"
-      ]
-    },
-    {
-      "id": "26ad7d251e",
-      "topic": "Tech",
-      "kind": "Founder",
-      "source": "TechCrunch",
-      "published": "2026-12-10T22:56:36+00:00",
-      "title": "StrictlyVC’s going to the Googleplex: Join Astro Teller and Gideon Yu February 4",
-      "summary": "On February 4, our StrictlyVC event series returns with Astro Teller and Gideon Yu at the Googleplex.",
-      "url": "https://techcrunch.com/2026/12/10/strictlyvcs-going-to-the-googleplex-join-astro-teller-and-gideon-yu-february-4/",
-      "tickers": []
-    },
-    {
-      "id": "f1aaa6e444",
+      "id": "131df212f8",
       "topic": "AI",
       "kind": "Founder",
-      "source": "Engadget",
-      "published": "2026-12-10T22:50:58+00:00",
-      "title": "Meta is banning a Muse rival from WhatsApp in the US and most other countries, founder says",
-      "summary": "The company says it doesn't allow \"general purpose AI assistants\" like Instinct to use its platform.",
-      "url": "https://www.engadget.com/2342919/meta-is-banning-instinct-from-whatsapp-in-the-us-and-most-other-countries-founder-says/",
-      "tickers": []
-    },
-    {
-      "id": "5eff8584f4",
-      "topic": "Startups",
-      "kind": "Founder",
       "source": "TechCrunch",
-      "published": "2026-12-10T22:26:15+00:00",
-      "title": "Runlayer nabs $90M from Iconiq, Satya Nadella, and Mustafa Suleyman",
-      "summary": "This was a preemptive round that came together in under a week, according to Runlayer. It's the startup's third round in a year, bringing its total funding to $132 million.",
-      "url": "https://techcrunch.com/2026/12/10/runlayer-nabs-90m-from-iconiq-satya-nadella-and-mustafa-suleyman/",
+      "published": "2026-12-12T00:11:21+00:00",
+      "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
+      "summary": "Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers.",
+      "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
       "tickers": []
     },
     {
-      "id": "5a8b46118f",
-      "topic": "Tech",
-      "kind": "Launch",
-      "source": "The Verge",
-      "published": "2026-12-10T22:01:48+00:00",
-      "title": "The Odyssey 4K Blu-ray is supposed to look that way",
-      "summary": "Christopher Nolan isn't a stranger to criticism when it comes to the choices made for the disc releases of his films. Even some theatrical decisions have sent the internet into rage: Tenet's dialogue was criticized for being low in the mix, and I remember missing most of what…",
-      "url": "https://www.theverge.com/tech/1053988/odyssey-4k-blu-ray-look-is-deliberate-choice",
-      "tickers": []
-    },
-    {
-      "id": "8b03782b38",
-      "topic": "AI",
-      "kind": "Launch",
-      "source": "The Verge",
-      "published": "2026-12-10T21:59:56+00:00",
-      "title": "The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude",
-      "summary": "Apple now lets HomeView users talk with third-party AI chatbots like ChatGPT, Gemini, and Claude thanks to HomeView Software Version 27.3, which launched today as the first major software update for the recently-released smart display, as reported by 9to5Mac. As part of the…",
-      "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
-      "tickers": [
-        "AAPL"
-      ]
-    },
-    {
-      "id": "cab6a6b679",
-      "topic": "Policy",
-      "kind": "Company",
-      "source": "TechCrunch",
-      "published": "2026-12-10T21:58:08+00:00",
-      "title": "Rocket Money promised subscription savings — now it’s paying $27.5M to settle FTC claims",
-      "summary": "The app that helps consumers cancel unwanted subscriptions allegedly required users to navigate as many as 15 screens to cancel its own.",
-      "url": "https://techcrunch.com/2026/12/10/rocket-money-promised-subscription-savings-now-its-paying-27-5m-to-settle-ftc-claims/",
-      "tickers": []
-    },
-    {
-      "id": "215a80b824",
-      "topic": "Devices",
-      "kind": "Company",
-      "source": "The Verge",
-      "published": "2026-12-10T21:57:50+00:00",
-      "title": "The PlayStation 5 is back in stock, likely for a very limited time (update: sold out)",
-      "summary": "Editor’s note, December 10th: Both Sony and Amazon appear to have sold out of the PlayStation 5 Digital Edition, at least for the time being. Sony’s PlayStation 5 has been very difficult to find in stock this season. You can blame RAMageddon, which was a factor in the consoles’…",
-      "url": "https://www.theverge.com/gadgets/1053926/sony-playstation-5-digital-edition-pro-restock-holiday-2026",
-      "tickers": [
-        "AMZN"
-      ]
-    },
-    {
-      "id": "ee06703f32",
-      "topic": "Chips",
-      "kind": "Founder",
-      "source": "The Verge",
-      "published": "2026-12-10T21:28:16+00:00",
-      "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
-      "summary": "Nvidia CEO Jensen Huang says the company will adopt a new compliance policy in response to concerns about chip smuggling. In remarks prepared for a closed-door hearing before the US House Intelligence Committee, Huang says Nvidia will \"retain ownership\" of the computer systems…",
-      "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
-      "tickers": [
-        "NVDA"
-      ]
-    },
-    {
-      "id": "5d2c613419",
-      "topic": "Devices",
-      "kind": "Company",
-      "source": "Engadget",
-      "published": "2026-12-10T21:23:25+00:00",
-      "title": "The Playdate crank is the absurd new way to scroll through your Bluesky and Mastodon feeds",
-      "summary": "A developer created a social media app for the teeny console.",
-      "url": "https://www.engadget.com/2342798/the-playdate-crank-is-the-absurd-new-way-to-scroll-through-your-bluesky-and-mastodon-feeds/",
-      "tickers": []
-    },
-    {
-      "id": "2bbabcecbf",
+      "id": "c28c5b6e96",
       "topic": "AI",
       "kind": "Company",
-      "source": "TechCrunch",
-      "published": "2026-12-10T21:14:59+00:00",
-      "title": "Google engineer resigns over ‘reckless pace of AI development’",
-      "summary": "After 14 years at Google, engineer Jeff Klingner has publicly resigned over the firm's break with its stance on building AI weapons and its \"reckless pace of AI development.\"",
-      "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
+      "source": "The Verge",
+      "published": "2026-12-11T23:13:05+00:00",
+      "title": "Google’s SynthID Detector is checking for C2PA metadata now",
+      "summary": "Now Google's SynthID Detector can also spot C2PA content credentials, to flag more instances of AI-generated or AI-edited media, and give background on how it was made. SynthID is a Google-developed watermarking approach that can indicate if an upload was made or edited with AI…",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
       "tickers": [
         "GOOGL"
       ]
     },
     {
-      "id": "7852163185",
-      "topic": "Startups",
-      "kind": "Founder",
-      "source": "TechCrunch",
-      "published": "2026-12-10T21:09:57+00:00",
-      "title": "AI fintech Rogo hits $3.75B valuation 8 months after its last mega-raise",
-      "summary": "Rogo, which offers AI-powered financial analysis tools for investment banks and other money managers, has raised a $400 million Series E at a $3.75 billion valuation, co-led by Bessemer Venture Partners and General Catalyst.",
-      "url": "https://techcrunch.com/2026/12/10/ai-fintech-rogo-hits-3-75b-valuation-8-months-after-its-last-mega-raise/",
+      "id": "5bba96ba61",
+      "topic": "Tech",
+      "kind": "Launch",
+      "source": "Hacker News",
+      "published": "2026-12-11T23:10:41+00:00",
+      "title": "Cosmopolitan v5.0",
+      "summary": "Article URL: https://github.com/jart/cosmopolitan/releases/tag/5.0.0 Comments URL: https://news.ycombinator.com/item?id=50860580 Points: 168 # Comments: 39",
+      "url": "https://github.com/jart/cosmopolitan/releases/tag/5.0.0",
       "tickers": []
     },
     {
-      "id": "38c6e59cbb",
-      "topic": "Security",
-      "kind": "Company",
-      "source": "TechCrunch",
-      "published": "2026-12-10T21:09:39+00:00",
-      "title": "FBI data breach exposed personal information of 100,000 people, lawmaker says",
-      "summary": "Rep. Jamie Raskin accused the FBI director of attempting to cover up a second data breach at the FBI this year.",
-      "url": "https://techcrunch.com/2026/12/10/fbi-data-breach-exposed-personal-information-of-100000-people-lawmaker-says/",
-      "tickers": []
-    },
-    {
-      "id": "a0a5efebac",
-      "topic": "Security",
-      "kind": "Company",
-      "source": "Ars Technica",
-      "published": "2026-12-10T21:02:53+00:00",
-      "title": "Critical Windows vulnerability is under mass exploitation by a hacker free-for-all",
-      "summary": "Thousands of organizations have already been hit by NemesIIS exploits. Many may not know it.",
-      "url": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/",
-      "tickers": []
-    },
-    {
-      "id": "a445fb64d0",
+      "id": "b0a14945f5",
       "topic": "Devices",
       "kind": "Company",
       "source": "Engadget",
-      "published": "2026-12-10T21:00:00+00:00",
-      "title": "Android's Quick Share can automatically back up photos to Windows PCs",
-      "summary": "Tired of cloud storage limits or hunting for a USB cable? Quick Share can automatically back up Android photos to your Windows PC, but what about Samsung?",
-      "url": "https://www.engadget.com/2342106/android-quick-share-auto-backup-photos-windows/",
-      "tickers": []
-    },
-    {
-      "id": "1d4344f4d0",
-      "topic": "Tech",
-      "kind": "Company",
-      "source": "Hacker News",
-      "published": "2026-12-10T20:48:43+00:00",
-      "title": "Bring back netbooks please",
-      "summary": "Article URL: https://jetgirl.art/bring-back-netbooks-please/ Comments URL: https://news.ycombinator.com/item?id=50844197 Points: 248 # Comments: 279",
-      "url": "https://jetgirl.art/bring-back-netbooks-please/",
-      "tickers": []
-    },
-    {
-      "id": "c612b24a67",
-      "topic": "AI",
-      "kind": "Company",
-      "source": "Wired",
-      "published": "2026-12-10T20:31:32+00:00",
-      "title": "The Nvidia Scandal Is Reshaping the Chipmaker’s Business Model",
-      "summary": "Jensen Huang told US lawmakers that Nvidia would stop selling advanced AI systems outright to certain customers, giving it unprecedented oversight of their operations.",
-      "url": "https://www.wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model/",
+      "published": "2026-12-11T21:50:15+00:00",
+      "title": "Meta's Oversight Board wades into 'creep glasses' debate after creator films himself harassing others",
+      "summary": "The group will weigh in on a Facebook creator whose posts were seen more than a million times.",
+      "url": "https://www.engadget.com/2344099/meta-oversight-board-wades-into-creep-glasses-debate-after-creator-films-himself-harassing-others/",
       "tickers": [
-        "NVDA"
+        "META"
       ]
     },
     {
-      "id": "a5d91420bf",
+      "id": "e06752e004",
       "topic": "Tech",
       "kind": "Company",
       "source": "Hacker News",
-      "published": "2026-12-10T20:24:57+00:00",
-      "title": "Visualizing code helps a lot",
-      "summary": "Article URL: https://www.robimoller.com/blog/article/2026/12/visualizing-code-helps-a-lot Comments URL: https://news.ycombinator.com/item?id=50843876 Points: 180 # Comments: 68",
-      "url": "https://www.robimoller.com/blog/article/2026/12/visualizing-code-helps-a-lot",
+      "published": "2026-12-11T21:40:53+00:00",
+      "title": "Detecting unreported random number generation in scientific papers",
+      "summary": "Article URL: https://moreisdifferent.blog/p/detecting-random-number-generator Comments URL: https://news.ycombinator.com/item?id=50859662 Points: 175 # Comments: 22",
+      "url": "https://moreisdifferent.blog/p/detecting-random-number-generator",
       "tickers": []
+    },
+    {
+      "id": "f7c55bfde1",
+      "topic": "Tech",
+      "kind": "Company",
+      "source": "Hacker News",
+      "published": "2026-12-11T21:32:56+00:00",
+      "title": "Portable Markdown – A PDF Alternative",
+      "summary": "Article URL: https://portablemarkdown.com Comments URL: https://news.ycombinator.com/item?id=50859578 Points: 260 # Comments: 130",
+      "url": "https://portablemarkdown.com",
+      "tickers": []
+    },
+    {
+      "id": "2f336e9334",
+      "topic": "Tech",
+      "kind": "Company",
+      "source": "The Verge",
+      "published": "2026-12-11T21:30:00+00:00",
+      "title": "The best microSD Express card for the Switch 2 is the cheapest one you can find",
+      "summary": "Unlike the original Nintendo Switch, the Switch 2 uses microSD Express cards to store and play games. While physically identical to microSD cards (aside from a small, somewhat easy-to-miss “EX” emblem etched onto the front of the card, as highlighted in the image above), microSD…",
+      "url": "https://www.theverge.com/tech/676075/switch-2-microsd-express-cards-where-to-buy",
+      "tickers": []
+    },
+    {
+      "id": "a57c7f3550",
+      "topic": "Security",
+      "kind": "Company",
+      "source": "Ars Technica",
+      "published": "2026-12-11T21:21:37+00:00",
+      "title": "VMware now requires “entitlement-verified logins” to access support articles",
+      "summary": "This will boost \"platform security,\" Broadcom tells Ars.",
+      "url": "https://arstechnica.com/information-technology/2026/12/vmware-now-requires-entitlement-verified-logins-to-access-support-articles/",
+      "tickers": [
+        "AVGO"
+      ]
+    },
+    {
+      "id": "5eb5111c02",
+      "topic": "AI",
+      "kind": "Company",
+      "source": "Hacker News",
+      "published": "2026-12-11T21:12:51+00:00",
+      "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+      "summary": "Article URL: https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence Comments URL: https://news.ycombinator.com/item?id=50859326 Points: 293 # Comments: 121",
+      "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+      "tickers": []
+    },
+    {
+      "id": "e8ff87a687",
+      "topic": "Tech",
+      "kind": "Company",
+      "source": "Engadget",
+      "published": "2026-12-11T21:00:00+00:00",
+      "title": "10 white elephant gadget gifts under $50 that are too good not to steal",
+      "summary": "Here are some gadgets everyone will actually love.",
+      "url": "https://www.engadget.com/2342114/white-elephant-gadget-gifts-under-50-dollars-too-good-not-steal/",
+      "tickers": []
+    },
+    {
+      "id": "7c75be24ee",
+      "topic": "Cloud",
+      "kind": "Company",
+      "source": "TechCrunch",
+      "published": "2026-12-11T20:57:05+00:00",
+      "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
+      "summary": "SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?",
+      "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
+      "tickers": []
+    },
+    {
+      "id": "b266a1e58f",
+      "topic": "Tech",
+      "kind": "Company",
+      "source": "The Verge",
+      "published": "2026-12-11T20:46:00+00:00",
+      "title": "Matic is making a robot with arms",
+      "summary": "The company behind my favorite robot vacuum is making a robot housekeeper. A video posted to Matic's website and social media teases a small white robot with a flat head, a camera, and two large eyes, along with the tagline \"A helping hand.\" An accompanying image reveals the…",
+      "url": "https://www.theverge.com/tech/1055093/matic-droid-robot-tidier-teaser",
+      "tickers": []
+    },
+    {
+      "id": "ac39fd7942",
+      "topic": "Tech",
+      "kind": "Company",
+      "source": "Hacker News",
+      "published": "2026-12-11T20:17:24+00:00",
+      "title": "IBM banning communications about HashiCorp incident",
+      "summary": "Article URL: https://twitter.com/GergelyOrosz/status/2131474363119800642 Comments URL: https://news.ycombinator.com/item?id=50858627 Points: 360 # Comments: 92",
+      "url": "https://twitter.com/GergelyOrosz/status/2131474363119800642",
+      "tickers": [
+        "IBM"
+      ]
+    },
+    {
+      "id": "e5c1f07592",
+      "topic": "Tech",
+      "kind": "Company",
+      "source": "The Verge",
+      "published": "2026-12-11T20:00:00+00:00",
+      "title": "The Verge’s 2026 holiday gift guide",
+      "summary": "Gift-giving isn't just about grabbing something solid under a determined spending limit. It's an expression of love, a way to show someone how well you really know them. That doesn't mean you have to do it all on your own, though. Sometimes you just need a push in the right…",
+      "url": "https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026",
+      "tickers": []
+    },
+    {
+      "id": "7595047435",
+      "topic": "Tech",
+      "kind": "Founder",
+      "source": "The Verge",
+      "published": "2026-12-11T20:00:00+00:00",
+      "title": "Resident Evil Requiem is half off for the first time for a few more hours",
+      "summary": "The “I’ll wait until it’s on sale” crowd can finally get caught up with Capcom’s fantastic Resident Evil Requiem now that it’s steeply discounted until 8:00PM ET. Originally $69.99, it’s down to $34.99 on PlayStation 5, Xbox Series X, and on Nintendo Switch 2 (Game-Key Card) at…",
+      "url": "https://www.theverge.com/gadgets/1054984/resident-evil-requiem-half-off-deal-sale-ps5-switch-2-xbox",
+      "tickers": []
+    },
+    {
+      "id": "77be8f7bdf",
+      "topic": "Tech",
+      "kind": "Launch",
+      "source": "The Verge",
+      "published": "2026-12-11T19:55:45+00:00",
+      "title": "Harley-Davidson’s electric motorcycle spin-off LiveWire filed for bankruptcy",
+      "summary": "Electric motorcycle company LiveWire announced it has filed for Chapter 11 bankruptcy, after saying in October there was \"substantial doubt\" it could continue. At the time, the Harley-Davidson spin-off raised concerns about \"recurring operating losses\" and \"negative cash flows,\"…",
+      "url": "https://www.theverge.com/transportation/1055143/harley-davidson-livewire-bankruptcy",
+      "tickers": []
+    },
+    {
+      "id": "d37f18fbfe",
+      "topic": "Tech",
+      "kind": "Company",
+      "source": "Engadget",
+      "published": "2026-12-11T19:10:26+00:00",
+      "title": "The AirPods Custom EQ is simple. Apple says that's exactly what users wanted",
+      "summary": "The AirPods team offers a glimpse into the development of Custom EQ.",
+      "url": "https://www.engadget.com/2343836/apple-airpods-custom-eq-development/",
+      "tickers": [
+        "AAPL"
+      ]
+    },
+    {
+      "id": "a1769abe2c",
+      "topic": "Tech",
+      "kind": "Launch",
+      "source": "The Verge",
+      "published": "2026-12-11T19:05:53+00:00",
+      "title": "Amazon’s newest Kindles just received their first big discount",
+      "summary": "Multiple versions of Amazon’s newest Kindle, which launched in October, are $30 off right now. The standard Kindle, with 16GB of storage and lockscreen ads, is down to an all-time low of $119.99 at Amazon and Best Buy. Meanwhile, the upgraded version without ads, 32GB of…",
+      "url": "https://www.theverge.com/gadgets/1054892/amazon-kindle-paperwhite-e-reader-holiday-2026-deal-sale",
+      "tickers": [
+        "AMZN"
+      ]
+    },
+    {
+      "id": "acba07b332",
+      "topic": "AI",
+      "kind": "Company",
+      "source": "The Verge",
+      "published": "2026-12-11T19:00:00+00:00",
+      "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+      "summary": "OpenAI is rolling out GPT-6.3 Astra, its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time. Now, instead of using tools that broke motion and sound into still images and text transcripts first, GPT-6.3 Astra can…",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+      "tickers": []
+    },
+    {
+      "id": "c7de9532ea",
+      "topic": "Tech",
+      "kind": "Company",
+      "source": "Hacker News",
+      "published": "2026-12-11T18:57:48+00:00",
+      "title": "GPT-6.3 Astra",
+      "summary": "https://x.com/ArtificialAnlys/status/2131467792155312418 Comments URL: https://news.ycombinator.com/item?id=50857431 Points: 1218 # Comments: 689",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "tickers": []
+    },
+    {
+      "id": "11b953f60d",
+      "topic": "Tech",
+      "kind": "Company",
+      "source": "Hacker News",
+      "published": "2026-12-11T18:53:40+00:00",
+      "title": "Jank is being renamed to ClojureNative",
+      "summary": "Article URL: https://jank-lang.org/blog/2026-12-11-clojurenative/ Comments URL: https://news.ycombinator.com/item?id=50857365 Points: 319 # Comments: 62",
+      "url": "https://jank-lang.org/blog/2026-12-11-clojurenative/",
+      "tickers": []
+    },
+    {
+      "id": "105721610a",
+      "topic": "Tech",
+      "kind": "Company",
+      "source": "Engadget",
+      "published": "2026-12-11T18:42:21+00:00",
+      "title": "Netflix will stream the next two FIFA World Cups in the US",
+      "summary": "The platform scooped the contract away from Fox Sports.",
+      "url": "https://www.engadget.com/2343776/netflix-will-stream-the-next-two-fifa-world-cups-in-the-us/",
+      "tickers": [
+        "NFLX"
+      ]
+    },
+    {
+      "id": "e36c498559",
+      "topic": "AI",
+      "kind": "Founder",
+      "source": "TechCrunch",
+      "published": "2026-12-11T18:35:40+00:00",
+      "title": "Anthropic co-founder Tom Brown is giving kids a piece of the AI boom",
+      "summary": "Every American kid born from 2022 through 2026 is about to get a share of Anthropic, courtesy of one of its founders.",
+      "url": "https://techcrunch.com/2026/12/11/anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-ai-boom/",
+      "tickers": []
+    },
+    {
+      "id": "1a8d125daa",
+      "topic": "Tech",
+      "kind": "Launch",
+      "source": "The Verge",
+      "published": "2026-12-11T18:10:38+00:00",
+      "title": "This is Microsoft’s new Windows 11 wallpaper",
+      "summary": "Earlier this month I revealed that Microsoft was planning to change the default wallpaper in Windows 11, five years after the operating system first debuted. Today, Microsoft is showing off its new collection of Windows 11 wallpapers, with a series of designs replacing Bloom…",
+      "url": "https://www.theverge.com/news/1035358/microsoft-new-windows-11-wallpaper",
+      "tickers": [
+        "MSFT"
+      ]
+    },
+    {
+      "id": "552b97bd64",
+      "topic": "Cloud",
+      "kind": "Company",
+      "source": "The Verge",
+      "published": "2026-12-11T18:09:24+00:00",
+      "title": "Logitech’s Harmony remotes are unresponsive or slow due to an ongoing server issue",
+      "summary": "Over the past two days the Logitech Harmony subreddit has filled with reports from users suddenly finding their universal remotes functioning slowly, or not at all, including smart home integrations through Alexa and Google Home that no longer work. The problem appears to be…",
+      "url": "https://www.theverge.com/tech/1054770/logitech-harmony-universal-remote-server-outage-hub-alexa-google",
+      "tickers": [
+        "GOOGL"
+      ]
     }
   ],
   "rumors": [
@@ -313,13 +310,13 @@
       "detail": "The company plans to maintain ownership of its systems as well as more thoroughly tracking their whereabouts.",
       "url": "https://www.engadget.com/2342845/jensen-huang-tells-lawmakers-what-nvidia-plans-to-do-about-chips-being-diverted-to-china/",
       "sources": 1,
-      "mentions": 6,
+      "mentions": 4,
       "credible": 1,
-      "days": 0,
+      "days": 1,
       "tickers": [
         "NVDA"
       ],
-      "score": 23
+      "score": 21
     },
     {
       "id": "a483d6c147",
@@ -331,7 +328,7 @@
       "sources": 1,
       "mentions": 3,
       "credible": 1,
-      "days": 7,
+      "days": 8,
       "tickers": [],
       "score": 20
     },
@@ -345,173 +342,75 @@
       "sources": 1,
       "mentions": 1,
       "credible": 1,
-      "days": 2,
+      "days": 3,
       "tickers": [],
       "score": 15
     },
     {
-      "id": "48970ac8c5",
-      "topic": "Security",
+      "id": "7815b86931",
+      "topic": "Tech",
       "status": "Just surfaced",
-      "title": "Foreign Hackers Reportedly Breached U.S. Cyber Command",
-      "detail": "Article URL: https://www.forbes.com/sites/maryroeloffs/2026/12/10/foreign-hackers-reportedly-breached-us-cyber-command/ Comments URL: https://news.ycombinator.com/item?id=50845570 Points: 90 # Comments: 36",
-      "url": "https://www.forbes.com/sites/maryroeloffs/2026/12/10/foreign-hackers-reportedly-breached-us-cyber-command/",
+      "title": "Garage door accessory maker Chamberlain has backtracked on its plans to gorge on customer data",
+      "detail": "The company also says it'll ask before training its AI systems on videos of your home.",
+      "url": "https://www.engadget.com/2343553/garage-door-accessory-maker-chamberlain-has-backtracked-on-its-plans-to-gorge-on-customer-data/",
       "sources": 1,
       "mentions": 1,
+      "credible": 1,
+      "days": 0,
+      "tickers": [],
+      "score": 15
+    },
+    {
+      "id": "264cd84d15",
+      "topic": "Tech",
+      "status": "Just surfaced",
+      "title": "MSNightmare, researcher who disclosed 14 Windows zero days, reportedly dead",
+      "detail": "https://x.com/0x0SojalSec/status/2131363096803586440 https://x.com/frenlick/status/2131201312100688370 https://cybernews.com/security/nightmare-eclipse-abdelhamid-... Comments URL: https://news.ycombinator.com/item?id=50856761 Points: 518 # Comments: 291",
+      "url": "https://blog.projectnightcrawler.dev/posts/2026-12-10-yes-he-is-indeed-gone-and-it-is-difficult-to-process/",
+      "sources": 2,
+      "mentions": 2,
       "credible": 0,
       "days": 0,
       "tickers": [],
-      "score": 8
+      "score": 15
+    },
+    {
+      "id": "745d886790",
+      "topic": "Tech",
+      "status": "Just surfaced",
+      "title": "Travel documents for tech figures, royals and world leaders were reportedly exposed",
+      "detail": "A researcher claimed to have accessed millions of passport and visa applications in vulnerable immigration systems.",
+      "url": "https://www.engadget.com/2343744/travel-documents-for-tech-figures-royals-and-world-leaders-were-reportedly-exposed/",
+      "sources": 1,
+      "mentions": 1,
+      "credible": 1,
+      "days": 0,
+      "tickers": [],
+      "score": 15
     }
   ],
   "watchlist": [
     {
-      "ticker": "ORCL",
-      "name": "Oracle",
-      "price": 96.76,
-      "changePct": -10.1,
-      "monthChangePct": -18.0,
-      "catalyst": "Earnings report",
-      "when": "Mon",
-      "signals": [
-        "Earnings",
-        "Big price move"
-      ],
-      "spark": [
-        107.19,
-        107.69,
-        97.52,
-        94.8,
-        97.18,
-        99.35,
-        96.76
-      ],
-      "history": [
-        {
-          "d": "2026-11-10",
-          "c": 117.98
-        },
-        {
-          "d": "2026-11-11",
-          "c": 128.38
-        },
-        {
-          "d": "2026-11-12",
-          "c": 127.11
-        },
-        {
-          "d": "2026-11-13",
-          "c": 125.35
-        },
-        {
-          "d": "2026-11-16",
-          "c": 119.09
-        },
-        {
-          "d": "2026-11-17",
-          "c": 115.0
-        },
-        {
-          "d": "2026-11-18",
-          "c": 113.89
-        },
-        {
-          "d": "2026-11-19",
-          "c": 110.57
-        },
-        {
-          "d": "2026-11-20",
-          "c": 101.19
-        },
-        {
-          "d": "2026-11-23",
-          "c": 113.68
-        },
-        {
-          "d": "2026-11-24",
-          "c": 109.5
-        },
-        {
-          "d": "2026-11-25",
-          "c": 103.88
-        },
-        {
-          "d": "2026-11-27",
-          "c": 107.13
-        },
-        {
-          "d": "2026-11-30",
-          "c": 110.44
-        },
-        {
-          "d": "2026-12-01",
-          "c": 109.23
-        },
-        {
-          "d": "2026-12-02",
-          "c": 107.19
-        },
-        {
-          "d": "2026-12-03",
-          "c": 107.69
-        },
-        {
-          "d": "2026-12-04",
-          "c": 97.52
-        },
-        {
-          "d": "2026-12-07",
-          "c": 94.8
-        },
-        {
-          "d": "2026-12-08",
-          "c": 97.18
-        },
-        {
-          "d": "2026-12-09",
-          "c": 99.35
-        },
-        {
-          "d": "2026-12-10",
-          "c": 96.76
-        }
-      ],
-      "earnings": "2026-12-14",
-      "headlines": [],
-      "score": 60.8,
-      "brief": {
-        "what": "No major headlines about Oracle in the last two weeks.",
-        "why": "Signals: earnings, big price move. The stock is down 10.1% this week and down 18.0% over the month.",
-        "watch": "Next earnings expected Mon Dec 14. Results and guidance usually move the stock most.",
-        "ai": false
-      }
-    },
-    {
       "ticker": "MU",
       "name": "Micron",
-      "price": 709.77,
-      "changePct": -6.7,
-      "monthChangePct": -2.1,
+      "price": 756.75,
+      "changePct": 4.1,
+      "monthChangePct": -6.7,
       "catalyst": "Earnings report",
       "when": "Thu",
       "signals": [
-        "Earnings",
-        "Big price move"
+        "Earnings"
       ],
       "spark": [
-        719.51,
         761.1,
         727.08,
         678.12,
         665.15,
         739.08,
-        709.77
+        709.77,
+        756.75
       ],
       "history": [
-        {
-          "d": "2026-11-10",
-          "c": 725.11
-        },
         {
           "d": "2026-11-11",
           "c": 811.3
@@ -595,14 +494,18 @@
         {
           "d": "2026-12-10",
           "c": 709.77
+        },
+        {
+          "d": "2026-12-11",
+          "c": 756.75
         }
       ],
       "earnings": "2026-12-17",
       "headlines": [],
-      "score": 54.8,
+      "score": 49.0,
       "brief": {
         "what": "No major headlines about Micron in the last two weeks.",
-        "why": "Signals: earnings, big price move. The stock is down 6.7% this week and down 2.1% over the month.",
+        "why": "Signals: earnings. The stock is up 4.1% this week and down 6.7% over the month.",
         "watch": "Next earnings expected Thu Dec 17. Results and guidance usually move the stock most.",
         "ai": false
       }
@@ -610,29 +513,25 @@
     {
       "ticker": "NVDA",
       "name": "NVIDIA",
-      "price": 125.57,
-      "changePct": -16.6,
-      "monthChangePct": -25.5,
-      "catalyst": "Nvidia’s stock gives back its Huang bump entirely",
+      "price": 127.53,
+      "changePct": -8.1,
+      "monthChangePct": -26.5,
+      "catalyst": "It’s Time for Nvidia to Grow Up—for Better or Worse",
       "when": "In the news",
       "signals": [
-        "11 headlines",
+        "9 headlines",
         "Big price move"
       ],
       "spark": [
-        151.72,
         150.57,
         138.81,
         130.87,
         129.86,
         132.82,
-        125.57
+        125.57,
+        127.53
       ],
       "history": [
-        {
-          "d": "2026-11-10",
-          "c": 168.62
-        },
         {
           "d": "2026-11-11",
           "c": 173.45
@@ -716,10 +615,20 @@
         {
           "d": "2026-12-10",
           "c": 125.57
+        },
+        {
+          "d": "2026-12-11",
+          "c": 127.53
         }
       ],
       "earnings": "2027-02-24",
       "headlines": [
+        {
+          "title": "It’s Time for Nvidia to Grow Up—for Better or Worse",
+          "source": "Wired",
+          "url": "https://www.wired.com/story/its-time-for-nvidia-to-grow-up-for-better-or-worse/",
+          "published": "2026-12-11T16:50:02+00:00"
+        },
         {
           "title": "Nvidia’s stock gives back its Huang bump entirely",
           "source": "TechCrunch",
@@ -733,10 +642,10 @@
           "published": "2026-12-11T00:00:13+00:00"
         },
         {
-          "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
-          "source": "The Verge",
-          "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
-          "published": "2026-12-10T21:28:16+00:00"
+          "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
+          "published": "2026-12-10T21:20:03+00:00"
         },
         {
           "title": "The Nvidia Scandal Is Reshaping the Chipmaker’s Business Model",
@@ -751,18 +660,6 @@
           "published": "2026-12-10T19:58:19+00:00"
         },
         {
-          "title": "NVIDIA has cut Jensen Huang's annual salary to $1 until 2028",
-          "source": "Engadget",
-          "url": "https://www.engadget.com/2342311/nvidia-has-cut-jensen-huangs-annual-salary-to-1-until-2028/",
-          "published": "2026-12-10T17:21:03+00:00"
-        },
-        {
-          "title": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
-          "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
-          "published": "2026-12-10T14:58:02+00:00"
-        },
-        {
           "title": "Nvidia Warns Investors of Potential Financial Fallout From Jensen Huang Scandal",
           "source": "Wired",
           "url": "https://www.wired.com/story/nvidia-warns-of-coming-financial-hits-for-jensen-huang-scandal/",
@@ -775,40 +672,156 @@
           "published": "2026-12-08T00:15:08+00:00"
         }
       ],
-      "score": 50.0,
+      "score": 46.3,
       "brief": {
-        "what": "9 recent headlines mention NVIDIA. Latest: Nvidia’s stock gives back its Huang bump entirely There is also a rumor making the rounds: Jensen Huang tells lawmakers what NVIDIA plans to do about chips being diverted to China",
-        "why": "Signals: 11 headlines, big price move. The stock is down 16.6% this week and down 25.5% over the month.",
+        "what": "8 recent headlines mention NVIDIA. Latest: It’s Time for Nvidia to Grow Up—for Better or Worse There is also a rumor making the rounds: Jensen Huang tells lawmakers what NVIDIA plans to do about chips being diverted to China",
+        "why": "Signals: 9 headlines, big price move. The stock is down 8.1% this week and down 26.5% over the month.",
         "watch": "Next earnings expected Wed Feb 24. Results and guidance usually move the stock most.",
+        "ai": false
+      }
+    },
+    {
+      "ticker": "ORCL",
+      "name": "Oracle",
+      "price": 97.18,
+      "changePct": -0.3,
+      "monthChangePct": -24.3,
+      "catalyst": "Earnings report",
+      "when": "Mon",
+      "signals": [
+        "Earnings"
+      ],
+      "spark": [
+        107.69,
+        97.52,
+        94.8,
+        97.18,
+        99.35,
+        96.76,
+        97.18
+      ],
+      "history": [
+        {
+          "d": "2026-11-11",
+          "c": 128.38
+        },
+        {
+          "d": "2026-11-12",
+          "c": 127.11
+        },
+        {
+          "d": "2026-11-13",
+          "c": 125.35
+        },
+        {
+          "d": "2026-11-16",
+          "c": 119.09
+        },
+        {
+          "d": "2026-11-17",
+          "c": 115.0
+        },
+        {
+          "d": "2026-11-18",
+          "c": 113.89
+        },
+        {
+          "d": "2026-11-19",
+          "c": 110.57
+        },
+        {
+          "d": "2026-11-20",
+          "c": 101.19
+        },
+        {
+          "d": "2026-11-23",
+          "c": 113.68
+        },
+        {
+          "d": "2026-11-24",
+          "c": 109.5
+        },
+        {
+          "d": "2026-11-25",
+          "c": 103.88
+        },
+        {
+          "d": "2026-11-27",
+          "c": 107.13
+        },
+        {
+          "d": "2026-11-30",
+          "c": 110.44
+        },
+        {
+          "d": "2026-12-01",
+          "c": 109.23
+        },
+        {
+          "d": "2026-12-02",
+          "c": 107.19
+        },
+        {
+          "d": "2026-12-03",
+          "c": 107.69
+        },
+        {
+          "d": "2026-12-04",
+          "c": 97.52
+        },
+        {
+          "d": "2026-12-07",
+          "c": 94.8
+        },
+        {
+          "d": "2026-12-08",
+          "c": 97.18
+        },
+        {
+          "d": "2026-12-09",
+          "c": 99.35
+        },
+        {
+          "d": "2026-12-10",
+          "c": 96.76
+        },
+        {
+          "d": "2026-12-11",
+          "c": 97.18
+        }
+      ],
+      "earnings": "2026-12-14",
+      "headlines": [],
+      "score": 40.7,
+      "brief": {
+        "what": "No major headlines about Oracle in the last two weeks.",
+        "why": "Signals: earnings. The stock is down 0.3% this week and down 24.3% over the month.",
+        "watch": "Next earnings expected Mon Dec 14. Results and guidance usually move the stock most.",
         "ai": false
       }
     },
     {
       "ticker": "GOOGL",
       "name": "Alphabet",
-      "price": 271.98,
-      "changePct": -6.7,
-      "monthChangePct": -5.3,
-      "catalyst": "Google engineer resigns over ‘reckless pace of AI development’",
+      "price": 268.85,
+      "changePct": -5.7,
+      "monthChangePct": -8.3,
+      "catalyst": "Google’s SynthID Detector is checking for C2PA metadata now",
       "when": "In the news",
       "signals": [
-        "5 headlines",
+        "4 headlines",
         "Big price move"
       ],
       "spark": [
-        291.41,
         291.49,
         285.17,
         287.75,
         284.55,
         282.54,
-        271.98
+        271.98,
+        268.85
       ],
       "history": [
-        {
-          "d": "2026-11-10",
-          "c": 287.16
-        },
         {
           "d": "2026-11-11",
           "c": 293.22
@@ -892,181 +905,165 @@
         {
           "d": "2026-12-10",
           "c": 271.98
+        },
+        {
+          "d": "2026-12-11",
+          "c": 268.85
         }
       ],
       "earnings": "2027-02-03",
       "headlines": [
         {
+          "title": "Google’s SynthID Detector is checking for C2PA metadata now",
+          "source": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+          "published": "2026-12-11T23:13:05+00:00"
+        },
+        {
+          "title": "Google brings 12 more workouts and swim heart rate tracking to the Fitbit Air",
+          "source": "Engadget",
+          "url": "https://www.engadget.com/2343394/google-brings-12-more-workouts-and-swim-heart-rate-tracking-to-the-fitbit-air/",
+          "published": "2026-12-11T15:49:41+00:00"
+        },
+        {
+          "title": "StrictlyVC’s going to Google X: Join Astro Teller and Gideon Yu February 4",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/10/strictlyvcs-going-to-google-x-join-astro-teller-and-gideon-yu-february-4/",
+          "published": "2026-12-10T22:56:36+00:00"
+        },
+        {
           "title": "Google engineer resigns over ‘reckless pace of AI development’",
           "source": "TechCrunch",
           "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
           "published": "2026-12-10T21:14:59+00:00"
-        },
-        {
-          "title": "Google’s new Gemini transcription models are built right into the app",
-          "source": "The Verge",
-          "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
-          "published": "2026-12-10T19:29:32+00:00"
-        },
-        {
-          "title": "Google updates its shopping protocol to let users buy directly from YouTube ads",
-          "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/10/google-updates-its-shopping-protocol-to-let-users-buy-directly-from-youtube-ads/",
-          "published": "2026-12-10T17:00:00+00:00"
-        },
-        {
-          "title": "Instinct brings its AI agent to Google Messages with RCS support",
-          "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
-          "published": "2026-12-10T16:39:55+00:00"
-        },
-        {
-          "title": "Google Intelligent Eyewear review: The best vessel for Gemini yet",
-          "source": "Engadget",
-          "url": "https://www.engadget.com/2341637/google-intelligent-eyewear-review/",
-          "published": "2026-12-10T14:00:00+00:00"
         }
       ],
-      "score": 38.4,
+      "score": 32.5,
       "brief": {
-        "what": "5 recent headlines mention Alphabet. Latest: Google engineer resigns over ‘reckless pace of AI development’",
-        "why": "Signals: 5 headlines, big price move. The stock is down 6.7% this week and down 5.3% over the month.",
+        "what": "4 recent headlines mention Alphabet. Latest: Google’s SynthID Detector is checking for C2PA metadata now",
+        "why": "Signals: 4 headlines, big price move. The stock is down 5.7% this week and down 8.3% over the month.",
         "watch": "Next earnings expected Wed Feb 3. Results and guidance usually move the stock most.",
         "ai": false
       }
     },
     {
-      "ticker": "ADBE",
-      "name": "Adobe",
-      "price": 204.02,
-      "changePct": -6.3,
-      "monthChangePct": -13.8,
-      "catalyst": "Adobe announces integration with Meta's Muse AI agent",
-      "when": "In the news",
+      "ticker": "NET",
+      "name": "Cloudflare",
+      "price": 309.43,
+      "changePct": -19.4,
+      "monthChangePct": -1.8,
+      "catalyst": "Down 19% this week",
+      "when": "Price",
       "signals": [
-        "2 headlines",
         "Big price move",
         "Volume up"
       ],
       "spark": [
-        222.81,
-        217.81,
-        218.6,
-        214.91,
-        220.58,
-        208.1,
-        204.02
+        373.65,
+        384.01,
+        362.3,
+        376.0,
+        349.6,
+        330.87,
+        309.43
       ],
       "history": [
         {
-          "d": "2026-11-10",
-          "c": 236.7
-        },
-        {
           "d": "2026-11-11",
-          "c": 237.6
+          "c": 315.0
         },
         {
           "d": "2026-11-12",
-          "c": 238.54
+          "c": 318.5
         },
         {
           "d": "2026-11-13",
-          "c": 243.08
+          "c": 305.81
         },
         {
           "d": "2026-11-16",
-          "c": 246.0
+          "c": 293.59
         },
         {
           "d": "2026-11-17",
-          "c": 235.55
+          "c": 284.8
         },
         {
           "d": "2026-11-18",
-          "c": 226.2
+          "c": 300.91
         },
         {
           "d": "2026-11-19",
-          "c": 221.68
+          "c": 303.68
         },
         {
           "d": "2026-11-20",
-          "c": 217.71
+          "c": 274.96
         },
         {
           "d": "2026-11-23",
-          "c": 223.98
+          "c": 291.13
         },
         {
           "d": "2026-11-24",
-          "c": 232.08
+          "c": 287.29
         },
         {
           "d": "2026-11-25",
-          "c": 232.83
+          "c": 283.3
         },
         {
           "d": "2026-11-27",
-          "c": 234.79
+          "c": 296.79
         },
         {
           "d": "2026-11-30",
-          "c": 226.43
+          "c": 331.75
         },
         {
           "d": "2026-12-01",
-          "c": 223.14
+          "c": 332.5
         },
         {
           "d": "2026-12-02",
-          "c": 222.81
+          "c": 329.98
         },
         {
           "d": "2026-12-03",
-          "c": 217.81
+          "c": 373.65
         },
         {
           "d": "2026-12-04",
-          "c": 218.6
+          "c": 384.01
         },
         {
           "d": "2026-12-07",
-          "c": 214.91
+          "c": 362.3
         },
         {
           "d": "2026-12-08",
-          "c": 220.58
+          "c": 376.0
         },
         {
           "d": "2026-12-09",
-          "c": 208.1
+          "c": 349.6
         },
         {
           "d": "2026-12-10",
-          "c": 204.02
-        }
-      ],
-      "earnings": "2027-03-11",
-      "headlines": [
-        {
-          "title": "Adobe announces integration with Meta's Muse AI agent",
-          "source": "Engadget",
-          "url": "https://www.engadget.com/2342602/adobe-announces-integration-with-metas-muse-ai-agent/",
-          "published": "2026-12-10T19:45:22+00:00"
+          "c": 330.87
         },
         {
-          "title": "Muse now integrates with Adobe, HubSpot, and more business platforms",
-          "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/",
-          "published": "2026-12-10T16:00:00+00:00"
+          "d": "2026-12-11",
+          "c": 309.43
         }
       ],
-      "score": 32.7,
+      "earnings": "2027-02-09",
+      "headlines": [],
+      "score": 30,
       "brief": {
-        "what": "2 recent headlines mention Adobe. Latest: Adobe announces integration with Meta's Muse AI agent",
-        "why": "Signals: 2 headlines, big price move, volume up. The stock is down 6.3% this week and down 13.8% over the month.",
-        "watch": "Next earnings expected Thu Mar 11. Results and guidance usually move the stock most.",
+        "what": "No major headlines about Cloudflare in the last two weeks.",
+        "why": "Signals: big price move, volume up. The stock is down 19.4% this week and down 1.8% over the month.",
+        "watch": "Next earnings expected Tue Feb 9. Results and guidance usually move the stock most.",
         "ai": false
       }
     }
