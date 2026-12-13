@@ -1,322 +1,327 @@
 {
   "weekOf": "2026-12-07",
-  "updated": "2026-12-12T04:10:46+00:00",
+  "updated": "2026-12-13T02:51:02+00:00",
   "summary": [
-    "Tech leads the news with 16 of 25 stories. Top headline: Zoox co-founder’s newest project is a shape-shifting delivery robot",
+    "Tech leads the news with 11 of 25 stories. Top headline: The biggest issues with using OLED TVs as PC monitors",
     "Earnings this week from MU, ORCL.",
-    "Strongest rumor: Jensen Huang tells lawmakers what NVIDIA plans to do about chips being diverted to China"
+    "Strongest rumor: OpenAI reportedly sees major revenue slowdown"
   ],
   "stories": [
     {
-      "id": "131df212f8",
-      "topic": "AI",
-      "kind": "Founder",
-      "source": "TechCrunch",
-      "published": "2026-12-12T00:11:21+00:00",
-      "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
-      "summary": "Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers.",
-      "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
-      "tickers": []
-    },
-    {
-      "id": "c28c5b6e96",
-      "topic": "AI",
-      "kind": "Company",
-      "source": "The Verge",
-      "published": "2026-12-11T23:13:05+00:00",
-      "title": "Google’s SynthID Detector is checking for C2PA metadata now",
-      "summary": "Now Google's SynthID Detector can also spot C2PA content credentials, to flag more instances of AI-generated or AI-edited media, and give background on how it was made. SynthID is a Google-developed watermarking approach that can indicate if an upload was made or edited with AI…",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
-      "tickers": [
-        "GOOGL"
-      ]
-    },
-    {
-      "id": "5bba96ba61",
-      "topic": "Tech",
-      "kind": "Launch",
-      "source": "Hacker News",
-      "published": "2026-12-11T23:10:41+00:00",
-      "title": "Cosmopolitan v5.0",
-      "summary": "Article URL: https://github.com/jart/cosmopolitan/releases/tag/5.0.0 Comments URL: https://news.ycombinator.com/item?id=50860580 Points: 168 # Comments: 39",
-      "url": "https://github.com/jart/cosmopolitan/releases/tag/5.0.0",
-      "tickers": []
-    },
-    {
-      "id": "b0a14945f5",
+      "id": "711f4eeaad",
       "topic": "Devices",
       "kind": "Company",
       "source": "Engadget",
-      "published": "2026-12-11T21:50:15+00:00",
-      "title": "Meta's Oversight Board wades into 'creep glasses' debate after creator films himself harassing others",
-      "summary": "The group will weigh in on a Facebook creator whose posts were seen more than a million times.",
-      "url": "https://www.engadget.com/2344099/meta-oversight-board-wades-into-creep-glasses-debate-after-creator-films-himself-harassing-others/",
+      "published": "2026-12-13T01:00:00+00:00",
+      "title": "The biggest issues with using OLED TVs as PC monitors",
+      "summary": "An OLED TV is great for watching action movies and playing video games, but unless you want to ruin both it and your posture, it's not the best PC monitor.",
+      "url": "https://www.engadget.com/2338756/biggest-issues-using-oled-tvs-as-pc-monitors/",
+      "tickers": []
+    },
+    {
+      "id": "83aa33dbd4",
+      "topic": "Chips",
+      "kind": "Founder",
+      "source": "Engadget",
+      "published": "2026-12-13T00:45:00+00:00",
+      "title": "Which NVIDIA GPU is closest to the Xbox Series X? The answer isn't that simple",
+      "summary": "The Series X has matched an RTX 2080 in one game and lost to an RTX 2060 Super in another.",
+      "url": "https://www.engadget.com/2338754/nvidia-gpu-closest-to-xbox-series-x/",
       "tickers": [
-        "META"
+        "NVDA"
       ]
     },
     {
-      "id": "e06752e004",
+      "id": "15a77d7805",
       "topic": "Tech",
       "kind": "Company",
-      "source": "Hacker News",
-      "published": "2026-12-11T21:40:53+00:00",
-      "title": "Detecting unreported random number generation in scientific papers",
-      "summary": "Article URL: https://moreisdifferent.blog/p/detecting-random-number-generator Comments URL: https://news.ycombinator.com/item?id=50859662 Points: 175 # Comments: 22",
-      "url": "https://moreisdifferent.blog/p/detecting-random-number-generator",
+      "source": "Engadget",
+      "published": "2026-12-13T00:30:00+00:00",
+      "title": "How cold is too cold for lithium-ion batteries?",
+      "summary": "Lithium-ion batteries degrade over time anyway, but repeated cold exposure only accelerates that wear. Charging when it's too cold could even be dangerous.",
+      "url": "https://www.engadget.com/2338753/what-temperature-is-too-cold-for-lithium-ion-batteries/",
       "tickers": []
     },
     {
-      "id": "f7c55bfde1",
+      "id": "4fb2d0407d",
       "topic": "Tech",
       "kind": "Company",
-      "source": "Hacker News",
-      "published": "2026-12-11T21:32:56+00:00",
-      "title": "Portable Markdown – A PDF Alternative",
-      "summary": "Article URL: https://portablemarkdown.com Comments URL: https://news.ycombinator.com/item?id=50859578 Points: 260 # Comments: 130",
-      "url": "https://portablemarkdown.com",
+      "source": "Engadget",
+      "published": "2026-12-13T00:15:00+00:00",
+      "title": "8 iconic '90s and '00s phones every millennial remembers",
+      "summary": "Before today's standardized smartphone world, cell phones had tons of cool and varied designs.",
+      "url": "https://www.engadget.com/2337718/iconic-phones-every-millennial-remembers/",
       "tickers": []
     },
     {
-      "id": "2f336e9334",
+      "id": "9c6d218b89",
       "topic": "Tech",
       "kind": "Company",
-      "source": "The Verge",
-      "published": "2026-12-11T21:30:00+00:00",
-      "title": "The best microSD Express card for the Switch 2 is the cheapest one you can find",
-      "summary": "Unlike the original Nintendo Switch, the Switch 2 uses microSD Express cards to store and play games. While physically identical to microSD cards (aside from a small, somewhat easy-to-miss “EX” emblem etched onto the front of the card, as highlighted in the image above), microSD…",
-      "url": "https://www.theverge.com/tech/676075/switch-2-microsd-express-cards-where-to-buy",
+      "source": "Engadget",
+      "published": "2026-12-13T00:00:00+00:00",
+      "title": "4 things you need to know before buying a drone",
+      "summary": "Shopping for a drone? See how the 250-gram registration rule, Remote ID, Part 107 and FCC restrictions affect what you can buy and fly.",
+      "url": "https://www.engadget.com/2338746/things-to-know-before-buying-drone/",
       "tickers": []
     },
     {
-      "id": "a57c7f3550",
-      "topic": "Security",
+      "id": "05f78ad358",
+      "topic": "Tech",
       "kind": "Company",
-      "source": "Ars Technica",
-      "published": "2026-12-11T21:21:37+00:00",
-      "title": "VMware now requires “entitlement-verified logins” to access support articles",
-      "summary": "This will boost \"platform security,\" Broadcom tells Ars.",
-      "url": "https://arstechnica.com/information-technology/2026/12/vmware-now-requires-entitlement-verified-logins-to-access-support-articles/",
+      "source": "Engadget",
+      "published": "2026-12-12T23:45:00+00:00",
+      "title": "Ways to make your PlayStation 5 run faster",
+      "summary": "Your PlayStation 5 isn't broken. It just needs a few tweaks in the settings to run faster.",
+      "url": "https://www.engadget.com/2331625/how-to-make-playstation-5-run-faster/",
+      "tickers": []
+    },
+    {
+      "id": "140ebfe15c",
+      "topic": "Devices",
+      "kind": "Company",
+      "source": "Engadget",
+      "published": "2026-12-12T23:30:00+00:00",
+      "title": "Change these accessibility settings on your MacBook for better pointer control",
+      "summary": "Your MacBook's Accessibility settings hide pointer tools that make your trackpad and mouse easier to see and control. Here's where to find them.",
+      "url": "https://www.engadget.com/2338628/change-these-macbook-accessibility-settings-better-pointer-control/",
+      "tickers": []
+    },
+    {
+      "id": "af0edc6d26",
+      "topic": "Chips",
+      "kind": "Company",
+      "source": "Engadget",
+      "published": "2026-12-12T23:00:00+00:00",
+      "title": "What 'Ti' means on an NVIDIA graphics card",
+      "summary": "That small label on NVIDIA's graphics cards says more than you might think. Here's how to read it so you can pick the right GPU for your budget.",
+      "url": "https://www.engadget.com/2338739/nvidia-graphics-card-ti-meaning/",
       "tickers": [
-        "AVGO"
+        "NVDA"
       ]
     },
     {
-      "id": "5eb5111c02",
+      "id": "7b624d2133",
       "topic": "AI",
       "kind": "Company",
       "source": "Hacker News",
-      "published": "2026-12-11T21:12:51+00:00",
-      "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
-      "summary": "Article URL: https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence Comments URL: https://news.ycombinator.com/item?id=50859326 Points: 293 # Comments: 121",
-      "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+      "published": "2026-12-12T22:48:46+00:00",
+      "title": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
+      "summary": "Article URL: https://math.mit.edu/~drew/erh/ Comments URL: https://news.ycombinator.com/item?id=50870672 Points: 175 # Comments: 100",
+      "url": "https://math.mit.edu/~drew/erh/",
       "tickers": []
     },
     {
-      "id": "e8ff87a687",
-      "topic": "Tech",
+      "id": "a0c9981268",
+      "topic": "Devices",
       "kind": "Company",
       "source": "Engadget",
-      "published": "2026-12-11T21:00:00+00:00",
-      "title": "10 white elephant gadget gifts under $50 that are too good not to steal",
-      "summary": "Here are some gadgets everyone will actually love.",
-      "url": "https://www.engadget.com/2342114/white-elephant-gadget-gifts-under-50-dollars-too-good-not-steal/",
-      "tickers": []
-    },
-    {
-      "id": "7c75be24ee",
-      "topic": "Cloud",
-      "kind": "Company",
-      "source": "TechCrunch",
-      "published": "2026-12-11T20:57:05+00:00",
-      "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
-      "summary": "SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?",
-      "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
-      "tickers": []
-    },
-    {
-      "id": "b266a1e58f",
-      "topic": "Tech",
-      "kind": "Company",
-      "source": "The Verge",
-      "published": "2026-12-11T20:46:00+00:00",
-      "title": "Matic is making a robot with arms",
-      "summary": "The company behind my favorite robot vacuum is making a robot housekeeper. A video posted to Matic's website and social media teases a small white robot with a flat head, a camera, and two large eyes, along with the tagline \"A helping hand.\" An accompanying image reveals the…",
-      "url": "https://www.theverge.com/tech/1055093/matic-droid-robot-tidier-teaser",
-      "tickers": []
-    },
-    {
-      "id": "ac39fd7942",
-      "topic": "Tech",
-      "kind": "Company",
-      "source": "Hacker News",
-      "published": "2026-12-11T20:17:24+00:00",
-      "title": "IBM banning communications about HashiCorp incident",
-      "summary": "Article URL: https://twitter.com/GergelyOrosz/status/2131474363119800642 Comments URL: https://news.ycombinator.com/item?id=50858627 Points: 360 # Comments: 92",
-      "url": "https://twitter.com/GergelyOrosz/status/2131474363119800642",
-      "tickers": [
-        "IBM"
-      ]
-    },
-    {
-      "id": "e5c1f07592",
-      "topic": "Tech",
-      "kind": "Company",
-      "source": "The Verge",
-      "published": "2026-12-11T20:00:00+00:00",
-      "title": "The Verge’s 2026 holiday gift guide",
-      "summary": "Gift-giving isn't just about grabbing something solid under a determined spending limit. It's an expression of love, a way to show someone how well you really know them. That doesn't mean you have to do it all on your own, though. Sometimes you just need a push in the right…",
-      "url": "https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026",
-      "tickers": []
-    },
-    {
-      "id": "7595047435",
-      "topic": "Tech",
-      "kind": "Founder",
-      "source": "The Verge",
-      "published": "2026-12-11T20:00:00+00:00",
-      "title": "Resident Evil Requiem is half off for the first time for a few more hours",
-      "summary": "The “I’ll wait until it’s on sale” crowd can finally get caught up with Capcom’s fantastic Resident Evil Requiem now that it’s steeply discounted until 8:00PM ET. Originally $69.99, it’s down to $34.99 on PlayStation 5, Xbox Series X, and on Nintendo Switch 2 (Game-Key Card) at…",
-      "url": "https://www.theverge.com/gadgets/1054984/resident-evil-requiem-half-off-deal-sale-ps5-switch-2-xbox",
-      "tickers": []
-    },
-    {
-      "id": "77be8f7bdf",
-      "topic": "Tech",
-      "kind": "Launch",
-      "source": "The Verge",
-      "published": "2026-12-11T19:55:45+00:00",
-      "title": "Harley-Davidson’s electric motorcycle spin-off LiveWire filed for bankruptcy",
-      "summary": "Electric motorcycle company LiveWire announced it has filed for Chapter 11 bankruptcy, after saying in October there was \"substantial doubt\" it could continue. At the time, the Harley-Davidson spin-off raised concerns about \"recurring operating losses\" and \"negative cash flows,\"…",
-      "url": "https://www.theverge.com/transportation/1055143/harley-davidson-livewire-bankruptcy",
-      "tickers": []
-    },
-    {
-      "id": "d37f18fbfe",
-      "topic": "Tech",
-      "kind": "Company",
-      "source": "Engadget",
-      "published": "2026-12-11T19:10:26+00:00",
-      "title": "The AirPods Custom EQ is simple. Apple says that's exactly what users wanted",
-      "summary": "The AirPods team offers a glimpse into the development of Custom EQ.",
-      "url": "https://www.engadget.com/2343836/apple-airpods-custom-eq-development/",
+      "published": "2026-12-12T22:30:00+00:00",
+      "title": "How to recognize and stop spam Calendar invites on your Apple devices",
+      "summary": "Spam Calendar invites are on the rise, and they can put your accounts at risk. Learn how to spot the scams and keep your iPhone and Mac protected.",
+      "url": "https://www.engadget.com/2338551/how-recognize-stop-spam-calendar-invites-apple-devices/",
       "tickers": [
         "AAPL"
       ]
     },
     {
-      "id": "a1769abe2c",
-      "topic": "Tech",
-      "kind": "Launch",
-      "source": "The Verge",
-      "published": "2026-12-11T19:05:53+00:00",
-      "title": "Amazon’s newest Kindles just received their first big discount",
-      "summary": "Multiple versions of Amazon’s newest Kindle, which launched in October, are $30 off right now. The standard Kindle, with 16GB of storage and lockscreen ads, is down to an all-time low of $119.99 at Amazon and Best Buy. Meanwhile, the upgraded version without ads, 32GB of…",
-      "url": "https://www.theverge.com/gadgets/1054892/amazon-kindle-paperwhite-e-reader-holiday-2026-deal-sale",
+      "id": "f5c15b0069",
+      "topic": "Chips",
+      "kind": "Company",
+      "source": "Engadget",
+      "published": "2026-12-12T22:15:00+00:00",
+      "title": "Nothing Headphone 1 Pro vs. Apple AirPods Max 2: How do they compare?",
+      "summary": "Nothing put three drivers in each ear cup, while Apple pairs one driver with its H2 chip.",
+      "url": "https://www.engadget.com/2338692/nothing-headphone-1-pro-vs-apple-airpods-max-comparison/",
       "tickers": [
-        "AMZN"
+        "AAPL"
       ]
     },
     {
-      "id": "acba07b332",
-      "topic": "AI",
+      "id": "d95f9d7834",
+      "topic": "Tech",
       "kind": "Company",
-      "source": "The Verge",
-      "published": "2026-12-11T19:00:00+00:00",
-      "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
-      "summary": "OpenAI is rolling out GPT-6.3 Astra, its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time. Now, instead of using tools that broke motion and sound into still images and text transcripts first, GPT-6.3 Astra can…",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+      "source": "TechCrunch",
+      "published": "2026-12-12T22:10:44+00:00",
+      "title": "Brooklyn’s Pioneer Works says it’s ‘deeply sorry’ for hosting Palantir party",
+      "summary": "Pioneer Works continues to deal with the fallout from hosting a holiday party for Palantir.",
+      "url": "https://techcrunch.com/2026/12/12/brooklyns-pioneer-works-says-its-deeply-sorry-for-hosting-palantir-party/",
+      "tickers": [
+        "PLTR"
+      ]
+    },
+    {
+      "id": "3bfcac48ed",
+      "topic": "Devices",
+      "kind": "Company",
+      "source": "Engadget",
+      "published": "2026-12-12T22:00:00+00:00",
+      "title": "How much does it cost to replace an out-of-warranty MacBook Pro battery?",
+      "summary": "Is your MacBook Pro's battery draining faster than it used to? Find out what Apple charges for a replacement and how to slow future wear on your battery.",
+      "url": "https://www.engadget.com/2338469/how-much-replace-macbook-pro-battery-out-of-warranty/",
+      "tickers": [
+        "AAPL"
+      ]
+    },
+    {
+      "id": "4e285fe230",
+      "topic": "Chips",
+      "kind": "Company",
+      "source": "Engadget",
+      "published": "2026-12-12T21:45:00+00:00",
+      "title": "Computers hit a speed wall in the '00s but the tech industry adapted – here's how",
+      "summary": "In the early '00s, a looming engineering problem forced a major shift in computing, reshaping processor design and influencing the devices we use today.",
+      "url": "https://www.engadget.com/2338468/how-computers-keep-getting-faster/",
       "tickers": []
     },
     {
-      "id": "c7de9532ea",
+      "id": "cce5f057d9",
       "topic": "Tech",
       "kind": "Company",
       "source": "Hacker News",
-      "published": "2026-12-11T18:57:48+00:00",
-      "title": "GPT-6.3 Astra",
-      "summary": "https://x.com/ArtificialAnlys/status/2131467792155312418 Comments URL: https://news.ycombinator.com/item?id=50857431 Points: 1218 # Comments: 689",
-      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "published": "2026-12-12T21:44:48+00:00",
+      "title": "I found re-used images in Alzheimer's papers",
+      "summary": "Article URL: https://science.caseyhandmer.com/alzheimers/ Comments URL: https://news.ycombinator.com/item?id=50870018 Points: 330 # Comments: 141",
+      "url": "https://science.caseyhandmer.com/alzheimers/",
       "tickers": []
     },
     {
-      "id": "11b953f60d",
-      "topic": "Tech",
+      "id": "91c16e17ba",
+      "topic": "Devices",
       "kind": "Company",
-      "source": "Hacker News",
-      "published": "2026-12-11T18:53:40+00:00",
-      "title": "Jank is being renamed to ClojureNative",
-      "summary": "Article URL: https://jank-lang.org/blog/2026-12-11-clojurenative/ Comments URL: https://news.ycombinator.com/item?id=50857365 Points: 319 # Comments: 62",
-      "url": "https://jank-lang.org/blog/2026-12-11-clojurenative/",
-      "tickers": []
+      "source": "Engadget",
+      "published": "2026-12-12T21:30:00+00:00",
+      "title": "5 of the most useful One UI apps built into your Samsung Galaxy phone",
+      "summary": "These apps come pre-loaded on many newer Samsung devices, and they often outperform alternatives from Google and Apple.",
+      "url": "https://www.engadget.com/2338466/most-useful-samsung-galaxy-one-ui-apps/",
+      "tickers": [
+        "AAPL",
+        "GOOGL"
+      ]
     },
     {
-      "id": "105721610a",
+      "id": "cec7e880f9",
       "topic": "Tech",
       "kind": "Company",
       "source": "Engadget",
-      "published": "2026-12-11T18:42:21+00:00",
-      "title": "Netflix will stream the next two FIFA World Cups in the US",
-      "summary": "The platform scooped the contract away from Fox Sports.",
-      "url": "https://www.engadget.com/2343776/netflix-will-stream-the-next-two-fifa-world-cups-in-the-us/",
-      "tickers": [
-        "NFLX"
-      ]
-    },
-    {
-      "id": "e36c498559",
-      "topic": "AI",
-      "kind": "Founder",
-      "source": "TechCrunch",
-      "published": "2026-12-11T18:35:40+00:00",
-      "title": "Anthropic co-founder Tom Brown is giving kids a piece of the AI boom",
-      "summary": "Every American kid born from 2022 through 2026 is about to get a share of Anthropic, courtesy of one of its founders.",
-      "url": "https://techcrunch.com/2026/12/11/anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-ai-boom/",
+      "published": "2026-12-12T21:15:00+00:00",
+      "title": "The pros and cons of using DDR4 RAM over DDR5 for your next PC",
+      "summary": "With the memory market continuing to price out users, some are considering going with older hardware like DDR4 RAM, but are the savings worth it?",
+      "url": "https://www.engadget.com/2338426/using-ddr4-ram-over-ddr5-next-pc-pros-and-cons/",
       "tickers": []
     },
     {
-      "id": "1a8d125daa",
+      "id": "6ac975cfa8",
       "topic": "Tech",
-      "kind": "Launch",
-      "source": "The Verge",
-      "published": "2026-12-11T18:10:38+00:00",
-      "title": "This is Microsoft’s new Windows 11 wallpaper",
-      "summary": "Earlier this month I revealed that Microsoft was planning to change the default wallpaper in Windows 11, five years after the operating system first debuted. Today, Microsoft is showing off its new collection of Windows 11 wallpapers, with a series of designs replacing Bloom…",
-      "url": "https://www.theverge.com/news/1035358/microsoft-new-windows-11-wallpaper",
+      "kind": "Company",
+      "source": "Engadget",
+      "published": "2026-12-12T21:00:00+00:00",
+      "title": "Are your smart home devices increasing your electric bill?",
+      "summary": "Smart home gadgets add convenience, but they may also add to your power bill. Find out why and what you can do to keep your energy costs in check.",
+      "url": "https://www.engadget.com/2338408/do-smart-home-devices-raise-electric-bill/",
+      "tickers": []
+    },
+    {
+      "id": "51591ad920",
+      "topic": "Startups",
+      "kind": "Founder",
+      "source": "TechCrunch",
+      "published": "2026-12-12T20:50:56+00:00",
+      "title": "Google may have paused its work with data labeling startup Mercor",
+      "summary": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
+      "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
       "tickers": [
-        "MSFT"
+        "GOOGL"
       ]
     },
     {
-      "id": "552b97bd64",
-      "topic": "Cloud",
+      "id": "09c7b8df72",
+      "topic": "Chips",
       "kind": "Company",
-      "source": "The Verge",
-      "published": "2026-12-11T18:09:24+00:00",
-      "title": "Logitech’s Harmony remotes are unresponsive or slow due to an ongoing server issue",
-      "summary": "Over the past two days the Logitech Harmony subreddit has filled with reports from users suddenly finding their universal remotes functioning slowly, or not at all, including smart home integrations through Alexa and Google Home that no longer work. The problem appears to be…",
-      "url": "https://www.theverge.com/tech/1054770/logitech-harmony-universal-remote-server-outage-hub-alexa-google",
+      "source": "Engadget",
+      "published": "2026-12-12T20:45:00+00:00",
+      "title": "What is considered a midrange graphics card?",
+      "summary": "Overwhelmed by GPU specs and high prices? Learn what actually defines a midrange graphics card, including the VRAM, frame rates and upscaling to look for.",
+      "url": "https://www.engadget.com/2338369/mid-range-graphics-card-traits/",
+      "tickers": []
+    },
+    {
+      "id": "2af8b4434b",
+      "topic": "Devices",
+      "kind": "Company",
+      "source": "Engadget",
+      "published": "2026-12-12T20:30:00+00:00",
+      "title": "Your iPhone can work with CarPlay to track your parking spots — here's how",
+      "summary": "Don't forget where you parked or worry about taking a picture; your iPhone can keep track of your parked car for you.",
+      "url": "https://www.engadget.com/2338306/how-iphone-works-with-carplay-track-parking/",
       "tickers": [
-        "GOOGL"
+        "AAPL"
+      ]
+    },
+    {
+      "id": "bbb9052900",
+      "topic": "Tech",
+      "kind": "Company",
+      "source": "Engadget",
+      "published": "2026-12-12T20:15:00+00:00",
+      "title": "Windows has a hidden \"God Mode\" you can access from your desktop",
+      "summary": "The Windows Settings app and Control Panel have always felt at odds, but there's a way to get the most useful settings in one place.",
+      "url": "https://www.engadget.com/2338151/windows-god-mode-how-to-access-from-desktop/",
+      "tickers": []
+    },
+    {
+      "id": "544d294068",
+      "topic": "Tech",
+      "kind": "Company",
+      "source": "TechCrunch",
+      "published": "2026-12-12T20:00:00+00:00",
+      "title": "Done obsessing over Spotify Wrapped? Meet the copycats",
+      "summary": "Once you're done obsessing over Spotify Wrapped 2026, and that mysterious audio twin of yours, here are other copycats to check out.",
+      "url": "https://techcrunch.com/2026/12/12/done-obsessing-over-spotify-wrapped-meet-the-copycats/",
+      "tickers": [
+        "SPOT"
+      ]
+    },
+    {
+      "id": "df0d1d875a",
+      "topic": "Devices",
+      "kind": "Company",
+      "source": "Engadget",
+      "published": "2026-12-12T20:00:00+00:00",
+      "title": "How to stop Apple Maps from using so much storage",
+      "summary": "Is Apple Maps eating up your iPhone storage? Learn how to reclaim gigabytes of space by deleting offline maps, enabling Optimize Storage and clearing cache.",
+      "url": "https://www.engadget.com/2338107/how-to-stop-apple-maps-using-storage/",
+      "tickers": [
+        "AAPL"
+      ]
+    },
+    {
+      "id": "5045f0696e",
+      "topic": "Tech",
+      "kind": "Company",
+      "source": "Engadget",
+      "published": "2026-12-12T19:45:00+00:00",
+      "title": "3 smart home speaker alternatives if Amazon isn't your cup of tea",
+      "summary": "Amazon's Echo devices are smart home staples, but they're far from your only options.",
+      "url": "https://www.engadget.com/2338042/amazon-smart-home-speaker-alternatives/",
+      "tickers": [
+        "AMZN"
       ]
     }
   ],
   "rumors": [
     {
-      "id": "22c3c5b865",
-      "topic": "Chips",
+      "id": "8c1aab9e06",
+      "topic": "AI",
       "status": "Just surfaced",
-      "title": "Jensen Huang tells lawmakers what NVIDIA plans to do about chips being diverted to China",
-      "detail": "The company plans to maintain ownership of its systems as well as more thoroughly tracking their whereabouts.",
-      "url": "https://www.engadget.com/2342845/jensen-huang-tells-lawmakers-what-nvidia-plans-to-do-about-chips-being-diverted-to-china/",
-      "sources": 1,
-      "mentions": 4,
+      "title": "OpenAI reportedly sees major revenue slowdown",
+      "detail": "OpenAI reportedly missed most of its revenue targets in November.",
+      "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+      "sources": 2,
+      "mentions": 2,
       "credible": 1,
-      "days": 1,
-      "tickers": [
-        "NVDA"
-      ],
-      "score": 21
+      "days": 0,
+      "tickers": [],
+      "score": 22
     },
     {
       "id": "a483d6c147",
@@ -328,7 +333,7 @@
       "sources": 1,
       "mentions": 3,
       "credible": 1,
-      "days": 8,
+      "days": 9,
       "tickers": [],
       "score": 20
     },
@@ -342,17 +347,17 @@
       "sources": 1,
       "mentions": 1,
       "credible": 1,
-      "days": 3,
+      "days": 4,
       "tickers": [],
       "score": 15
     },
     {
-      "id": "7815b86931",
-      "topic": "Tech",
+      "id": "ee1018f779",
+      "topic": "AI",
       "status": "Just surfaced",
-      "title": "Garage door accessory maker Chamberlain has backtracked on its plans to gorge on customer data",
-      "detail": "The company also says it'll ask before training its AI systems on videos of your home.",
-      "url": "https://www.engadget.com/2343553/garage-door-accessory-maker-chamberlain-has-backtracked-on-its-plans-to-gorge-on-customer-data/",
+      "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+      "detail": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
+      "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
       "sources": 1,
       "mentions": 1,
       "credible": 1,
@@ -361,32 +366,32 @@
       "score": 15
     },
     {
-      "id": "264cd84d15",
+      "id": "cec7e880f9",
       "topic": "Tech",
       "status": "Just surfaced",
-      "title": "MSNightmare, researcher who disclosed 14 Windows zero days, reportedly dead",
-      "detail": "https://x.com/0x0SojalSec/status/2131363096803586440 https://x.com/frenlick/status/2131201312100688370 https://cybernews.com/security/nightmare-eclipse-abdelhamid-... Comments URL: https://news.ycombinator.com/item?id=50856761 Points: 518 # Comments: 291",
-      "url": "https://blog.projectnightcrawler.dev/posts/2026-12-10-yes-he-is-indeed-gone-and-it-is-difficult-to-process/",
-      "sources": 2,
-      "mentions": 2,
+      "title": "The pros and cons of using DDR4 RAM over DDR5 for your next PC",
+      "detail": "With the memory market continuing to price out users, some are considering going with older hardware like DDR4 RAM, but are the savings worth it?",
+      "url": "https://www.engadget.com/2338426/using-ddr4-ram-over-ddr5-next-pc-pros-and-cons/",
+      "sources": 1,
+      "mentions": 1,
+      "credible": 1,
+      "days": 0,
+      "tickers": [],
+      "score": 15
+    },
+    {
+      "id": "d4e20b2964",
+      "topic": "Tech",
+      "status": "Just surfaced",
+      "title": "Ask HN: What are your favorite niche books?",
+      "detail": "In any domain, it could be learning a subject (e.g. A short history of chemistry by Asimov) or just general fiction (Ernst and Falk by Lessing) A few that I like other than the ones above are Pan by Knut Hamsun - fiction/philosohy Emilia Galotti - Play/fiction Main criteria is…",
+      "url": "https://news.ycombinator.com/item?id=50865757",
+      "sources": 1,
+      "mentions": 1,
       "credible": 0,
       "days": 0,
       "tickers": [],
-      "score": 15
-    },
-    {
-      "id": "745d886790",
-      "topic": "Tech",
-      "status": "Just surfaced",
-      "title": "Travel documents for tech figures, royals and world leaders were reportedly exposed",
-      "detail": "A researcher claimed to have accessed millions of passport and visa applications in vulnerable immigration systems.",
-      "url": "https://www.engadget.com/2343744/travel-documents-for-tech-figures-royals-and-world-leaders-were-reportedly-exposed/",
-      "sources": 1,
-      "mentions": 1,
-      "credible": 1,
-      "days": 0,
-      "tickers": [],
-      "score": 15
+      "score": 8
     }
   ],
   "watchlist": [
@@ -516,7 +521,7 @@
       "price": 127.53,
       "changePct": -8.1,
       "monthChangePct": -26.5,
-      "catalyst": "It’s Time for Nvidia to Grow Up—for Better or Worse",
+      "catalyst": "Which NVIDIA GPU is closest to the Xbox Series X? The answer isn't that simple",
       "when": "In the news",
       "signals": [
         "9 headlines",
@@ -624,6 +629,18 @@
       "earnings": "2027-02-24",
       "headlines": [
         {
+          "title": "Which NVIDIA GPU is closest to the Xbox Series X? The answer isn't that simple",
+          "source": "Engadget",
+          "url": "https://www.engadget.com/2338754/nvidia-gpu-closest-to-xbox-series-x/",
+          "published": "2026-12-13T00:45:00+00:00"
+        },
+        {
+          "title": "What 'Ti' means on an NVIDIA graphics card",
+          "source": "Engadget",
+          "url": "https://www.engadget.com/2338739/nvidia-graphics-card-ti-meaning/",
+          "published": "2026-12-12T23:00:00+00:00"
+        },
+        {
           "title": "It’s Time for Nvidia to Grow Up—for Better or Worse",
           "source": "Wired",
           "url": "https://www.wired.com/story/its-time-for-nvidia-to-grow-up-for-better-or-worse/",
@@ -640,12 +657,6 @@
           "source": "Wired",
           "url": "https://www.wired.com/story/the-nvidia-scandal-is-derailing-the-debate-over-us-chip-controls-on-china/",
           "published": "2026-12-11T00:00:13+00:00"
-        },
-        {
-          "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
-          "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
-          "published": "2026-12-10T21:20:03+00:00"
         },
         {
           "title": "The Nvidia Scandal Is Reshaping the Chipmaker’s Business Model",
@@ -674,7 +685,7 @@
       ],
       "score": 46.3,
       "brief": {
-        "what": "8 recent headlines mention NVIDIA. Latest: It’s Time for Nvidia to Grow Up—for Better or Worse There is also a rumor making the rounds: Jensen Huang tells lawmakers what NVIDIA plans to do about chips being diverted to China",
+        "what": "9 recent headlines mention NVIDIA. Latest: Which NVIDIA GPU is closest to the Xbox Series X? The answer isn't that simple",
         "why": "Signals: 9 headlines, big price move. The stock is down 8.1% this week and down 26.5% over the month.",
         "watch": "Next earnings expected Wed Feb 24. Results and guidance usually move the stock most.",
         "ai": false
@@ -801,152 +812,6 @@
       }
     },
     {
-      "ticker": "GOOGL",
-      "name": "Alphabet",
-      "price": 268.85,
-      "changePct": -5.7,
-      "monthChangePct": -8.3,
-      "catalyst": "Google’s SynthID Detector is checking for C2PA metadata now",
-      "when": "In the news",
-      "signals": [
-        "4 headlines",
-        "Big price move"
-      ],
-      "spark": [
-        291.49,
-        285.17,
-        287.75,
-        284.55,
-        282.54,
-        271.98,
-        268.85
-      ],
-      "history": [
-        {
-          "d": "2026-11-11",
-          "c": 293.22
-        },
-        {
-          "d": "2026-11-12",
-          "c": 298.47
-        },
-        {
-          "d": "2026-11-13",
-          "c": 295.54
-        },
-        {
-          "d": "2026-11-16",
-          "c": 283.5
-        },
-        {
-          "d": "2026-11-17",
-          "c": 279.98
-        },
-        {
-          "d": "2026-11-18",
-          "c": 282.22
-        },
-        {
-          "d": "2026-11-19",
-          "c": 272.45
-        },
-        {
-          "d": "2026-11-20",
-          "c": 265.09
-        },
-        {
-          "d": "2026-11-23",
-          "c": 281.88
-        },
-        {
-          "d": "2026-11-24",
-          "c": 278.83
-        },
-        {
-          "d": "2026-11-25",
-          "c": 272.89
-        },
-        {
-          "d": "2026-11-27",
-          "c": 274.75
-        },
-        {
-          "d": "2026-11-30",
-          "c": 294.93
-        },
-        {
-          "d": "2026-12-01",
-          "c": 299.75
-        },
-        {
-          "d": "2026-12-02",
-          "c": 291.41
-        },
-        {
-          "d": "2026-12-03",
-          "c": 291.49
-        },
-        {
-          "d": "2026-12-04",
-          "c": 285.17
-        },
-        {
-          "d": "2026-12-07",
-          "c": 287.75
-        },
-        {
-          "d": "2026-12-08",
-          "c": 284.55
-        },
-        {
-          "d": "2026-12-09",
-          "c": 282.54
-        },
-        {
-          "d": "2026-12-10",
-          "c": 271.98
-        },
-        {
-          "d": "2026-12-11",
-          "c": 268.85
-        }
-      ],
-      "earnings": "2027-02-03",
-      "headlines": [
-        {
-          "title": "Google’s SynthID Detector is checking for C2PA metadata now",
-          "source": "The Verge",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
-          "published": "2026-12-11T23:13:05+00:00"
-        },
-        {
-          "title": "Google brings 12 more workouts and swim heart rate tracking to the Fitbit Air",
-          "source": "Engadget",
-          "url": "https://www.engadget.com/2343394/google-brings-12-more-workouts-and-swim-heart-rate-tracking-to-the-fitbit-air/",
-          "published": "2026-12-11T15:49:41+00:00"
-        },
-        {
-          "title": "StrictlyVC’s going to Google X: Join Astro Teller and Gideon Yu February 4",
-          "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/10/strictlyvcs-going-to-google-x-join-astro-teller-and-gideon-yu-february-4/",
-          "published": "2026-12-10T22:56:36+00:00"
-        },
-        {
-          "title": "Google engineer resigns over ‘reckless pace of AI development’",
-          "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
-          "published": "2026-12-10T21:14:59+00:00"
-        }
-      ],
-      "score": 32.5,
-      "brief": {
-        "what": "4 recent headlines mention Alphabet. Latest: Google’s SynthID Detector is checking for C2PA metadata now",
-        "why": "Signals: 4 headlines, big price move. The stock is down 5.7% this week and down 8.3% over the month.",
-        "watch": "Next earnings expected Wed Feb 3. Results and guidance usually move the stock most.",
-        "ai": false
-      }
-    },
-    {
       "ticker": "NET",
       "name": "Cloudflare",
       "price": 309.43,
@@ -1064,6 +929,127 @@
         "what": "No major headlines about Cloudflare in the last two weeks.",
         "why": "Signals: big price move, volume up. The stock is down 19.4% this week and down 1.8% over the month.",
         "watch": "Next earnings expected Tue Feb 9. Results and guidance usually move the stock most.",
+        "ai": false
+      }
+    },
+    {
+      "ticker": "SHOP",
+      "name": "Shopify",
+      "price": 161.28,
+      "changePct": 13.8,
+      "monthChangePct": 8.1,
+      "catalyst": "Up 14% this week",
+      "when": "Price",
+      "signals": [
+        "Big price move",
+        "Volume up"
+      ],
+      "spark": [
+        140.92,
+        141.67,
+        147.02,
+        150.85,
+        154.08,
+        146.2,
+        161.28
+      ],
+      "history": [
+        {
+          "d": "2026-11-11",
+          "c": 149.26
+        },
+        {
+          "d": "2026-11-12",
+          "c": 146.78
+        },
+        {
+          "d": "2026-11-13",
+          "c": 147.09
+        },
+        {
+          "d": "2026-11-16",
+          "c": 147.81
+        },
+        {
+          "d": "2026-11-17",
+          "c": 141.9
+        },
+        {
+          "d": "2026-11-18",
+          "c": 139.42
+        },
+        {
+          "d": "2026-11-19",
+          "c": 131.97
+        },
+        {
+          "d": "2026-11-20",
+          "c": 123.72
+        },
+        {
+          "d": "2026-11-23",
+          "c": 134.3
+        },
+        {
+          "d": "2026-11-24",
+          "c": 132.31
+        },
+        {
+          "d": "2026-11-25",
+          "c": 133.4
+        },
+        {
+          "d": "2026-11-27",
+          "c": 141.78
+        },
+        {
+          "d": "2026-11-30",
+          "c": 136.86
+        },
+        {
+          "d": "2026-12-01",
+          "c": 140.88
+        },
+        {
+          "d": "2026-12-02",
+          "c": 142.56
+        },
+        {
+          "d": "2026-12-03",
+          "c": 140.92
+        },
+        {
+          "d": "2026-12-04",
+          "c": 141.67
+        },
+        {
+          "d": "2026-12-07",
+          "c": 147.02
+        },
+        {
+          "d": "2026-12-08",
+          "c": 150.85
+        },
+        {
+          "d": "2026-12-09",
+          "c": 154.08
+        },
+        {
+          "d": "2026-12-10",
+          "c": 146.2
+        },
+        {
+          "d": "2026-12-11",
+          "c": 161.28
+        }
+      ],
+      "earnings": "2027-02-10",
+      "headlines": [],
+      "score": 30,
+      "brief": {
+        "what": "No major headlines about Shopify in the last two weeks.",
+        "why": "Signals: big price move, volume up. The stock is up 13.8% this week and up 8.1% over the month.",
+        "watch": "Next earnings expected Wed Feb 10. Results and guidance usually move the stock most.",
         "ai": false
       }
     }
