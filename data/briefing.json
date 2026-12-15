@@ -1,298 +1,298 @@
 {
   "weekOf": "2026-12-14",
-  "updated": "2026-12-14T02:28:19+00:00",
+  "updated": "2026-12-15T08:38:38+00:00",
   "summary": [
-    "Tech leads the news with 16 of 25 stories. Top headline: How to find Wi-Fi dead zones in your home using a Samsung Galaxy phone",
-    "Earnings this week from MU, ORCL.",
+    "AI leads the news with 9 of 25 stories. Top headline: Apple's Siri AI is now on HomePod mini 2",
+    "Earnings this week from MU.",
     "Strongest rumor: A Soldier Made $400,000 Betting on the Maduro Raid. Now He’s Going on Trial"
   ],
   "stories": [
     {
-      "id": "b305c9672c",
+      "id": "14b1561de9",
+      "topic": "AI",
+      "kind": "Company",
+      "source": "Engadget",
+      "published": "2026-12-15T03:53:29+00:00",
+      "title": "Apple's Siri AI is now on HomePod mini 2",
+      "summary": "Apple's HomePod Software 27.3 brings Siri AI to the HomePod mini 2.",
+      "url": "https://www.engadget.com/2346197/apple-siri-ai-homepod-mini-2/",
+      "tickers": [
+        "AAPL"
+      ]
+    },
+    {
+      "id": "0cbc1a8ebb",
+      "topic": "AI",
+      "kind": "Company",
+      "source": "Engadget",
+      "published": "2026-12-15T02:44:35+00:00",
+      "title": "UK orders Meta to open WhatsApp to third-party AI agents",
+      "summary": "The UK's competition regulator is investigating whether Meta had broken any law by preventing rival AI agents from accessing WhatsApp.",
+      "url": "https://www.engadget.com/2346187/uk-orders-meta-open-whatsapp-third-party-ai-agents/",
+      "tickers": []
+    },
+    {
+      "id": "78ae2e145e",
       "topic": "Devices",
       "kind": "Company",
       "source": "Engadget",
-      "published": "2026-12-14T01:30:00+00:00",
-      "title": "How to find Wi-Fi dead zones in your home using a Samsung Galaxy phone",
-      "summary": "A hidden tool can help you locate spots your network doesn't reach.",
-      "url": "https://www.engadget.com/2338832/how-to-find-wi-fi-dead-zones-in-your-home-using-a-samsung-galaxy-phone/",
-      "tickers": []
+      "published": "2026-12-15T01:30:00+00:00",
+      "title": "Here's how you can adjust the intensity of your Apple Watch's vibrations",
+      "summary": "The Apple Watch includes a Taptic Engine that vibrates when you receive a notification. Some feel these might be too gentle while others say it's the opposite.",
+      "url": "https://www.engadget.com/2339671/how-to-adjust-vibration-intensity-on-apple-watch/",
+      "tickers": [
+        "AAPL"
+      ]
     },
     {
-      "id": "d9c83a8bc1",
-      "topic": "Tech",
+      "id": "562415f52b",
+      "topic": "Chips",
       "kind": "Company",
-      "source": "Engadget",
-      "published": "2026-12-14T01:00:00+00:00",
-      "title": "What personal computers looked like in the '80s vs. today",
-      "summary": "PC pricing, power and aesthetics have changed drastically since the 1980s.",
-      "url": "https://www.engadget.com/2338830/what-computers-looked-like-1980s-vs-today/",
-      "tickers": []
-    },
-    {
-      "id": "7727a54309",
-      "topic": "Tech",
-      "kind": "Company",
-      "source": "Engadget",
-      "published": "2026-12-14T00:30:00+00:00",
-      "title": "The clever way you can turn any smartphone into a pocket-sized thermal camera",
-      "summary": "Apps can't actually see heat, but a plug-in infrared sensor can. See what smartphone thermal cameras do well, what they cost and where they fall short.",
-      "url": "https://www.engadget.com/2339400/how-to-turn-smartphone-into-thermal-camera/",
-      "tickers": []
-    },
-    {
-      "id": "a5a51d59a4",
-      "topic": "Security",
-      "kind": "Company",
-      "source": "Engadget",
-      "published": "2026-12-14T00:15:00+00:00",
-      "title": "Never do these 10 things while on public Wi-Fi",
-      "summary": "Before using public Wi-Fi, you should know how to check for basic signs of security and configure your devices for safety.",
-      "url": "https://www.engadget.com/2337722/never-do-these-things-on-public-wifi/",
-      "tickers": []
-    },
-    {
-      "id": "3fd36e56c7",
-      "topic": "Tech",
-      "kind": "Company",
-      "source": "Engadget",
-      "published": "2026-12-14T00:00:00+00:00",
-      "title": "What happens when you plug too many things into your USB ports",
-      "summary": "You'll want to use powered USB hubs if you have a lot of devices to connect.",
-      "url": "https://www.engadget.com/2339216/usb-ports-what-happens-when-you-plug-too-many-things/",
-      "tickers": []
-    },
-    {
-      "id": "5a6d64f170",
-      "topic": "Tech",
-      "kind": "Company",
-      "source": "Engadget",
-      "published": "2026-12-13T23:45:00+00:00",
-      "title": "Why you need to stop blindly scanning public QR codes (and what to check first)",
-      "summary": "Tempted to scan a mystery QR code you spot in the wild? Maybe don't.",
-      "url": "https://www.engadget.com/2339150/stop-blindly-scanning-qr-codes/",
-      "tickers": []
-    },
-    {
-      "id": "bb9d152a92",
-      "topic": "Tech",
-      "kind": "Company",
-      "source": "Engadget",
-      "published": "2026-12-13T23:30:00+00:00",
-      "title": "5 downsides of switching from Google to Microsoft",
-      "summary": "Moving from Google's platform to Microsoft's isn't as simple as you'd hope. Here are some common hang-ups to consider.",
-      "url": "https://www.engadget.com/2339152/downsides-switching-from-google-to-microsoft/",
+      "source": "TechCrunch",
+      "published": "2026-12-15T01:06:42+00:00",
+      "title": "Oracle said it immediately sold Microsoft’s abandoned GPUs",
+      "summary": "Oracle confirmed on Monday that Microsoft wound down a large contract to use Oracle's cloud. But the database giant says it had the last, profitable laugh.",
+      "url": "https://techcrunch.com/2026/12/14/oracle-said-it-immediately-sold-microsofts-abandoned-gpus/",
       "tickers": [
         "MSFT",
-        "GOOGL"
+        "ORCL"
       ]
     },
     {
-      "id": "acba7cbc33",
-      "topic": "Tech",
-      "kind": "Company",
-      "source": "Engadget",
-      "published": "2026-12-13T23:00:00+00:00",
-      "title": "The useful food apps you probably never knew were available on Apple CarPlay",
-      "summary": "If you absolutely need to order lunch without taking your eyes off the road, a handful of chains have apps that can be used right in your car's touchscreen.",
-      "url": "https://www.engadget.com/2338829/useful-food-apps-never-knew-apple-carplay/",
-      "tickers": [
-        "AAPL"
-      ]
-    },
-    {
-      "id": "f1d1f66e98",
-      "topic": "Tech",
-      "kind": "Company",
-      "source": "Engadget",
-      "published": "2026-12-13T22:30:00+00:00",
-      "title": "What to consider when using a portable projector in your home theater",
-      "summary": "There's more to setting up a portable home theater than finding a blank wall and pressing play.",
-      "url": "https://www.engadget.com/2338827/portable-projector-home-theater-considerations/",
-      "tickers": []
-    },
-    {
-      "id": "2d8e81cec1",
-      "topic": "Tech",
-      "kind": "Company",
-      "source": "Engadget",
-      "published": "2026-12-13T22:15:00+00:00",
-      "title": "How to get better results from Claude",
-      "summary": "With these tips, you'll be a Claude pro before long.",
-      "url": "https://www.engadget.com/2338825/how-get-better-results-claude/",
-      "tickers": []
-    },
-    {
-      "id": "ad4def5951",
-      "topic": "Devices",
-      "kind": "Company",
-      "source": "Engadget",
-      "published": "2026-12-13T22:00:00+00:00",
-      "title": "5 Android phones with more RAM than the Samsung Galaxy S26",
-      "summary": "The Samsung Galaxy S26's 12GB of RAM is adequate for most, but there are plenty of good reasons to need more. If so, these are some phones to consider.",
-      "url": "https://www.engadget.com/2337903/android-phones-more-ram-than-samsung-galaxy-s26/",
-      "tickers": []
-    },
-    {
-      "id": "2beebcdd05",
-      "topic": "Devices",
-      "kind": "Launch",
-      "source": "TechCrunch",
-      "published": "2026-12-13T21:51:05+00:00",
-      "title": "In 2027, Apple could launch smart glasses and so many iPhones",
-      "summary": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products.",
-      "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
-      "tickers": [
-        "AAPL"
-      ]
-    },
-    {
-      "id": "e68aaa2d10",
-      "topic": "Tech",
-      "kind": "Company",
-      "source": "Engadget",
-      "published": "2026-12-13T21:45:00+00:00",
-      "title": "Is Amazon down or is it just your network? Here's how to check",
-      "summary": "Find out if an Amazon outage is behind your loading errors by checking user reports and official status pages, then work through simple fixes for your setup.",
-      "url": "https://www.engadget.com/2339168/check-if-amazon-is-experiencing-issues/",
-      "tickers": [
-        "AMZN"
-      ]
-    },
-    {
-      "id": "733dddd9d4",
-      "topic": "Devices",
-      "kind": "Company",
-      "source": "Engadget",
-      "published": "2026-12-13T21:30:00+00:00",
-      "title": "What to do if your Samsung Weather app is showing the wrong location",
-      "summary": "Stuck with the wrong forecast on your Galaxy phone? Here's how to fix Samsung Weather's location by adjusting permissions, GPS, battery and widgets.",
-      "url": "https://www.engadget.com/2339132/samsung-weather-app-wrong-location-what-to-do/",
-      "tickers": []
-    },
-    {
-      "id": "36b156363c",
-      "topic": "Tech",
-      "kind": "Company",
-      "source": "Engadget",
-      "published": "2026-12-13T21:15:00+00:00",
-      "title": "Don't overspend on an expensive PC case when a cheaper one works just as well",
-      "summary": "Don't let a flashy chassis eat your PC build budget. Learn how to pick an affordable case with strong airflow, modern I/O and plenty of hardware clearance.",
-      "url": "https://www.engadget.com/2339062/dont-overspend-on-expensive-pc-case-cheaper-works-just-as-well/",
-      "tickers": []
-    },
-    {
-      "id": "5517232d32",
-      "topic": "Devices",
-      "kind": "Company",
-      "source": "Engadget",
-      "published": "2026-12-13T21:00:00+00:00",
-      "title": "What is Apple's iCloud Activation Lock and can it be removed?",
-      "summary": "Whether you've lost your iPhone or are buying a secondhand one, understanding iCloud Activation Lock can save you from a costly and frustrating mistake.",
-      "url": "https://www.engadget.com/2338824/what-is-apple-icloud-activation-lock/",
-      "tickers": [
-        "AAPL"
-      ]
-    },
-    {
-      "id": "afb763ab23",
-      "topic": "Devices",
-      "kind": "Company",
-      "source": "Engadget",
-      "published": "2026-12-13T20:45:00+00:00",
-      "title": "5 Android Auto apps for listening to music and podcasts",
-      "summary": "If you're looking for something to listen to on your next drive, there's more to Android Auto than just Spotify and YouTube Music.",
-      "url": "https://www.engadget.com/2338822/android-auto-apps-listening-music-podcasts/",
-      "tickers": [
-        "SPOT"
-      ]
-    },
-    {
-      "id": "4f3156ea03",
-      "topic": "Tech",
-      "kind": "Company",
-      "source": "Engadget",
-      "published": "2026-12-13T20:30:00+00:00",
-      "title": "How far can Bluetooth actually reach? The real answer might surprise you",
-      "summary": "Bluetooth as it exists in most consumer electronics have an approximate range of 33 feet, but thick walls and other wireless devices nearby can hinder it.",
-      "url": "https://www.engadget.com/2338820/how-far-can-bluetooth-reach/",
-      "tickers": []
-    },
-    {
-      "id": "6b4beb71ba",
-      "topic": "Tech",
-      "kind": "Company",
-      "source": "Engadget",
-      "published": "2026-12-13T20:15:00+00:00",
-      "title": "How to listen to music on your Roku TV with the screen off",
-      "summary": "Don't waste electricity lighting up your TV just to play a playlist. Learn how to turn off your Roku TV screen during audio playback - even from standby.",
-      "url": "https://www.engadget.com/2339012/roku-tv-listen-to-music-with-screen-off/",
-      "tickers": []
-    },
-    {
-      "id": "3ee9506a21",
-      "topic": "Tech",
-      "kind": "Company",
-      "source": "TechCrunch",
-      "published": "2026-12-13T20:00:00+00:00",
-      "title": "The best apps to make new friends right now",
-      "summary": "We've compiled a list of friendship apps, from friend discovery platforms like BFF to event-focused ones like Timeleft.",
-      "url": "https://techcrunch.com/2026/12/13/as-people-look-for-ways-to-make-new-friends-here-are-the-apps-promising-to-help/",
-      "tickers": []
-    },
-    {
-      "id": "466746e7fc",
-      "topic": "Security",
-      "kind": "Company",
-      "source": "Engadget",
-      "published": "2026-12-13T20:00:00+00:00",
-      "title": "What's the difference between malware, spyware and ransomware?",
-      "summary": "Confused about the difference between malware, spyware and ransomware? Learn how each threat works, how to spot them and how to clean an infected device.",
-      "url": "https://www.engadget.com/2338989/malware-spyware-ransomware-differences/",
-      "tickers": []
-    },
-    {
-      "id": "0cf2bd9cfc",
-      "topic": "Tech",
-      "kind": "Company",
-      "source": "Hacker News",
-      "published": "2026-12-13T19:58:37+00:00",
-      "title": "Ask HN: What are you working on? (December 2026)",
-      "summary": "What are you working on? What have you been curious about lately? Comments URL: https://news.ycombinator.com/item?id=50880426 Points: 166 # Comments: 567",
-      "url": "https://news.ycombinator.com/item?id=50880426",
-      "tickers": []
-    },
-    {
-      "id": "7671ff6bc1",
-      "topic": "Tech",
-      "kind": "Company",
-      "source": "The Verge",
-      "published": "2026-12-13T19:43:13+00:00",
-      "title": "Justice made more music for GTA VI than the rest of their albums combined",
-      "summary": "Justice have already had a storied career, but now the French electronic duo can add scoring the biggest video game ever to their resume. Xavier de Rosnay and Gaspard Augé created the score for Grand Theft Auto VI, scored the biggest hit of their career, and recently sat down…",
-      "url": "https://www.theverge.com/entertainment/1055558/justice-gta-vi-bbc-interview",
-      "tickers": []
-    },
-    {
-      "id": "fefc6a0088",
-      "topic": "Tech",
-      "kind": "Launch",
-      "source": "Hacker News",
-      "published": "2026-12-13T19:39:58+00:00",
-      "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
-      "summary": "Article URL: https://gravitylinux.org/blog/m4-release/ Comments URL: https://news.ycombinator.com/item?id=50880229 Points: 376 # Comments: 174",
-      "url": "https://gravitylinux.org/blog/m4-release/",
-      "tickers": []
-    },
-    {
-      "id": "0af1dc4a77",
+      "id": "e11fee608b",
       "topic": "AI",
       "kind": "Company",
       "source": "TechCrunch",
-      "published": "2026-12-13T19:33:17+00:00",
-      "title": "Claude users’ biggest request is AI safety",
-      "summary": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
-      "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+      "published": "2026-12-15T00:46:47+00:00",
+      "title": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out",
+      "summary": "Still, Oracle's remaining performance obligations illustrate the gap between capital expenditures and revenue.",
+      "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
+      "tickers": [
+        "ORCL"
+      ]
+    },
+    {
+      "id": "565cbd0235",
+      "topic": "AI",
+      "kind": "Company",
+      "source": "Hacker News",
+      "published": "2026-12-15T00:41:50+00:00",
+      "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+      "summary": "Article URL: https://simonwillison.net/2026/Dec/13/astra-is-a-beast/ Comments URL: https://news.ycombinator.com/item?id=50899404 Points: 545 # Comments: 231",
+      "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+      "tickers": []
+    },
+    {
+      "id": "d3b3dd9ba5",
+      "topic": "Tech",
+      "kind": "Company",
+      "source": "Engadget",
+      "published": "2026-12-15T00:30:00+00:00",
+      "title": "5 of the most common issues with Starlink internet",
+      "summary": "From snow buildup to dish placement, here are some tips to improve your Starlink connection.",
+      "url": "https://www.engadget.com/2340121/starlink-internet-common-issues/",
+      "tickers": []
+    },
+    {
+      "id": "81df34f839",
+      "topic": "AI",
+      "kind": "Company",
+      "source": "Engadget",
+      "published": "2026-12-15T00:00:00+00:00",
+      "title": "What are considered good specs for a power bank?",
+      "summary": "USB-C access and power delivery are two features when selecting a power bank, especially with newer phone models that feature rapid-charging capabilities.",
+      "url": "https://www.engadget.com/2339739/power-bank-good-specifications-what-to-look-for/",
+      "tickers": []
+    },
+    {
+      "id": "966f25ace6",
+      "topic": "Tech",
+      "kind": "Company",
+      "source": "Wired",
+      "published": "2026-12-14T23:36:08+00:00",
+      "title": "The Internet Turned on Chipotle’s New ‘Teflon’ Grill. Lots of Fast-Food Chains Use It",
+      "summary": "After weeks of outrage, Chipotle has ditched a new clamshell grill design that has been an uncontroversial staple of McDonald’s, Chili’s, and other fast-food restaurants for years.",
+      "url": "https://www.wired.com/story/the-internet-turned-on-chipotles-new-teflon-grill-lots-of-fast-food-chains-use-it/",
+      "tickers": []
+    },
+    {
+      "id": "c7db0c149c",
+      "topic": "Devices",
+      "kind": "Company",
+      "source": "Engadget",
+      "published": "2026-12-14T23:30:00+00:00",
+      "title": "4 reasons why an HDMI cable might not always be your best option",
+      "summary": "Virtually every TV, gaming console and computer has an HDMI port. But depending on your setup, an HDMI cable might not be the best fit.",
+      "url": "https://www.engadget.com/2340029/reason-using-hdmi-cables-not-always-best-option/",
+      "tickers": []
+    },
+    {
+      "id": "21170a90e8",
+      "topic": "Policy",
+      "kind": "Company",
+      "source": "The Verge",
+      "published": "2026-12-14T23:29:12+00:00",
+      "title": "State AGs sue to block federal rule governing sports betting on prediction markets",
+      "summary": "A group of 24 state attorneys general is suing to block a federal rule that would allow prediction markets, like Kalshi and Polymarket, to offer sports gambling, as reported earlier by Reuters. In a lawsuit filed on Monday, attorneys general from New York, Ohio, Arizona…",
+      "url": "https://www.theverge.com/policy/1056094/states-sue-cftc-block-federal-rule",
+      "tickers": []
+    },
+    {
+      "id": "8be3f02be0",
+      "topic": "AI",
+      "kind": "Company",
+      "source": "TechCrunch",
+      "published": "2026-12-14T23:13:28+00:00",
+      "title": "Kodiak AI makes the leap to commercial driverless trucking on public highways",
+      "summary": "A driverless big rig is carrying goods daily for Ikea on a stretch of highway in Texas without a human safety operator behind the wheel.",
+      "url": "https://techcrunch.com/2026/12/14/kodiak-ai-makes-the-leap-to-commercial-driverless-trucking-on-public-highways/",
+      "tickers": []
+    },
+    {
+      "id": "fb69137b59",
+      "topic": "Tech",
+      "kind": "Company",
+      "source": "Engadget",
+      "published": "2026-12-14T23:00:00+00:00",
+      "title": "How long do SSDs typically last?",
+      "summary": "An SSD is more resilient than an HDD, but it won't last forever. Thankfully, they're built to last through years of everyday tasks.",
+      "url": "https://www.engadget.com/2339729/how-long-ssd-last-lifespan/",
+      "tickers": []
+    },
+    {
+      "id": "f1aceaa610",
+      "topic": "AI",
+      "kind": "Launch",
+      "source": "The Verge",
+      "published": "2026-12-14T22:00:00+00:00",
+      "title": "Kodiak launches daily driverless freight runs in Texas",
+      "summary": "Kodiak AI has officially pulled the human safety driver out of its long-haul semitrucks on public highways, launching daily driverless freight operations for Ikea between Dallas and Houston. The inaugural run took place December 5th, capping four years of supervised testing…",
+      "url": "https://www.theverge.com/transportation/1055949/kodiak-ai-driverless-trucks-ikea-freight-texas",
+      "tickers": []
+    },
+    {
+      "id": "3f720fa699",
+      "topic": "Tech",
+      "kind": "Company",
+      "source": "Ars Technica",
+      "published": "2026-12-14T21:38:06+00:00",
+      "title": "One of the most critical Windows vulnerabilities ever keeps getting hammered",
+      "summary": "The NemesIIS fallout is still very much in play.",
+      "url": "https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered/",
+      "tickers": []
+    },
+    {
+      "id": "f7898136c8",
+      "topic": "Devices",
+      "kind": "Company",
+      "source": "Engadget",
+      "published": "2026-12-14T21:21:53+00:00",
+      "title": "Claude can build widgets for iOS and Android devices",
+      "summary": "The feature is in beta, but its utility may vary depending on your plan's usage limits.",
+      "url": "https://www.engadget.com/2345940/claude-can-build-widgets-for-ios-and-android-devices/",
+      "tickers": []
+    },
+    {
+      "id": "02ac0e3c80",
+      "topic": "Tech",
+      "kind": "Company",
+      "source": "Hacker News",
+      "published": "2026-12-14T21:12:33+00:00",
+      "title": "Unauthorized access to the information system of France's Ministry of Finance",
+      "summary": "Article URL: https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/ Comments URL: https://news.ycombinator.com/item?id=50897197 Points: 211 # Comments: 54",
+      "url": "https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/",
+      "tickers": []
+    },
+    {
+      "id": "3f7a058b45",
+      "topic": "Tech",
+      "kind": "Company",
+      "source": "Engadget",
+      "published": "2026-12-14T21:00:00+00:00",
+      "title": "Where did the Roku Channel go? Here's what you need to know",
+      "summary": "Where did the Roku Channel go? It hasn't actually disappeared.",
+      "url": "https://www.engadget.com/2343082/where-did-the-roku-channel-go/",
+      "tickers": []
+    },
+    {
+      "id": "0eb0c437c9",
+      "topic": "Tech",
+      "kind": "Company",
+      "source": "The Verge",
+      "published": "2026-12-14T20:48:44+00:00",
+      "title": "The EPA is about to pull the plug on 30 years of environmental records",
+      "summary": "The Environmental Protection Agency (EPA) is preparing to shutter its searchable web archive on December 31st - jeopardizing tens of thousands of historical records, according to researchers and public health advocates pushing to keep the archive alive. There were plans in 2022…",
+      "url": "https://www.theverge.com/policy/1055987/epa-archive-deadline-protest-letters",
+      "tickers": []
+    },
+    {
+      "id": "4668f5d473",
+      "topic": "Devices",
+      "kind": "Company",
+      "source": "Hacker News",
+      "published": "2026-12-14T20:43:21+00:00",
+      "title": "MacBooks can feel what you type: read keystrokes from the built-in motion sensor",
+      "summary": "Article URL: https://github.com/ds-kimi/keytremor Comments URL: https://news.ycombinator.com/item?id=50896804 Points: 306 # Comments: 84",
+      "url": "https://github.com/ds-kimi/keytremor",
+      "tickers": []
+    },
+    {
+      "id": "2122127f45",
+      "topic": "Startups",
+      "kind": "Founder",
+      "source": "TechCrunch",
+      "published": "2026-12-14T20:41:52+00:00",
+      "title": "Perplexity raises at $35B valuation with participation from Nvidia",
+      "summary": "Perplexity's pivot to enterprise AI is working.",
+      "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+      "tickers": [
+        "NVDA"
+      ]
+    },
+    {
+      "id": "27d477f9b0",
+      "topic": "AI",
+      "kind": "Founder",
+      "source": "Engadget",
+      "published": "2026-12-14T19:51:45+00:00",
+      "title": "Apple is delaying the Siri Recap and Live Rewind features for newer Apple Watch models",
+      "summary": "If you opt in, these features will eventually turn the Series 12 and Ultra 4 into always-listening devices.",
+      "url": "https://www.engadget.com/2345768/apple-is-delaing-siri-recap-and-live-rewind-audio-intelligence-apple-watch-features/",
+      "tickers": [
+        "AAPL"
+      ]
+    },
+    {
+      "id": "906c3c337e",
+      "topic": "Tech",
+      "kind": "Company",
+      "source": "The Verge",
+      "published": "2026-12-14T19:41:50+00:00",
+      "title": "One label is about to change how you shop online",
+      "summary": "People know that online marketplaces sell gadgets they probably shouldn't. Banned, hackable, misleading, unsafe, and copyright-infringing items keep popping up like sore thumbs, despite laws that should rein them in. Now, the FCC is doing something dramatic that could change…",
+      "url": "https://www.theverge.com/policy/1055178/fcc-id-required-online-marketplaces-amazon-ebay-aliexpress-temu-etsy-tiktok",
+      "tickers": []
+    },
+    {
+      "id": "352cdcb379",
+      "topic": "AI",
+      "kind": "Company",
+      "source": "TechCrunch",
+      "published": "2026-12-14T19:38:11+00:00",
+      "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
+      "summary": "Skydive allows you to control your computer by speaking to OpenAI's models directly.",
+      "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+      "tickers": []
+    },
+    {
+      "id": "7fcbac47de",
+      "topic": "Tech",
+      "kind": "Company",
+      "source": "Engadget",
+      "published": "2026-12-14T19:30:00+00:00",
+      "title": "Why you should avoid pressing your router's reset button instead of the power button",
+      "summary": "Power cycling your router is a normal step, but make sure you use the right button for it.",
+      "url": "https://www.engadget.com/2339646/why-avoid-pressing-router-reset-button/",
       "tickers": []
     }
   ],
@@ -307,45 +307,17 @@
       "sources": 1,
       "mentions": 1,
       "credible": 1,
-      "days": 5,
+      "days": 6,
       "tickers": [],
       "score": 15
     },
     {
-      "id": "8c1aab9e06",
+      "id": "5f06f485fa",
       "topic": "AI",
       "status": "Just surfaced",
-      "title": "OpenAI reportedly sees major revenue slowdown",
-      "detail": "OpenAI reportedly missed most of its revenue targets in November.",
-      "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
-      "sources": 1,
-      "mentions": 1,
-      "credible": 1,
-      "days": 1,
-      "tickers": [],
-      "score": 15
-    },
-    {
-      "id": "ee1018f779",
-      "topic": "AI",
-      "status": "Just surfaced",
-      "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
-      "detail": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
-      "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
-      "sources": 1,
-      "mentions": 1,
-      "credible": 1,
-      "days": 1,
-      "tickers": [],
-      "score": 15
-    },
-    {
-      "id": "f2e0d81f08",
-      "topic": "Tech",
-      "status": "Just surfaced",
-      "title": "One leftover folder could be hogging gigabytes after a Windows 11 update",
-      "detail": "Windows.old is likely the culprit.",
-      "url": "https://www.engadget.com/2339178/one-leftover-folder-hogging-gigabytes-windows-11-update/",
+      "title": "Antares Nuclear has raised $935M in less than 5 months as AI power demand continues to rise",
+      "detail": "Fission startup Antares Nuclear just announced a $465 million Series D, fueling its plans to build small modular reactors for the U.S. military.",
+      "url": "https://techcrunch.com/2026/12/14/antares-nuclear-has-raised-935m-in-less-than-5-months-as-ai-power-demand-continues-to-rise/",
       "sources": 1,
       "mentions": 1,
       "credible": 1,
@@ -354,46 +326,43 @@
       "score": 15
     },
     {
-      "id": "e9912eff02",
-      "topic": "Tech",
+      "id": "1f381b8c73",
+      "topic": "AI",
       "status": "Just surfaced",
-      "title": "CVE-2026-146431: Dropbear SSH Timing Leak Allows Extraction of Ecdsa Private Key",
-      "detail": "Article URL: https://nvd.nist.gov/vuln/detail/cve-2026-146431 Comments URL: https://news.ycombinator.com/item?id=50883369 Points: 73 # Comments: 16",
-      "url": "https://nvd.nist.gov/vuln/detail/cve-2026-146431",
+      "title": "Court docs detail Meta's plans to buy millions of dollars worth of books for AI training",
+      "detail": "Project Vellum shows Meta's wide-ranging efforts to buy and scan published works.",
+      "url": "https://www.engadget.com/2345900/court-docs-detail-meta-plan-to-buy-millions-of-dollars-worth-of-books-for-ai-training/",
       "sources": 1,
       "mentions": 1,
-      "credible": 0,
+      "credible": 1,
       "days": 0,
       "tickers": [],
-      "score": 8
+      "score": 15
     }
   ],
   "watchlist": [
     {
       "ticker": "MU",
       "name": "Micron",
-      "price": 756.75,
-      "changePct": 4.1,
-      "monthChangePct": -6.7,
+      "price": 739.65,
+      "changePct": 9.1,
+      "monthChangePct": -7.4,
       "catalyst": "Earnings report",
       "when": "Thu",
       "signals": [
-        "Earnings"
+        "Earnings",
+        "Big price move"
       ],
       "spark": [
-        761.1,
         727.08,
         678.12,
         665.15,
         739.08,
         709.77,
-        756.75
+        756.75,
+        739.65
       ],
       "history": [
-        {
-          "d": "2026-11-11",
-          "c": 811.3
-        },
         {
           "d": "2026-11-12",
           "c": 798.44
@@ -477,14 +446,18 @@
         {
           "d": "2026-12-11",
           "c": 756.75
+        },
+        {
+          "d": "2026-12-14",
+          "c": 739.65
         }
       ],
       "earnings": "2026-12-17",
       "headlines": [],
-      "score": 49.0,
+      "score": 58.6,
       "brief": {
         "what": "No major headlines about Micron in the last two weeks.",
-        "why": "Signals: earnings. The stock is up 4.1% this week and down 6.7% over the month.",
+        "why": "Signals: earnings, big price move. The stock is up 9.1% this week and down 7.4% over the month.",
         "watch": "Next earnings expected Thu Dec 17. Results and guidance usually move the stock most.",
         "ai": false
       }
@@ -492,29 +465,25 @@
     {
       "ticker": "NVDA",
       "name": "NVIDIA",
-      "price": 127.53,
-      "changePct": -8.1,
-      "monthChangePct": -26.5,
-      "catalyst": "It’s Time for Nvidia to Grow Up—for Better or Worse",
+      "price": 123.62,
+      "changePct": -5.5,
+      "monthChangePct": -25.5,
+      "catalyst": "Perplexity raises at $35B valuation with participation from Nvidia",
       "when": "In the news",
       "signals": [
-        "6 headlines",
+        "7 headlines",
         "Big price move"
       ],
       "spark": [
-        150.57,
         138.81,
         130.87,
         129.86,
         132.82,
         125.57,
-        127.53
+        127.53,
+        123.62
       ],
       "history": [
-        {
-          "d": "2026-11-11",
-          "c": 173.45
-        },
         {
           "d": "2026-11-12",
           "c": 165.92
@@ -598,10 +567,20 @@
         {
           "d": "2026-12-11",
           "c": 127.53
+        },
+        {
+          "d": "2026-12-14",
+          "c": 123.62
         }
       ],
       "earnings": "2027-02-24",
       "headlines": [
+        {
+          "title": "Perplexity raises at $35B valuation with participation from Nvidia",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+          "published": "2026-12-14T20:41:52+00:00"
+        },
         {
           "title": "It’s Time for Nvidia to Grow Up—for Better or Worse",
           "source": "Wired",
@@ -639,160 +618,357 @@
           "published": "2026-12-08T00:15:08+00:00"
         }
       ],
-      "score": 46.3,
+      "score": 41.1,
       "brief": {
-        "what": "6 recent headlines mention NVIDIA. Latest: It’s Time for Nvidia to Grow Up—for Better or Worse",
-        "why": "Signals: 6 headlines, big price move. The stock is down 8.1% this week and down 26.5% over the month.",
+        "what": "7 recent headlines mention NVIDIA. Latest: Perplexity raises at $35B valuation with participation from Nvidia",
+        "why": "Signals: 7 headlines, big price move. The stock is down 5.5% this week and down 25.5% over the month.",
         "watch": "Next earnings expected Wed Feb 24. Results and guidance usually move the stock most.",
         "ai": false
       }
     },
     {
-      "ticker": "ORCL",
-      "name": "Oracle",
-      "price": 97.18,
-      "changePct": -0.3,
-      "monthChangePct": -24.3,
-      "catalyst": "Earnings report",
-      "when": "Mon",
+      "ticker": "AAPL",
+      "name": "Apple",
+      "price": 332.67,
+      "changePct": -4.8,
+      "monthChangePct": -6.3,
+      "catalyst": "Apple's Siri AI is now on HomePod mini 2",
+      "when": "In the news",
       "signals": [
-        "Earnings"
+        "11 headlines"
       ],
       "spark": [
-        107.69,
-        97.52,
-        94.8,
-        97.18,
-        99.35,
-        96.76,
-        97.18
+        345.87,
+        349.46,
+        354.05,
+        352.27,
+        341.43,
+        338.65,
+        332.67
       ],
       "history": [
         {
-          "d": "2026-11-11",
-          "c": 128.38
-        },
-        {
           "d": "2026-11-12",
-          "c": 127.11
+          "c": 354.88
         },
         {
           "d": "2026-11-13",
-          "c": 125.35
+          "c": 356.27
         },
         {
           "d": "2026-11-16",
-          "c": 119.09
+          "c": 352.78
         },
         {
           "d": "2026-11-17",
-          "c": 115.0
+          "c": 351.91
         },
         {
           "d": "2026-11-18",
-          "c": 113.89
+          "c": 352.45
         },
         {
           "d": "2026-11-19",
-          "c": 110.57
+          "c": 349.21
         },
         {
           "d": "2026-11-20",
-          "c": 101.19
+          "c": 342.56
         },
         {
           "d": "2026-11-23",
-          "c": 113.68
+          "c": 349.08
         },
         {
           "d": "2026-11-24",
-          "c": 109.5
+          "c": 354.07
         },
         {
           "d": "2026-11-25",
-          "c": 103.88
+          "c": 355.58
         },
         {
           "d": "2026-11-27",
-          "c": 107.13
+          "c": 358.54
         },
         {
           "d": "2026-11-30",
-          "c": 110.44
+          "c": 354.0
         },
         {
           "d": "2026-12-01",
-          "c": 109.23
+          "c": 351.19
         },
         {
           "d": "2026-12-02",
-          "c": 107.19
+          "c": 350.95
         },
         {
           "d": "2026-12-03",
-          "c": 107.69
+          "c": 346.85
         },
         {
           "d": "2026-12-04",
-          "c": 97.52
+          "c": 345.87
         },
         {
           "d": "2026-12-07",
-          "c": 94.8
+          "c": 349.46
         },
         {
           "d": "2026-12-08",
-          "c": 97.18
+          "c": 354.05
         },
         {
           "d": "2026-12-09",
-          "c": 99.35
+          "c": 352.27
         },
         {
           "d": "2026-12-10",
-          "c": 96.76
+          "c": 341.43
         },
         {
           "d": "2026-12-11",
-          "c": 97.18
+          "c": 338.65
+        },
+        {
+          "d": "2026-12-14",
+          "c": 332.67
         }
       ],
-      "earnings": "2026-12-14",
-      "headlines": [],
-      "score": 40.7,
+      "earnings": "2027-01-28",
+      "headlines": [
+        {
+          "title": "Apple's Siri AI is now on HomePod mini 2",
+          "source": "Engadget",
+          "url": "https://www.engadget.com/2346197/apple-siri-ai-homepod-mini-2/",
+          "published": "2026-12-15T03:53:29+00:00"
+        },
+        {
+          "title": "Here's how you can adjust the intensity of your Apple Watch's vibrations",
+          "source": "Engadget",
+          "url": "https://www.engadget.com/2339671/how-to-adjust-vibration-intensity-on-apple-watch/",
+          "published": "2026-12-15T01:30:00+00:00"
+        },
+        {
+          "title": "Apple is delaying the Siri Recap and Live Rewind features for newer Apple Watch models",
+          "source": "Engadget",
+          "url": "https://www.engadget.com/2345768/apple-is-delaing-siri-recap-and-live-rewind-audio-intelligence-apple-watch-features/",
+          "published": "2026-12-14T19:51:45+00:00"
+        },
+        {
+          "title": "Apple's redesigned Health app is here as iOS 27.3 goes live",
+          "source": "Engadget",
+          "url": "https://www.engadget.com/2345672/apples-redesigned-health-app-is-here-as-ios-273-goes-live/",
+          "published": "2026-12-14T19:00:11+00:00"
+        },
+        {
+          "title": "Apple’s iOS 27.3 update expands Siri AI",
+          "source": "The Verge",
+          "url": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability",
+          "published": "2026-12-14T18:32:19+00:00"
+        },
+        {
+          "title": "Apple CEO John Ternus says he uses AI ‘many times a day,’ and not just Siri",
+          "source": "The Verge",
+          "url": "https://www.theverge.com/tech/1055800/john-ternus-omr-podcast-apple-ai-interview",
+          "published": "2026-12-14T17:37:01+00:00"
+        },
+        {
+          "title": "How long can you expect your Apple iPad to last?",
+          "source": "Engadget",
+          "url": "https://www.engadget.com/2338837/how-long-expect-apple-ipad-last/",
+          "published": "2026-12-14T17:15:00+00:00"
+        },
+        {
+          "title": "This iPhone app re-creates the iPod — and turns the Duo into an iTunes library",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/14/this-iphone-app-recreates-the-ipod-and-turns-the-duo-into-an-itunes-library/",
+          "published": "2026-12-14T16:21:38+00:00"
+        },
+        {
+          "title": "In 2027, Apple could launch smart glasses and so many iPhones",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
+          "published": "2026-12-13T21:51:05+00:00"
+        }
+      ],
+      "score": 40.2,
       "brief": {
-        "what": "No major headlines about Oracle in the last two weeks.",
-        "why": "Signals: earnings. The stock is down 0.3% this week and down 24.3% over the month.",
-        "watch": "Next earnings expected Mon Dec 14. Results and guidance usually move the stock most.",
+        "what": "9 recent headlines mention Apple. Latest: Apple's Siri AI is now on HomePod mini 2",
+        "why": "Signals: 11 headlines. The stock is down 4.8% this week and down 6.3% over the month.",
+        "watch": "Next earnings expected Thu Jan 28. Results and guidance usually move the stock most.",
         "ai": false
       }
     },
     {
-      "ticker": "GOOGL",
-      "name": "Alphabet",
-      "price": 268.85,
-      "changePct": -5.7,
-      "monthChangePct": -8.3,
-      "catalyst": "5 downsides of switching from Google to Microsoft",
+      "ticker": "MSFT",
+      "name": "Microsoft",
+      "price": 428.19,
+      "changePct": -6.6,
+      "monthChangePct": -18.0,
+      "catalyst": "Oracle said it immediately sold Microsoft’s abandoned GPUs",
       "when": "In the news",
       "signals": [
         "4 headlines",
         "Big price move"
       ],
       "spark": [
-        291.49,
+        450.0,
+        458.57,
+        476.88,
+        457.89,
+        441.6,
+        439.91,
+        428.19
+      ],
+      "history": [
+        {
+          "d": "2026-11-12",
+          "c": 521.99
+        },
+        {
+          "d": "2026-11-13",
+          "c": 522.87
+        },
+        {
+          "d": "2026-11-16",
+          "c": 516.99
+        },
+        {
+          "d": "2026-11-17",
+          "c": 505.26
+        },
+        {
+          "d": "2026-11-18",
+          "c": 507.31
+        },
+        {
+          "d": "2026-11-19",
+          "c": 498.3
+        },
+        {
+          "d": "2026-11-20",
+          "c": 484.52
+        },
+        {
+          "d": "2026-11-23",
+          "c": 492.5
+        },
+        {
+          "d": "2026-11-24",
+          "c": 496.13
+        },
+        {
+          "d": "2026-11-25",
+          "c": 489.93
+        },
+        {
+          "d": "2026-11-27",
+          "c": 492.85
+        },
+        {
+          "d": "2026-11-30",
+          "c": 487.2
+        },
+        {
+          "d": "2026-12-01",
+          "c": 475.46
+        },
+        {
+          "d": "2026-12-02",
+          "c": 476.54
+        },
+        {
+          "d": "2026-12-03",
+          "c": 467.11
+        },
+        {
+          "d": "2026-12-04",
+          "c": 450.0
+        },
+        {
+          "d": "2026-12-07",
+          "c": 458.57
+        },
+        {
+          "d": "2026-12-08",
+          "c": 476.88
+        },
+        {
+          "d": "2026-12-09",
+          "c": 457.89
+        },
+        {
+          "d": "2026-12-10",
+          "c": 441.6
+        },
+        {
+          "d": "2026-12-11",
+          "c": 439.91
+        },
+        {
+          "d": "2026-12-14",
+          "c": 428.19
+        }
+      ],
+      "earnings": "2027-01-27",
+      "headlines": [
+        {
+          "title": "Oracle said it immediately sold Microsoft’s abandoned GPUs",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/14/oracle-said-it-immediately-sold-microsofts-abandoned-gpus/",
+          "published": "2026-12-15T01:06:42+00:00"
+        },
+        {
+          "title": "Microsoft is investigating a new outage affecting Microsoft 365 services, including Teams",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/14/microsoft-is-investigating-a-new-outage-affecting-microsoft-365-services-including-teams/",
+          "published": "2026-12-14T17:49:03+00:00"
+        },
+        {
+          "title": "Service Degradation on Microsoft 365",
+          "source": "Hacker News",
+          "url": "https://status.cloud.microsoft/#2026-12-14",
+          "published": "2026-12-14T15:21:29+00:00"
+        },
+        {
+          "title": "Microsoft president says AI models converse using \"language\" humans don't understand",
+          "source": "Ars Technica",
+          "url": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/",
+          "published": "2026-12-08T19:44:47+00:00"
+        }
+      ],
+      "score": 33.2,
+      "brief": {
+        "what": "4 recent headlines mention Microsoft. Latest: Oracle said it immediately sold Microsoft’s abandoned GPUs",
+        "why": "Signals: 4 headlines, big price move. The stock is down 6.6% this week and down 18.0% over the month.",
+        "watch": "Next earnings expected Wed Jan 27. Results and guidance usually move the stock most.",
+        "ai": false
+      }
+    },
+    {
+      "ticker": "GOOGL",
+      "name": "Alphabet",
+      "price": 266.59,
+      "changePct": -7.4,
+      "monthChangePct": -10.7,
+      "catalyst": "Google is taking a page from the Muse playbook with its new Gemini Agent",
+      "when": "In the news",
+      "signals": [
+        "2 headlines",
+        "Big price move"
+      ],
+      "spark": [
         285.17,
         287.75,
         284.55,
         282.54,
         271.98,
-        268.85
+        268.85,
+        266.59
       ],
       "history": [
-        {
-          "d": "2026-11-11",
-          "c": 293.22
-        },
         {
           "d": "2026-11-12",
           "c": 298.47
@@ -876,155 +1052,26 @@
         {
           "d": "2026-12-11",
           "c": 268.85
+        },
+        {
+          "d": "2026-12-14",
+          "c": 266.59
         }
       ],
       "earnings": "2027-02-03",
       "headlines": [
         {
-          "title": "5 downsides of switching from Google to Microsoft",
+          "title": "Google is taking a page from the Muse playbook with its new Gemini Agent",
           "source": "Engadget",
-          "url": "https://www.engadget.com/2339152/downsides-switching-from-google-to-microsoft/",
-          "published": "2026-12-13T23:30:00+00:00"
-        },
-        {
-          "title": "Google Fi adds Verizon as a second 5G network",
-          "source": "Hacker News",
-          "url": "https://blog.google/products-and-platforms/products/google-fi-wireless/super-network/",
-          "published": "2026-12-13T18:56:23+00:00"
-        },
-        {
-          "title": "Google may have paused its work with data labeling startup Mercor",
-          "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
-          "published": "2026-12-12T20:50:56+00:00"
+          "url": "https://www.engadget.com/2345654/google-gemini-agent-takes-a-page-from-the-muse-playbook/",
+          "published": "2026-12-14T18:52:47+00:00"
         }
       ],
-      "score": 32.5,
+      "score": 24.7,
       "brief": {
-        "what": "3 recent headlines mention Alphabet. Latest: 5 downsides of switching from Google to Microsoft",
-        "why": "Signals: 4 headlines, big price move. The stock is down 5.7% this week and down 8.3% over the month.",
+        "what": "1 recent headline mentions Alphabet. Latest: Google is taking a page from the Muse playbook with its new Gemini Agent",
+        "why": "Signals: 2 headlines, big price move. The stock is down 7.4% this week and down 10.7% over the month.",
         "watch": "Next earnings expected Wed Feb 3. Results and guidance usually move the stock most.",
-        "ai": false
-      }
-    },
-    {
-      "ticker": "NET",
-      "name": "Cloudflare",
-      "price": 309.43,
-      "changePct": -19.4,
-      "monthChangePct": -1.8,
-      "catalyst": "Down 19% this week",
-      "when": "Price",
-      "signals": [
-        "Big price move",
-        "Volume up"
-      ],
-      "spark": [
-        373.65,
-        384.01,
-        362.3,
-        376.0,
-        349.6,
-        330.87,
-        309.43
-      ],
-      "history": [
-        {
-          "d": "2026-11-11",
-          "c": 315.0
-        },
-        {
-          "d": "2026-11-12",
-          "c": 318.5
-        },
-        {
-          "d": "2026-11-13",
-          "c": 305.81
-        },
-        {
-          "d": "2026-11-16",
-          "c": 293.59
-        },
-        {
-          "d": "2026-11-17",
-          "c": 284.8
-        },
-        {
-          "d": "2026-11-18",
-          "c": 300.91
-        },
-        {
-          "d": "2026-11-19",
-          "c": 303.68
-        },
-        {
-          "d": "2026-11-20",
-          "c": 274.96
-        },
-        {
-          "d": "2026-11-23",
-          "c": 291.13
-        },
-        {
-          "d": "2026-11-24",
-          "c": 287.29
-        },
-        {
-          "d": "2026-11-25",
-          "c": 283.3
-        },
-        {
-          "d": "2026-11-27",
-          "c": 296.79
-        },
-        {
-          "d": "2026-11-30",
-          "c": 331.75
-        },
-        {
-          "d": "2026-12-01",
-          "c": 332.5
-        },
-        {
-          "d": "2026-12-02",
-          "c": 329.98
-        },
-        {
-          "d": "2026-12-03",
-          "c": 373.65
-        },
-        {
-          "d": "2026-12-04",
-          "c": 384.01
-        },
-        {
-          "d": "2026-12-07",
-          "c": 362.3
-        },
-        {
-          "d": "2026-12-08",
-          "c": 376.0
-        },
-        {
-          "d": "2026-12-09",
-          "c": 349.6
-        },
-        {
-          "d": "2026-12-10",
-          "c": 330.87
-        },
-        {
-          "d": "2026-12-11",
-          "c": 309.43
-        }
-      ],
-      "earnings": "2027-02-09",
-      "headlines": [],
-      "score": 30,
-      "brief": {
-        "what": "No major headlines about Cloudflare in the last two weeks.",
-        "why": "Signals: big price move, volume up. The stock is down 19.4% this week and down 1.8% over the month.",
-        "watch": "Next earnings expected Tue Feb 9. Results and guidance usually move the stock most.",
         "ai": false
       }
     }
