@@ -1,302 +1,317 @@
 {
   "weekOf": "2026-12-14",
-  "updated": "2026-12-15T08:38:38+00:00",
+  "updated": "2026-12-16T05:01:26+00:00",
   "summary": [
-    "AI leads the news with 9 of 25 stories. Top headline: Apple's Siri AI is now on HomePod mini 2",
+    "Tech leads the news with 10 of 25 stories. Top headline: NASA probe reveals a heliosphere structure we've never seen before",
     "Earnings this week from MU.",
-    "Strongest rumor: A Soldier Made $400,000 Betting on the Maduro Raid. Now He’s Going on Trial"
+    "Strongest rumor: Nvidia reportedly pauses AI chip shipments to China"
   ],
   "stories": [
     {
-      "id": "14b1561de9",
-      "topic": "AI",
-      "kind": "Company",
-      "source": "Engadget",
-      "published": "2026-12-15T03:53:29+00:00",
-      "title": "Apple's Siri AI is now on HomePod mini 2",
-      "summary": "Apple's HomePod Software 27.3 brings Siri AI to the HomePod mini 2.",
-      "url": "https://www.engadget.com/2346197/apple-siri-ai-homepod-mini-2/",
-      "tickers": [
-        "AAPL"
-      ]
-    },
-    {
-      "id": "0cbc1a8ebb",
-      "topic": "AI",
-      "kind": "Company",
-      "source": "Engadget",
-      "published": "2026-12-15T02:44:35+00:00",
-      "title": "UK orders Meta to open WhatsApp to third-party AI agents",
-      "summary": "The UK's competition regulator is investigating whether Meta had broken any law by preventing rival AI agents from accessing WhatsApp.",
-      "url": "https://www.engadget.com/2346187/uk-orders-meta-open-whatsapp-third-party-ai-agents/",
-      "tickers": []
-    },
-    {
-      "id": "78ae2e145e",
-      "topic": "Devices",
-      "kind": "Company",
-      "source": "Engadget",
-      "published": "2026-12-15T01:30:00+00:00",
-      "title": "Here's how you can adjust the intensity of your Apple Watch's vibrations",
-      "summary": "The Apple Watch includes a Taptic Engine that vibrates when you receive a notification. Some feel these might be too gentle while others say it's the opposite.",
-      "url": "https://www.engadget.com/2339671/how-to-adjust-vibration-intensity-on-apple-watch/",
-      "tickers": [
-        "AAPL"
-      ]
-    },
-    {
-      "id": "562415f52b",
-      "topic": "Chips",
-      "kind": "Company",
-      "source": "TechCrunch",
-      "published": "2026-12-15T01:06:42+00:00",
-      "title": "Oracle said it immediately sold Microsoft’s abandoned GPUs",
-      "summary": "Oracle confirmed on Monday that Microsoft wound down a large contract to use Oracle's cloud. But the database giant says it had the last, profitable laugh.",
-      "url": "https://techcrunch.com/2026/12/14/oracle-said-it-immediately-sold-microsofts-abandoned-gpus/",
-      "tickers": [
-        "MSFT",
-        "ORCL"
-      ]
-    },
-    {
-      "id": "e11fee608b",
-      "topic": "AI",
-      "kind": "Company",
-      "source": "TechCrunch",
-      "published": "2026-12-15T00:46:47+00:00",
-      "title": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out",
-      "summary": "Still, Oracle's remaining performance obligations illustrate the gap between capital expenditures and revenue.",
-      "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
-      "tickers": [
-        "ORCL"
-      ]
-    },
-    {
-      "id": "565cbd0235",
-      "topic": "AI",
-      "kind": "Company",
-      "source": "Hacker News",
-      "published": "2026-12-15T00:41:50+00:00",
-      "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
-      "summary": "Article URL: https://simonwillison.net/2026/Dec/13/astra-is-a-beast/ Comments URL: https://news.ycombinator.com/item?id=50899404 Points: 545 # Comments: 231",
-      "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
-      "tickers": []
-    },
-    {
-      "id": "d3b3dd9ba5",
+      "id": "c8d84761a8",
       "topic": "Tech",
       "kind": "Company",
       "source": "Engadget",
-      "published": "2026-12-15T00:30:00+00:00",
-      "title": "5 of the most common issues with Starlink internet",
-      "summary": "From snow buildup to dish placement, here are some tips to improve your Starlink connection.",
-      "url": "https://www.engadget.com/2340121/starlink-internet-common-issues/",
+      "published": "2026-12-16T04:43:02+00:00",
+      "title": "NASA probe reveals a heliosphere structure we've never seen before",
+      "summary": "NASA's Interstellar Mapping and Acceleration Probe (IMAP) has already made new discoveries about the heliosphere, six months after starting its mission.",
+      "url": "https://www.engadget.com/2347525/nasa-imap-reveals-heliosphere-filament/",
       "tickers": []
     },
     {
-      "id": "81df34f839",
+      "id": "1f347251ea",
+      "topic": "Tech",
+      "kind": "Launch",
+      "source": "TechCrunch",
+      "published": "2026-12-16T03:42:00+00:00",
+      "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
+      "summary": "Muse app will be available only on iOS in India at launch",
+      "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
+      "tickers": []
+    },
+    {
+      "id": "880b760edb",
       "topic": "AI",
       "kind": "Company",
       "source": "Engadget",
-      "published": "2026-12-15T00:00:00+00:00",
-      "title": "What are considered good specs for a power bank?",
-      "summary": "USB-C access and power delivery are two features when selecting a power bank, especially with newer phone models that feature rapid-charging capabilities.",
-      "url": "https://www.engadget.com/2339739/power-bank-good-specifications-what-to-look-for/",
+      "published": "2026-12-16T03:15:56+00:00",
+      "title": "Google makes Gemini's ability to do 'repetitive tasks' on Mac available to free users",
+      "summary": "Google Gemini's 'Computer Use' feature on Mac doesn't require a paid subscription anymore.",
+      "url": "https://www.engadget.com/2347493/google-gemini-computer-use-mac-app-free-users/",
+      "tickers": [
+        "GOOGL"
+      ]
+    },
+    {
+      "id": "13683d8bc2",
+      "topic": "AI",
+      "kind": "Company",
+      "source": "The Verge",
+      "published": "2026-12-16T01:00:00+00:00",
+      "title": "Sky blue is the future of LG’s RGB LED TVs",
+      "summary": "LG will show the next evolution of its RGB LED TVs at CES 2027, and it's sky blue. The 116-inch Quad Color Micro RGB AI MRGB99 TV (that's a mouthful) will include a cyan light source as part of its backlight, expanding on the red, green, and blue LEDs used on last year's model.…",
+      "url": "https://www.theverge.com/tech/1057184/lg-quad-color-announcement-ces-2027",
       "tickers": []
     },
     {
-      "id": "966f25ace6",
+      "id": "28777d455c",
       "topic": "Tech",
       "kind": "Company",
-      "source": "Wired",
-      "published": "2026-12-14T23:36:08+00:00",
-      "title": "The Internet Turned on Chipotle’s New ‘Teflon’ Grill. Lots of Fast-Food Chains Use It",
-      "summary": "After weeks of outrage, Chipotle has ditched a new clamshell grill design that has been an uncontroversial staple of McDonald’s, Chili’s, and other fast-food restaurants for years.",
-      "url": "https://www.wired.com/story/the-internet-turned-on-chipotles-new-teflon-grill-lots-of-fast-food-chains-use-it/",
-      "tickers": []
-    },
-    {
-      "id": "c7db0c149c",
-      "topic": "Devices",
-      "kind": "Company",
       "source": "Engadget",
-      "published": "2026-12-14T23:30:00+00:00",
-      "title": "4 reasons why an HDMI cable might not always be your best option",
-      "summary": "Virtually every TV, gaming console and computer has an HDMI port. But depending on your setup, an HDMI cable might not be the best fit.",
-      "url": "https://www.engadget.com/2340029/reason-using-hdmi-cables-not-always-best-option/",
+      "published": "2026-12-16T01:00:00+00:00",
+      "title": "Why your SSD speeds may drop during big file transfers (and how to improve it)",
+      "summary": "SSDs are massively faster than HDDs - but not always by the same amount. Almost all SSDs will slow down partway through a large file transfer; here's why.",
+      "url": "https://www.engadget.com/2340436/ssd-speeds-drop-big-transfers-how-to-fix/",
       "tickers": []
     },
     {
-      "id": "21170a90e8",
+      "id": "5938c9efa1",
+      "topic": "Tech",
+      "kind": "Launch",
+      "source": "Engadget",
+      "published": "2026-12-16T01:00:00+00:00",
+      "title": "LG debuts its next Micro RGB TV tech coming to CES 2027",
+      "summary": "This year, the company will showcase peak color performance in a 116-inch display.",
+      "url": "https://www.engadget.com/2347440/lg-debuts-its-next-micro-rgb-tv-tech-coming-to-ces-2027/",
+      "tickers": []
+    },
+    {
+      "id": "b110c8ac37",
       "topic": "Policy",
       "kind": "Company",
-      "source": "The Verge",
-      "published": "2026-12-14T23:29:12+00:00",
-      "title": "State AGs sue to block federal rule governing sports betting on prediction markets",
-      "summary": "A group of 24 state attorneys general is suing to block a federal rule that would allow prediction markets, like Kalshi and Polymarket, to offer sports gambling, as reported earlier by Reuters. In a lawsuit filed on Monday, attorneys general from New York, Ohio, Arizona…",
-      "url": "https://www.theverge.com/policy/1056094/states-sue-cftc-block-federal-rule",
-      "tickers": []
-    },
-    {
-      "id": "8be3f02be0",
-      "topic": "AI",
-      "kind": "Company",
-      "source": "TechCrunch",
-      "published": "2026-12-14T23:13:28+00:00",
-      "title": "Kodiak AI makes the leap to commercial driverless trucking on public highways",
-      "summary": "A driverless big rig is carrying goods daily for Ikea on a stretch of highway in Texas without a human safety operator behind the wheel.",
-      "url": "https://techcrunch.com/2026/12/14/kodiak-ai-makes-the-leap-to-commercial-driverless-trucking-on-public-highways/",
-      "tickers": []
-    },
-    {
-      "id": "fb69137b59",
-      "topic": "Tech",
-      "kind": "Company",
-      "source": "Engadget",
-      "published": "2026-12-14T23:00:00+00:00",
-      "title": "How long do SSDs typically last?",
-      "summary": "An SSD is more resilient than an HDD, but it won't last forever. Thankfully, they're built to last through years of everyday tasks.",
-      "url": "https://www.engadget.com/2339729/how-long-ssd-last-lifespan/",
-      "tickers": []
-    },
-    {
-      "id": "f1aceaa610",
-      "topic": "AI",
-      "kind": "Launch",
-      "source": "The Verge",
-      "published": "2026-12-14T22:00:00+00:00",
-      "title": "Kodiak launches daily driverless freight runs in Texas",
-      "summary": "Kodiak AI has officially pulled the human safety driver out of its long-haul semitrucks on public highways, launching daily driverless freight operations for Ikea between Dallas and Houston. The inaugural run took place December 5th, capping four years of supervised testing…",
-      "url": "https://www.theverge.com/transportation/1055949/kodiak-ai-driverless-trucks-ikea-freight-texas",
-      "tickers": []
-    },
-    {
-      "id": "3f720fa699",
-      "topic": "Tech",
-      "kind": "Company",
-      "source": "Ars Technica",
-      "published": "2026-12-14T21:38:06+00:00",
-      "title": "One of the most critical Windows vulnerabilities ever keeps getting hammered",
-      "summary": "The NemesIIS fallout is still very much in play.",
-      "url": "https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered/",
-      "tickers": []
-    },
-    {
-      "id": "f7898136c8",
-      "topic": "Devices",
-      "kind": "Company",
-      "source": "Engadget",
-      "published": "2026-12-14T21:21:53+00:00",
-      "title": "Claude can build widgets for iOS and Android devices",
-      "summary": "The feature is in beta, but its utility may vary depending on your plan's usage limits.",
-      "url": "https://www.engadget.com/2345940/claude-can-build-widgets-for-ios-and-android-devices/",
-      "tickers": []
-    },
-    {
-      "id": "02ac0e3c80",
-      "topic": "Tech",
-      "kind": "Company",
       "source": "Hacker News",
-      "published": "2026-12-14T21:12:33+00:00",
-      "title": "Unauthorized access to the information system of France's Ministry of Finance",
-      "summary": "Article URL: https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/ Comments URL: https://news.ycombinator.com/item?id=50897197 Points: 211 # Comments: 54",
-      "url": "https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/",
+      "published": "2026-12-16T00:36:57+00:00",
+      "title": "We call upon Congress to protect open source and open-weight A.I.",
+      "summary": "https://web.archive.org/web/20261216004833/https://openintel... Comments URL: https://news.ycombinator.com/item?id=50913048 Points: 515 # Comments: 223",
+      "url": "https://openintelligence.foundation/protect-open-models/",
       "tickers": []
     },
     {
-      "id": "3f7a058b45",
-      "topic": "Tech",
-      "kind": "Company",
-      "source": "Engadget",
-      "published": "2026-12-14T21:00:00+00:00",
-      "title": "Where did the Roku Channel go? Here's what you need to know",
-      "summary": "Where did the Roku Channel go? It hasn't actually disappeared.",
-      "url": "https://www.engadget.com/2343082/where-did-the-roku-channel-go/",
-      "tickers": []
-    },
-    {
-      "id": "0eb0c437c9",
-      "topic": "Tech",
-      "kind": "Company",
-      "source": "The Verge",
-      "published": "2026-12-14T20:48:44+00:00",
-      "title": "The EPA is about to pull the plug on 30 years of environmental records",
-      "summary": "The Environmental Protection Agency (EPA) is preparing to shutter its searchable web archive on December 31st - jeopardizing tens of thousands of historical records, according to researchers and public health advocates pushing to keep the archive alive. There were plans in 2022…",
-      "url": "https://www.theverge.com/policy/1055987/epa-archive-deadline-protest-letters",
-      "tickers": []
-    },
-    {
-      "id": "4668f5d473",
-      "topic": "Devices",
-      "kind": "Company",
-      "source": "Hacker News",
-      "published": "2026-12-14T20:43:21+00:00",
-      "title": "MacBooks can feel what you type: read keystrokes from the built-in motion sensor",
-      "summary": "Article URL: https://github.com/ds-kimi/keytremor Comments URL: https://news.ycombinator.com/item?id=50896804 Points: 306 # Comments: 84",
-      "url": "https://github.com/ds-kimi/keytremor",
-      "tickers": []
-    },
-    {
-      "id": "2122127f45",
+      "id": "d9378cf5b2",
       "topic": "Startups",
       "kind": "Founder",
       "source": "TechCrunch",
-      "published": "2026-12-14T20:41:52+00:00",
-      "title": "Perplexity raises at $35B valuation with participation from Nvidia",
-      "summary": "Perplexity's pivot to enterprise AI is working.",
-      "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+      "published": "2026-12-16T00:30:00+00:00",
+      "title": "Three former Sequoia investors raise $335M to make 20 bets on Indian founders",
+      "summary": "The venture firm aims to back Indian founders with initial checks ranging from $5 million to $30 million.",
+      "url": "https://techcrunch.com/2026/12/15/three-former-sequoia-investors-raise-335m-to-make-20-bets-on-indian-founders/",
+      "tickers": []
+    },
+    {
+      "id": "40987cd071",
+      "topic": "Tech",
+      "kind": "Company",
+      "source": "TechCrunch",
+      "published": "2026-12-16T00:28:40+00:00",
+      "title": "Cash cow? Halter’s smart collars now have it valued at $5.3B",
+      "summary": "Investors have fled agtech for years, but they're apparently still happy to bet on the cow.",
+      "url": "https://techcrunch.com/2026/12/15/cash-cow-halters-smart-collars-now-have-it-valued-at-5-3b/",
+      "tickers": []
+    },
+    {
+      "id": "faf1347f9f",
+      "topic": "Devices",
+      "kind": "Company",
+      "source": "Hacker News",
+      "published": "2026-12-16T00:26:59+00:00",
+      "title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
+      "summary": "Article URL: https://www.youtube.com/watch?v=1Lka-hNXP74 Comments URL: https://news.ycombinator.com/item?id=50912948 Points: 364 # Comments: 78",
+      "url": "https://www.youtube.com/watch?v=1Lka-hNXP74",
+      "tickers": []
+    },
+    {
+      "id": "3e75f53aaf",
+      "topic": "AI",
+      "kind": "Company",
+      "source": "TechCrunch",
+      "published": "2026-12-15T23:48:41+00:00",
+      "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
+      "summary": "The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact.",
+      "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
+      "tickers": []
+    },
+    {
+      "id": "78048fc4f4",
+      "topic": "AI",
+      "kind": "Launch",
+      "source": "TechCrunch",
+      "published": "2026-12-15T23:35:00+00:00",
+      "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
+      "summary": "Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates.",
+      "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+      "tickers": []
+    },
+    {
+      "id": "003308a88f",
+      "topic": "Tech",
+      "kind": "Company",
+      "source": "Engadget",
+      "published": "2026-12-15T23:00:00+00:00",
+      "title": "Why your TV's motion smoothing is causing the 'soap opera effect' (and how to fix it)",
+      "summary": "Movies look the way they do for a reason, with a lot of it boiling down to the fact that they run at 24 fps. Motion smoothing ruins that; here's why.",
+      "url": "https://www.engadget.com/2340467/why-motion-smoothing-causes-soap-opera-effect-how-to-turn-off/",
+      "tickers": []
+    },
+    {
+      "id": "10c2ea33b8",
+      "topic": "Devices",
+      "kind": "Launch",
+      "source": "Engadget",
+      "published": "2026-12-15T22:36:34+00:00",
+      "title": "Motorola plans foldable phone launch on January 6 at CES 2027",
+      "summary": "It's clearly aiming to rival the iPhone Duo and Galaxy Fold 8.",
+      "url": "https://www.engadget.com/2347408/motorola-plans-foldable-phone-launch-on-january-6-at-ces-2027/",
+      "tickers": [
+        "AAPL"
+      ]
+    },
+    {
+      "id": "15f0d8d526",
+      "topic": "AI",
+      "kind": "Company",
+      "source": "Hacker News",
+      "published": "2026-12-15T22:07:20+00:00",
+      "title": "Gemini Decision 2",
+      "summary": "https://artificialanalysis.ai/evaluations/artificial-analysi... Comments URL: https://news.ycombinator.com/item?id=50911482 Points: 289 # Comments: 92",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+      "tickers": []
+    },
+    {
+      "id": "536b77c0af",
+      "topic": "AI",
+      "kind": "Company",
+      "source": "The Verge",
+      "published": "2026-12-15T21:45:14+00:00",
+      "title": "Gemini’s computer use is now free on Mac",
+      "summary": "Google says you can have Gemini handle tedious or repetitive tasks on your desktop now that computer use is available for free in the macOS Gemini app. It works in a background window, with a live preview you can watch from your chat, for things like \"pulling specs from a PDF to…",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
+      "tickers": [
+        "GOOGL"
+      ]
+    },
+    {
+      "id": "7ceefa0414",
+      "topic": "AI",
+      "kind": "Founder",
+      "source": "TechCrunch",
+      "published": "2026-12-15T21:34:10+00:00",
+      "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
+      "summary": "While much of the world is still pondering the Nvidia CEO's fall from grace, its employees remain working away, shipping products, including its first decision model.",
+      "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
       "tickers": [
         "NVDA"
       ]
     },
     {
-      "id": "27d477f9b0",
-      "topic": "AI",
-      "kind": "Founder",
+      "id": "4beb509399",
+      "topic": "Tech",
+      "kind": "Company",
       "source": "Engadget",
-      "published": "2026-12-14T19:51:45+00:00",
-      "title": "Apple is delaying the Siri Recap and Live Rewind features for newer Apple Watch models",
-      "summary": "If you opt in, these features will eventually turn the Series 12 and Ultra 4 into always-listening devices.",
-      "url": "https://www.engadget.com/2345768/apple-is-delaing-siri-recap-and-live-rewind-audio-intelligence-apple-watch-features/",
+      "published": "2026-12-15T21:26:22+00:00",
+      "title": "You can now edit your Bluesky posts",
+      "summary": "Images and videos can't be added to or removed from posts, but alt text can be edited.",
+      "url": "https://www.engadget.com/2347301/you-can-now-edit-your-bluesky-posts/",
+      "tickers": []
+    },
+    {
+      "id": "a267fbd220",
+      "topic": "AI",
+      "kind": "Launch",
+      "source": "The Verge",
+      "published": "2026-12-15T21:09:49+00:00",
+      "title": "The New York Times reaches AI licensing deal with Google",
+      "summary": "The New York Times has struck an AI content licensing deal with Google, the publisher announced on Tuesday. Under the multiyear agreement, Google can train its AI models on the NYT's articles, as well as include summaries and excerpts of them across its AI products, according to…",
+      "url": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
       "tickers": [
-        "AAPL"
+        "GOOGL"
       ]
     },
     {
-      "id": "906c3c337e",
+      "id": "6e25cd5702",
       "topic": "Tech",
       "kind": "Company",
-      "source": "The Verge",
-      "published": "2026-12-14T19:41:50+00:00",
-      "title": "One label is about to change how you shop online",
-      "summary": "People know that online marketplaces sell gadgets they probably shouldn't. Banned, hackable, misleading, unsafe, and copyright-infringing items keep popping up like sore thumbs, despite laws that should rein them in. Now, the FCC is doing something dramatic that could change…",
-      "url": "https://www.theverge.com/policy/1055178/fcc-id-required-online-marketplaces-amazon-ebay-aliexpress-temu-etsy-tiktok",
+      "source": "Hacker News",
+      "published": "2026-12-15T21:02:43+00:00",
+      "title": "Ask HN: Is Hacker News getting slower?",
+      "summary": "Hacker News' speedy navigation is one of my favorite things about the site. In fact, for years HN has been my unofficial internet connectivity test. But for the past few days, there's been a noticeable lag during navigation. I'm not sure if it's my network, my user profile, or…",
+      "url": "https://news.ycombinator.com/item?id=50910683",
       "tickers": []
     },
     {
-      "id": "352cdcb379",
-      "topic": "AI",
-      "kind": "Company",
-      "source": "TechCrunch",
-      "published": "2026-12-14T19:38:11+00:00",
-      "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
-      "summary": "Skydive allows you to control your computer by speaking to OpenAI's models directly.",
-      "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
-      "tickers": []
-    },
-    {
-      "id": "7fcbac47de",
+      "id": "dfba93ebd7",
       "topic": "Tech",
       "kind": "Company",
       "source": "Engadget",
-      "published": "2026-12-14T19:30:00+00:00",
-      "title": "Why you should avoid pressing your router's reset button instead of the power button",
-      "summary": "Power cycling your router is a normal step, but make sure you use the right button for it.",
-      "url": "https://www.engadget.com/2339646/why-avoid-pressing-router-reset-button/",
+      "published": "2026-12-15T21:00:00+00:00",
+      "title": "Why you should never throw your old power banks in the trash",
+      "summary": "Got an old or swollen power bank sitting in a drawer? Tossing it in the trash risks a dangerous lithium-ion fire, here's how to recycle it safely.",
+      "url": "https://www.engadget.com/2340487/why-you-should-never-throw-old-power-banks-in-trash/",
+      "tickers": []
+    },
+    {
+      "id": "08f848dc5c",
+      "topic": "AI",
+      "kind": "Company",
+      "source": "TechCrunch",
+      "published": "2026-12-15T20:49:47+00:00",
+      "title": "A new kind of cyberattack is targeting coding agents",
+      "summary": "The virus works by altering a target's configuration files, which are read every time an AI agent begins a session.",
+      "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
+      "tickers": []
+    },
+    {
+      "id": "aeffeeec2d",
+      "topic": "Security",
+      "kind": "Company",
+      "source": "Hacker News",
+      "published": "2026-12-15T20:48:44+00:00",
+      "title": "Privacy and Security Notice: Health100 Personal Health Records Privacy Policy",
+      "summary": "Article URL: https://www.health100.com/phr_privacy_policy Comments URL: https://news.ycombinator.com/item?id=50910525 Points: 352 # Comments: 101",
+      "url": "https://www.health100.com/phr_privacy_policy",
+      "tickers": []
+    },
+    {
+      "id": "d188f1c410",
+      "topic": "AI",
+      "kind": "Company",
+      "source": "The Verge",
+      "published": "2026-12-15T20:30:00+00:00",
+      "title": "Skylight’s latest smart calendars have returned to their best price of the year",
+      "summary": "Whether you’re looking for a practical last-minute gift or hoping to bring a little more order to your own life in 2027, the Skylight Calendar 2 could come in handy. Fortunately, the 15-inch model has returned to its all-time low of $269.99 ($50 off) at Amazon, Walmart, and Best…",
+      "url": "https://www.theverge.com/gadgets/1056431/skylight-digital-calendar-15-inch-max-holiday-2026-sale-deal",
+      "tickers": [
+        "AMZN"
+      ]
+    },
+    {
+      "id": "32f6e01e3a",
+      "topic": "Tech",
+      "kind": "Company",
+      "source": "Engadget",
+      "published": "2026-12-15T20:30:00+00:00",
+      "title": "This $25 flashlight might be the ultimate stocking stuffer for EDC fans",
+      "summary": "With two kinds of LEDs on a rotating head and a USB-C port for charging, the G5 is versatile while remaining compact.",
+      "url": "https://www.engadget.com/2347197/wuben-g5-flashlight-edc-stocking-stuffer/",
       "tickers": []
     }
   ],
   "rumors": [
+    {
+      "id": "b9b40ea811",
+      "topic": "Chips",
+      "status": "Just surfaced",
+      "title": "Nvidia reportedly pauses AI chip shipments to China",
+      "detail": "Nvidia is pausing shipments of several AI chips to China, even though it is technically permitted to sell these chips under current U.S. export-control laws.",
+      "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
+      "sources": 1,
+      "mentions": 2,
+      "credible": 1,
+      "days": 0,
+      "tickers": [
+        "NVDA"
+      ],
+      "score": 18
+    },
     {
       "id": "553e5f88d2",
       "topic": "Tech",
@@ -307,35 +322,7 @@
       "sources": 1,
       "mentions": 1,
       "credible": 1,
-      "days": 6,
-      "tickers": [],
-      "score": 15
-    },
-    {
-      "id": "5f06f485fa",
-      "topic": "AI",
-      "status": "Just surfaced",
-      "title": "Antares Nuclear has raised $935M in less than 5 months as AI power demand continues to rise",
-      "detail": "Fission startup Antares Nuclear just announced a $465 million Series D, fueling its plans to build small modular reactors for the U.S. military.",
-      "url": "https://techcrunch.com/2026/12/14/antares-nuclear-has-raised-935m-in-less-than-5-months-as-ai-power-demand-continues-to-rise/",
-      "sources": 1,
-      "mentions": 1,
-      "credible": 1,
-      "days": 0,
-      "tickers": [],
-      "score": 15
-    },
-    {
-      "id": "1f381b8c73",
-      "topic": "AI",
-      "status": "Just surfaced",
-      "title": "Court docs detail Meta's plans to buy millions of dollars worth of books for AI training",
-      "detail": "Project Vellum shows Meta's wide-ranging efforts to buy and scan published works.",
-      "url": "https://www.engadget.com/2345900/court-docs-detail-meta-plan-to-buy-millions-of-dollars-worth-of-books-for-ai-training/",
-      "sources": 1,
-      "mentions": 1,
-      "credible": 1,
-      "days": 0,
+      "days": 7,
       "tickers": [],
       "score": 15
     }
@@ -454,7 +441,7 @@
       ],
       "earnings": "2026-12-17",
       "headlines": [],
-      "score": 58.6,
+      "score": 58.7,
       "brief": {
         "what": "No major headlines about Micron in the last two weeks.",
         "why": "Signals: earnings, big price move. The stock is up 9.1% this week and down 7.4% over the month.",
@@ -468,10 +455,10 @@
       "price": 123.62,
       "changePct": -5.5,
       "monthChangePct": -25.5,
-      "catalyst": "Perplexity raises at $35B valuation with participation from Nvidia",
+      "catalyst": "Nvidia is latest to challenge Jev with its first open weight decision model",
       "when": "In the news",
       "signals": [
-        "7 headlines",
+        "8 headlines",
         "Big price move"
       ],
       "spark": [
@@ -576,10 +563,10 @@
       "earnings": "2027-02-24",
       "headlines": [
         {
-          "title": "Perplexity raises at $35B valuation with participation from Nvidia",
+          "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
           "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
-          "published": "2026-12-14T20:41:52+00:00"
+          "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
+          "published": "2026-12-15T21:34:10+00:00"
         },
         {
           "title": "It’s Time for Nvidia to Grow Up—for Better or Worse",
@@ -620,8 +607,8 @@
       ],
       "score": 41.1,
       "brief": {
-        "what": "7 recent headlines mention NVIDIA. Latest: Perplexity raises at $35B valuation with participation from Nvidia",
-        "why": "Signals: 7 headlines, big price move. The stock is down 5.5% this week and down 25.5% over the month.",
+        "what": "7 recent headlines mention NVIDIA. Latest: Nvidia is latest to challenge Jev with its first open weight decision model There is also a rumor making the rounds: Nvidia reportedly pauses AI chip shipments to China",
+        "why": "Signals: 8 headlines, big price move. The stock is down 5.5% this week and down 25.5% over the month.",
         "watch": "Next earnings expected Wed Feb 24. Results and guidance usually move the stock most.",
         "ai": false
       }
@@ -632,10 +619,10 @@
       "price": 332.67,
       "changePct": -4.8,
       "monthChangePct": -6.3,
-      "catalyst": "Apple's Siri AI is now on HomePod mini 2",
+      "catalyst": "Apple permanently locked my wife's account without explanation",
       "when": "In the news",
       "signals": [
-        "11 headlines"
+        "4 headlines"
       ],
       "spark": [
         345.87,
@@ -739,211 +726,29 @@
       "earnings": "2027-01-28",
       "headlines": [
         {
-          "title": "Apple's Siri AI is now on HomePod mini 2",
-          "source": "Engadget",
-          "url": "https://www.engadget.com/2346197/apple-siri-ai-homepod-mini-2/",
-          "published": "2026-12-15T03:53:29+00:00"
-        },
-        {
-          "title": "Here's how you can adjust the intensity of your Apple Watch's vibrations",
-          "source": "Engadget",
-          "url": "https://www.engadget.com/2339671/how-to-adjust-vibration-intensity-on-apple-watch/",
-          "published": "2026-12-15T01:30:00+00:00"
-        },
-        {
-          "title": "Apple is delaying the Siri Recap and Live Rewind features for newer Apple Watch models",
-          "source": "Engadget",
-          "url": "https://www.engadget.com/2345768/apple-is-delaing-siri-recap-and-live-rewind-audio-intelligence-apple-watch-features/",
-          "published": "2026-12-14T19:51:45+00:00"
-        },
-        {
-          "title": "Apple's redesigned Health app is here as iOS 27.3 goes live",
-          "source": "Engadget",
-          "url": "https://www.engadget.com/2345672/apples-redesigned-health-app-is-here-as-ios-273-goes-live/",
-          "published": "2026-12-14T19:00:11+00:00"
-        },
-        {
-          "title": "Apple’s iOS 27.3 update expands Siri AI",
-          "source": "The Verge",
-          "url": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability",
-          "published": "2026-12-14T18:32:19+00:00"
-        },
-        {
-          "title": "Apple CEO John Ternus says he uses AI ‘many times a day,’ and not just Siri",
-          "source": "The Verge",
-          "url": "https://www.theverge.com/tech/1055800/john-ternus-omr-podcast-apple-ai-interview",
-          "published": "2026-12-14T17:37:01+00:00"
-        },
-        {
-          "title": "How long can you expect your Apple iPad to last?",
-          "source": "Engadget",
-          "url": "https://www.engadget.com/2338837/how-long-expect-apple-ipad-last/",
-          "published": "2026-12-14T17:15:00+00:00"
-        },
-        {
-          "title": "This iPhone app re-creates the iPod — and turns the Duo into an iTunes library",
+          "title": "Apple expands the App Store’s business model by letting devs offer group subscriptions",
           "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/14/this-iphone-app-recreates-the-ipod-and-turns-the-duo-into-an-itunes-library/",
-          "published": "2026-12-14T16:21:38+00:00"
+          "url": "https://techcrunch.com/2026/12/15/apple-expands-the-app-stores-business-model-by-letting-devs-offer-group-subscriptions/",
+          "published": "2026-12-15T16:07:47+00:00"
         },
         {
-          "title": "In 2027, Apple could launch smart glasses and so many iPhones",
-          "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
-          "published": "2026-12-13T21:51:05+00:00"
-        }
-      ],
-      "score": 40.2,
-      "brief": {
-        "what": "9 recent headlines mention Apple. Latest: Apple's Siri AI is now on HomePod mini 2",
-        "why": "Signals: 11 headlines. The stock is down 4.8% this week and down 6.3% over the month.",
-        "watch": "Next earnings expected Thu Jan 28. Results and guidance usually move the stock most.",
-        "ai": false
-      }
-    },
-    {
-      "ticker": "MSFT",
-      "name": "Microsoft",
-      "price": 428.19,
-      "changePct": -6.6,
-      "monthChangePct": -18.0,
-      "catalyst": "Oracle said it immediately sold Microsoft’s abandoned GPUs",
-      "when": "In the news",
-      "signals": [
-        "4 headlines",
-        "Big price move"
-      ],
-      "spark": [
-        450.0,
-        458.57,
-        476.88,
-        457.89,
-        441.6,
-        439.91,
-        428.19
-      ],
-      "history": [
-        {
-          "d": "2026-11-12",
-          "c": 521.99
-        },
-        {
-          "d": "2026-11-13",
-          "c": 522.87
-        },
-        {
-          "d": "2026-11-16",
-          "c": 516.99
-        },
-        {
-          "d": "2026-11-17",
-          "c": 505.26
-        },
-        {
-          "d": "2026-11-18",
-          "c": 507.31
-        },
-        {
-          "d": "2026-11-19",
-          "c": 498.3
-        },
-        {
-          "d": "2026-11-20",
-          "c": 484.52
-        },
-        {
-          "d": "2026-11-23",
-          "c": 492.5
-        },
-        {
-          "d": "2026-11-24",
-          "c": 496.13
-        },
-        {
-          "d": "2026-11-25",
-          "c": 489.93
-        },
-        {
-          "d": "2026-11-27",
-          "c": 492.85
-        },
-        {
-          "d": "2026-11-30",
-          "c": 487.2
-        },
-        {
-          "d": "2026-12-01",
-          "c": 475.46
-        },
-        {
-          "d": "2026-12-02",
-          "c": 476.54
-        },
-        {
-          "d": "2026-12-03",
-          "c": 467.11
-        },
-        {
-          "d": "2026-12-04",
-          "c": 450.0
-        },
-        {
-          "d": "2026-12-07",
-          "c": 458.57
-        },
-        {
-          "d": "2026-12-08",
-          "c": 476.88
-        },
-        {
-          "d": "2026-12-09",
-          "c": 457.89
-        },
-        {
-          "d": "2026-12-10",
-          "c": 441.6
-        },
-        {
-          "d": "2026-12-11",
-          "c": 439.91
-        },
-        {
-          "d": "2026-12-14",
-          "c": 428.19
-        }
-      ],
-      "earnings": "2027-01-27",
-      "headlines": [
-        {
-          "title": "Oracle said it immediately sold Microsoft’s abandoned GPUs",
-          "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/14/oracle-said-it-immediately-sold-microsofts-abandoned-gpus/",
-          "published": "2026-12-15T01:06:42+00:00"
-        },
-        {
-          "title": "Microsoft is investigating a new outage affecting Microsoft 365 services, including Teams",
-          "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/14/microsoft-is-investigating-a-new-outage-affecting-microsoft-365-services-including-teams/",
-          "published": "2026-12-14T17:49:03+00:00"
-        },
-        {
-          "title": "Service Degradation on Microsoft 365",
+          "title": "Researcher releases iOS zero-day after no response from Apple",
           "source": "Hacker News",
-          "url": "https://status.cloud.microsoft/#2026-12-14",
-          "published": "2026-12-14T15:21:29+00:00"
+          "url": "https://github.com/lostfnm/hotd0g",
+          "published": "2026-12-15T16:03:32+00:00"
         },
         {
-          "title": "Microsoft president says AI models converse using \"language\" humans don't understand",
-          "source": "Ars Technica",
-          "url": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/",
-          "published": "2026-12-08T19:44:47+00:00"
+          "title": "Apple starts shipping Mac minis assembled at its Houston campus",
+          "source": "Engadget",
+          "url": "https://www.engadget.com/2346689/apple-starts-shipping-mac-minis-assembled-at-its-houston-campus/",
+          "published": "2026-12-15T15:59:39+00:00"
         }
       ],
-      "score": 33.2,
+      "score": 30.2,
       "brief": {
-        "what": "4 recent headlines mention Microsoft. Latest: Oracle said it immediately sold Microsoft’s abandoned GPUs",
-        "why": "Signals: 4 headlines, big price move. The stock is down 6.6% this week and down 18.0% over the month.",
-        "watch": "Next earnings expected Wed Jan 27. Results and guidance usually move the stock most.",
+        "what": "3 recent headlines mention Apple. Latest: Apple expands the App Store’s business model by letting devs offer group subscriptions",
+        "why": "Signals: 4 headlines. The stock is down 4.8% this week and down 6.3% over the month.",
+        "watch": "Next earnings expected Thu Jan 28. Results and guidance usually move the stock most.",
         "ai": false
       }
     },
@@ -953,10 +758,10 @@
       "price": 266.59,
       "changePct": -7.4,
       "monthChangePct": -10.7,
-      "catalyst": "Google is taking a page from the Muse playbook with its new Gemini Agent",
+      "catalyst": "Google makes Gemini's ability to do 'repetitive tasks' on Mac available to free users",
       "when": "In the news",
       "signals": [
-        "2 headlines",
+        "3 headlines",
         "Big price move"
       ],
       "spark": [
@@ -1061,17 +866,151 @@
       "earnings": "2027-02-03",
       "headlines": [
         {
-          "title": "Google is taking a page from the Muse playbook with its new Gemini Agent",
+          "title": "Google makes Gemini's ability to do 'repetitive tasks' on Mac available to free users",
           "source": "Engadget",
-          "url": "https://www.engadget.com/2345654/google-gemini-agent-takes-a-page-from-the-muse-playbook/",
-          "published": "2026-12-14T18:52:47+00:00"
+          "url": "https://www.engadget.com/2347493/google-gemini-computer-use-mac-app-free-users/",
+          "published": "2026-12-16T03:15:56+00:00"
+        },
+        {
+          "title": "The New York Times reaches AI licensing deal with Google",
+          "source": "The Verge",
+          "url": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
+          "published": "2026-12-15T21:09:49+00:00"
         }
       ],
-      "score": 24.7,
+      "score": 29.7,
       "brief": {
-        "what": "1 recent headline mentions Alphabet. Latest: Google is taking a page from the Muse playbook with its new Gemini Agent",
-        "why": "Signals: 2 headlines, big price move. The stock is down 7.4% this week and down 10.7% over the month.",
+        "what": "2 recent headlines mention Alphabet. Latest: Google makes Gemini's ability to do 'repetitive tasks' on Mac available to free users",
+        "why": "Signals: 3 headlines, big price move. The stock is down 7.4% this week and down 10.7% over the month.",
         "watch": "Next earnings expected Wed Feb 3. Results and guidance usually move the stock most.",
+        "ai": false
+      }
+    },
+    {
+      "ticker": "INTC",
+      "name": "Intel",
+      "price": 51.86,
+      "changePct": -6.8,
+      "monthChangePct": -15.3,
+      "catalyst": "Jensen Huang’s Classified Testimony Enrages Members of House Intel Committee",
+      "when": "In the news",
+      "signals": [
+        "2 headlines",
+        "Big price move"
+      ],
+      "spark": [
+        58.51,
+        55.64,
+        55.35,
+        57.55,
+        53.28,
+        54.65,
+        51.86
+      ],
+      "history": [
+        {
+          "d": "2026-11-12",
+          "c": 61.2
+        },
+        {
+          "d": "2026-11-13",
+          "c": 59.66
+        },
+        {
+          "d": "2026-11-16",
+          "c": 55.47
+        },
+        {
+          "d": "2026-11-17",
+          "c": 55.17
+        },
+        {
+          "d": "2026-11-18",
+          "c": 54.67
+        },
+        {
+          "d": "2026-11-19",
+          "c": 55.72
+        },
+        {
+          "d": "2026-11-20",
+          "c": 51.28
+        },
+        {
+          "d": "2026-11-23",
+          "c": 59.66
+        },
+        {
+          "d": "2026-11-24",
+          "c": 54.8
+        },
+        {
+          "d": "2026-11-25",
+          "c": 54.47
+        },
+        {
+          "d": "2026-11-27",
+          "c": 57.4
+        },
+        {
+          "d": "2026-11-30",
+          "c": 59.2
+        },
+        {
+          "d": "2026-12-01",
+          "c": 62.54
+        },
+        {
+          "d": "2026-12-02",
+          "c": 60.5
+        },
+        {
+          "d": "2026-12-03",
+          "c": 63.06
+        },
+        {
+          "d": "2026-12-04",
+          "c": 58.51
+        },
+        {
+          "d": "2026-12-07",
+          "c": 55.64
+        },
+        {
+          "d": "2026-12-08",
+          "c": 55.35
+        },
+        {
+          "d": "2026-12-09",
+          "c": 57.55
+        },
+        {
+          "d": "2026-12-10",
+          "c": 53.28
+        },
+        {
+          "d": "2026-12-11",
+          "c": 54.65
+        },
+        {
+          "d": "2026-12-14",
+          "c": 51.86
+        }
+      ],
+      "earnings": "2027-01-28",
+      "headlines": [
+        {
+          "title": "Jensen Huang’s Classified Testimony Enrages Members of House Intel Committee",
+          "source": "Wired",
+          "url": "https://www.wired.com/story/jensen-huangs-classified-testimony-enrages-members-of-house-intel-committee/",
+          "published": "2026-12-10T23:21:20+00:00"
+        }
+      ],
+      "score": 23.6,
+      "brief": {
+        "what": "1 recent headline mentions Intel. Latest: Jensen Huang’s Classified Testimony Enrages Members of House Intel Committee",
+        "why": "Signals: 2 headlines, big price move. The stock is down 6.8% this week and down 15.3% over the month.",
+        "watch": "Next earnings expected Thu Jan 28. Results and guidance usually move the stock most.",
         "ai": false
       }
     }
