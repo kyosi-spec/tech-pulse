@@ -1,336 +1,299 @@
 {
   "weekOf": "2026-12-14",
-  "updated": "2026-12-18T01:29:34+00:00",
+  "updated": "2026-12-18T16:45:43+00:00",
   "summary": [
-    "Tech leads the news with 8 of 25 stories. Top headline: India’s deep tech ambitions collide with its VCs’ risk appetite",
+    "Tech leads the news with 14 of 25 stories. Top headline: ChatGPT's voice mode can see now too",
     "Biggest catalyst on the watchlist: NVDA, lutnick stands by embattled nvidia ceo jensen huang.",
-    "Strongest rumor: Marathon Fusion wants to build a gold-spewing power plant, but first it plans to treat cancer"
+    "Strongest rumor: AI Insiders Want to Audit Frontier Labs Using—You Guessed It—More AI"
   ],
   "stories": [
     {
-      "id": "c70ef96f42",
-      "topic": "Startups",
-      "kind": "Founder",
-      "source": "TechCrunch",
-      "published": "2026-12-18T01:02:00+00:00",
-      "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
-      "summary": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.",
-      "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
+      "id": "6a04cc593f",
+      "topic": "AI",
+      "kind": "Company",
+      "source": "Engadget",
+      "published": "2026-12-18T16:03:45+00:00",
+      "title": "ChatGPT's voice mode can see now too",
+      "summary": "The feature won't automatically turn on your camera.",
+      "url": "https://www.engadget.com/2350512/chatgpts-voice-mode-can-see-now-too/",
       "tickers": []
     },
     {
-      "id": "84c389e790",
+      "id": "b60fbb7312",
+      "topic": "AI",
+      "kind": "Company",
+      "source": "TechCrunch",
+      "published": "2026-12-18T16:00:00+00:00",
+      "title": "OpenAI adds live video chat to ChatGPT",
+      "summary": "The feature is powered by a new model called GPT-Live-1.2",
+      "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+      "tickers": []
+    },
+    {
+      "id": "f797b08ae6",
+      "topic": "Chips",
+      "kind": "Company",
+      "source": "Wired",
+      "published": "2026-12-18T16:00:00+00:00",
+      "title": "A Kill Switch for AI Chips Is a Security Nightmare",
+      "summary": "The US government is considering a mandate that would brick AI chips if they cross into blacklisted territories. Security experts (and Nvidia) hate the idea.",
+      "url": "https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare/",
+      "tickers": [
+        "NVDA"
+      ]
+    },
+    {
+      "id": "ae3ead3c96",
+      "topic": "Tech",
+      "kind": "Company",
+      "source": "Engadget",
+      "published": "2026-12-18T15:45:00+00:00",
+      "title": "When is having two built-in drives better than one for your PC?",
+      "summary": "You don't always need multiple drives in a PC, but there are situations where having more drives is more beneficial than a single large hard drive.",
+      "url": "https://www.engadget.com/2344699/when-two-drives-better-than-one-pc/",
+      "tickers": []
+    },
+    {
+      "id": "d6323abd93",
       "topic": "Tech",
       "kind": "Company",
       "source": "The Verge",
-      "published": "2026-12-17T23:52:44+00:00",
-      "title": "NYC passes Delivery Protection Act that would limit Amazon’s third-party deliveries",
-      "summary": "The New York City Council approved the Delivery Protection Act on Thursday, which the New York Times says makes it the first city in the US to regulate \"last mile deliveries\" by Amazon and other companies. Amazon has been opposing the bill for weeks, with shipping labels…",
-      "url": "https://www.theverge.com/policy/1058863/new-york-city-delivery-protection-act-passed-amazon",
+      "published": "2026-12-18T15:21:38+00:00",
+      "title": "Amazon’s latest streaming sticks are over 50 percent off right now",
+      "summary": "If your holiday plans include catching up on your favorite shows, you can pick up either of Amazon’s midrange streaming sticks for less than $30. Now through December 18th, Woot is selling the latest Fire TV Stick 4K Plus for $27.99 ($42 off) with promo code JINGLEBELLS, which…",
+      "url": "https://www.theverge.com/gadgets/1058639/amazon-fire-tv-stick-4k-plus-ozlo-sleepbuds-deal-sale",
       "tickers": [
         "AMZN"
       ]
     },
     {
-      "id": "afaac59554",
-      "topic": "Tech",
-      "kind": "Company",
-      "source": "Engadget",
-      "published": "2026-12-17T23:25:27+00:00",
-      "title": "Scout Motors will manufacture an Audi vehicle in the US",
-      "summary": "The vehicle will be the first US-made Audi (whenever it actually goes to production).",
-      "url": "https://www.engadget.com/2350061/scout-motors-will-manufacture-an-audi-vehicle-in-the-us/",
-      "tickers": []
-    },
-    {
-      "id": "9c871219ac",
+      "id": "c840005b25",
       "topic": "Tech",
       "kind": "Company",
       "source": "The Verge",
-      "published": "2026-12-17T23:05:35+00:00",
-      "title": "Dreame drops out of CES 2027 amid signs of financial trouble",
-      "summary": "At CES this year, a Dreame PR representative told me the company had just signed the agreement for CES 2027 and would have the biggest booth in CES history. Fast forward 11 months, and the robot vacuum company, which has much grander aspirations, confirmed it has pulled out of…",
-      "url": "https://www.theverge.com/tech/1058720/dreame-cancels-ces-2027-booth-reported-financial-trouble",
+      "published": "2026-12-18T15:18:04+00:00",
+      "title": "007 First Light is getting a sequel",
+      "summary": "Hitman developer IO Interactive crafted a big hit with its take on James Bond, and now the game is getting a sequel. There aren't many details available yet, but the studio says it's making a follow-up to 007 First Light, and that development is currently underway. While we…",
+      "url": "https://www.theverge.com/entertainment/1059072/007-first-light-sequel",
       "tickers": []
     },
     {
-      "id": "e3247c2d91",
+      "id": "03f183669a",
+      "topic": "Devices",
+      "kind": "Company",
+      "source": "The Verge",
+      "published": "2026-12-18T14:39:32+00:00",
+      "title": "The Snap Specs are a disaster",
+      "summary": "In all my time using Snap's new augmented-reality Specs glasses, I thought I saw the future exactly once. I spent days trying to figure out why these glasses exist and why anyone would want to buy them, and got basically nowhere. Then I opened a Lens - Snap's name for apps - for…",
+      "url": "https://www.theverge.com/tech/1058099/snap-specs-review-ar-smart-glasses",
+      "tickers": []
+    },
+    {
+      "id": "720340b59e",
       "topic": "Tech",
       "kind": "Launch",
       "source": "The Verge",
-      "published": "2026-12-17T23:04:20+00:00",
-      "title": "Netflix will stream the World Cup in 2030 and 2034",
-      "summary": "Netflix is the official home of the next two World Cups. The company announced today that it has landed the exclusive English and Spanish broadcast rights in the US for the 2030 and 2034 men's World Cup events. As part of the deal, all 104 matches of both World Cups will stream…",
-      "url": "https://www.theverge.com/streaming/1058778/netflix-world-cup-broadcast-rights-2030-2034",
+      "published": "2026-12-18T14:21:39+00:00",
+      "title": "The first live-action Zelda movie footage is coming next week",
+      "summary": "Nintendo has one big reveal in store for 2026. This morning the company announced that it's holding a Nintendo Direct presentation next week, and this one will be focused entirely on the live-action Legend of Zelda movie. The company says that the stream \"will feature footage…",
+      "url": "https://www.theverge.com/games/1059045/legend-of-zelda-movie-trailer-date",
+      "tickers": []
+    },
+    {
+      "id": "18cc479998",
+      "topic": "Tech",
+      "kind": "Company",
+      "source": "Hacker News",
+      "published": "2026-12-18T14:10:45+00:00",
+      "title": "Contabo got pwned. How bad is it? They'd like to know too",
+      "summary": "Article URL: https://chalmovsky.com/posts/contabo Comments URL: https://news.ycombinator.com/item?id=50951711 Points: 161 # Comments: 36",
+      "url": "https://chalmovsky.com/posts/contabo",
+      "tickers": []
+    },
+    {
+      "id": "de261d1b14",
+      "topic": "Tech",
+      "kind": "Launch",
+      "source": "The Verge",
+      "published": "2026-12-18T14:00:00+00:00",
+      "title": "Silksong’s first expansion feels like a grand pirate adventure",
+      "summary": "Hollow Knight: Silksong was already a vast game before its new, free Sea of Sorrow expansion was released last week. With Silksong, developer Team Cherry constructed an intricately crafted world using color, sound, platforming, and combat. Each area felt distinct from the rest…",
+      "url": "https://www.theverge.com/games/1058487/hollow-knight-silksong-sea-of-sorrow-review",
+      "tickers": []
+    },
+    {
+      "id": "b842f7f0df",
+      "topic": "Tech",
+      "kind": "Company",
+      "source": "Engadget",
+      "published": "2026-12-18T13:33:53+00:00",
+      "title": "Elizabeth Holmes seeks to overturn her conviction, claiming prosecutors suppressed evidence",
+      "summary": "They didn't see everything, your honor.",
+      "url": "https://www.engadget.com/2350286/elizabeth-holmes-seeks-to-overturn-her-conviction-claiming-prosecutors-suppressed-evidence/",
+      "tickers": []
+    },
+    {
+      "id": "a50bacf25c",
+      "topic": "Tech",
+      "kind": "Company",
+      "source": "Hacker News",
+      "published": "2026-12-18T13:33:32+00:00",
+      "title": "Long Live Anna's Archive",
+      "summary": "Article URL: https://murugappan.com/long-live-annas-archive/ Comments URL: https://news.ycombinator.com/item?id=50951237 Points: 532 # Comments: 158",
+      "url": "https://murugappan.com/long-live-annas-archive/",
+      "tickers": []
+    },
+    {
+      "id": "c696a26678",
+      "topic": "Tech",
+      "kind": "Company",
+      "source": "Engadget",
+      "published": "2026-12-18T13:15:00+00:00",
+      "title": "How to adjust the onscreen keyboard on your iPad",
+      "summary": "The iPad's on-screen keyboard should work fine out of the box for most users, but Apple offers a few ways to tweak it to suit different users' needs.",
+      "url": "https://www.engadget.com/2344628/how-to-adjust-onscreen-keyboard-ipad/",
       "tickers": [
-        "NFLX"
+        "AAPL"
       ]
     },
     {
-      "id": "2e3782f9ca",
+      "id": "76e62ef184",
+      "topic": "AI",
+      "kind": "Company",
+      "source": "The Verge",
+      "published": "2026-12-18T13:00:03+00:00",
+      "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
+      "summary": "Anthropic says its Claude AI agents have generated \"tens of thousands\" of potential discoveries in biology. Now, the company needs human scientists to help test Claude's \"conjectures\" out in the real world, and is offering up to $100 million in grants to encourage them to do so.…",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
+      "tickers": []
+    },
+    {
+      "id": "d6b59a18eb",
       "topic": "Tech",
       "kind": "Company",
-      "source": "TechCrunch",
-      "published": "2026-12-17T22:55:45+00:00",
-      "title": "Tesla Cybercab crash in Texas comes amid robotaxi expansion",
-      "summary": "The single-vehicle crash, which did not result in any injuries, occurred in a recently expanded service area.",
-      "url": "https://techcrunch.com/2026/12/17/tesla-cybercab-crash-in-texas-comes-amid-robotaxi-expansion/",
+      "source": "Engadget",
+      "published": "2026-12-18T13:00:00+00:00",
+      "title": "Foldable phones finally went mainstream in 2026",
+      "summary": "2026 has been a banner year for big, book-style foldable phones.",
+      "url": "https://www.engadget.com/2345821/foldable-phones-finally-went-mainstream-in-2026/",
+      "tickers": []
+    },
+    {
+      "id": "0e9088064d",
+      "topic": "Tech",
+      "kind": "Company",
+      "source": "Hacker News",
+      "published": "2026-12-18T12:27:33+00:00",
+      "title": "The irony behind Anna's Archive shutdown",
+      "summary": "Article URL: https://carette.xyz/posts/money_vs_justice/ Comments URL: https://news.ycombinator.com/item?id=50950493 Points: 166 # Comments: 45",
+      "url": "https://carette.xyz/posts/money_vs_justice/",
+      "tickers": []
+    },
+    {
+      "id": "4a770f02fd",
+      "topic": "Tech",
+      "kind": "Company",
+      "source": "Hacker News",
+      "published": "2026-12-18T12:25:18+00:00",
+      "title": "Ask HN: Should HN have its own /meet page?",
+      "summary": "meet.hn creator here. With meet.hn trending again (https://news.ycombinator.com/item?id=50947153), I'd like to discuss adding /meet to HN itself again. When I reached out to dang back in September 2024, he said that he was \"open to the idea long-term\". This was important to me…",
+      "url": "https://news.ycombinator.com/item?id=50950472",
+      "tickers": []
+    },
+    {
+      "id": "6b5ed66308",
+      "topic": "Security",
+      "kind": "Company",
+      "source": "The Verge",
+      "published": "2026-12-18T12:00:00+00:00",
+      "title": "In 2026, we asked what TVs were really doing with our data",
+      "summary": "The past few months have seen the biggest conversation around TV privacy in a decade - at least since Vizio settled claims it was spying on TV viewing in 2017. That settlement was a warning to the industry and appeared to set clear boundaries around the collection of our data.…",
+      "url": "https://www.theverge.com/tech/1057095/tv-privacy-2026-acr-spying",
+      "tickers": []
+    },
+    {
+      "id": "ca35b0b764",
+      "topic": "AI",
+      "kind": "Founder",
+      "source": "The Verge",
+      "published": "2026-12-18T12:00:00+00:00",
+      "title": "Rivian thinks it can shrink Tesla’s self-driving lead — here’s how",
+      "summary": "Can Rivian catch up to Tesla? It's a question I pondered during Rivian's AI and Autonomy event last week in Palo Alto, California, at which the automaker made a series of bold predictions about its future autonomous-driving capabilities. Turns out, I wasn't the only one…",
+      "url": "https://www.theverge.com/transportation/1057518/rivian-tesla-autonomous-driving-lidar-uber-d2-robotaxi-ai-day",
       "tickers": [
         "TSLA"
       ]
     },
     {
-      "id": "902b581d82",
-      "topic": "Tech",
-      "kind": "Company",
-      "source": "Hacker News",
-      "published": "2026-12-17T22:46:08+00:00",
-      "title": "Pangram Bounty Claimed",
-      "summary": "Article URL: https://www.pangram.com/blog/false-positive-bounty-update-2026 Comments URL: https://news.ycombinator.com/item?id=50944080 Points: 159 # Comments: 112",
-      "url": "https://www.pangram.com/blog/false-positive-bounty-update-2026",
-      "tickers": []
-    },
-    {
-      "id": "c163c4a461",
+      "id": "5da8f4a501",
       "topic": "Policy",
       "kind": "Company",
-      "source": "TechCrunch",
-      "published": "2026-12-17T22:16:36+00:00",
-      "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
-      "summary": "The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
-      "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
-      "tickers": []
-    },
-    {
-      "id": "982ef0150b",
-      "topic": "Devices",
-      "kind": "Company",
       "source": "The Verge",
-      "published": "2026-12-17T22:00:03+00:00",
-      "title": "Googlebooks are getting a new Apps Lab for running Linux apps",
-      "summary": "Googlebooks just got an early preview of a new Apps Lab feature that lets you run Linux apps in their own windows alongside native Android apps, rather than going through the Terminal app. When we tested several Googlebooks earlier this year, I found running Linux apps in the…",
-      "url": "https://www.theverge.com/tech/1058677/googlebooks-linux-apps-lab",
+      "published": "2026-12-18T11:55:56+00:00",
+      "title": "TP-Link changed its name to Arqorem in the US",
+      "summary": "TP-Link Systems has changed its corporate name to Arqorem in an attempt to distance itself from its Chinese origins amid the US ban on foreign routers. The company says its name change reflects its \"long-term commitment to the United States,\" alongside reaffirming existing…",
+      "url": "https://www.theverge.com/gadgets/1059006/tp-link-arqorem-name-change-chinese-router-ban",
       "tickers": []
     },
     {
-      "id": "608f88d2b6",
-      "topic": "Chips",
+      "id": "6c2bc82562",
+      "topic": "Tech",
       "kind": "Company",
-      "source": "The Verge",
-      "published": "2026-12-17T21:56:23+00:00",
-      "title": "Congress found a guy they’re madder at than Jensen Huang",
-      "summary": "Commerce Secretary Howard Lutnick confronted a skeptical - and often openly contemptuous - bipartisan panel of senators with \"LFG\" energy. But over three hours, his attempt to redirect blame for the suspected smuggling of advanced Nvidia chips into China mostly fell flat.…",
-      "url": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
-      "tickers": [
-        "NVDA"
-      ]
-    },
-    {
-      "id": "4a3e086024",
-      "topic": "AI",
-      "kind": "Company",
-      "source": "Wired",
-      "published": "2026-12-17T21:19:42+00:00",
-      "title": "Why Do Feds Care About AI Researchers’ Sex Lives?",
-      "summary": "This week on “Uncanny Valley,” we unpack unexpected hurdles to security clearances, AI anxiety at the G20 Summit, and Howard Lutnick’s Senate hearing—and answer listeners’ questions.",
-      "url": "https://www.wired.com/story/uncanny-valley-podcast-why-do-feds-care-about-ai-researchers-sex-lives/",
+      "source": "Hacker News",
+      "published": "2026-12-18T11:30:32+00:00",
+      "title": "IP address retention by ISPs approved in Germany",
+      "summary": "Article URL: https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328 Comments URL: https://news.ycombinator.com/item?id=50950000 Points: 354 # Comments: 263",
+      "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328",
       "tickers": []
     },
     {
-      "id": "cf671c3e87",
-      "topic": "Devices",
-      "kind": "Company",
-      "source": "The Verge",
-      "published": "2026-12-17T21:00:00+00:00",
-      "title": "I’ve tested many Switch 2 controllers, and these are the best",
-      "summary": "If you choose to get an extra controller for your Nintendo Switch 2, you can spend a lot — and get a lot in return. Buying Nintendo’s own $89 Switch 2 Pro Controller, for instance, will net you the console’s only wireless controller with a 3.5mm headphone jack for private…",
-      "url": "https://www.theverge.com/tech/791574/best-switch-2-controllers",
-      "tickers": []
-    },
-    {
-      "id": "ca4f74071f",
-      "topic": "Devices",
+      "id": "8b49ba7b3d",
+      "topic": "Tech",
       "kind": "Company",
       "source": "Engadget",
-      "published": "2026-12-17T21:00:00+00:00",
-      "title": "Here are Apple's 2026 top free iPhone apps in the US",
-      "summary": "Another year, another list from Apple covering the US' top free iPhone apps. This year, it's a mix of familiar names and some surprising new entries.",
-      "url": "https://www.engadget.com/2348907/apple-top-free-iphone-apps-2026/",
+      "published": "2026-12-18T10:00:00+00:00",
+      "title": "Where to stream every first-round game of the 2026 College Football Playoff",
+      "summary": "You can stream all the games for the first round of College Football Playoff. Here's how.",
+      "url": "https://www.engadget.com/2350220/where-to-stream-2026-college-football-playoff-game-first-round/",
+      "tickers": []
+    },
+    {
+      "id": "b6023e1533",
+      "topic": "AI",
+      "kind": "Company",
+      "source": "Engadget",
+      "published": "2026-12-18T09:02:13+00:00",
+      "title": "ChatGPT on the Apple Watch gives you access to OpenAI's Dots personal agents",
+      "summary": "OpenAI has rolled out ChatGPT for the Apple Watch, which brings Dots to your wrist.",
+      "url": "https://www.engadget.com/2350205/chatgpt-apple-watch-openai-dots-personal-agents/",
       "tickers": [
         "AAPL"
       ]
     },
     {
-      "id": "ff1842143a",
-      "topic": "Startups",
-      "kind": "Founder",
-      "source": "TechCrunch",
-      "published": "2026-12-17T20:58:38+00:00",
-      "title": "Mercor acknowledges customers paused projects after security incident",
-      "summary": "The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its claims.",
-      "url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
-      "tickers": []
-    },
-    {
-      "id": "5fc6ff3a40",
-      "topic": "Chips",
-      "kind": "Founder",
-      "source": "TechCrunch",
-      "published": "2026-12-17T20:52:29+00:00",
-      "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
-      "summary": "\"You realize how crazy this is,\" one Senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk.",
-      "url": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
-      "tickers": [
-        "NVDA"
-      ]
-    },
-    {
-      "id": "cf32026af1",
-      "topic": "Chips",
-      "kind": "Company",
-      "source": "Engadget",
-      "published": "2026-12-17T20:49:56+00:00",
-      "title": "What we learned from Howard Lutnick's Senate testimony on NVIDIA",
-      "summary": "During a combative hearing, the Commerce Secretary repeatedly blamed others in the Trump Administration.",
-      "url": "https://www.engadget.com/2349877/what-we-learned-from-howard-lutnicks-senate-testimony-on-nvidia/",
-      "tickers": [
-        "NVDA"
-      ]
-    },
-    {
-      "id": "c2f3ce3972",
-      "topic": "Security",
+      "id": "1e70070424",
+      "topic": "AI",
       "kind": "Company",
       "source": "Hacker News",
-      "published": "2026-12-17T20:44:55+00:00",
-      "title": "Keycloak authentication bypass/account takeover vulnerability",
-      "summary": "https://cert.europa.eu/publications/security-advisories/2026... Comments URL: https://news.ycombinator.com/item?id=50942394 Points: 269 # Comments: 64",
-      "url": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
+      "published": "2026-12-18T08:44:07+00:00",
+      "title": "Lies, Damned Lies, and AI Benchmarks",
+      "summary": "Article URL: https://hamel.dev/blog/posts/benchmarks/ Comments URL: https://news.ycombinator.com/item?id=50948647 Points: 313 # Comments: 131",
+      "url": "https://hamel.dev/blog/posts/benchmarks/",
       "tickers": []
     },
     {
-      "id": "8076ca8352",
-      "topic": "Tech",
-      "kind": "Company",
-      "source": "Hacker News",
-      "published": "2026-12-17T20:30:57+00:00",
-      "title": "Magnolia, a free post-quantum CA operated in Europe",
-      "summary": "Article URL: https://blog.magnolia-ca.eu/hello/ Comments URL: https://news.ycombinator.com/item?id=50942178 Points: 162 # Comments: 16",
-      "url": "https://blog.magnolia-ca.eu/hello/",
-      "tickers": []
-    },
-    {
-      "id": "bec7aef87a",
-      "topic": "AI",
+      "id": "98d61841c2",
+      "topic": "Policy",
       "kind": "Company",
       "source": "Engadget",
-      "published": "2026-12-17T20:17:58+00:00",
-      "title": "Faraday Future is selling its EV business to focus on 'Physical AI'",
-      "summary": "The company chased EV hype for 12 years with few results.",
-      "url": "https://www.engadget.com/2349820/faraday-future-is-selling-its-ev-business-to-focus-on-physical-ai/",
-      "tickers": []
-    },
-    {
-      "id": "029f87ae48",
-      "topic": "Tech",
-      "kind": "Company",
-      "source": "The Verge",
-      "published": "2026-12-17T20:15:00+00:00",
-      "title": "Hoto’s electric PixelDrive screwdriver is matching its lowest price to date",
-      "summary": "If you’re looking to expand your toolbox and tackle some projects over the holidays, Hoto’s rechargeable tools are discounted by up to 40 percent until December 24th. This includes the company’s excellent PixelDrive Cordless Screwdriver, which is currently matching its all-time…",
-      "url": "https://www.theverge.com/gadgets/1058254/hoto-pixeldrive-electric-screwdriver-nex-playground-deal-sale",
-      "tickers": []
-    },
-    {
-      "id": "ccf803c086",
-      "topic": "Chips",
-      "kind": "Company",
-      "source": "TechCrunch",
-      "published": "2026-12-17T19:55:41+00:00",
-      "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
-      "summary": "Lutnick wants to require chip makers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.",
-      "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
-      "tickers": []
-    },
-    {
-      "id": "beb15c4420",
-      "topic": "Devices",
-      "kind": "Company",
-      "source": "The Verge",
-      "published": "2026-12-17T19:15:00+00:00",
-      "title": "The latest MacBook Air is now as cheap as it was on Black Friday",
-      "summary": "Apple’s MacBook Neo might be tempting now that it’s on sale for $629 ($70 off), but if you need a little more power for the occasional photo or video editing project, now might be a good time to invest in the MacBook Air. Thankfully, the 13-inch M5 MacBook Air with 16GB of RAM…",
-      "url": "https://www.theverge.com/gadgets/1058340/apple-macbook-air-m5-neo-deal-sale",
-      "tickers": [
-        "AAPL"
-      ]
-    },
-    {
-      "id": "79cfc691e5",
-      "topic": "AI",
-      "kind": "Company",
-      "source": "Engadget",
-      "published": "2026-12-17T19:05:41+00:00",
-      "title": "Anthropic adds live translation and more voice controls to its AI chatbot",
-      "summary": "Chat with Claude in more languages or quickly dictate text in this update.",
-      "url": "https://www.engadget.com/2349667/anthropic-adds-live-translation-and-more-voice-controls-to-its-ai-chatbot/",
-      "tickers": []
-    },
-    {
-      "id": "c2abdcd3fd",
-      "topic": "Devices",
-      "kind": "Company",
-      "source": "TechCrunch",
-      "published": "2026-12-17T19:01:29+00:00",
-      "title": "Google Finance lands on iPhone with a dedicated iOS app",
-      "summary": "The app lets users track and understand investments, create or modify portfolios, ask finance questions, and more.",
-      "url": "https://techcrunch.com/2026/12/17/google-finance-lands-on-iphone-with-a-dedicated-ios-app/",
-      "tickers": [
-        "AAPL",
-        "GOOGL"
-      ]
-    },
-    {
-      "id": "2ed22961da",
-      "topic": "AI",
-      "kind": "Company",
-      "source": "The Verge",
-      "published": "2026-12-17T18:53:08+00:00",
-      "title": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
-      "summary": "From guessing PINs and reading lips to reconstructing shredded documents and deciphering handwriting from the movement of a pen, OpenAI's latest flagship model appears to have an uncanny ability to uncover information many people would probably rather stay private. Or so an…",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
+      "published": "2026-12-18T07:09:56+00:00",
+      "title": "Lawsuit accuses Grok of encouraging gambling and giving suicide instructions",
+      "summary": "The family of a man who died by suicide alleges that Grok encouraged him to place sports bets and gave him step-by-step instructions on how to kill himself.",
+      "url": "https://www.engadget.com/2350161/lawsuit-accuses-grok-encouraging-gambling-giving-suicide-instructions/",
       "tickers": []
     }
   ],
   "rumors": [
-    {
-      "id": "b556a3692e",
-      "topic": "Tech",
-      "status": "Just surfaced",
-      "title": "Marathon Fusion wants to build a gold-spewing power plant, but first it plans to treat cancer",
-      "detail": "Marathon Fusion is pivoting to become a \"full-stack\" fusion startup. But to get there, it'll need a profitable market for its devices.",
-      "url": "https://techcrunch.com/2026/12/17/marathon-fusion-wants-to-build-a-gold-spewing-power-plant-but-first-it-plans-to-treat-cancer/",
-      "sources": 1,
-      "mentions": 1,
-      "credible": 1,
-      "days": 0,
-      "tickers": [],
-      "score": 15
-    },
-    {
-      "id": "9413e60cad",
-      "topic": "Tech",
-      "status": "Just surfaced",
-      "title": "1Password autofill leaked name, email and partial card numbers",
-      "detail": "Article URL: https://www.terra.security/blog/1leak-1password-autofill-leak Comments URL: https://news.ycombinator.com/item?id=50939439 Points: 319 # Comments: 153",
-      "url": "https://www.terra.security/blog/1leak-1password-autofill-leak",
-      "sources": 2,
-      "mentions": 2,
-      "credible": 0,
-      "days": 0,
-      "tickers": [],
-      "score": 15
-    },
     {
       "id": "682a6b04f1",
       "topic": "AI",
@@ -374,15 +337,45 @@
         "GOOGL"
       ],
       "score": 15
+    },
+    {
+      "id": "c96f63de44",
+      "topic": "Chips",
+      "status": "Just surfaced",
+      "title": "Leaked specs reveal a better processor and battery life for the Google Pixel 11a",
+      "detail": "An Australian electronics retailer appears to have leaked details about Google's next midrange Pixel phone. A Redditor snapped a photo of a display at a JB Hi-Fi store detailing the improvements coming to the Pixel 11A before Google has officially announced it, as spotted by…",
+      "url": "https://www.theverge.com/tech/1059042/google-pixel-11a-tensor-g6-processor-battery-life-leak",
+      "sources": 1,
+      "mentions": 1,
+      "credible": 1,
+      "days": 0,
+      "tickers": [
+        "GOOGL"
+      ],
+      "score": 15
+    },
+    {
+      "id": "f797b08ae6",
+      "topic": "AI",
+      "status": "Just surfaced",
+      "title": "A Kill Switch for AI Chips Is a Security Nightmare",
+      "detail": "The US government is considering a mandate that would brick AI chips if they cross into blacklisted territories. Security experts (and Nvidia) hate the idea.",
+      "url": "https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare/",
+      "sources": 1,
+      "mentions": 1,
+      "credible": 1,
+      "days": 0,
+      "tickers": [],
+      "score": 15
     }
   ],
   "watchlist": [
     {
       "ticker": "NVDA",
       "name": "NVIDIA",
-      "price": 123.28,
-      "changePct": -7.2,
-      "monthChangePct": -20.9,
+      "price": 137.94,
+      "changePct": 8.2,
+      "monthChangePct": -8.5,
       "catalyst": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
       "when": "In the news",
       "signals": [
@@ -390,23 +383,15 @@
         "Big price move"
       ],
       "spark": [
-        129.86,
-        132.82,
         125.57,
         127.53,
         123.62,
         119.22,
-        123.28
+        123.28,
+        137.77,
+        137.94
       ],
       "history": [
-        {
-          "d": "2026-11-16",
-          "c": 155.89
-        },
-        {
-          "d": "2026-11-17",
-          "c": 155.21
-        },
         {
           "d": "2026-11-18",
           "c": 150.72
@@ -486,6 +471,14 @@
         {
           "d": "2026-12-16",
           "c": 123.28
+        },
+        {
+          "d": "2026-12-17",
+          "c": 137.77
+        },
+        {
+          "d": "2026-12-18",
+          "c": 137.94
         }
       ],
       "earnings": "2027-02-24",
@@ -545,329 +538,36 @@
           "published": "2026-12-09T22:45:59+00:00"
         }
       ],
-      "score": 44.4,
+      "score": 46.3,
       "brief": {
         "what": "9 recent headlines mention NVIDIA. Latest: Lutnick stands by embattled Nvidia CEO Jensen Huang",
-        "why": "Signals: 9 headlines, big price move. The stock is down 7.2% this week and down 20.9% over the month.",
+        "why": "Signals: 9 headlines, big price move. The stock is up 8.2% this week and down 8.5% over the month.",
         "watch": "Next earnings expected Wed Feb 24. Results and guidance usually move the stock most.",
-        "ai": false
-      }
-    },
-    {
-      "ticker": "GOOGL",
-      "name": "Alphabet",
-      "price": 266.0,
-      "changePct": -5.9,
-      "monthChangePct": -6.2,
-      "catalyst": "Google knew schools and parents wouldn't like Gemini being forced on kids, report says",
-      "when": "In the news",
-      "signals": [
-        "6 headlines",
-        "Big price move"
-      ],
-      "spark": [
-        284.55,
-        282.54,
-        271.98,
-        268.85,
-        266.59,
-        262.57,
-        266.0
-      ],
-      "history": [
-        {
-          "d": "2026-11-16",
-          "c": 283.5
-        },
-        {
-          "d": "2026-11-17",
-          "c": 279.98
-        },
-        {
-          "d": "2026-11-18",
-          "c": 282.22
-        },
-        {
-          "d": "2026-11-19",
-          "c": 272.45
-        },
-        {
-          "d": "2026-11-20",
-          "c": 265.09
-        },
-        {
-          "d": "2026-11-23",
-          "c": 281.88
-        },
-        {
-          "d": "2026-11-24",
-          "c": 278.83
-        },
-        {
-          "d": "2026-11-25",
-          "c": 272.89
-        },
-        {
-          "d": "2026-11-27",
-          "c": 274.75
-        },
-        {
-          "d": "2026-11-30",
-          "c": 294.93
-        },
-        {
-          "d": "2026-12-01",
-          "c": 299.75
-        },
-        {
-          "d": "2026-12-02",
-          "c": 291.41
-        },
-        {
-          "d": "2026-12-03",
-          "c": 291.49
-        },
-        {
-          "d": "2026-12-04",
-          "c": 285.17
-        },
-        {
-          "d": "2026-12-07",
-          "c": 287.75
-        },
-        {
-          "d": "2026-12-08",
-          "c": 284.55
-        },
-        {
-          "d": "2026-12-09",
-          "c": 282.54
-        },
-        {
-          "d": "2026-12-10",
-          "c": 271.98
-        },
-        {
-          "d": "2026-12-11",
-          "c": 268.85
-        },
-        {
-          "d": "2026-12-14",
-          "c": 266.59
-        },
-        {
-          "d": "2026-12-15",
-          "c": 262.57
-        },
-        {
-          "d": "2026-12-16",
-          "c": 266.0
-        }
-      ],
-      "earnings": "2027-02-03",
-      "headlines": [
-        {
-          "title": "Google Finance lands on iPhone with a dedicated iOS app",
-          "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/17/google-finance-lands-on-iphone-with-a-dedicated-ios-app/",
-          "published": "2026-12-17T19:01:29+00:00"
-        },
-        {
-          "title": "Google restricts how many Search results logged-out users can see on desktop",
-          "source": "Engadget",
-          "url": "https://www.engadget.com/2349157/google-restricts-how-many-search-results-logged-out-users-can-see-on-desktop/",
-          "published": "2026-12-17T14:59:04+00:00"
-        },
-        {
-          "title": "Ask HN: Google disabled my company's billing mail out of the blue",
-          "source": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50936177",
-          "published": "2026-12-17T14:24:41+00:00"
-        },
-        {
-          "title": "Google Search now forcing login after 30 results",
-          "source": "Hacker News",
-          "url": "https://www.seroundtable.com/google-search-login-30-results-42783.html",
-          "published": "2026-12-17T00:17:40+00:00"
-        }
-      ],
-      "score": 41.7,
-      "brief": {
-        "what": "4 recent headlines mention Alphabet. Latest: Google Finance lands on iPhone with a dedicated iOS app There is also a rumor making the rounds: Google knew schools and parents wouldn't like Gemini being forced on kids, report says",
-        "why": "Signals: 6 headlines, big price move. The stock is down 5.9% this week and down 6.2% over the month.",
-        "watch": "Next earnings expected Wed Feb 3. Results and guidance usually move the stock most.",
-        "ai": false
-      }
-    },
-    {
-      "ticker": "AAPL",
-      "name": "Apple",
-      "price": 326.57,
-      "changePct": -7.3,
-      "monthChangePct": -7.4,
-      "catalyst": "Here are Apple's 2026 top free iPhone apps in the US",
-      "when": "In the news",
-      "signals": [
-        "3 headlines",
-        "Big price move"
-      ],
-      "spark": [
-        354.05,
-        352.27,
-        341.43,
-        338.65,
-        332.67,
-        327.68,
-        326.57
-      ],
-      "history": [
-        {
-          "d": "2026-11-16",
-          "c": 352.78
-        },
-        {
-          "d": "2026-11-17",
-          "c": 351.91
-        },
-        {
-          "d": "2026-11-18",
-          "c": 352.45
-        },
-        {
-          "d": "2026-11-19",
-          "c": 349.21
-        },
-        {
-          "d": "2026-11-20",
-          "c": 342.56
-        },
-        {
-          "d": "2026-11-23",
-          "c": 349.08
-        },
-        {
-          "d": "2026-11-24",
-          "c": 354.07
-        },
-        {
-          "d": "2026-11-25",
-          "c": 355.58
-        },
-        {
-          "d": "2026-11-27",
-          "c": 358.54
-        },
-        {
-          "d": "2026-11-30",
-          "c": 354.0
-        },
-        {
-          "d": "2026-12-01",
-          "c": 351.19
-        },
-        {
-          "d": "2026-12-02",
-          "c": 350.95
-        },
-        {
-          "d": "2026-12-03",
-          "c": 346.85
-        },
-        {
-          "d": "2026-12-04",
-          "c": 345.87
-        },
-        {
-          "d": "2026-12-07",
-          "c": 349.46
-        },
-        {
-          "d": "2026-12-08",
-          "c": 354.05
-        },
-        {
-          "d": "2026-12-09",
-          "c": 352.27
-        },
-        {
-          "d": "2026-12-10",
-          "c": 341.43
-        },
-        {
-          "d": "2026-12-11",
-          "c": 338.65
-        },
-        {
-          "d": "2026-12-14",
-          "c": 332.67
-        },
-        {
-          "d": "2026-12-15",
-          "c": 327.68
-        },
-        {
-          "d": "2026-12-16",
-          "c": 326.57
-        }
-      ],
-      "earnings": "2027-01-28",
-      "headlines": [
-        {
-          "title": "Here are Apple's 2026 top free iPhone apps in the US",
-          "source": "Engadget",
-          "url": "https://www.engadget.com/2348907/apple-top-free-iphone-apps-2026/",
-          "published": "2026-12-17T21:00:00+00:00"
-        },
-        {
-          "title": "Google Finance lands on iPhone with a dedicated iOS app",
-          "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/17/google-finance-lands-on-iphone-with-a-dedicated-ios-app/",
-          "published": "2026-12-17T19:01:29+00:00"
-        },
-        {
-          "title": "The new Apple products and services you can expect in 2027",
-          "source": "Engadget",
-          "url": "https://www.engadget.com/2348841/apple-new-products-services-2027/",
-          "published": "2026-12-17T13:15:00+00:00"
-        }
-      ],
-      "score": 31.2,
-      "brief": {
-        "what": "3 recent headlines mention Apple. Latest: Here are Apple's 2026 top free iPhone apps in the US",
-        "why": "Signals: 3 headlines, big price move. The stock is down 7.3% this week and down 7.4% over the month.",
-        "watch": "Next earnings expected Thu Jan 28. Results and guidance usually move the stock most.",
         "ai": false
       }
     },
     {
       "ticker": "AMZN",
       "name": "Amazon",
-      "price": 250.29,
-      "changePct": -2.8,
-      "monthChangePct": -2.9,
-      "catalyst": "NYC passes Delivery Protection Act that would limit Amazon’s third-party deliveries",
+      "price": 266.02,
+      "changePct": 5.4,
+      "monthChangePct": -0.6,
+      "catalyst": "Amazon’s latest streaming sticks are over 50 percent off right now",
       "when": "In the news",
       "signals": [
-        "4 headlines"
+        "4 headlines",
+        "Big price move"
       ],
       "spark": [
-        259.43,
-        257.55,
         249.89,
         252.39,
         253.28,
         250.87,
-        250.29
+        250.29,
+        259.43,
+        266.02
       ],
       "history": [
-        {
-          "d": "2026-11-16",
-          "c": 257.75
-        },
-        {
-          "d": "2026-11-17",
-          "c": 257.89
-        },
         {
           "d": "2026-11-18",
           "c": 267.74
@@ -947,143 +647,425 @@
         {
           "d": "2026-12-16",
           "c": 250.29
+        },
+        {
+          "d": "2026-12-17",
+          "c": 259.43
+        },
+        {
+          "d": "2026-12-18",
+          "c": 266.02
         }
       ],
       "earnings": "2027-02-04",
       "headlines": [
         {
-          "title": "NYC passes Delivery Protection Act that would limit Amazon’s third-party deliveries",
+          "title": "Amazon’s latest streaming sticks are over 50 percent off right now",
           "source": "The Verge",
-          "url": "https://www.theverge.com/policy/1058863/new-york-city-delivery-protection-act-passed-amazon",
-          "published": "2026-12-17T23:52:44+00:00"
+          "url": "https://www.theverge.com/gadgets/1058639/amazon-fire-tv-stick-4k-plus-ozlo-sleepbuds-deal-sale",
+          "published": "2026-12-18T15:21:38+00:00"
+        },
+        {
+          "title": "NYC passes bill limiting Amazon's control over delivery drivers",
+          "source": "Engadget",
+          "url": "https://www.engadget.com/2350014/nyc-passes-bill-limiting-amazon-control-over-delivery-drivers/",
+          "published": "2026-12-17T22:15:00+00:00"
         }
       ],
-      "score": 26.5,
+      "score": 30.8,
       "brief": {
-        "what": "1 recent headline mentions Amazon. Latest: NYC passes Delivery Protection Act that would limit Amazon’s third-party deliveries",
-        "why": "Signals: 4 headlines. The stock is down 2.8% this week and down 2.9% over the month.",
+        "what": "2 recent headlines mention Amazon. Latest: Amazon’s latest streaming sticks are over 50 percent off right now",
+        "why": "Signals: 4 headlines, big price move. The stock is up 5.4% this week and down 0.6% over the month.",
         "watch": "Next earnings expected Thu Feb 4. Results and guidance usually move the stock most.",
         "ai": false
       }
     },
     {
-      "ticker": "SHOP",
-      "name": "Shopify",
-      "price": 168.26,
-      "changePct": 9.2,
-      "monthChangePct": 13.8,
-      "catalyst": "Up 9% this week",
-      "when": "Price",
+      "ticker": "TSLA",
+      "name": "Tesla",
+      "price": 391.08,
+      "changePct": 12.0,
+      "monthChangePct": 1.9,
+      "catalyst": "Rivian thinks it can shrink Tesla’s self-driving lead — here’s how",
+      "when": "In the news",
       "signals": [
-        "Big price move",
-        "Volume up"
+        "2 headlines",
+        "Big price move"
       ],
       "spark": [
-        150.85,
-        154.08,
-        146.2,
-        161.28,
-        164.23,
-        168.52,
-        168.26
+        347.87,
+        349.17,
+        362.57,
+        366.18,
+        363.56,
+        376.03,
+        391.08
       ],
       "history": [
         {
-          "d": "2026-11-16",
-          "c": 147.81
-        },
-        {
-          "d": "2026-11-17",
-          "c": 141.9
-        },
-        {
           "d": "2026-11-18",
-          "c": 139.42
+          "c": 383.72
         },
         {
           "d": "2026-11-19",
-          "c": 131.97
+          "c": 374.41
         },
         {
           "d": "2026-11-20",
-          "c": 123.72
+          "c": 345.82
         },
         {
           "d": "2026-11-23",
-          "c": 134.3
+          "c": 385.46
         },
         {
           "d": "2026-11-24",
-          "c": 132.31
+          "c": 384.68
         },
         {
           "d": "2026-11-25",
-          "c": 133.4
+          "c": 380.14
         },
         {
           "d": "2026-11-27",
-          "c": 141.78
+          "c": 400.0
         },
         {
           "d": "2026-11-30",
-          "c": 136.86
+          "c": 413.73
         },
         {
           "d": "2026-12-01",
-          "c": 140.88
+          "c": 424.46
         },
         {
           "d": "2026-12-02",
-          "c": 142.56
+          "c": 424.59
         },
         {
           "d": "2026-12-03",
-          "c": 140.92
+          "c": 424.76
         },
         {
           "d": "2026-12-04",
-          "c": 141.67
+          "c": 410.65
         },
         {
           "d": "2026-12-07",
-          "c": 147.02
+          "c": 368.12
         },
         {
           "d": "2026-12-08",
-          "c": 150.85
+          "c": 364.7
         },
         {
           "d": "2026-12-09",
-          "c": 154.08
+          "c": 349.02
         },
         {
           "d": "2026-12-10",
-          "c": 146.2
+          "c": 347.87
         },
         {
           "d": "2026-12-11",
-          "c": 161.28
+          "c": 349.17
         },
         {
           "d": "2026-12-14",
-          "c": 164.23
+          "c": 362.57
         },
         {
           "d": "2026-12-15",
-          "c": 168.52
+          "c": 366.18
         },
         {
           "d": "2026-12-16",
-          "c": 168.26
+          "c": 363.56
+        },
+        {
+          "d": "2026-12-17",
+          "c": 376.03
+        },
+        {
+          "d": "2026-12-18",
+          "c": 391.08
         }
       ],
-      "earnings": "2027-02-10",
-      "headlines": [],
-      "score": 23.8,
+      "earnings": "2027-01-27",
+      "headlines": [
+        {
+          "title": "Rivian thinks it can shrink Tesla’s self-driving lead — here’s how",
+          "source": "The Verge",
+          "url": "https://www.theverge.com/transportation/1057518/rivian-tesla-autonomous-driving-lidar-uber-d2-robotaxi-ai-day",
+          "published": "2026-12-18T12:00:00+00:00"
+        },
+        {
+          "title": "Tesla Cybercab crash in Texas comes amid robotaxi expansion",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/17/tesla-cybercab-crash-in-texas-comes-amid-robotaxi-expansion/",
+          "published": "2026-12-17T22:55:45+00:00"
+        }
+      ],
+      "score": 30.0,
       "brief": {
-        "what": "No major headlines about Shopify in the last two weeks.",
-        "why": "Signals: big price move, volume up. The stock is up 9.2% this week and up 13.8% over the month.",
-        "watch": "Next earnings expected Wed Feb 10. Results and guidance usually move the stock most.",
+        "what": "2 recent headlines mention Tesla. Latest: Rivian thinks it can shrink Tesla’s self-driving lead — here’s how",
+        "why": "Signals: 2 headlines, big price move. The stock is up 12.0% this week and up 1.9% over the month.",
+        "watch": "Next earnings expected Wed Jan 27. Results and guidance usually move the stock most.",
+        "ai": false
+      }
+    },
+    {
+      "ticker": "GOOGL",
+      "name": "Alphabet",
+      "price": 281.94,
+      "changePct": 4.9,
+      "monthChangePct": -0.1,
+      "catalyst": "Leaked specs reveal a better processor and battery life for the Google Pixel 11a",
+      "when": "In the news",
+      "signals": [
+        "3 headlines"
+      ],
+      "spark": [
+        271.98,
+        268.85,
+        266.59,
+        262.57,
+        266.0,
+        279.92,
+        281.94
+      ],
+      "history": [
+        {
+          "d": "2026-11-18",
+          "c": 282.22
+        },
+        {
+          "d": "2026-11-19",
+          "c": 272.45
+        },
+        {
+          "d": "2026-11-20",
+          "c": 265.09
+        },
+        {
+          "d": "2026-11-23",
+          "c": 281.88
+        },
+        {
+          "d": "2026-11-24",
+          "c": 278.83
+        },
+        {
+          "d": "2026-11-25",
+          "c": 272.89
+        },
+        {
+          "d": "2026-11-27",
+          "c": 274.75
+        },
+        {
+          "d": "2026-11-30",
+          "c": 294.93
+        },
+        {
+          "d": "2026-12-01",
+          "c": 299.75
+        },
+        {
+          "d": "2026-12-02",
+          "c": 291.41
+        },
+        {
+          "d": "2026-12-03",
+          "c": 291.49
+        },
+        {
+          "d": "2026-12-04",
+          "c": 285.17
+        },
+        {
+          "d": "2026-12-07",
+          "c": 287.75
+        },
+        {
+          "d": "2026-12-08",
+          "c": 284.55
+        },
+        {
+          "d": "2026-12-09",
+          "c": 282.54
+        },
+        {
+          "d": "2026-12-10",
+          "c": 271.98
+        },
+        {
+          "d": "2026-12-11",
+          "c": 268.85
+        },
+        {
+          "d": "2026-12-14",
+          "c": 266.59
+        },
+        {
+          "d": "2026-12-15",
+          "c": 262.57
+        },
+        {
+          "d": "2026-12-16",
+          "c": 266.0
+        },
+        {
+          "d": "2026-12-17",
+          "c": 279.92
+        },
+        {
+          "d": "2026-12-18",
+          "c": 281.94
+        }
+      ],
+      "earnings": "2027-02-03",
+      "headlines": [
+        {
+          "title": "Google Finance lands on iPhone with a dedicated iOS app",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/17/google-finance-lands-on-iphone-with-a-dedicated-ios-app/",
+          "published": "2026-12-17T19:01:29+00:00"
+        }
+      ],
+      "score": 24.7,
+      "brief": {
+        "what": "1 recent headline mentions Alphabet. Latest: Google Finance lands on iPhone with a dedicated iOS app There is also a rumor making the rounds: Google knew schools and parents wouldn't like Gemini being forced on kids, report says",
+        "why": "Signals: 3 headlines. The stock is up 4.9% this week and down 0.1% over the month.",
+        "watch": "Next earnings expected Wed Feb 3. Results and guidance usually move the stock most.",
+        "ai": false
+      }
+    },
+    {
+      "ticker": "INTC",
+      "name": "Intel",
+      "price": 57.5,
+      "changePct": 5.2,
+      "monthChangePct": 5.2,
+      "catalyst": "Jensen Huang’s Classified Testimony Enrages Members of House Intel Committee",
+      "when": "In the news",
+      "signals": [
+        "2 headlines",
+        "Big price move"
+      ],
+      "spark": [
+        53.28,
+        54.65,
+        51.86,
+        51.32,
+        53.65,
+        58.59,
+        57.5
+      ],
+      "history": [
+        {
+          "d": "2026-11-18",
+          "c": 54.67
+        },
+        {
+          "d": "2026-11-19",
+          "c": 55.72
+        },
+        {
+          "d": "2026-11-20",
+          "c": 51.28
+        },
+        {
+          "d": "2026-11-23",
+          "c": 59.66
+        },
+        {
+          "d": "2026-11-24",
+          "c": 54.8
+        },
+        {
+          "d": "2026-11-25",
+          "c": 54.47
+        },
+        {
+          "d": "2026-11-27",
+          "c": 57.4
+        },
+        {
+          "d": "2026-11-30",
+          "c": 59.2
+        },
+        {
+          "d": "2026-12-01",
+          "c": 62.54
+        },
+        {
+          "d": "2026-12-02",
+          "c": 60.5
+        },
+        {
+          "d": "2026-12-03",
+          "c": 63.06
+        },
+        {
+          "d": "2026-12-04",
+          "c": 58.51
+        },
+        {
+          "d": "2026-12-07",
+          "c": 55.64
+        },
+        {
+          "d": "2026-12-08",
+          "c": 55.35
+        },
+        {
+          "d": "2026-12-09",
+          "c": 57.55
+        },
+        {
+          "d": "2026-12-10",
+          "c": 53.28
+        },
+        {
+          "d": "2026-12-11",
+          "c": 54.65
+        },
+        {
+          "d": "2026-12-14",
+          "c": 51.86
+        },
+        {
+          "d": "2026-12-15",
+          "c": 51.32
+        },
+        {
+          "d": "2026-12-16",
+          "c": 53.65
+        },
+        {
+          "d": "2026-12-17",
+          "c": 58.59
+        },
+        {
+          "d": "2026-12-18",
+          "c": 57.5
+        }
+      ],
+      "earnings": "2027-01-28",
+      "headlines": [
+        {
+          "title": "Jensen Huang’s Classified Testimony Enrages Members of House Intel Committee",
+          "source": "Wired",
+          "url": "https://www.wired.com/story/jensen-huangs-classified-testimony-enrages-members-of-house-intel-committee/",
+          "published": "2026-12-10T23:21:20+00:00"
+        }
+      ],
+      "score": 20.4,
+      "brief": {
+        "what": "1 recent headline mentions Intel. Latest: Jensen Huang’s Classified Testimony Enrages Members of House Intel Committee",
+        "why": "Signals: 2 headlines, big price move. The stock is up 5.2% this week and up 5.2% over the month.",
+        "watch": "Next earnings expected Thu Jan 28. Results and guidance usually move the stock most.",
         "ai": false
       }
     }
