@@ -1,291 +1,293 @@
 {
   "weekOf": "2026-12-14",
-  "updated": "2026-12-19T15:54:07+00:00",
+  "updated": "2026-12-20T00:55:18+00:00",
   "summary": [
-    "Tech leads the news with 16 of 25 stories. Top headline: Why new electric toothbrushes now include Bluetooth",
-    "Biggest catalyst on the watchlist: NVDA, the issue with nvidia no one is talking about.",
+    "Tech leads the news with 16 of 25 stories. Top headline: These Chromebooks will stop getting updates in 2027",
+    "Biggest catalyst on the watchlist: NVDA, it’s time for nvidia to grow up—for better or worse.",
     "Strongest rumor: AI Insiders Want to Audit Frontier Labs Using—You Guessed It—More AI"
   ],
   "stories": [
     {
-      "id": "4ec4c6453a",
+      "id": "aedf5f8da9",
       "topic": "Tech",
       "kind": "Company",
       "source": "Engadget",
-      "published": "2026-12-19T15:30:00+00:00",
-      "title": "Why new electric toothbrushes now include Bluetooth",
-      "summary": "Bluetooth electric toothbrushes promise better brushing through a companion app. Here's what the feature adds and who might want to pay for it.",
-      "url": "https://www.engadget.com/2345221/why-new-electric-toothbrush-include-bluetooth/",
+      "published": "2026-12-20T00:30:00+00:00",
+      "title": "These Chromebooks will stop getting updates in 2027",
+      "summary": "You can keep using your Chromebook, but there are some things to consider as updates end.",
+      "url": "https://www.engadget.com/2345332/chromebooks-stop-getting-updates-2027/",
       "tickers": []
     },
     {
-      "id": "e743ceaced",
+      "id": "9c5eaa3cba",
       "topic": "Tech",
       "kind": "Company",
       "source": "Engadget",
-      "published": "2026-12-19T15:15:00+00:00",
-      "title": "Tesla may restrict Supercharger access for drivers who skip the virtual queue",
-      "summary": "Tesla is warning drivers that their access to busy Supercharger sites could be cut off if they repeatedly jump queues.",
-      "url": "https://www.engadget.com/2351392/tesla-restricts-supercharger-access-drivers-who-skip-virual-queue/",
+      "published": "2026-12-20T00:15:00+00:00",
+      "title": "9 things you should never do with lithium-ion batteries",
+      "summary": "Batteries can create major dangers if something goes wrong, so you should know how to treat them properly.",
+      "url": "https://www.engadget.com/2345023/lithium-ion-batteries-things-you-should-never-do/",
+      "tickers": []
+    },
+    {
+      "id": "c88aa74ace",
+      "topic": "Tech",
+      "kind": "Company",
+      "source": "Engadget",
+      "published": "2026-12-20T00:00:00+00:00",
+      "title": "You can turn your old DVD player into a media center using Raspberry Pi",
+      "summary": "Who's up for a good DIY project?",
+      "url": "https://www.engadget.com/2345330/turn-old-dvd-player-into-media-center-using-raspberry-pi/",
+      "tickers": []
+    },
+    {
+      "id": "1e45dc14e9",
+      "topic": "Tech",
+      "kind": "Company",
+      "source": "Engadget",
+      "published": "2026-12-19T23:30:00+00:00",
+      "title": "How big is Tesla's Supercharger network (and can any EV use it)?",
+      "summary": "Capable of adding up to 200 miles of range in as little as 15 minutes, Tesla's Superchargers are everywhere. Can any EV use them? It's complicated.",
+      "url": "https://www.engadget.com/2345322/how-big-teslas-supercharger-network-is/",
       "tickers": [
         "TSLA"
       ]
     },
     {
-      "id": "2f85a8dabe",
+      "id": "589923af6a",
       "topic": "Tech",
       "kind": "Company",
       "source": "Engadget",
-      "published": "2026-12-19T15:15:00+00:00",
-      "title": "These 5 settings can make your monitor easier on the eyes",
-      "summary": "Eye strain isn't inevitable if you have to use a computer all day. Changing your habits and a few settings can help make the experience more comfortable.",
-      "url": "https://www.engadget.com/2346882/best-monitor-settings-for-eye-strain/",
-      "tickers": []
-    },
-    {
-      "id": "53cb734a9d",
-      "topic": "Tech",
-      "kind": "Company",
-      "source": "The Verge",
-      "published": "2026-12-19T15:00:00+00:00",
-      "title": "The Verge’s 2026 holiday gift guide for kids",
-      "summary": "Buying a great gift for a friend or loved one can be tricky, but kids can be even harder. Toy and game trends change far too often, and with so many age ranges and play styles to consider, finding a holiday gift that will delight the little ones in your life can feel like trying…",
-      "url": "https://www.theverge.com/gadgets/1056926/best-gifts-for-kids-2026",
-      "tickers": []
-    },
-    {
-      "id": "c41f831258",
-      "topic": "AI",
-      "kind": "Company",
-      "source": "The Verge",
-      "published": "2026-12-19T15:00:00+00:00",
-      "title": "The year AI got better, and the backlash got worse",
-      "summary": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the…",
-      "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
-      "tickers": []
-    },
-    {
-      "id": "e1353fdc20",
-      "topic": "Devices",
-      "kind": "Company",
-      "source": "Engadget",
-      "published": "2026-12-19T15:00:00+00:00",
-      "title": "How much would it cost to replace an out-of-warranty iPhone battery?",
-      "summary": "Every iPhone battery fails eventually, and when that time comes, you'd best be ready to pay for a replacement. How much that'll cost depends on several factors.",
-      "url": "https://www.engadget.com/2345216/how-much-would-it-cost-replace-iphone-battery-out-of-warranty/",
+      "published": "2026-12-19T23:00:00+00:00",
+      "title": "The keyboard settings you should be using on your Apple TV 4K for faster typing",
+      "summary": "Finding your show doesn't have to be a struggle. There's an easier, alternate on-screen keyboard for the Apple TV 4K that you may not know about.",
+      "url": "https://www.engadget.com/2345315/use-keyboard-settings-apple-tv-4k-faster-typing/",
       "tickers": [
         "AAPL"
       ]
     },
     {
-      "id": "93bb639811",
+      "id": "1ed5fdc93a",
+      "topic": "AI",
+      "kind": "Company",
+      "source": "Engadget",
+      "published": "2026-12-19T22:30:00+00:00",
+      "title": "How AI solved a 200-year-old art mystery in less than 30 minutes",
+      "summary": "OpenAI's GPT-6.2 Astra named the likely artist of an unsigned 1808 sketchbook in 22 minutes.",
+      "url": "https://www.engadget.com/2345312/how-ai-solved-200-year-old-art-mystery/",
+      "tickers": []
+    },
+    {
+      "id": "55e1f8b4cd",
+      "topic": "Tech",
+      "kind": "Company",
+      "source": "Engadget",
+      "published": "2026-12-19T22:00:00+00:00",
+      "title": "What's the difference between a power strip and a surge protector?",
+      "summary": "Both power strips and surge protectors let you plug more things into an outlet, but only one protects from surges - no prizes for guessing which one it is.",
+      "url": "https://www.engadget.com/2345303/surge-protector-vs-power-strip-differences/",
+      "tickers": []
+    },
+    {
+      "id": "210a78967c",
+      "topic": "Tech",
+      "kind": "Company",
+      "source": "Engadget",
+      "published": "2026-12-19T21:30:00+00:00",
+      "title": "Everything on your PS5 you can (and can't) store on a USB external drive",
+      "summary": "Games are bigger than ever, which means extra space for your PS5 is almost an inevitability. There's a limitation as to what you can play externally, though.",
+      "url": "https://www.engadget.com/2345299/everything-ps5-can-cant-store-usb-external-drive/",
+      "tickers": []
+    },
+    {
+      "id": "83ff1aab83",
+      "topic": "Policy",
+      "kind": "Company",
+      "source": "TechCrunch",
+      "published": "2026-12-19T21:26:42+00:00",
+      "title": "Kathy Hochul’s veto looks like good news for NYC surveillance pricing ban",
+      "summary": "NYC passed a separate ban on December 12.",
+      "url": "https://techcrunch.com/2026/12/19/kathy-hochuls-veto-looks-like-good-news-for-nyc-surveillance-pricing-ban/",
+      "tickers": []
+    },
+    {
+      "id": "f9f3ffb4f3",
       "topic": "Devices",
       "kind": "Company",
       "source": "Engadget",
-      "published": "2026-12-19T14:45:00+00:00",
-      "title": "The reason why your PlayStation 5 and Xbox don't have a DisplayPort",
-      "summary": "Consoles have come a long way, but DisplayPort still isn't on the menu. Here's what's behind that choice and what it could mean for the PS6 and next Xbox.",
-      "url": "https://www.engadget.com/2345212/reason-why-playstation-5-xbox-dont-have-displayport/",
+      "published": "2026-12-19T21:00:00+00:00",
+      "title": "4 useful tricks to get the most out of your Samsung Galaxy Watch's quick button",
+      "summary": "Change what the Galaxy Watch quick button does, from the stopwatch or flashlight to your favorite workout, using the watch or the Galaxy Wearable app.",
+      "url": "https://www.engadget.com/2345294/underrated-samsung-galaxy-watch-tricks-tips-quick-setup/",
       "tickers": []
     },
     {
-      "id": "333f49d3f5",
-      "topic": "Tech",
-      "kind": "Company",
-      "source": "Engadget",
-      "published": "2026-12-19T14:30:00+00:00",
-      "title": "How to record your screen (with audio) on your iPad",
-      "summary": "Your iPad has a built-in screen recorder that works on its own. See how to use it and what to do when the sound or the button won't cooperate.",
-      "url": "https://www.engadget.com/2345209/how-to-record-screen-with-audio-ipad/",
-      "tickers": []
-    },
-    {
-      "id": "8ad67f59af",
-      "topic": "Tech",
-      "kind": "Launch",
-      "source": "Engadget",
-      "published": "2026-12-19T14:15:00+00:00",
-      "title": "Why does iOS 27 take up so much storage? (And how to clear space)",
-      "summary": "iOS 27 introduced a bunch of welcome improvements and great new features, but takes up a chunk of extra storage in return. This is what's going on.",
-      "url": "https://www.engadget.com/2345205/why-ios-27-take-up-so-much-storage-how-clear-space/",
-      "tickers": []
-    },
-    {
-      "id": "09a1579591",
-      "topic": "AI",
-      "kind": "Company",
-      "source": "Hacker News",
-      "published": "2026-12-19T14:06:24+00:00",
-      "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
-      "summary": "Article URL: https://twitter.com/mark_k/status/2134189805395120497 Comments URL: https://news.ycombinator.com/item?id=50965083 Points: 179 # Comments: 60",
-      "url": "https://twitter.com/mark_k/status/2134189805395120497",
-      "tickers": []
-    },
-    {
-      "id": "73ed23d632",
-      "topic": "AI",
-      "kind": "Launch",
-      "source": "The Verge",
-      "published": "2026-12-19T14:00:00+00:00",
-      "title": "Of course AI can’t make GTA VI",
-      "summary": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the biggest launch of any video game ever in the US, is a huge technical achievement, but also one filled with carefully…",
-      "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
-      "tickers": []
-    },
-    {
-      "id": "eba2b00da3",
-      "topic": "Tech",
-      "kind": "Company",
-      "source": "The Verge",
-      "published": "2026-12-19T14:00:00+00:00",
-      "title": "It sure looks like LG tried to cheat on TV benchmarks earlier this year",
-      "summary": "A video from product test site Rtings this week found something suspicious buried in the firmware of TVs from multiple companies, including Samsung, Hisense, TCL, and LG: multiple instances of Rtings' name alongside references to its measurement tests. I'm sure the discovery was…",
-      "url": "https://www.theverge.com/tech/1059729/tv-companies-naming-rtings-firmware",
-      "tickers": []
-    },
-    {
-      "id": "7a7b056b8b",
-      "topic": "Tech",
-      "kind": "Company",
-      "source": "Engadget",
-      "published": "2026-12-19T14:00:00+00:00",
-      "title": "5 family-friendly Apple TV features you should know about",
-      "summary": "Make video calls from your sofa, have a karaoke session, play games and more.",
-      "url": "https://www.engadget.com/2345124/family-friendly-apple-tv-features-should-know-about/",
-      "tickers": [
-        "AAPL"
-      ]
-    },
-    {
-      "id": "b4374efa5d",
-      "topic": "Tech",
-      "kind": "Company",
-      "source": "Engadget",
-      "published": "2026-12-19T13:45:00+00:00",
-      "title": "4 things to try when your Windows 11 search bar isn't working",
-      "summary": "It's frustrating when the Windows search bar is broken and won't let you find your files and apps. A few tricks will get the search bar back functioning again.",
-      "url": "https://www.engadget.com/2345680/windows-11-search-bar-not-working-fixes/",
-      "tickers": []
-    },
-    {
-      "id": "7b73975bd2",
-      "topic": "Tech",
-      "kind": "Company",
-      "source": "Hacker News",
-      "published": "2026-12-19T13:30:02+00:00",
-      "title": "The Wastefulness of Tech",
-      "summary": "Article URL: https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume/ Comments URL: https://news.ycombinator.com/item?id=50964784 Points: 194 # Comments: 101",
-      "url": "https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume/",
-      "tickers": []
-    },
-    {
-      "id": "3e6973efb6",
-      "topic": "Tech",
-      "kind": "Company",
-      "source": "Engadget",
-      "published": "2026-12-19T13:30:00+00:00",
-      "title": "How long do LTO batteries last?",
-      "summary": "The longevity difference between LTO batteries and their LifePO4 counterparts are dramatic, but purchasing one comes with drawbacks to be aware of, too.",
-      "url": "https://www.engadget.com/2345037/lto-battery-how-long-last/",
-      "tickers": []
-    },
-    {
-      "id": "225b7f0afa",
-      "topic": "Tech",
-      "kind": "Company",
-      "source": "Engadget",
-      "published": "2026-12-19T13:30:00+00:00",
-      "title": "Disney's Infinity Vision is the only good thing to come out of Avengers: Doomsday",
-      "summary": "At the very least, Infinity Vision pushed theaters to make some upgrades.",
-      "url": "https://www.engadget.com/2351268/disney-infinity-vision-is-the-only-good-thing-to-come-out-of-avengers-doomsday/",
-      "tickers": []
-    },
-    {
-      "id": "ebd30c64f9",
-      "topic": "Cloud",
-      "kind": "Company",
-      "source": "Engadget",
-      "published": "2026-12-19T13:15:00+00:00",
-      "title": "10 cloud security tips you'll want to follow to protect your data",
-      "summary": "Cloud storage is convenient, but you must make sure your data (and the accounts that log into them) are secured against invasion.",
-      "url": "https://www.engadget.com/2337713/cloud-security-tips-to-protect-data/",
-      "tickers": []
-    },
-    {
-      "id": "070bdd7eeb",
-      "topic": "Tech",
-      "kind": "Company",
-      "source": "Engadget",
-      "published": "2026-12-19T13:15:00+00:00",
-      "title": "The graphics card most similar to the Steam Deck might surprise you",
-      "summary": "Handhelds and desktops seem worlds apart, yet an old budget part from a past build can tell you what to expect when you load up a game on the Steam Deck.",
-      "url": "https://www.engadget.com/2345032/steam-deck-graphics-card-most-similar/",
-      "tickers": []
-    },
-    {
-      "id": "a5e005ca2a",
-      "topic": "AI",
-      "kind": "Company",
-      "source": "The Verge",
-      "published": "2026-12-19T13:00:00+00:00",
-      "title": "Our favorite Installer things of 2026",
-      "summary": "Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, stay warm, and also you can read all the old editions at the Installer homepage.) This week, I've been reading about Mira Murati and AI computers…",
-      "url": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
-      "tickers": []
-    },
-    {
-      "id": "f42c131649",
-      "topic": "Tech",
-      "kind": "Company",
-      "source": "Engadget",
-      "published": "2026-12-19T10:10:37+00:00",
-      "title": "US soldier who won $400,000 on Polymarket from Maduro bet convicted of wire fraud",
-      "summary": "The US Army Special Forces master sergeant was personally involved in the operation to raid the home of former Venezuelan leader Nicolás Maduro.",
-      "url": "https://www.engadget.com/2351351/us-soldier-polymarket-maduro-bet-convicted-wire-fraud/",
-      "tickers": []
-    },
-    {
-      "id": "e78df45aae",
-      "topic": "Tech",
-      "kind": "Company",
-      "source": "Hacker News",
-      "published": "2026-12-19T08:04:59+00:00",
-      "title": "Wix refunded my com domain transfer, locked my account, and now claims ownership",
-      "summary": "I transferred a domain I have owned for many years from another registrar to Wix. After the transfer, Wix refunded the transaction and blocked my new and only account, with only activity on it - domain transfer. Wix then requested photos of my ID and bank card through an…",
-      "url": "https://news.ycombinator.com/item?id=50962809",
-      "tickers": []
-    },
-    {
-      "id": "aedd8409f7",
-      "topic": "Tech",
-      "kind": "Company",
-      "source": "Hacker News",
-      "published": "2026-12-19T03:32:27+00:00",
-      "title": "Gitlab.com now supports post-quantum SSH keys",
-      "summary": "Article URL: https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/ Comments URL: https://news.ycombinator.com/item?id=50961089 Points: 204 # Comments: 34",
-      "url": "https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/",
-      "tickers": []
-    },
-    {
-      "id": "b599b4bf99",
-      "topic": "AI",
-      "kind": "Company",
-      "source": "Hacker News",
-      "published": "2026-12-19T03:07:18+00:00",
-      "title": "Ask HN: How can one help improve open models?",
-      "summary": "in the wake of anthropic's restrictions on pretraining research, i am curious, how can one help improve open models? Comments URL: https://news.ycombinator.com/item?id=50960937 Points: 341 # Comments: 119",
-      "url": "https://news.ycombinator.com/item?id=50960937",
-      "tickers": []
-    },
-    {
-      "id": "46f76713d3",
+      "id": "6f6076fcce",
       "topic": "AI",
       "kind": "Company",
       "source": "TechCrunch",
-      "published": "2026-12-19T02:45:00+00:00",
-      "title": "Cybersecurity leaders are not alright",
-      "summary": "A massive uptick in AI-driven cyberattacks has CISOs on notice, alarmed, and freaked out about their ability to defend against cybercriminal and government attackers. Some believe the worst is yet to come.",
-      "url": "https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright/",
+      "published": "2026-12-19T20:43:28+00:00",
+      "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+      "summary": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
+      "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+      "tickers": []
+    },
+    {
+      "id": "bea87b22dc",
+      "topic": "Devices",
+      "kind": "Company",
+      "source": "Engadget",
+      "published": "2026-12-19T20:30:00+00:00",
+      "title": "You can mass-delete all of your iCloud emails in only a few clicks",
+      "summary": "A cluttered inbox can eat into your iCloud storage fast. Here's how the Mail app on your iPhone or iPad can help you clean house in a few taps.",
+      "url": "https://www.engadget.com/2345288/how-to-mass-delete-all-emails-icloud/",
+      "tickers": [
+        "AAPL"
+      ]
+    },
+    {
+      "id": "18892e40b4",
+      "topic": "AI",
+      "kind": "Company",
+      "source": "TechCrunch",
+      "published": "2026-12-19T20:05:57+00:00",
+      "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+      "summary": "Anthropic said, \"We expect this approach to be unpopular.\"",
+      "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+      "tickers": []
+    },
+    {
+      "id": "13f78a59a0",
+      "topic": "Tech",
+      "kind": "Company",
+      "source": "Engadget",
+      "published": "2026-12-19T20:00:00+00:00",
+      "title": "You can measure your yard with Google Maps - here's how",
+      "summary": "If you need to get an idea of the dimensions of a plot of land, Google Maps and Google Earth can get you reasonable estimates.",
+      "url": "https://www.engadget.com/2345287/how-to-measure-yard-with-google-maps/",
+      "tickers": [
+        "GOOGL"
+      ]
+    },
+    {
+      "id": "0319be9eb5",
+      "topic": "Devices",
+      "kind": "Company",
+      "source": "Engadget",
+      "published": "2026-12-19T19:45:00+00:00",
+      "title": "What to do if your MacBook cursor keeps moving on its own",
+      "summary": "A cursor moving on its own can be creepy. Thankfully, it's probably not a ghost taking over your MacBook. Here are some places and settings to check.",
+      "url": "https://www.engadget.com/2345279/what-do-macbook-cursor-moving-on-its-own/",
+      "tickers": []
+    },
+    {
+      "id": "5689f87e16",
+      "topic": "Tech",
+      "kind": "Company",
+      "source": "Engadget",
+      "published": "2026-12-19T19:30:00+00:00",
+      "title": "You can build a working 3D printer almost entirely from Lego bricks",
+      "summary": "University student Adam Turaj built a working 3D printer for under $200, using just $30 of Lego bricks for the frame. See how to build your own.",
+      "url": "https://www.engadget.com/2345277/lego-brick-3d-printer-diy-github-project/",
+      "tickers": []
+    },
+    {
+      "id": "36444a313b",
+      "topic": "Security",
+      "kind": "Company",
+      "source": "Engadget",
+      "published": "2026-12-19T19:15:00+00:00",
+      "title": "6 Windows security settings you should check immediately",
+      "summary": "A quick security tune-up will make sure your system is protected against threats like hacking, malware and prying eyes.",
+      "url": "https://www.engadget.com/2345276/windows-security-settings-you-should-check/",
+      "tickers": []
+    },
+    {
+      "id": "03db4d9991",
+      "topic": "Tech",
+      "kind": "Company",
+      "source": "Engadget",
+      "published": "2026-12-19T19:00:00+00:00",
+      "title": "Why you should never buy a video doorbell without two-factor authentication",
+      "summary": "It's a must for protecting your sensitive footage.",
+      "url": "https://www.engadget.com/2345271/why-never-buy-video-doorbell-without-two-factor-authentication/",
+      "tickers": []
+    },
+    {
+      "id": "88f11c32e3",
+      "topic": "Devices",
+      "kind": "Company",
+      "source": "Engadget",
+      "published": "2026-12-19T18:45:00+00:00",
+      "title": "These Android apps can stop video playback when you accidentally fall asleep",
+      "summary": "Drifted off mid-video and woke up to a dead battery? See how Android apps like SleepGuard and StillAsleep pause playback when you fall asleep.",
+      "url": "https://www.engadget.com/2345269/android-apps-stop-video-playback-sleep/",
+      "tickers": []
+    },
+    {
+      "id": "fd9c55d342",
+      "topic": "Tech",
+      "kind": "Company",
+      "source": "Engadget",
+      "published": "2026-12-19T18:30:00+00:00",
+      "title": "Why your smartwatch battery dies so fast in cold weather (and how to prevent it)",
+      "summary": "Frozen commutes, snowy trails and Canadian winter mornings all test a smartwatch. A few small habits decide whether it lasts until dinner or quits by lunch.",
+      "url": "https://www.engadget.com/2345283/smartwatch-battery-dies-fast-cold-weather/",
+      "tickers": []
+    },
+    {
+      "id": "3ed0c0402b",
+      "topic": "Tech",
+      "kind": "Company",
+      "source": "Engadget",
+      "published": "2026-12-19T18:15:00+00:00",
+      "title": "How your phone's photos reveal your location through metadata",
+      "summary": "Your coordinates are embedded into your photos, but you can wipe them clean.",
+      "url": "https://www.engadget.com/2339685/phone-photos-reveal-location-through-metadata/",
+      "tickers": []
+    },
+    {
+      "id": "299611c2ee",
+      "topic": "Tech",
+      "kind": "Company",
+      "source": "TechCrunch",
+      "published": "2026-12-19T18:00:00+00:00",
+      "title": "The Xteink X4 Classic is a great mini-reader, but it’s not really distraction-free",
+      "summary": "For the $59 it's selling for right now, the X4 Classic packs quite the punch, but beware the allure of its app store.",
+      "url": "https://techcrunch.com/2026/12/19/the-xteink-x4-classic-is-a-great-mini-reader-but-its-not-really-distraction-free/",
+      "tickers": []
+    },
+    {
+      "id": "3b9ec62495",
+      "topic": "Tech",
+      "kind": "Company",
+      "source": "The Verge",
+      "published": "2026-12-19T18:00:00+00:00",
+      "title": "These are our favorite on-sale gifts you can still grab ahead of Christmas",
+      "summary": "With Christmas around the corner and Black Friday behind us, you might think you’ve missed your chance to snag a deal on a would-be holiday gift. Fortunately, that’s not the case. Many of our favorite gifts are getting steep discounts right now, and some have returned to their…",
+      "url": "https://www.theverge.com/gadgets/1056581/best-christmas-gifts-on-sale-last-minute-holiday-deals-2026",
+      "tickers": []
+    },
+    {
+      "id": "35d81261fe",
+      "topic": "Tech",
+      "kind": "Company",
+      "source": "Engadget",
+      "published": "2026-12-19T18:00:00+00:00",
+      "title": "6 Subaru Trailseeker features we wish every car had",
+      "summary": "Subaru's 2026 Trailseeker has a lot of technical features we demand to see in other cars.",
+      "url": "https://www.engadget.com/2343104/subaru-trailseeker-features-wish-every-car-had/",
+      "tickers": []
+    },
+    {
+      "id": "a2f94867e7",
+      "topic": "Tech",
+      "kind": "Company",
+      "source": "Engadget",
+      "published": "2026-12-19T17:45:00+00:00",
+      "title": "Extended warranties aren't always the best bang for the buck – do this instead",
+      "summary": "Extended warranties are a profitable upsell for retailers, but they rarely pay off for shoppers. Here's what to know before you say yes at checkout.",
+      "url": "https://www.engadget.com/2345257/extended-warranty-alternatives-best-value/",
       "tickers": []
     }
   ],
@@ -293,28 +295,14 @@
     {
       "id": "682a6b04f1",
       "topic": "AI",
-      "status": "Just surfaced",
+      "status": "Unconfirmed",
       "title": "AI Insiders Want to Audit Frontier Labs Using—You Guessed It—More AI",
       "detail": "The group, which includes staffers at OpenAI and Anthropic, wants to embed trusted AI agents within companies to make sure powerful models are behaving themselves.",
       "url": "https://www.wired.com/story/automated-auditing-research-ai-agents-hall-monitors/",
       "sources": 1,
       "mentions": 1,
       "credible": 1,
-      "days": 1,
-      "tickers": [],
-      "score": 15
-    },
-    {
-      "id": "be5ac36efb",
-      "topic": "Tech",
-      "status": "Just surfaced",
-      "title": "Small pipes could be a big business — if Autofac can automate it",
-      "detail": "Venture capital’s push into industrial hardware tends to take a top-down approach: High-visibility products like rocket ships and nuclear reactors capture the imagination, then as entrepreneurs dig into the nitty-gritty of what it takes to make those a reality, new opportunities…",
-      "url": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
-      "sources": 1,
-      "mentions": 1,
-      "credible": 1,
-      "days": 1,
+      "days": 2,
       "tickers": [],
       "score": 15
     },
@@ -328,7 +316,7 @@
       "sources": 1,
       "mentions": 1,
       "credible": 1,
-      "days": 0,
+      "days": 1,
       "tickers": [],
       "score": 15
     },
@@ -342,24 +330,8 @@
       "sources": 1,
       "mentions": 1,
       "credible": 1,
-      "days": 0,
+      "days": 1,
       "tickers": [],
-      "score": 15
-    },
-    {
-      "id": "e743ceaced",
-      "topic": "Tech",
-      "status": "Just surfaced",
-      "title": "Tesla may restrict Supercharger access for drivers who skip the virtual queue",
-      "detail": "Tesla is warning drivers that their access to busy Supercharger sites could be cut off if they repeatedly jump queues.",
-      "url": "https://www.engadget.com/2351392/tesla-restricts-supercharger-access-drivers-who-skip-virual-queue/",
-      "sources": 1,
-      "mentions": 1,
-      "credible": 1,
-      "days": 0,
-      "tickers": [
-        "TSLA"
-      ],
       "score": 15
     }
   ],
@@ -370,10 +342,10 @@
       "price": 141.22,
       "changePct": 10.7,
       "monthChangePct": -6.3,
-      "catalyst": "The Issue with Nvidia No One Is Talking About",
+      "catalyst": "It’s Time for Nvidia to Grow Up—for Better or Worse",
       "when": "In the news",
       "signals": [
-        "7 headlines",
+        "5 headlines",
         "Big price move"
       ],
       "spark": [
@@ -478,12 +450,6 @@
       "earnings": "2027-02-24",
       "headlines": [
         {
-          "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
-          "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
-          "published": "2026-12-17T20:52:29+00:00"
-        },
-        {
           "title": "It’s Time for Nvidia to Grow Up—for Better or Worse",
           "source": "Wired",
           "url": "https://www.wired.com/story/its-time-for-nvidia-to-grow-up-for-better-or-worse/",
@@ -514,10 +480,10 @@
           "published": "2026-12-09T22:45:59+00:00"
         }
       ],
-      "score": 50.7,
+      "score": 45.7,
       "brief": {
-        "what": "6 recent headlines mention NVIDIA. Latest: Lutnick stands by embattled Nvidia CEO Jensen Huang",
-        "why": "Signals: 7 headlines, big price move. The stock is up 10.7% this week and down 6.3% over the month.",
+        "what": "5 recent headlines mention NVIDIA. Latest: It’s Time for Nvidia to Grow Up—for Better or Worse",
+        "why": "Signals: 5 headlines, big price move. The stock is up 10.7% this week and down 6.3% over the month.",
         "watch": "Next earnings expected Wed Feb 24. Results and guidance usually move the stock most.",
         "ai": false
       }
@@ -528,7 +494,7 @@
       "price": 393.33,
       "changePct": 12.6,
       "monthChangePct": 2.5,
-      "catalyst": "Tesla may restrict Supercharger access for drivers who skip the virtual queue",
+      "catalyst": "How big is Tesla's Supercharger network (and can any EV use it)?",
       "when": "In the news",
       "signals": [
         "2 headlines",
@@ -637,10 +603,10 @@
       "earnings": "2027-01-27",
       "headlines": [
         {
-          "title": "Tesla may restrict Supercharger access for drivers who skip the virtual queue",
+          "title": "How big is Tesla's Supercharger network (and can any EV use it)?",
           "source": "Engadget",
-          "url": "https://www.engadget.com/2351392/tesla-restricts-supercharger-access-drivers-who-skip-virual-queue/",
-          "published": "2026-12-19T15:15:00+00:00"
+          "url": "https://www.engadget.com/2345322/how-big-teslas-supercharger-network-is/",
+          "published": "2026-12-19T23:30:00+00:00"
         },
         {
           "title": "Tesla Cybercab crash in Texas comes amid robotaxi expansion",
@@ -651,137 +617,9 @@
       ],
       "score": 32.9,
       "brief": {
-        "what": "2 recent headlines mention Tesla. Latest: Tesla may restrict Supercharger access for drivers who skip the virtual queue There is also a rumor making the rounds: Tesla may restrict Supercharger access for drivers who skip the virtual queue",
+        "what": "2 recent headlines mention Tesla. Latest: How big is Tesla's Supercharger network (and can any EV use it)?",
         "why": "Signals: 2 headlines, big price move, volume up. The stock is up 12.6% this week and up 2.5% over the month.",
         "watch": "Next earnings expected Wed Jan 27. Results and guidance usually move the stock most.",
-        "ai": false
-      }
-    },
-    {
-      "ticker": "AMZN",
-      "name": "Amazon",
-      "price": 264.38,
-      "changePct": 4.8,
-      "monthChangePct": -1.3,
-      "catalyst": "Amazon’s latest streaming sticks are over 50 percent off right now",
-      "when": "In the news",
-      "signals": [
-        "3 headlines",
-        "Volume up"
-      ],
-      "spark": [
-        249.89,
-        252.39,
-        253.28,
-        250.87,
-        250.29,
-        259.43,
-        264.38
-      ],
-      "history": [
-        {
-          "d": "2026-11-18",
-          "c": 267.74
-        },
-        {
-          "d": "2026-11-19",
-          "c": 257.37
-        },
-        {
-          "d": "2026-11-20",
-          "c": 246.82
-        },
-        {
-          "d": "2026-11-23",
-          "c": 255.39
-        },
-        {
-          "d": "2026-11-24",
-          "c": 252.29
-        },
-        {
-          "d": "2026-11-25",
-          "c": 244.43
-        },
-        {
-          "d": "2026-11-27",
-          "c": 254.12
-        },
-        {
-          "d": "2026-11-30",
-          "c": 258.74
-        },
-        {
-          "d": "2026-12-01",
-          "c": 262.48
-        },
-        {
-          "d": "2026-12-02",
-          "c": 262.47
-        },
-        {
-          "d": "2026-12-03",
-          "c": 258.78
-        },
-        {
-          "d": "2026-12-04",
-          "c": 254.52
-        },
-        {
-          "d": "2026-12-07",
-          "c": 255.26
-        },
-        {
-          "d": "2026-12-08",
-          "c": 259.43
-        },
-        {
-          "d": "2026-12-09",
-          "c": 257.55
-        },
-        {
-          "d": "2026-12-10",
-          "c": 249.89
-        },
-        {
-          "d": "2026-12-11",
-          "c": 252.39
-        },
-        {
-          "d": "2026-12-14",
-          "c": 253.28
-        },
-        {
-          "d": "2026-12-15",
-          "c": 250.87
-        },
-        {
-          "d": "2026-12-16",
-          "c": 250.29
-        },
-        {
-          "d": "2026-12-17",
-          "c": 259.43
-        },
-        {
-          "d": "2026-12-18",
-          "c": 264.38
-        }
-      ],
-      "earnings": "2027-02-04",
-      "headlines": [
-        {
-          "title": "Amazon’s latest streaming sticks are over 50 percent off right now",
-          "source": "The Verge",
-          "url": "https://www.theverge.com/gadgets/1058639/amazon-fire-tv-stick-4k-plus-ozlo-sleepbuds-deal-sale",
-          "published": "2026-12-18T15:21:38+00:00"
-        }
-      ],
-      "score": 29.8,
-      "brief": {
-        "what": "1 recent headline mentions Amazon. Latest: Amazon’s latest streaming sticks are over 50 percent off right now",
-        "why": "Signals: 3 headlines, volume up. The stock is up 4.8% this week and down 1.3% over the month.",
-        "watch": "Next earnings expected Thu Feb 4. Results and guidance usually move the stock most.",
         "ai": false
       }
     },
@@ -903,6 +741,141 @@
         "what": "No major headlines about Broadcom in the last two weeks.",
         "why": "Signals: big price move, volume up. The stock is up 11.5% this week and up 10.5% over the month.",
         "watch": "Next earnings expected Wed Mar 3. Results and guidance usually move the stock most.",
+        "ai": false
+      }
+    },
+    {
+      "ticker": "GOOGL",
+      "name": "Alphabet",
+      "price": 282.49,
+      "changePct": 5.1,
+      "monthChangePct": 0.1,
+      "catalyst": "You can measure your yard with Google Maps - here's how",
+      "when": "In the news",
+      "signals": [
+        "3 headlines",
+        "Big price move",
+        "Volume up"
+      ],
+      "spark": [
+        271.98,
+        268.85,
+        266.59,
+        262.57,
+        266.0,
+        279.92,
+        282.49
+      ],
+      "history": [
+        {
+          "d": "2026-11-18",
+          "c": 282.22
+        },
+        {
+          "d": "2026-11-19",
+          "c": 272.45
+        },
+        {
+          "d": "2026-11-20",
+          "c": 265.09
+        },
+        {
+          "d": "2026-11-23",
+          "c": 281.88
+        },
+        {
+          "d": "2026-11-24",
+          "c": 278.83
+        },
+        {
+          "d": "2026-11-25",
+          "c": 272.89
+        },
+        {
+          "d": "2026-11-27",
+          "c": 274.75
+        },
+        {
+          "d": "2026-11-30",
+          "c": 294.93
+        },
+        {
+          "d": "2026-12-01",
+          "c": 299.75
+        },
+        {
+          "d": "2026-12-02",
+          "c": 291.41
+        },
+        {
+          "d": "2026-12-03",
+          "c": 291.49
+        },
+        {
+          "d": "2026-12-04",
+          "c": 285.17
+        },
+        {
+          "d": "2026-12-07",
+          "c": 287.75
+        },
+        {
+          "d": "2026-12-08",
+          "c": 284.55
+        },
+        {
+          "d": "2026-12-09",
+          "c": 282.54
+        },
+        {
+          "d": "2026-12-10",
+          "c": 271.98
+        },
+        {
+          "d": "2026-12-11",
+          "c": 268.85
+        },
+        {
+          "d": "2026-12-14",
+          "c": 266.59
+        },
+        {
+          "d": "2026-12-15",
+          "c": 262.57
+        },
+        {
+          "d": "2026-12-16",
+          "c": 266.0
+        },
+        {
+          "d": "2026-12-17",
+          "c": 279.92
+        },
+        {
+          "d": "2026-12-18",
+          "c": 282.49
+        }
+      ],
+      "earnings": "2027-02-03",
+      "headlines": [
+        {
+          "title": "You can measure your yard with Google Maps - here's how",
+          "source": "Engadget",
+          "url": "https://www.engadget.com/2345287/how-to-measure-yard-with-google-maps/",
+          "published": "2026-12-19T20:00:00+00:00"
+        },
+        {
+          "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+          "published": "2026-12-18T22:19:44+00:00"
+        }
+      ],
+      "score": 28.0,
+      "brief": {
+        "what": "2 recent headlines mention Alphabet. Latest: You can measure your yard with Google Maps - here's how",
+        "why": "Signals: 3 headlines, big price move, volume up. The stock is up 5.1% this week and up 0.1% over the month.",
+        "watch": "Next earnings expected Wed Feb 3. Results and guidance usually move the stock most.",
         "ai": false
       }
     },
