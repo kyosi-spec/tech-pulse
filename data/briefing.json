@@ -1,303 +1,301 @@
 {
-  "weekOf": "2026-12-14",
-  "updated": "2026-12-20T16:08:36+00:00",
+  "weekOf": "2026-12-21",
+  "updated": "2026-12-21T01:15:23+00:00",
   "summary": [
-    "Tech leads the news with 17 of 25 stories. Top headline: How portable power stations have changed from 2016 vs. 2026",
+    "Tech leads the news with 11 of 25 stories. Top headline: In India, astrology apps have overtaken dating apps, with a boost from AI",
     "Biggest catalyst on the watchlist: NVDA, it’s time for nvidia to grow up—for better or worse.",
     "Strongest rumor: AI Insiders Want to Audit Frontier Labs Using—You Guessed It—More AI"
   ],
   "stories": [
     {
-      "id": "094f680174",
-      "topic": "Tech",
-      "kind": "Launch",
-      "source": "Engadget",
-      "published": "2026-12-20T16:00:00+00:00",
-      "title": "How portable power stations have changed from 2016 vs. 2026",
-      "summary": "Backup power once meant huge, heavy, fuel-guzzling generators but that changed when multiple brands introduced new generations of portable power stations.",
-      "url": "https://www.engadget.com/2339681/portable-power-station-how-changed-2016-vs-2026/",
+      "id": "7092403e42",
+      "topic": "AI",
+      "kind": "Company",
+      "source": "TechCrunch",
+      "published": "2026-12-21T01:00:00+00:00",
+      "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+      "summary": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.",
+      "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
       "tickers": []
     },
     {
-      "id": "a2fae122a9",
-      "topic": "Devices",
-      "kind": "Founder",
-      "source": "Engadget",
-      "published": "2026-12-20T15:45:00+00:00",
-      "title": "Which discs does the Xbox Series X support? Here's what you need to know",
-      "summary": "Microsoft did a good job making the disc version of the Series X backward compatible, but not every single game ever made for an Xbox console will work.",
-      "url": "https://www.engadget.com/2345417/which-discs-xbox-series-x-support/",
-      "tickers": [
-        "MSFT"
-      ]
-    },
-    {
-      "id": "5722c88de1",
+      "id": "3fe71eef50",
       "topic": "Tech",
       "kind": "Company",
       "source": "Engadget",
-      "published": "2026-12-20T15:30:00+00:00",
-      "title": "How to clear your browser cache on Google Chrome and what happens when you do?",
-      "summary": "Cache helps speed up browsing by saving webpage data on your device, but hanging onto too much of it can slow things down. Here's how to clear it on Chrome.",
-      "url": "https://www.engadget.com/2345414/how-to-clear-chrome-browser-cache/",
+      "published": "2026-12-21T01:00:00+00:00",
+      "title": "This website sells Apple products you can't buy from Apple itself",
+      "summary": "AppleUnsold resells the stands, chargers and displays you've probably seen at an Apple Store.",
+      "url": "https://www.engadget.com/2345214/apple-unsold-products/",
       "tickers": [
-        "GOOGL"
+        "AAPL"
       ]
     },
     {
-      "id": "28a3040a7c",
+      "id": "5f72e8ba46",
+      "topic": "Devices",
+      "kind": "Company",
+      "source": "Engadget",
+      "published": "2026-12-21T00:30:00+00:00",
+      "title": "How you can give your old Apple Watch a new purpose around your home",
+      "summary": "Got an old Apple Watch in a drawer? There are some handy ways to put it to work around your home, plus a few limits worth knowing about first.",
+      "url": "https://www.engadget.com/2345227/how-you-can-give-your-old-apple-watch-new-purpose-home/",
+      "tickers": [
+        "AAPL"
+      ]
+    },
+    {
+      "id": "4b1728a8b2",
+      "topic": "Tech",
+      "kind": "Company",
+      "source": "Engadget",
+      "published": "2026-12-21T00:15:00+00:00",
+      "title": "8 popular '90s gadgets you can still experience today",
+      "summary": "There's a lot of nostalgia for '90s tech, but it's not just sentimentality - it can offer a break and some much-needed simplicity.",
+      "url": "https://www.engadget.com/2345578/popular-1990s-gadgets-can-experience-today/",
+      "tickers": []
+    },
+    {
+      "id": "ad13809d22",
+      "topic": "Devices",
+      "kind": "Company",
+      "source": "Engadget",
+      "published": "2026-12-21T00:00:00+00:00",
+      "title": "How to back up your Android phone files to a USB flash drive",
+      "summary": "Here's where to find your photos, videos and downloads.",
+      "url": "https://www.engadget.com/2345233/how-to-back-up-android-phone-files-usb-flash-drive/",
+      "tickers": []
+    },
+    {
+      "id": "d877298a0d",
+      "topic": "Tech",
+      "kind": "Company",
+      "source": "Engadget",
+      "published": "2026-12-20T23:30:00+00:00",
+      "title": "Which automakers are planning to use CarPlay Ultra?",
+      "summary": "Aston Martin is the first and only automaker to use CarPlay Ultra, which takes over your car's infotainment touchscreen and its instrument cluster.",
+      "url": "https://www.engadget.com/2345252/automakers-planning-to-use-carplay-ultra/",
+      "tickers": []
+    },
+    {
+      "id": "bab130ac3e",
+      "topic": "Tech",
+      "kind": "Company",
+      "source": "Engadget",
+      "published": "2026-12-20T23:00:00+00:00",
+      "title": "Why Windows updates take so long (and how to make the next one faster)",
+      "summary": "Tired of Windows updates interrupting your workday? Learn how to optimize your settings, schedule restarts, and speed up your download times.",
+      "url": "https://www.engadget.com/2345256/why-windows-updates-take-so-long-make-next-faster/",
+      "tickers": []
+    },
+    {
+      "id": "66c0b5c12d",
+      "topic": "Tech",
+      "kind": "Company",
+      "source": "Engadget",
+      "published": "2026-12-20T22:30:00+00:00",
+      "title": "Tesla's Cybertruck is winding down in production but gearing up in the used market",
+      "summary": "The controversial Tesla Cybertruck's days may be numbered, but used buyers are snapping them up quicker than any other pickup truck on the market.",
+      "url": "https://www.engadget.com/2345261/tesla-cybertruck-used-market-growth/",
+      "tickers": [
+        "TSLA"
+      ]
+    },
+    {
+      "id": "a1abcdf007",
+      "topic": "AI",
+      "kind": "Company",
+      "source": "Engadget",
+      "published": "2026-12-20T22:00:00+00:00",
+      "title": "Why iOS is hiding an invisible watermark in your AI-edited photos",
+      "summary": "Apple's AI photo tools may be leaving an invisible mark on your pictures, even after small edits. Here's what it means and how you can find it.",
+      "url": "https://www.engadget.com/2345278/why-ios-27-hides-invisible-watermark-ai-photos/",
+      "tickers": [
+        "AAPL"
+      ]
+    },
+    {
+      "id": "6cd979dda2",
+      "topic": "AI",
+      "kind": "Company",
+      "source": "TechCrunch",
+      "published": "2026-12-20T21:48:42+00:00",
+      "title": "‘Dune’ director says ‘there’s no AI in the film’",
+      "summary": "\"If it replaces human creativity, then there's a problem.\"",
+      "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
+      "tickers": []
+    },
+    {
+      "id": "cccb4ee28b",
+      "topic": "Chips",
+      "kind": "Company",
+      "source": "TechCrunch",
+      "published": "2026-12-20T21:05:06+00:00",
+      "title": "US Senate passes new chip export controls",
+      "summary": "The House could take up the bill on Monday.",
+      "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+      "tickers": []
+    },
+    {
+      "id": "cba646c87a",
+      "topic": "Devices",
+      "kind": "Company",
+      "source": "Engadget",
+      "published": "2026-12-20T21:00:00+00:00",
+      "title": "5 Apple CarPlay workarounds to try when your iPhone loses service",
+      "summary": "There are a few things you can download to your iPhone in case you have to drive somewhere with no cell service. Siri, unfortunately, is mostly a lost cause.",
+      "url": "https://www.engadget.com/2345313/apple-carplay-workarounds-for-lost-iphone-internet-service/",
+      "tickers": [
+        "AAPL"
+      ]
+    },
+    {
+      "id": "58c0eaabd5",
+      "topic": "Devices",
+      "kind": "Company",
+      "source": "Engadget",
+      "published": "2026-12-20T20:30:00+00:00",
+      "title": "Apple's iOS won't autocorrect certain words and phrases for you — here's why",
+      "summary": "A researcher found a secret list inside iOS that keeps your iPhone from predicting certain words and phrases. Here's what we know about it so far.",
+      "url": "https://www.engadget.com/2345327/why-apple-ios-wont-autocorrect-certain-words-phrases-gray-list/",
+      "tickers": [
+        "AAPL"
+      ]
+    },
+    {
+      "id": "2fb3c077bd",
       "topic": "Security",
       "kind": "Company",
       "source": "Engadget",
-      "published": "2026-12-20T15:15:00+00:00",
-      "title": "These Ring devices will stop getting security updates after 2027",
-      "summary": "Ring cameras and accessories don't last forever. Find out when yours will lose support, as it might be sooner than you'd expect.",
-      "url": "https://www.engadget.com/2346884/ring-devices-stop-getting-security-updates-2027/",
+      "published": "2026-12-20T20:00:00+00:00",
+      "title": "5 signs you need to replace your home security camera",
+      "summary": "Is your security camera actually protecting you? Grainy video and critical security gaps are five clear signs it's time to upgrade your system.",
+      "url": "https://www.engadget.com/2345339/signs-you-need-to-replace-security-camera/",
       "tickers": []
     },
     {
-      "id": "2bd87f8fba",
+      "id": "7853dcdcae",
+      "topic": "AI",
+      "kind": "Company",
+      "source": "Hacker News",
+      "published": "2026-12-20T19:52:05+00:00",
+      "title": "I got a live feed of everyone's Gemini chat titles",
+      "summary": "Article URL: https://paul.koeck.dev/writeups/gemini-chat-titles Comments URL: https://news.ycombinator.com/item?id=50980867 Points: 431 # Comments: 135",
+      "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+      "tickers": []
+    },
+    {
+      "id": "b2a61875b4",
       "topic": "Devices",
-      "kind": "Company",
+      "kind": "Founder",
       "source": "Engadget",
-      "published": "2026-12-20T15:15:00+00:00",
-      "title": "What the little satellite icon means on your iPhone",
-      "summary": "Apple's off-grid tech works best outdoors, yet comes with catches. See who qualifies, how long access stays free and where limits begin.",
-      "url": "https://www.engadget.com/2345412/what-little-satellite-icon-means-iphone/",
-      "tickers": [
-        "AAPL"
-      ]
-    },
-    {
-      "id": "5b4645fc70",
-      "topic": "Tech",
-      "kind": "Company",
-      "source": "Engadget",
-      "published": "2026-12-20T15:00:00+00:00",
-      "title": "Here's what the Parallel Port on older PCs was used for",
-      "summary": "They were used for more than just printers.",
-      "url": "https://www.engadget.com/2345409/parallel-port-on-older-pcs-uses/",
-      "tickers": []
-    },
-    {
-      "id": "7c6cbe6817",
-      "topic": "Tech",
-      "kind": "Company",
-      "source": "Engadget",
-      "published": "2026-12-20T14:45:00+00:00",
-      "title": "Are Uber drivers allowed to have cameras in their cars, and can they legally record you?",
-      "summary": "Are Uber drivers legally allowed to record passengers? It depends on what they're recording and where.",
-      "url": "https://www.engadget.com/2343086/uber-drivers-cameras-in-cars-recording-laws/",
-      "tickers": [
-        "UBER"
-      ]
-    },
-    {
-      "id": "ef4e93df6c",
-      "topic": "Tech",
-      "kind": "Company",
-      "source": "Engadget",
-      "published": "2026-12-20T14:30:00+00:00",
-      "title": "How a Nest thermostat can help explain your energy bill",
-      "summary": "Utility spending is hard to pin down. Find out where the money goes and which small tweaks could keep household budgets in check.",
-      "url": "https://www.engadget.com/2345400/nest-thermostat-help-explain-energy-bill/",
-      "tickers": []
-    },
-    {
-      "id": "d50731ec20",
-      "topic": "Tech",
-      "kind": "Company",
-      "source": "Engadget",
-      "published": "2026-12-20T14:15:00+00:00",
-      "title": "Change these Outlook settings to make it more like Gmail",
-      "summary": "There are many new ways you can modify your Microsoft Outlook interface to make it look and feel like a personal Gmail account.",
-      "url": "https://www.engadget.com/2345397/change-these-outlook-settings-make-more-like-gmail/",
+      "published": "2026-12-20T19:45:00+00:00",
+      "title": "5 underrated Xbox Series X features you'll want to use",
+      "summary": "The ability to play GTA6 may be your Xbox Series X's most important feature, but Microsoft's console has a few smaller tricks up its sleeve.",
+      "url": "https://www.engadget.com/2345346/underrated-xbox-series-x-features/",
       "tickers": [
         "MSFT"
       ]
     },
     {
-      "id": "0d8b317a1e",
-      "topic": "Tech",
-      "kind": "Company",
-      "source": "The Verge",
-      "published": "2026-12-20T14:00:00+00:00",
-      "title": "Sonos’ original Ace headphones are a great buy at $120 off",
-      "summary": "The best Sonos headphones you can buy are the $449 Ace Ultra. They feature stellar sound and improved noise cancellation, but their standout feature is Wi-Fi audio streaming. Their ability to pull audio over Wi-Fi from most Sonos speakers is their biggest draw over the original…",
-      "url": "https://www.theverge.com/gadgets/1059387/sonos-ace-noise-canceling-headphones-holiday-2026-deal-sale",
-      "tickers": []
-    },
-    {
-      "id": "bf45be02e4",
-      "topic": "Devices",
+      "id": "5dd99d767e",
+      "topic": "AI",
       "kind": "Company",
       "source": "Engadget",
-      "published": "2026-12-20T14:00:00+00:00",
-      "title": "5 helpful MacBook Pro features you've probably never heard of",
-      "summary": "How old were you when you found out that highlighting a file in Finder and hitting spacebar lets you see it without actually opening it?",
-      "url": "https://www.engadget.com/2345394/macbook-pro-helpful-features-probably-never-heard-of/",
-      "tickers": []
-    },
-    {
-      "id": "6e3ae5db65",
-      "topic": "Tech",
-      "kind": "Company",
-      "source": "Engadget",
-      "published": "2026-12-20T13:45:00+00:00",
-      "title": "You can easily set your Apple TV to automatically update",
-      "summary": "Apple's streaming box gets a new version of tvOS every year with some smaller patches in between. Here's how to get these automatically when they come out.",
-      "url": "https://www.engadget.com/2345390/set-up-automatic-apple-tv-software-updates/",
+      "published": "2026-12-20T19:30:00+00:00",
+      "title": "3 cool AI features you can try on your Apple Watch",
+      "summary": "Apple Intelligence has made its way to the Apple Watch. Here are three AI features to try on the latest models and what you need to run them.",
+      "url": "https://www.engadget.com/2345350/cool-ai-features-for-apple-watch/",
       "tickers": [
         "AAPL"
       ]
     },
     {
-      "id": "c0674f4662",
+      "id": "293b29a992",
       "topic": "Tech",
       "kind": "Company",
       "source": "Engadget",
-      "published": "2026-12-20T13:30:00+00:00",
-      "title": "9 cool Googlebook tricks new owners should know",
-      "summary": "Here are the basics to get the most out of your new Googlebook.",
-      "url": "https://www.engadget.com/2345374/googlebook-tricks-new-owners-should-know/",
+      "published": "2026-12-20T19:15:00+00:00",
+      "title": "Before you replace your Wi-Fi router, do this first",
+      "summary": "Don't replace your Wi-Fi router yet. Learn how placement, frequency bands, channel congestion and traffic settings can fix dead zones and slow speeds.",
+      "url": "https://www.engadget.com/2345356/before-replace-wifi-router-do-this-first/",
       "tickers": []
     },
     {
-      "id": "6c03243c9d",
+      "id": "7e78011fc4",
       "topic": "Tech",
       "kind": "Company",
       "source": "Engadget",
-      "published": "2026-12-20T13:15:00+00:00",
-      "title": "Why are long-lasting electronics rarely sold these days?",
-      "summary": "Planned obsolescence is often the first reason given for short-lived electronics, but there's more to this issue.",
-      "url": "https://www.engadget.com/2345025/why-long-lasting-electronics-rarely-sold/",
+      "published": "2026-12-20T19:00:00+00:00",
+      "title": "How to hide your notification previews on Mac",
+      "summary": "If you're sharing your screen, giving a presentation or simply working in public, you may not want every incoming iMessage to pop up for people to read.",
+      "url": "https://www.engadget.com/2345364/hide-notification-previews-on-mac/",
       "tickers": []
     },
     {
-      "id": "df1b9eb5e8",
+      "id": "9158f6a813",
+      "topic": "Tech",
+      "kind": "Company",
+      "source": "TechCrunch",
+      "published": "2026-12-20T18:34:00+00:00",
+      "title": "The underrated pleasures of an internet radio",
+      "summary": "For anyone suffering digital burnout, an internet radio offers a screenless way to listen to thousands of stations worldwide",
+      "url": "https://techcrunch.com/2026/12/20/the-underrated-pleasures-of-an-internet-radio/",
+      "tickers": []
+    },
+    {
+      "id": "12d9f2b5e1",
+      "topic": "Tech",
+      "kind": "Company",
+      "source": "Engadget",
+      "published": "2026-12-20T18:30:00+00:00",
+      "title": "3 ways to reduce cord clutter in your car",
+      "summary": "You can tell a lot about a person by how organized the inside of their car is. Here are some ways to make a more put-together first impression.",
+      "url": "https://www.engadget.com/2337875/car-cord-clutter-management-tips/",
+      "tickers": []
+    },
+    {
+      "id": "09c24fcc80",
+      "topic": "AI",
+      "kind": "Company",
+      "source": "Hacker News",
+      "published": "2026-12-20T18:22:56+00:00",
+      "title": "3FS: High Performance Distributed Filesystem",
+      "summary": "Article URL: https://github.com/deepseek-ai/3fs Comments URL: https://news.ycombinator.com/item?id=50979897 Points: 249 # Comments: 52",
+      "url": "https://github.com/deepseek-ai/3fs",
+      "tickers": []
+    },
+    {
+      "id": "70511a4441",
       "topic": "Devices",
       "kind": "Company",
       "source": "Engadget",
-      "published": "2026-12-20T13:15:00+00:00",
-      "title": "What is the meaning of a blue dot next to an Android text message?",
-      "summary": "Spotted a blue dot next to a contact in Google Messages? Here's what that icon means for your Android texts, read receipts and encryption.",
-      "url": "https://www.engadget.com/2345352/what-blue-dot-on-android-texts-means/",
-      "tickers": [
-        "GOOGL"
-      ]
+      "published": "2026-12-20T18:15:00+00:00",
+      "title": "What are those white squares on top of traffic lights actually for?",
+      "summary": "You might assume the mysterious white squares on top of traffic lights are watching us. And in a way, they are, but not for the reasons you think.",
+      "url": "https://www.engadget.com/2345408/traffic-light-white-squares-purpose/",
+      "tickers": []
     },
     {
-      "id": "5dfae04da1",
+      "id": "e5c1f07592",
       "topic": "Tech",
       "kind": "Company",
       "source": "The Verge",
-      "published": "2026-12-20T13:00:00+00:00",
-      "title": "The US is supercharging car dependency",
-      "summary": "This is The Stepback, a weekly newsletter breaking down one essential story from the tech world. For more on the costs of car ownership, follow Andrew J. Hawkins. The Stepback arrives in our subscribers' inboxes on Sunday at 8AM ET. Opt in for The Stepback here. The Stepback is…",
-      "url": "https://www.theverge.com/column/1057494/car-dependency-trump-mass-transit",
+      "published": "2026-12-20T18:00:00+00:00",
+      "title": "The Verge’s 2026 holiday gift guide",
+      "summary": "Gift-giving isn't just about grabbing something solid under a determined spending limit. It's an expression of love, a way to show someone how well you really know them. That doesn't mean you have to do it all on your own, though. Sometimes you just need a push in the right…",
+      "url": "https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026",
       "tickers": []
     },
     {
-      "id": "17be08abff",
-      "topic": "AI",
-      "kind": "Company",
-      "source": "Hacker News",
-      "published": "2026-12-20T12:37:23+00:00",
-      "title": "Block Anthropic traffic from your websites",
-      "summary": "Article URL: https://github.com/LEXUGE/robotic Comments URL: https://news.ycombinator.com/item?id=50976255 Points: 692 # Comments: 321",
-      "url": "https://github.com/LEXUGE/robotic",
-      "tickers": []
-    },
-    {
-      "id": "65afe2acf5",
-      "topic": "AI",
-      "kind": "Founder",
-      "source": "The Verge",
-      "published": "2026-12-20T11:59:15+00:00",
-      "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
-      "summary": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI achievements that has rapidly upended the…",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
-      "tickers": []
-    },
-    {
-      "id": "8390a7a1c9",
-      "topic": "Tech",
-      "kind": "Company",
-      "source": "Hacker News",
-      "published": "2026-12-20T11:13:15+00:00",
-      "title": "Cloudflare blocks users who try to avoid being fingerprinted",
-      "summary": "Article URL: https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg Comments URL: https://news.ycombinator.com/item?id=50975635 Points: 319 # Comments: 178",
-      "url": "https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg",
-      "tickers": [
-        "NET"
-      ]
-    },
-    {
-      "id": "7f6781feda",
-      "topic": "Tech",
-      "kind": "Company",
-      "source": "Hacker News",
-      "published": "2026-12-20T10:44:11+00:00",
-      "title": "US found forever chemicals, sewage sludge in milk, beef; downplayed risk",
-      "summary": "Article URL: https://apnews.com/article/forever-chemicals-investigation-4645c8ca5a52ea82419a0a3601027388 Comments URL: https://news.ycombinator.com/item?id=50975457 Points: 198 # Comments: 104",
-      "url": "https://apnews.com/article/forever-chemicals-investigation-4645c8ca5a52ea82419a0a3601027388",
-      "tickers": []
-    },
-    {
-      "id": "ca00bf59a1",
-      "topic": "Tech",
-      "kind": "Company",
-      "source": "Hacker News",
-      "published": "2026-12-20T09:50:06+00:00",
-      "title": "Show HN: A web browser for going down rabbit holes",
-      "summary": "Hey HN! I'm John, the solo dev behind Canvas Browser. I've been working with canvas like UIs for work and wondered: what if we could apply the same UX to browsing the internet? After a few months of working on this, I'm sharing my little experiment: https://canvasbrowser.io…",
-      "url": "https://news.ycombinator.com/item?id=50975131",
-      "tickers": []
-    },
-    {
-      "id": "8096f9f1df",
-      "topic": "Tech",
-      "kind": "Company",
-      "source": "Hacker News",
-      "published": "2026-12-20T07:48:49+00:00",
-      "title": "TypeScript's new Content Mapper API is a big deal",
-      "summary": "Article URL: https://colinhacks.com/essays/typescript-content-mappers Comments URL: https://news.ycombinator.com/item?id=50974454 Points: 350 # Comments: 95",
-      "url": "https://colinhacks.com/essays/typescript-content-mappers",
-      "tickers": []
-    },
-    {
-      "id": "38131ed75c",
+      "id": "534e713b6a",
       "topic": "Tech",
       "kind": "Company",
       "source": "Engadget",
-      "published": "2026-12-20T01:30:00+00:00",
-      "title": "What do the different lines mean on Google Maps?",
-      "summary": "Google Maps uses colors to indicate how quickly traffic is moving, which are intuitive enough. But what do the thinner blue and green lines mean?",
-      "url": "https://www.engadget.com/2345348/google-maps-different-lines-meaning/",
-      "tickers": [
-        "GOOGL"
-      ]
-    },
-    {
-      "id": "02f48c422c",
-      "topic": "Tech",
-      "kind": "Company",
-      "source": "Engadget",
-      "published": "2026-12-20T01:00:00+00:00",
-      "title": "What does it mean when your Roku player has a red light?",
-      "summary": "Figure out how to get your streamer running like new.",
-      "url": "https://www.engadget.com/2345343/red-light-on-roku-player-meaning/",
-      "tickers": []
-    },
-    {
-      "id": "385ce95cf2",
-      "topic": "AI",
-      "kind": "Company",
-      "source": "Hacker News",
-      "published": "2026-12-20T00:59:15+00:00",
-      "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
-      "summary": "https://github.com/openai/math/tree/82134501e62799757b9ca899... Comments URL: https://news.ycombinator.com/item?id=50972208 Points: 329 # Comments: 255",
-      "url": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
+      "published": "2026-12-20T18:00:00+00:00",
+      "title": "Those black boxes mounted near traffic lights serve a little-known purpose",
+      "summary": "Not every black box near a traffic signal is the same. Get the explanation of how they work, what they detect, where they struggle and how to tell them apart.",
+      "url": "https://www.engadget.com/2345416/black-boxes-mounted-near-traffic-lights-little-known-purpose/",
       "tickers": []
     }
   ],
@@ -312,7 +310,7 @@
       "sources": 1,
       "mentions": 1,
       "credible": 1,
-      "days": 2,
+      "days": 3,
       "tickers": [],
       "score": 15
     },
@@ -333,30 +331,30 @@
     {
       "id": "aafb459dfc",
       "topic": "Tech",
-      "status": "Just surfaced",
+      "status": "Unconfirmed",
       "title": "Soldier Acquitted of Insider Trading Charges in Landmark Polymarket Case",
       "detail": "The split verdict in the trial of a special forces soldier who made more than $400,000 betting on Nicolás Maduro’s capture is a setback for federal efforts to police insider trading on prediction markets",
       "url": "https://www.wired.com/story/soldier-acquitted-of-insider-trading-charges-in-landmark-polymarket-case/",
       "sources": 1,
       "mentions": 1,
       "credible": 1,
-      "days": 1,
+      "days": 2,
       "tickers": [],
       "score": 15
     },
     {
-      "id": "47bf20eec0",
-      "topic": "AI",
+      "id": "422d704d2a",
+      "topic": "Devices",
       "status": "Just surfaced",
-      "title": "Future of AI",
-      "detail": "Considering that AI is currently doing every software job very well and is even eating up many startups, does anyone have a realistic idea of the future? Or an idea about what the competitive advantage might be or what new world and dynamics we are entering? Comments URL…",
-      "url": "https://news.ycombinator.com/item?id=50977135",
+      "title": "This common mistake could be eating gigabytes of your MacBook's storage",
+      "detail": "Clear up some space by checking a storage category you might've overlooked.",
+      "url": "https://www.engadget.com/2345380/this-common-mistake-could-be-eating-gigabytes-of-your-macbooks-storage/",
       "sources": 1,
       "mentions": 1,
-      "credible": 0,
+      "credible": 1,
       "days": 0,
       "tickers": [],
-      "score": 8
+      "score": 15
     }
   ],
   "watchlist": [
@@ -513,406 +511,154 @@
       }
     },
     {
-      "ticker": "GOOGL",
-      "name": "Alphabet",
-      "price": 282.49,
-      "changePct": 5.1,
-      "monthChangePct": 0.1,
-      "catalyst": "How to clear your browser cache on Google Chrome and what happens when you do?",
+      "ticker": "AAPL",
+      "name": "Apple",
+      "price": 337.76,
+      "changePct": -0.3,
+      "monthChangePct": -4.2,
+      "catalyst": "This website sells Apple products you can't buy from Apple itself",
       "when": "In the news",
       "signals": [
-        "4 headlines",
-        "Big price move",
+        "5 headlines",
         "Volume up"
       ],
       "spark": [
-        271.98,
-        268.85,
-        266.59,
-        262.57,
-        266.0,
-        279.92,
-        282.49
+        341.43,
+        338.65,
+        332.67,
+        327.68,
+        326.57,
+        328.73,
+        337.76
       ],
       "history": [
         {
           "d": "2026-11-18",
-          "c": 282.22
+          "c": 352.45
         },
         {
           "d": "2026-11-19",
-          "c": 272.45
+          "c": 349.21
         },
         {
           "d": "2026-11-20",
-          "c": 265.09
+          "c": 342.56
         },
         {
           "d": "2026-11-23",
-          "c": 281.88
+          "c": 349.08
         },
         {
           "d": "2026-11-24",
-          "c": 278.83
+          "c": 354.07
         },
         {
           "d": "2026-11-25",
-          "c": 272.89
+          "c": 355.58
         },
         {
           "d": "2026-11-27",
-          "c": 274.75
+          "c": 358.54
         },
         {
           "d": "2026-11-30",
-          "c": 294.93
+          "c": 354.0
         },
         {
           "d": "2026-12-01",
-          "c": 299.75
+          "c": 351.19
         },
         {
           "d": "2026-12-02",
-          "c": 291.41
+          "c": 350.95
         },
         {
           "d": "2026-12-03",
-          "c": 291.49
+          "c": 346.85
         },
         {
           "d": "2026-12-04",
-          "c": 285.17
+          "c": 345.87
         },
         {
           "d": "2026-12-07",
-          "c": 287.75
+          "c": 349.46
         },
         {
           "d": "2026-12-08",
-          "c": 284.55
+          "c": 354.05
         },
         {
           "d": "2026-12-09",
-          "c": 282.54
+          "c": 352.27
         },
         {
           "d": "2026-12-10",
-          "c": 271.98
+          "c": 341.43
         },
         {
           "d": "2026-12-11",
-          "c": 268.85
+          "c": 338.65
         },
         {
           "d": "2026-12-14",
-          "c": 266.59
+          "c": 332.67
         },
         {
           "d": "2026-12-15",
-          "c": 262.57
+          "c": 327.68
         },
         {
           "d": "2026-12-16",
-          "c": 266.0
+          "c": 326.57
         },
         {
           "d": "2026-12-17",
-          "c": 279.92
+          "c": 328.73
         },
         {
           "d": "2026-12-18",
-          "c": 282.49
+          "c": 337.76
         }
       ],
-      "earnings": "2027-02-03",
+      "earnings": "2027-01-28",
       "headlines": [
         {
-          "title": "How to clear your browser cache on Google Chrome and what happens when you do?",
+          "title": "This website sells Apple products you can't buy from Apple itself",
           "source": "Engadget",
-          "url": "https://www.engadget.com/2345414/how-to-clear-chrome-browser-cache/",
-          "published": "2026-12-20T15:30:00+00:00"
+          "url": "https://www.engadget.com/2345214/apple-unsold-products/",
+          "published": "2026-12-21T01:00:00+00:00"
         },
         {
-          "title": "What do the different lines mean on Google Maps?",
+          "title": "How you can give your old Apple Watch a new purpose around your home",
           "source": "Engadget",
-          "url": "https://www.engadget.com/2345348/google-maps-different-lines-meaning/",
-          "published": "2026-12-20T01:30:00+00:00"
+          "url": "https://www.engadget.com/2345227/how-you-can-give-your-old-apple-watch-new-purpose-home/",
+          "published": "2026-12-21T00:30:00+00:00"
         },
         {
-          "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
-          "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
-          "published": "2026-12-18T22:19:44+00:00"
-        }
-      ],
-      "score": 33.0,
-      "brief": {
-        "what": "3 recent headlines mention Alphabet. Latest: How to clear your browser cache on Google Chrome and what happens when you do?",
-        "why": "Signals: 4 headlines, big price move, volume up. The stock is up 5.1% this week and up 0.1% over the month.",
-        "watch": "Next earnings expected Wed Feb 3. Results and guidance usually move the stock most.",
-        "ai": false
-      }
-    },
-    {
-      "ticker": "TSLA",
-      "name": "Tesla",
-      "price": 393.33,
-      "changePct": 12.6,
-      "monthChangePct": 2.5,
-      "catalyst": "How big is Tesla's Supercharger network (and can any EV use it)?",
-      "when": "In the news",
-      "signals": [
-        "2 headlines",
-        "Big price move",
-        "Volume up"
-      ],
-      "spark": [
-        347.87,
-        349.17,
-        362.57,
-        366.18,
-        363.56,
-        376.03,
-        393.33
-      ],
-      "history": [
-        {
-          "d": "2026-11-18",
-          "c": 383.72
-        },
-        {
-          "d": "2026-11-19",
-          "c": 374.41
-        },
-        {
-          "d": "2026-11-20",
-          "c": 345.82
-        },
-        {
-          "d": "2026-11-23",
-          "c": 385.46
-        },
-        {
-          "d": "2026-11-24",
-          "c": 384.68
-        },
-        {
-          "d": "2026-11-25",
-          "c": 380.14
-        },
-        {
-          "d": "2026-11-27",
-          "c": 400.0
-        },
-        {
-          "d": "2026-11-30",
-          "c": 413.73
-        },
-        {
-          "d": "2026-12-01",
-          "c": 424.46
-        },
-        {
-          "d": "2026-12-02",
-          "c": 424.59
-        },
-        {
-          "d": "2026-12-03",
-          "c": 424.76
-        },
-        {
-          "d": "2026-12-04",
-          "c": 410.65
-        },
-        {
-          "d": "2026-12-07",
-          "c": 368.12
-        },
-        {
-          "d": "2026-12-08",
-          "c": 364.7
-        },
-        {
-          "d": "2026-12-09",
-          "c": 349.02
-        },
-        {
-          "d": "2026-12-10",
-          "c": 347.87
-        },
-        {
-          "d": "2026-12-11",
-          "c": 349.17
-        },
-        {
-          "d": "2026-12-14",
-          "c": 362.57
-        },
-        {
-          "d": "2026-12-15",
-          "c": 366.18
-        },
-        {
-          "d": "2026-12-16",
-          "c": 363.56
-        },
-        {
-          "d": "2026-12-17",
-          "c": 376.03
-        },
-        {
-          "d": "2026-12-18",
-          "c": 393.33
-        }
-      ],
-      "earnings": "2027-01-27",
-      "headlines": [
-        {
-          "title": "How big is Tesla's Supercharger network (and can any EV use it)?",
+          "title": "5 Apple CarPlay workarounds to try when your iPhone loses service",
           "source": "Engadget",
-          "url": "https://www.engadget.com/2345322/how-big-teslas-supercharger-network-is/",
-          "published": "2026-12-19T23:30:00+00:00"
+          "url": "https://www.engadget.com/2345313/apple-carplay-workarounds-for-lost-iphone-internet-service/",
+          "published": "2026-12-20T21:00:00+00:00"
         },
         {
-          "title": "Tesla Cybercab crash in Texas comes amid robotaxi expansion",
-          "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/17/tesla-cybercab-crash-in-texas-comes-amid-robotaxi-expansion/",
-          "published": "2026-12-17T22:55:45+00:00"
+          "title": "Apple's iOS won't autocorrect certain words and phrases for you — here's why",
+          "source": "Engadget",
+          "url": "https://www.engadget.com/2345327/why-apple-ios-wont-autocorrect-certain-words-phrases-gray-list/",
+          "published": "2026-12-20T20:30:00+00:00"
+        },
+        {
+          "title": "3 cool AI features you can try on your Apple Watch",
+          "source": "Engadget",
+          "url": "https://www.engadget.com/2345350/cool-ai-features-for-apple-watch/",
+          "published": "2026-12-20T19:30:00+00:00"
         }
       ],
-      "score": 32.9,
+      "score": 35.5,
       "brief": {
-        "what": "2 recent headlines mention Tesla. Latest: How big is Tesla's Supercharger network (and can any EV use it)?",
-        "why": "Signals: 2 headlines, big price move, volume up. The stock is up 12.6% this week and up 2.5% over the month.",
-        "watch": "Next earnings expected Wed Jan 27. Results and guidance usually move the stock most.",
-        "ai": false
-      }
-    },
-    {
-      "ticker": "NET",
-      "name": "Cloudflare",
-      "price": 374.83,
-      "changePct": 21.1,
-      "monthChangePct": 24.6,
-      "catalyst": "Cloudflare blocks users who try to avoid being fingerprinted",
-      "when": "In the news",
-      "signals": [
-        "2 headlines",
-        "Big price move"
-      ],
-      "spark": [
-        330.87,
-        309.43,
-        311.54,
-        343.54,
-        348.51,
-        366.05,
-        374.83
-      ],
-      "history": [
-        {
-          "d": "2026-11-18",
-          "c": 300.91
-        },
-        {
-          "d": "2026-11-19",
-          "c": 303.68
-        },
-        {
-          "d": "2026-11-20",
-          "c": 274.96
-        },
-        {
-          "d": "2026-11-23",
-          "c": 291.13
-        },
-        {
-          "d": "2026-11-24",
-          "c": 287.29
-        },
-        {
-          "d": "2026-11-25",
-          "c": 283.3
-        },
-        {
-          "d": "2026-11-27",
-          "c": 296.79
-        },
-        {
-          "d": "2026-11-30",
-          "c": 331.75
-        },
-        {
-          "d": "2026-12-01",
-          "c": 332.5
-        },
-        {
-          "d": "2026-12-02",
-          "c": 329.98
-        },
-        {
-          "d": "2026-12-03",
-          "c": 373.65
-        },
-        {
-          "d": "2026-12-04",
-          "c": 384.01
-        },
-        {
-          "d": "2026-12-07",
-          "c": 362.3
-        },
-        {
-          "d": "2026-12-08",
-          "c": 376.0
-        },
-        {
-          "d": "2026-12-09",
-          "c": 349.6
-        },
-        {
-          "d": "2026-12-10",
-          "c": 330.87
-        },
-        {
-          "d": "2026-12-11",
-          "c": 309.43
-        },
-        {
-          "d": "2026-12-14",
-          "c": 311.54
-        },
-        {
-          "d": "2026-12-15",
-          "c": 343.54
-        },
-        {
-          "d": "2026-12-16",
-          "c": 348.51
-        },
-        {
-          "d": "2026-12-17",
-          "c": 366.05
-        },
-        {
-          "d": "2026-12-18",
-          "c": 374.83
-        }
-      ],
-      "earnings": "2027-02-09",
-      "headlines": [
-        {
-          "title": "Cloudflare blocks users who try to avoid being fingerprinted",
-          "source": "Hacker News",
-          "url": "https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg",
-          "published": "2026-12-20T11:13:15+00:00"
-        }
-      ],
-      "score": 31.2,
-      "brief": {
-        "what": "1 recent headline mentions Cloudflare. Latest: Cloudflare blocks users who try to avoid being fingerprinted",
-        "why": "Signals: 2 headlines, big price move. The stock is up 21.1% this week and up 24.6% over the month.",
-        "watch": "Next earnings expected Tue Feb 9. Results and guidance usually move the stock most.",
+        "what": "5 recent headlines mention Apple. Latest: This website sells Apple products you can't buy from Apple itself",
+        "why": "Signals: 5 headlines, volume up. The stock is down 0.3% this week and down 4.2% over the month.",
+        "watch": "Next earnings expected Thu Jan 28. Results and guidance usually move the stock most.",
         "ai": false
       }
     },
@@ -1034,6 +780,262 @@
         "what": "No major headlines about Broadcom in the last two weeks.",
         "why": "Signals: big price move, volume up. The stock is up 11.5% this week and up 10.5% over the month.",
         "watch": "Next earnings expected Wed Mar 3. Results and guidance usually move the stock most.",
+        "ai": false
+      }
+    },
+    {
+      "ticker": "TSLA",
+      "name": "Tesla",
+      "price": 393.33,
+      "changePct": 12.6,
+      "monthChangePct": 2.5,
+      "catalyst": "Tesla's Cybertruck is winding down in production but gearing up in the used market",
+      "when": "In the news",
+      "signals": [
+        "Big price move",
+        "Volume up"
+      ],
+      "spark": [
+        347.87,
+        349.17,
+        362.57,
+        366.18,
+        363.56,
+        376.03,
+        393.33
+      ],
+      "history": [
+        {
+          "d": "2026-11-18",
+          "c": 383.72
+        },
+        {
+          "d": "2026-11-19",
+          "c": 374.41
+        },
+        {
+          "d": "2026-11-20",
+          "c": 345.82
+        },
+        {
+          "d": "2026-11-23",
+          "c": 385.46
+        },
+        {
+          "d": "2026-11-24",
+          "c": 384.68
+        },
+        {
+          "d": "2026-11-25",
+          "c": 380.14
+        },
+        {
+          "d": "2026-11-27",
+          "c": 400.0
+        },
+        {
+          "d": "2026-11-30",
+          "c": 413.73
+        },
+        {
+          "d": "2026-12-01",
+          "c": 424.46
+        },
+        {
+          "d": "2026-12-02",
+          "c": 424.59
+        },
+        {
+          "d": "2026-12-03",
+          "c": 424.76
+        },
+        {
+          "d": "2026-12-04",
+          "c": 410.65
+        },
+        {
+          "d": "2026-12-07",
+          "c": 368.12
+        },
+        {
+          "d": "2026-12-08",
+          "c": 364.7
+        },
+        {
+          "d": "2026-12-09",
+          "c": 349.02
+        },
+        {
+          "d": "2026-12-10",
+          "c": 347.87
+        },
+        {
+          "d": "2026-12-11",
+          "c": 349.17
+        },
+        {
+          "d": "2026-12-14",
+          "c": 362.57
+        },
+        {
+          "d": "2026-12-15",
+          "c": 366.18
+        },
+        {
+          "d": "2026-12-16",
+          "c": 363.56
+        },
+        {
+          "d": "2026-12-17",
+          "c": 376.03
+        },
+        {
+          "d": "2026-12-18",
+          "c": 393.33
+        }
+      ],
+      "earnings": "2027-01-27",
+      "headlines": [
+        {
+          "title": "Tesla's Cybertruck is winding down in production but gearing up in the used market",
+          "source": "Engadget",
+          "url": "https://www.engadget.com/2345261/tesla-cybertruck-used-market-growth/",
+          "published": "2026-12-20T22:30:00+00:00"
+        }
+      ],
+      "score": 27.9,
+      "brief": {
+        "what": "1 recent headline mentions Tesla. Latest: Tesla's Cybertruck is winding down in production but gearing up in the used market",
+        "why": "Signals: big price move, volume up. The stock is up 12.6% this week and up 2.5% over the month.",
+        "watch": "Next earnings expected Wed Jan 27. Results and guidance usually move the stock most.",
+        "ai": false
+      }
+    },
+    {
+      "ticker": "INTC",
+      "name": "Intel",
+      "price": 58.8,
+      "changePct": 7.6,
+      "monthChangePct": 7.6,
+      "catalyst": "Jensen Huang’s Classified Testimony Enrages Members of House Intel Committee",
+      "when": "In the news",
+      "signals": [
+        "2 headlines",
+        "Big price move"
+      ],
+      "spark": [
+        53.28,
+        54.65,
+        51.86,
+        51.32,
+        53.65,
+        58.59,
+        58.8
+      ],
+      "history": [
+        {
+          "d": "2026-11-18",
+          "c": 54.67
+        },
+        {
+          "d": "2026-11-19",
+          "c": 55.72
+        },
+        {
+          "d": "2026-11-20",
+          "c": 51.28
+        },
+        {
+          "d": "2026-11-23",
+          "c": 59.66
+        },
+        {
+          "d": "2026-11-24",
+          "c": 54.8
+        },
+        {
+          "d": "2026-11-25",
+          "c": 54.47
+        },
+        {
+          "d": "2026-11-27",
+          "c": 57.4
+        },
+        {
+          "d": "2026-11-30",
+          "c": 59.2
+        },
+        {
+          "d": "2026-12-01",
+          "c": 62.54
+        },
+        {
+          "d": "2026-12-02",
+          "c": 60.5
+        },
+        {
+          "d": "2026-12-03",
+          "c": 63.06
+        },
+        {
+          "d": "2026-12-04",
+          "c": 58.51
+        },
+        {
+          "d": "2026-12-07",
+          "c": 55.64
+        },
+        {
+          "d": "2026-12-08",
+          "c": 55.35
+        },
+        {
+          "d": "2026-12-09",
+          "c": 57.55
+        },
+        {
+          "d": "2026-12-10",
+          "c": 53.28
+        },
+        {
+          "d": "2026-12-11",
+          "c": 54.65
+        },
+        {
+          "d": "2026-12-14",
+          "c": 51.86
+        },
+        {
+          "d": "2026-12-15",
+          "c": 51.32
+        },
+        {
+          "d": "2026-12-16",
+          "c": 53.65
+        },
+        {
+          "d": "2026-12-17",
+          "c": 58.59
+        },
+        {
+          "d": "2026-12-18",
+          "c": 58.8
+        }
+      ],
+      "earnings": "2027-01-28",
+      "headlines": [
+        {
+          "title": "Jensen Huang’s Classified Testimony Enrages Members of House Intel Committee",
+          "source": "Wired",
+          "url": "https://www.wired.com/story/jensen-huangs-classified-testimony-enrages-members-of-house-intel-committee/",
+          "published": "2026-12-10T23:21:20+00:00"
+        }
+      ],
+      "score": 27.2,
+      "brief": {
+        "what": "1 recent headline mentions Intel. Latest: Jensen Huang’s Classified Testimony Enrages Members of House Intel Committee",
+        "why": "Signals: 2 headlines, big price move. The stock is up 7.6% this week and up 7.6% over the month.",
+        "watch": "Next earnings expected Thu Jan 28. Results and guidance usually move the stock most.",
         "ai": false
       }
     }
