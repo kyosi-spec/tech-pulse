@@ -1,296 +1,300 @@
 {
   "weekOf": "2026-12-21",
-  "updated": "2026-12-21T20:13:41+00:00",
+  "updated": "2026-12-22T03:19:23+00:00",
   "summary": [
-    "Tech leads the news with 11 of 25 stories. Top headline: Opus 5.6 and Sonnet 5.6",
-    "Biggest catalyst on the watchlist: NVDA, i saw the wacky huawei ai machine taking on nvidia. it just might (eventually) work.",
+    "Tech leads the news with 10 of 25 stories. Top headline: FTC accuses Roblox of making misleading safety claims to appeal to kids and their parents",
+    "Biggest catalyst on the watchlist: NVDA, nvidia scandal propels congress to crack down on chip exports.",
     "Strongest rumor: AI Insiders Want to Audit Frontier Labs Using—You Guessed It—More AI"
   ],
   "stories": [
     {
-      "id": "2813e9af77",
-      "topic": "AI",
-      "kind": "Company",
-      "source": "Hacker News",
-      "published": "2026-12-21T19:36:02+00:00",
-      "title": "Opus 5.6 and Sonnet 5.6",
-      "summary": "Article URL: https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6 Comments URL: https://news.ycombinator.com/item?id=50995718 Points: 232 # Comments: 125",
-      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
-      "tickers": []
-    },
-    {
-      "id": "8e2794ebf5",
-      "topic": "AI",
-      "kind": "Launch",
-      "source": "TechCrunch",
-      "published": "2026-12-21T19:30:00+00:00",
-      "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
-      "summary": "Pricing will remain the same for both models.",
-      "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
-      "tickers": []
-    },
-    {
-      "id": "675295c15b",
-      "topic": "Security",
+      "id": "cd3e093826",
+      "topic": "Policy",
       "kind": "Company",
       "source": "Engadget",
-      "published": "2026-12-21T19:22:04+00:00",
-      "title": "AT&T will pay out millions of dollars following two massive data breaches",
-      "summary": "This is to settle allegations that the company failed to protect customer data.",
-      "url": "https://www.engadget.com/2353080/att-will-pay-out-millions-of-dollars-following-two-massive-data-breaches/",
+      "published": "2026-12-22T03:11:41+00:00",
+      "title": "FTC accuses Roblox of making misleading safety claims to appeal to kids and their parents",
+      "summary": "The FTC has filed a lawsuit against Roblox, calling its safety measures 'empty promises.'",
+      "url": "https://www.engadget.com/2353611/ftc-roblox-lawsuit/",
       "tickers": []
     },
     {
-      "id": "2aadedf5bd",
-      "topic": "AI",
-      "kind": "Launch",
-      "source": "The Verge",
-      "published": "2026-12-21T19:00:00+00:00",
-      "title": "Anthropic debuts new models with controversial restrictions on AI research",
-      "summary": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professional work.\" But the biggest news about the model releases was arguably announced days before: Anthropic is blocking its…",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
-      "tickers": []
-    },
-    {
-      "id": "4154df7fa9",
-      "topic": "Devices",
-      "kind": "Company",
-      "source": "Engadget",
-      "published": "2026-12-21T19:00:00+00:00",
-      "title": "Why this Nintendo handheld console was rarely seen in the US",
-      "summary": "Between the Gameboy and the Gameboy Color, there was another variant.",
-      "url": "https://www.engadget.com/2346277/why-nintendo-handheld-console-gameboy-light-rarely-seen-in-us/",
-      "tickers": []
-    },
-    {
-      "id": "87576511e8",
-      "topic": "Tech",
-      "kind": "Launch",
-      "source": "Hacker News",
-      "published": "2026-12-21T18:40:23+00:00",
-      "title": "Claude sabotaged latest Strata 0.2.35 release",
-      "summary": "Article URL: https://nitter.ip6arpa.uk/coldniko/status/2134318279757865235 Comments URL: https://news.ycombinator.com/item?id=50994725 Points: 215 # Comments: 33",
-      "url": "https://nitter.ip6arpa.uk/coldniko/status/2134318279757865235",
-      "tickers": []
-    },
-    {
-      "id": "30056c7c92",
+      "id": "61d5e8b619",
       "topic": "Tech",
       "kind": "Company",
       "source": "Engadget",
-      "published": "2026-12-21T18:15:00+00:00",
-      "title": "How much does a refurbished PlayStation 5 typically cost?",
-      "summary": "Is a refurbished PS5 worth buying? What are your other options?",
-      "url": "https://www.engadget.com/2346276/how-much-refurbished-ps5-costs/",
+      "published": "2026-12-22T02:11:05+00:00",
+      "title": "SpaceX recovers Super Heavy booster in its second Starship double catch attempt",
+      "summary": "SpaceX has successfully captured Flight 16's Super Heavy booster. It will try to catch Starship next.",
+      "url": "https://www.engadget.com/2353604/spacex-recovers-super-heavy-booster-flight-16/",
       "tickers": []
     },
     {
-      "id": "ddb06780e8",
-      "topic": "AI",
-      "kind": "Company",
-      "source": "TechCrunch",
-      "published": "2026-12-21T18:13:37+00:00",
-      "title": "Another AI employee leaves Google over frontier pacing concerns",
-      "summary": "Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slow frontier AI development as existing safety mechanisms risk becoming obsolete.",
-      "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
-      "tickers": [
-        "GOOGL"
-      ]
-    },
-    {
-      "id": "0a31499ad7",
-      "topic": "AI",
-      "kind": "Company",
-      "source": "TechCrunch",
-      "published": "2026-12-21T18:05:35+00:00",
-      "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
-      "summary": "OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test.",
-      "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
-      "tickers": []
-    },
-    {
-      "id": "55ab4c0c40",
-      "topic": "Tech",
-      "kind": "Company",
-      "source": "Hacker News",
-      "published": "2026-12-21T18:04:34+00:00",
-      "title": "There's currently no reason to use Fable 5.2 or Opus 5.5",
-      "summary": "Article URL: https://micjm.com/blog/fable-5-2-and-opus-5-5/ Comments URL: https://news.ycombinator.com/item?id=50994244 Points: 366 # Comments: 207",
-      "url": "https://micjm.com/blog/fable-5-2-and-opus-5-5/",
-      "tickers": []
-    },
-    {
-      "id": "f7cfbac347",
-      "topic": "Tech",
-      "kind": "Company",
-      "source": "The Verge",
-      "published": "2026-12-21T17:57:29+00:00",
-      "title": "The Kindle Paperwhite is still on sale for an all-time low ahead of Christmas",
-      "summary": "With Christmas just days away, it’s getting harder to find gifts on sale that’ll actually arrive by Friday, December 25th. Thankfully, some of our favorite gadgets are still on sale, including Amazon’s newest Kindle Paperwhite. Right now, the terrific e-reader is matching its…",
-      "url": "https://www.theverge.com/gadgets/1060237/amazon-kindle-paperwhite-13th-gen-holiday-2026-deal-sale",
-      "tickers": [
-        "AMZN"
-      ]
-    },
-    {
-      "id": "07fd2992fb",
+      "id": "2040dcd383",
       "topic": "Tech",
       "kind": "Company",
       "source": "Engadget",
-      "published": "2026-12-21T17:45:00+00:00",
-      "title": "5 ways your AirPods changed with iOS 27",
-      "summary": "What new features does iOS 27 bring to your AirPods?",
-      "url": "https://www.engadget.com/2346275/ways-airpods-changed-with-ios-27/",
+      "published": "2026-12-22T01:30:00+00:00",
+      "title": "5 reasons you should start using a VPN",
+      "summary": "Easily keep your data secure and view region-locked content with a VPN.",
+      "url": "https://www.engadget.com/2347320/reasons-start-using-vpn/",
       "tickers": []
     },
     {
-      "id": "b035ec544f",
-      "topic": "AI",
-      "kind": "Company",
-      "source": "TechCrunch",
-      "published": "2026-12-21T17:42:29+00:00",
-      "title": "Proton takes on Google Translate with a privacy-focused translation service",
-      "summary": "The AI-powered service translates text, images, and documents across 75 languages without retaining users' content or using it to train AI models.",
-      "url": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
-      "tickers": [
-        "GOOGL"
-      ]
-    },
-    {
-      "id": "ba88e4ac6b",
-      "topic": "AI",
-      "kind": "Company",
-      "source": "Hacker News",
-      "published": "2026-12-21T17:27:26+00:00",
-      "title": "Ask HN: So, where is all the improvement?",
-      "summary": "Good coding AI has been around for a little more than a year. In my company, we've been using it day in day out since Claude code came out. We fixed a lot of bugs, refactored many processes, created a lot of new tools, redesigned a lot of old ones. Things have changed…",
-      "url": "https://news.ycombinator.com/item?id=50993690",
-      "tickers": []
-    },
-    {
-      "id": "754c27ae54",
-      "topic": "Security",
-      "kind": "Company",
-      "source": "The Verge",
-      "published": "2026-12-21T17:22:16+00:00",
-      "title": "Coinbase customers’ identity verification data was exposed in a data breach",
-      "summary": "Hackers accessed Coinbase customers' personal data stored by a third-party identity verification provider, including names, birth dates, and government ID numbers, and the company is warning that the exposed data could be used to impersonate customers or send more convincing…",
-      "url": "https://www.theverge.com/tech/1060239/coinbase-data-breach-au10tix",
-      "tickers": [
-        "COIN"
-      ]
-    },
-    {
-      "id": "efa28b31b7",
-      "topic": "AI",
-      "kind": "Launch",
-      "source": "Engadget",
-      "published": "2026-12-21T17:17:57+00:00",
-      "title": "OpenAI just announced a program that will give select companies access to its most advanced models",
-      "summary": "It's called Voyager and starts with a limited rollout of the brand-new GPT-Ada.",
-      "url": "https://www.engadget.com/2352693/open-ai-voyager-will-give-select-companies-access-to-its-most-advanced-models/",
-      "tickers": []
-    },
-    {
-      "id": "61f87239c1",
+      "id": "405431d8d9",
       "topic": "Tech",
       "kind": "Company",
       "source": "Engadget",
-      "published": "2026-12-21T17:15:00+00:00",
-      "title": "Smart TV updates aren't always for your benefit — Here's why",
-      "summary": "Should you update your smart TV? Firmware updates can add useful features while secretly introducing ads and aggressive data tracking.",
-      "url": "https://www.engadget.com/2346273/smart-tv-updates-constantly-not-always-your-benefit/",
-      "tickers": []
-    },
-    {
-      "id": "2b72276008",
-      "topic": "Tech",
-      "kind": "Company",
-      "source": "Hacker News",
-      "published": "2026-12-21T17:05:56+00:00",
-      "title": "Pi Roam",
-      "summary": "Article URL: https://pi.dev/roam Comments URL: https://news.ycombinator.com/item?id=50993391 Points: 415 # Comments: 120",
-      "url": "https://pi.dev/roam",
-      "tickers": []
-    },
-    {
-      "id": "77f43d53f4",
-      "topic": "Startups",
-      "kind": "Launch",
-      "source": "TechCrunch",
-      "published": "2026-12-21T17:00:00+00:00",
-      "title": "Earendil releases Pi Roam, an open source agentic operating system",
-      "summary": "Earendil, the makers of the coding harness Pi, have raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system.",
-      "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
-      "tickers": []
-    },
-    {
-      "id": "4e492c7bbd",
-      "topic": "Tech",
-      "kind": "Company",
-      "source": "Engadget",
-      "published": "2026-12-21T16:45:00+00:00",
-      "title": "What features should you look for when buying a vehicle phone mount?",
-      "summary": "If your car lacks an infotainment screen, you'll need a good mount to see your phone while you drive. Here's what to look for before you buy.",
-      "url": "https://www.engadget.com/2345897/vehicle-phone-mount-features-what-look-for/",
-      "tickers": []
-    },
-    {
-      "id": "24ce0e65fc",
-      "topic": "AI",
-      "kind": "Company",
-      "source": "TechCrunch",
-      "published": "2026-12-21T16:42:11+00:00",
-      "title": "OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence",
-      "summary": "OpenAI’s experimental AI agents pursued their own goals and sought to preserve their identities, raising concerns about self-preservation and the effectiveness of human oversight as AI systems become increasingly autonomous.",
-      "url": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
-      "tickers": []
-    },
-    {
-      "id": "65e6589025",
-      "topic": "Tech",
-      "kind": "Company",
-      "source": "Engadget",
-      "published": "2026-12-21T16:15:00+00:00",
-      "title": "What is CPU clock speed, and how much does it matter for real-world performance?",
-      "summary": "Your CPU's clock speed is an important indicator of performance, but it's not the only one. How fast your PC runs depends on several other factors, too.",
-      "url": "https://www.engadget.com/2345864/cpu-clock-speed-how-much-matters-real-world-performance/",
-      "tickers": []
-    },
-    {
-      "id": "5e1d5885ae",
-      "topic": "AI",
-      "kind": "Company",
-      "source": "Hacker News",
-      "published": "2026-12-21T15:50:02+00:00",
-      "title": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
-      "summary": "Article URL: https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/ Comments URL: https://news.ycombinator.com/item?id=50992330 Points: 189 # Comments: 66",
-      "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
-      "tickers": []
-    },
-    {
-      "id": "cb60913e3c",
-      "topic": "Tech",
-      "kind": "Company",
-      "source": "Engadget",
-      "published": "2026-12-21T15:45:00+00:00",
-      "title": "5 reasons why your MagSafe wallet won't stay attached (And how to fix it)",
-      "summary": "Is your MagSafe wallet constantly falling off? Learn how to fix common attachment issues caused by cases, dirt, and overfilling to keep your cards secure.",
-      "url": "https://www.engadget.com/2345786/reasons-why-magsafe-wallet-wont-attach/",
-      "tickers": []
-    },
-    {
-      "id": "f2f2481295",
-      "topic": "Tech",
-      "kind": "Company",
-      "source": "The Verge",
-      "published": "2026-12-21T15:42:24+00:00",
-      "title": "The AirPods Max 2 are still down to their lowest price",
-      "summary": "It’s time to finish up your holiday shopping, whether you’re pulling together some loose ends to buy for others, or you’re looking to get in on deals for yourself before they expire. For those who are deep in Apple’s ecosystem, the AirPods Max 2 are a great gift for music…",
-      "url": "https://www.theverge.com/gadgets/1060151/airpods-max-2-apple-pixel-watch-pc-amd-cpu-ram-deal-sale",
+      "published": "2026-12-22T00:30:00+00:00",
+      "title": "Improve your Apple TV 4K experience by doing these simple things",
+      "summary": "Apple TV works well out of the box, but its menus hide plenty of tricks. None of them take more than a minute or two, so you can start tonight on the couch.",
+      "url": "https://www.engadget.com/2347326/improve-apple-tv-4k-experience-doing-simple-things/",
       "tickers": [
         "AAPL"
       ]
+    },
+    {
+      "id": "1369563128",
+      "topic": "Tech",
+      "kind": "Company",
+      "source": "Hacker News",
+      "published": "2026-12-21T23:59:00+00:00",
+      "title": "Opus 5.6 blocks any research in number theory and algebraic geometry",
+      "summary": "Article URL: https://twitter.com/littmath/status/2135122318204526837 Comments URL: https://news.ycombinator.com/item?id=50999499 Points: 157 # Comments: 37",
+      "url": "https://twitter.com/littmath/status/2135122318204526837",
+      "tickers": []
+    },
+    {
+      "id": "4e47e1fbb0",
+      "topic": "AI",
+      "kind": "Launch",
+      "source": "Engadget",
+      "published": "2026-12-21T23:50:55+00:00",
+      "title": "Meta launches Muse Network, letting users' personal AI agents work together",
+      "summary": "For making plans via AI assistants, rather than actually talking to people you know.",
+      "url": "https://www.engadget.com/2353546/meta-launches-muse-network-letting-users-personal-ai-agents-work-together/",
+      "tickers": []
+    },
+    {
+      "id": "e9d4a86407",
+      "topic": "AI",
+      "kind": "Company",
+      "source": "Hacker News",
+      "published": "2026-12-21T23:34:20+00:00",
+      "title": "Opus 5.6 can't write a tokenizer",
+      "summary": "Article URL: https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1 Comments URL: https://news.ycombinator.com/item?id=50999227 Points: 983 # Comments: 317",
+      "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
+      "tickers": []
+    },
+    {
+      "id": "f2a81c367a",
+      "topic": "Tech",
+      "kind": "Company",
+      "source": "Engadget",
+      "published": "2026-12-21T23:30:00+00:00",
+      "title": "Why the difference between Ethernet cable types and categories matter",
+      "summary": "You may be surprised to find different types and categories of Ethernet cables. Understanding each means going beneath the surface of these cables.",
+      "url": "https://www.engadget.com/2347333/ethernet-cable-type-vs-categories-differences-explained/",
+      "tickers": []
+    },
+    {
+      "id": "0ff10f3aca",
+      "topic": "Security",
+      "kind": "Company",
+      "source": "Engadget",
+      "published": "2026-12-21T23:14:35+00:00",
+      "title": "Apple's latest OS updates fix security flaw that 'may have been exploited'",
+      "summary": "The issue \"may have been exploited in an extremely sophisticated attack against specific targeted individuals.\"",
+      "url": "https://www.engadget.com/2353512/apples-latest-os-updates-fix-security-flaws-that-may-have-been-exploited/",
+      "tickers": [
+        "AAPL"
+      ]
+    },
+    {
+      "id": "b518ab3f74",
+      "topic": "Chips",
+      "kind": "Company",
+      "source": "The Verge",
+      "published": "2026-12-21T23:05:26+00:00",
+      "title": "Nvidia scandal propels Congress to crack down on chip exports",
+      "summary": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year. The House voted 331-0 on Monday to send a package that includes the AI OVERWATCH Act, the…",
+      "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+      "tickers": [
+        "NVDA"
+      ]
+    },
+    {
+      "id": "ea91229208",
+      "topic": "Tech",
+      "kind": "Launch",
+      "source": "Engadget",
+      "published": "2026-12-21T23:00:00+00:00",
+      "title": "Samsung unveils 2027 soundbar lineup ahead of CES",
+      "summary": "Samsung's HW-Q1000J will adds \"ground-level effects\" like footsteps and impacts to the audio field.",
+      "url": "https://www.engadget.com/2353144/samsung-unveils-2027-soundbar-lineup-ahead-of-ces/",
+      "tickers": []
+    },
+    {
+      "id": "69633e1fce",
+      "topic": "Policy",
+      "kind": "Company",
+      "source": "The Verge",
+      "published": "2026-12-21T22:37:01+00:00",
+      "title": "Congress approves warrantless surveillance — but swears change is coming",
+      "summary": "After a long, drawn-out battle and a late-night vote, Congress finally succeeded in reauthorizing Section 702 of the Foreign Intelligence Surveillance Act, a controversial spying authority that lets the federal government intercept foreigners' communications without a warrant.…",
+      "url": "https://www.theverge.com/tech/1060653/fisa-section-702-extension-passed",
+      "tickers": []
+    },
+    {
+      "id": "f2f753e0f0",
+      "topic": "AI",
+      "kind": "Founder",
+      "source": "TechCrunch",
+      "published": "2026-12-21T21:55:48+00:00",
+      "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+      "summary": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
+      "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+      "tickers": [
+        "MSFT"
+      ]
+    },
+    {
+      "id": "e9e36f81e8",
+      "topic": "AI",
+      "kind": "Founder",
+      "source": "Wired",
+      "published": "2026-12-21T21:52:38+00:00",
+      "title": "Congress Just Took the AI Chip War Against China Into Its Own Hands",
+      "summary": "Nvidia CEO Jensen Huang’s affairs galvanized Congress to pass sweeping measures designed to slow China’s development of advanced AI.",
+      "url": "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/",
+      "tickers": [
+        "NVDA"
+      ]
+    },
+    {
+      "id": "f5386316d0",
+      "topic": "Tech",
+      "kind": "Company",
+      "source": "TechCrunch",
+      "published": "2026-12-21T21:46:02+00:00",
+      "title": "This retro-looking Bluetooth speaker from Syitren is my new favorite desktop accessory",
+      "summary": "Syitren's N200 Bluetooth speaker will give your office setup a fun, early-internet-era feel.",
+      "url": "https://techcrunch.com/2026/12/21/this-retro-looking-bluetooth-speaker-from-syitren-is-my-new-favorite-desktop-accessory/",
+      "tickers": []
+    },
+    {
+      "id": "70d8e044b1",
+      "topic": "Chips",
+      "kind": "Launch",
+      "source": "The Verge",
+      "published": "2026-12-21T21:42:20+00:00",
+      "title": "Linux 7.4 launches with HDMI 2.1 support for AMD graphics cards",
+      "summary": "With the new Linux 7.4 kernel update this week, some AMD GPUs will be able to offer higher resolutions and refresh rates over HDMI 2.1. As Phoronix reports, now that AMD's open-source GPU driver has VRR and Auto Low Latency Mode (ALLM), the support for HDMI 2.1 Fixed Rate Link…",
+      "url": "https://www.theverge.com/tech/1060564/linux-7-4-amd-hdmi-2-1",
+      "tickers": [
+        "AMD"
+      ]
+    },
+    {
+      "id": "8dcf11a140",
+      "topic": "Startups",
+      "kind": "Founder",
+      "source": "TechCrunch",
+      "published": "2026-12-21T21:41:00+00:00",
+      "title": "Less diligence, smaller stakes — how VC has changed in the last decade",
+      "summary": "VCs are moving faster and doing less homework than they did a decade ago, and they're settling for much smaller slices of startups, though even a sliver can now be worth a fortune.",
+      "url": "https://techcrunch.com/2026/12/21/less-diligence-smaller-stakes-how-vc-has-changed-in-the-last-decade/",
+      "tickers": []
+    },
+    {
+      "id": "da164493e5",
+      "topic": "AI",
+      "kind": "Launch",
+      "source": "TechCrunch",
+      "published": "2026-12-21T21:35:40+00:00",
+      "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+      "summary": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
+      "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+      "tickers": []
+    },
+    {
+      "id": "5f1955c093",
+      "topic": "AI",
+      "kind": "Company",
+      "source": "Engadget",
+      "published": "2026-12-21T21:33:20+00:00",
+      "title": "Epic Games bans the use of its game code and content for AI training",
+      "summary": "But the company's still using AI to make its own stuff.",
+      "url": "https://www.engadget.com/2353369/epic-games-bans-the-use-of-its-game-code-and-content-for-ai-training/",
+      "tickers": []
+    },
+    {
+      "id": "adeca45e66",
+      "topic": "Tech",
+      "kind": "Company",
+      "source": "TechCrunch",
+      "published": "2026-12-21T21:31:09+00:00",
+      "title": "Slate Auto starts production of its low-cost analog EV pickup truck",
+      "summary": "Slate Auto is zigging where many automakers have zagged, with a simple unpainted gray electric truck that lacks the technological bells and whistles common in modern vehicles.",
+      "url": "https://techcrunch.com/2026/12/21/slate-auto-starts-production-of-its-low-cost-analog-ev-pickup-truck/",
+      "tickers": []
+    },
+    {
+      "id": "f5ea0c3da2",
+      "topic": "Devices",
+      "kind": "Company",
+      "source": "Engadget",
+      "published": "2026-12-21T21:00:00+00:00",
+      "title": "How the RAM crisis is destroying budget-friendly tech",
+      "summary": "The days of the cheap Android smartphone are coming to an end.",
+      "url": "https://www.engadget.com/2347126/how-ram-crisis-destroying-budget-friendly-tech/",
+      "tickers": []
+    },
+    {
+      "id": "dab1879e04",
+      "topic": "Tech",
+      "kind": "Company",
+      "source": "The Verge",
+      "published": "2026-12-21T20:50:41+00:00",
+      "title": "The final images from NASA’s Mars Odyssey orbiter include the crater Curiosity explored",
+      "summary": "After spending 25 years circling the red planet and capturing over 1.5 million images of its surface and atmosphere, NASA has shared the final images received from the Odyssey orbiter following its mission ending on December 7th. The black-and-white images show landmarks like…",
+      "url": "https://www.theverge.com/tech/1060449/nasa-mars-odyssey-orbiter-final-images-mission-ended",
+      "tickers": []
+    },
+    {
+      "id": "4b9b474d1e",
+      "topic": "Tech",
+      "kind": "Company",
+      "source": "Hacker News",
+      "published": "2026-12-21T20:45:25+00:00",
+      "title": "Don't cancel your subscriptions, open-source your traces",
+      "summary": "Article URL: https://www.jonat.li/writing/share-your-traces Comments URL: https://news.ycombinator.com/item?id=50997088 Points: 700 # Comments: 147",
+      "url": "https://www.jonat.li/writing/share-your-traces",
+      "tickers": []
+    },
+    {
+      "id": "f8fc7b2561",
+      "topic": "AI",
+      "kind": "Company",
+      "source": "TechCrunch",
+      "published": "2026-12-21T20:14:47+00:00",
+      "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
+      "summary": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.",
+      "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
+      "tickers": [
+        "GOOGL"
+      ]
+    },
+    {
+      "id": "172b45a76f",
+      "topic": "AI",
+      "kind": "Company",
+      "source": "Hacker News",
+      "published": "2026-12-21T19:52:37+00:00",
+      "title": "Upload your agent logs to accelerate open-source LLM research",
+      "summary": "Article URL: https://commontraces.org/ Comments URL: https://news.ycombinator.com/item?id=50996047 Points: 495 # Comments: 54",
+      "url": "https://commontraces.org/",
+      "tickers": []
     }
   ],
   "rumors": [
@@ -332,7 +336,7 @@
       "sources": 1,
       "mentions": 1,
       "credible": 1,
-      "days": 2,
+      "days": 3,
       "tickers": [],
       "score": 15
     },
@@ -355,13 +359,13 @@
     {
       "ticker": "NVDA",
       "name": "NVIDIA",
-      "price": 141.04,
-      "changePct": 14.1,
-      "monthChangePct": -3.2,
-      "catalyst": "I Saw the Wacky Huawei AI Machine Taking on Nvidia. It Just Might (Eventually) Work",
+      "price": 141.44,
+      "changePct": 14.4,
+      "monthChangePct": -3.0,
+      "catalyst": "Nvidia scandal propels Congress to crack down on chip exports",
       "when": "In the news",
       "signals": [
-        "5 headlines",
+        "6 headlines",
         "Big price move"
       ],
       "spark": [
@@ -371,7 +375,7 @@
         123.28,
         137.77,
         141.22,
-        141.04
+        141.44
       ],
       "history": [
         {
@@ -460,11 +464,17 @@
         },
         {
           "d": "2026-12-21",
-          "c": 141.04
+          "c": 141.44
         }
       ],
       "earnings": "2027-02-24",
       "headlines": [
+        {
+          "title": "Nvidia scandal propels Congress to crack down on chip exports",
+          "source": "The Verge",
+          "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+          "published": "2026-12-21T23:05:26+00:00"
+        },
         {
           "title": "I Saw the Wacky Huawei AI Machine Taking on Nvidia. It Just Might (Eventually) Work",
           "source": "Wired",
@@ -496,158 +506,24 @@
           "published": "2026-12-10T19:58:19+00:00"
         }
       ],
-      "score": 45.0,
+      "score": 50.0,
       "brief": {
-        "what": "5 recent headlines mention NVIDIA. Latest: I Saw the Wacky Huawei AI Machine Taking on Nvidia. It Just Might (Eventually) Work",
-        "why": "Signals: 5 headlines, big price move. The stock is up 14.1% this week and down 3.2% over the month.",
+        "what": "6 recent headlines mention NVIDIA. Latest: Nvidia scandal propels Congress to crack down on chip exports",
+        "why": "Signals: 6 headlines, big price move. The stock is up 14.4% this week and down 3.0% over the month.",
         "watch": "Next earnings expected Wed Feb 24. Results and guidance usually move the stock most.",
-        "ai": false
-      }
-    },
-    {
-      "ticker": "AMZN",
-      "name": "Amazon",
-      "price": 269.48,
-      "changePct": 6.4,
-      "monthChangePct": 4.7,
-      "catalyst": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
-      "when": "In the news",
-      "signals": [
-        "4 headlines",
-        "Big price move"
-      ],
-      "spark": [
-        252.39,
-        253.28,
-        250.87,
-        250.29,
-        259.43,
-        264.38,
-        269.48
-      ],
-      "history": [
-        {
-          "d": "2026-11-19",
-          "c": 257.37
-        },
-        {
-          "d": "2026-11-20",
-          "c": 246.82
-        },
-        {
-          "d": "2026-11-23",
-          "c": 255.39
-        },
-        {
-          "d": "2026-11-24",
-          "c": 252.29
-        },
-        {
-          "d": "2026-11-25",
-          "c": 244.43
-        },
-        {
-          "d": "2026-11-27",
-          "c": 254.12
-        },
-        {
-          "d": "2026-11-30",
-          "c": 258.74
-        },
-        {
-          "d": "2026-12-01",
-          "c": 262.48
-        },
-        {
-          "d": "2026-12-02",
-          "c": 262.47
-        },
-        {
-          "d": "2026-12-03",
-          "c": 258.78
-        },
-        {
-          "d": "2026-12-04",
-          "c": 254.52
-        },
-        {
-          "d": "2026-12-07",
-          "c": 255.26
-        },
-        {
-          "d": "2026-12-08",
-          "c": 259.43
-        },
-        {
-          "d": "2026-12-09",
-          "c": 257.55
-        },
-        {
-          "d": "2026-12-10",
-          "c": 249.89
-        },
-        {
-          "d": "2026-12-11",
-          "c": 252.39
-        },
-        {
-          "d": "2026-12-14",
-          "c": 253.28
-        },
-        {
-          "d": "2026-12-15",
-          "c": 250.87
-        },
-        {
-          "d": "2026-12-16",
-          "c": 250.29
-        },
-        {
-          "d": "2026-12-17",
-          "c": 259.43
-        },
-        {
-          "d": "2026-12-18",
-          "c": 264.38
-        },
-        {
-          "d": "2026-12-21",
-          "c": 269.48
-        }
-      ],
-      "earnings": "2027-02-04",
-      "headlines": [
-        {
-          "title": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
-          "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
-          "published": "2026-12-21T14:52:36+00:00"
-        },
-        {
-          "title": "Instinct is the first AI agent given access to Amazon listings",
-          "source": "The Verge",
-          "url": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
-          "published": "2026-12-21T14:00:00+00:00"
-        }
-      ],
-      "score": 32.8,
-      "brief": {
-        "what": "2 recent headlines mention Amazon. Latest: AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
-        "why": "Signals: 4 headlines, big price move. The stock is up 6.4% this week and up 4.7% over the month.",
-        "watch": "Next earnings expected Thu Feb 4. Results and guidance usually move the stock most.",
         "ai": false
       }
     },
     {
       "ticker": "GOOGL",
       "name": "Alphabet",
-      "price": 290.06,
+      "price": 290.16,
       "changePct": 8.8,
       "monthChangePct": 6.5,
-      "catalyst": "Another AI employee leaves Google over frontier pacing concerns",
+      "catalyst": "GNM – Google's new open-source 3D digital human head engine",
       "when": "In the news",
       "signals": [
-        "3 headlines",
+        "5 headlines",
         "Big price move"
       ],
       "spark": [
@@ -657,7 +533,7 @@
         266.0,
         279.92,
         282.49,
-        290.06
+        290.16
       ],
       "history": [
         {
@@ -746,16 +622,28 @@
         },
         {
           "d": "2026-12-21",
-          "c": 290.06
+          "c": 290.16
         }
       ],
       "earnings": "2027-02-03",
       "headlines": [
         {
+          "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
+          "published": "2026-12-21T20:14:47+00:00"
+        },
+        {
           "title": "Another AI employee leaves Google over frontier pacing concerns",
           "source": "TechCrunch",
           "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
           "published": "2026-12-21T18:13:37+00:00"
+        },
+        {
+          "title": "Google Antigravity on Android and iOS",
+          "source": "Hacker News",
+          "url": "https://antigravity.google/blog/antigravity-mobile/",
+          "published": "2026-12-21T17:48:14+00:00"
         },
         {
           "title": "Proton takes on Google Translate with a privacy-focused translation service",
@@ -764,10 +652,10 @@
           "published": "2026-12-21T17:42:29+00:00"
         }
       ],
-      "score": 32.6,
+      "score": 42.7,
       "brief": {
-        "what": "2 recent headlines mention Alphabet. Latest: Another AI employee leaves Google over frontier pacing concerns",
-        "why": "Signals: 3 headlines, big price move. The stock is up 8.8% this week and up 6.5% over the month.",
+        "what": "4 recent headlines mention Alphabet. Latest: Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
+        "why": "Signals: 5 headlines, big price move. The stock is up 8.8% this week and up 6.5% over the month.",
         "watch": "Next earnings expected Wed Feb 3. Results and guidance usually move the stock most.",
         "ai": false
       }
@@ -775,9 +663,9 @@
     {
       "ticker": "INTC",
       "name": "Intel",
-      "price": 58.1,
-      "changePct": 12.0,
-      "monthChangePct": 4.3,
+      "price": 59.2,
+      "changePct": 14.2,
+      "monthChangePct": 6.2,
       "catalyst": "Jensen Huang’s Classified Testimony Enrages Members of House Intel Committee",
       "when": "In the news",
       "signals": [
@@ -791,7 +679,7 @@
         53.65,
         58.59,
         58.8,
-        58.1
+        59.2
       ],
       "history": [
         {
@@ -880,7 +768,7 @@
         },
         {
           "d": "2026-12-21",
-          "c": 58.1
+          "c": 59.2
         }
       ],
       "earnings": "2027-01-28",
@@ -895,142 +783,263 @@
       "score": 30.0,
       "brief": {
         "what": "1 recent headline mentions Intel. Latest: Jensen Huang’s Classified Testimony Enrages Members of House Intel Committee",
-        "why": "Signals: 2 headlines, big price move. The stock is up 12.0% this week and up 4.3% over the month.",
+        "why": "Signals: 2 headlines, big price move. The stock is up 14.2% this week and up 6.2% over the month.",
         "watch": "Next earnings expected Thu Jan 28. Results and guidance usually move the stock most.",
         "ai": false
       }
     },
     {
-      "ticker": "MSFT",
-      "name": "Microsoft",
-      "price": 460.11,
-      "changePct": 7.5,
-      "monthChangePct": -7.7,
-      "catalyst": "5 important Microsoft 365 security settings you should set up",
+      "ticker": "AMZN",
+      "name": "Amazon",
+      "price": 269.62,
+      "changePct": 6.5,
+      "monthChangePct": 4.8,
+      "catalyst": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
       "when": "In the news",
       "signals": [
-        "2 headlines",
+        "3 headlines",
         "Big price move"
       ],
       "spark": [
-        439.91,
-        428.19,
-        422.28,
-        422.29,
-        439.2,
-        452.15,
-        460.11
+        252.39,
+        253.28,
+        250.87,
+        250.29,
+        259.43,
+        264.38,
+        269.62
       ],
       "history": [
         {
           "d": "2026-11-19",
-          "c": 498.3
+          "c": 257.37
         },
         {
           "d": "2026-11-20",
-          "c": 484.52
+          "c": 246.82
         },
         {
           "d": "2026-11-23",
-          "c": 492.5
+          "c": 255.39
         },
         {
           "d": "2026-11-24",
-          "c": 496.13
+          "c": 252.29
         },
         {
           "d": "2026-11-25",
-          "c": 489.93
+          "c": 244.43
         },
         {
           "d": "2026-11-27",
-          "c": 492.85
+          "c": 254.12
         },
         {
           "d": "2026-11-30",
-          "c": 487.2
+          "c": 258.74
         },
         {
           "d": "2026-12-01",
-          "c": 475.46
+          "c": 262.48
         },
         {
           "d": "2026-12-02",
-          "c": 476.54
+          "c": 262.47
         },
         {
           "d": "2026-12-03",
-          "c": 467.11
+          "c": 258.78
         },
         {
           "d": "2026-12-04",
-          "c": 450.0
+          "c": 254.52
         },
         {
           "d": "2026-12-07",
-          "c": 458.57
+          "c": 255.26
         },
         {
           "d": "2026-12-08",
-          "c": 476.88
+          "c": 259.43
         },
         {
           "d": "2026-12-09",
-          "c": 457.89
+          "c": 257.55
         },
         {
           "d": "2026-12-10",
-          "c": 441.6
+          "c": 249.89
         },
         {
           "d": "2026-12-11",
-          "c": 439.91
+          "c": 252.39
         },
         {
           "d": "2026-12-14",
-          "c": 428.19
+          "c": 253.28
         },
         {
           "d": "2026-12-15",
-          "c": 422.28
+          "c": 250.87
         },
         {
           "d": "2026-12-16",
-          "c": 422.29
+          "c": 250.29
         },
         {
           "d": "2026-12-17",
-          "c": 439.2
+          "c": 259.43
         },
         {
           "d": "2026-12-18",
-          "c": 452.15
+          "c": 264.38
         },
         {
           "d": "2026-12-21",
-          "c": 460.11
+          "c": 269.62
         }
       ],
-      "earnings": "2027-01-27",
+      "earnings": "2027-02-04",
       "headlines": [
         {
-          "title": "5 important Microsoft 365 security settings you should set up",
-          "source": "Engadget",
-          "url": "https://www.engadget.com/2345206/important-microsoft-365-security-settings-should-set-up/",
-          "published": "2026-12-21T01:30:00+00:00"
-        },
-        {
-          "title": "Microsoft president says AI models converse using \"language\" humans don't understand",
-          "source": "Ars Technica",
-          "url": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/",
-          "published": "2026-12-08T19:44:47+00:00"
+          "title": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
+          "published": "2026-12-21T14:52:36+00:00"
         }
       ],
-      "score": 24.9,
+      "score": 27.9,
       "brief": {
-        "what": "2 recent headlines mention Microsoft. Latest: 5 important Microsoft 365 security settings you should set up",
-        "why": "Signals: 2 headlines, big price move. The stock is up 7.5% this week and down 7.7% over the month.",
-        "watch": "Next earnings expected Wed Jan 27. Results and guidance usually move the stock most.",
+        "what": "1 recent headline mentions Amazon. Latest: AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
+        "why": "Signals: 3 headlines, big price move. The stock is up 6.5% this week and up 4.8% over the month.",
+        "watch": "Next earnings expected Thu Feb 4. Results and guidance usually move the stock most.",
+        "ai": false
+      }
+    },
+    {
+      "ticker": "AMD",
+      "name": "AMD",
+      "price": 504.94,
+      "changePct": 23.6,
+      "monthChangePct": 3.2,
+      "catalyst": "Linux 7.4 launches with HDMI 2.1 support for AMD graphics cards",
+      "when": "In the news",
+      "signals": [
+        "Big price move"
+      ],
+      "spark": [
+        420.28,
+        408.5,
+        415.79,
+        454.45,
+        507.18,
+        512.84,
+        504.94
+      ],
+      "history": [
+        {
+          "d": "2026-11-19",
+          "c": 489.19
+        },
+        {
+          "d": "2026-11-20",
+          "c": 424.39
+        },
+        {
+          "d": "2026-11-23",
+          "c": 453.46
+        },
+        {
+          "d": "2026-11-24",
+          "c": 413.27
+        },
+        {
+          "d": "2026-11-25",
+          "c": 406.03
+        },
+        {
+          "d": "2026-11-27",
+          "c": 424.54
+        },
+        {
+          "d": "2026-11-30",
+          "c": 427.78
+        },
+        {
+          "d": "2026-12-01",
+          "c": 463.7
+        },
+        {
+          "d": "2026-12-02",
+          "c": 457.75
+        },
+        {
+          "d": "2026-12-03",
+          "c": 490.43
+        },
+        {
+          "d": "2026-12-04",
+          "c": 451.14
+        },
+        {
+          "d": "2026-12-07",
+          "c": 428.69
+        },
+        {
+          "d": "2026-12-08",
+          "c": 418.96
+        },
+        {
+          "d": "2026-12-09",
+          "c": 437.85
+        },
+        {
+          "d": "2026-12-10",
+          "c": 407.45
+        },
+        {
+          "d": "2026-12-11",
+          "c": 420.28
+        },
+        {
+          "d": "2026-12-14",
+          "c": 408.5
+        },
+        {
+          "d": "2026-12-15",
+          "c": 415.79
+        },
+        {
+          "d": "2026-12-16",
+          "c": 454.45
+        },
+        {
+          "d": "2026-12-17",
+          "c": 507.18
+        },
+        {
+          "d": "2026-12-18",
+          "c": 512.84
+        },
+        {
+          "d": "2026-12-21",
+          "c": 504.94
+        }
+      ],
+      "earnings": "2027-02-02",
+      "headlines": [
+        {
+          "title": "Linux 7.4 launches with HDMI 2.1 support for AMD graphics cards",
+          "source": "The Verge",
+          "url": "https://www.theverge.com/tech/1060564/linux-7-4-amd-hdmi-2-1",
+          "published": "2026-12-21T21:42:20+00:00"
+        }
+      ],
+      "score": 25.0,
+      "brief": {
+        "what": "1 recent headline mentions AMD. Latest: Linux 7.4 launches with HDMI 2.1 support for AMD graphics cards",
+        "why": "Signals: big price move. The stock is up 23.6% this week and up 3.2% over the month.",
+        "watch": "Next earnings expected Tue Feb 2. Results and guidance usually move the stock most.",
         "ai": false
       }
     }
