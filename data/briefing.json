@@ -1,21 +1,155 @@
 {
   "weekOf": "2026-12-21",
-  "updated": "2026-12-22T17:58:16+00:00",
+  "updated": "2026-12-23T02:17:09+00:00",
   "summary": [
-    "Tech leads the news with 12 of 25 stories. Top headline: Thin laptops are great, but there are a few drawbacks to consider before buying",
-    "Biggest catalyst on the watchlist: GOOGL, google admits that 'far fewer people click through to see the source' in search thanks to ai.",
+    "AI leads the news with 11 of 25 stories. Top headline: Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
+    "Biggest catalyst on the watchlist: GOOGL, google got gemini back to the frontier.",
     "Strongest rumor: AI Insiders Want to Audit Frontier Labs Using—You Guessed It—More AI"
   ],
   "stories": [
     {
-      "id": "9ae9c3c255",
-      "topic": "Devices",
+      "id": "8d1c2f2b61",
+      "topic": "Policy",
       "kind": "Company",
-      "source": "Engadget",
-      "published": "2026-12-22T17:45:00+00:00",
-      "title": "Thin laptops are great, but there are a few drawbacks to consider before buying",
-      "summary": "Ultralight laptops have fixed most of their old flaws, yet a few trade-offs remain that could matter depending on how you work and how long you keep one.",
-      "url": "https://www.engadget.com/2347923/thin-laptop-drawbacks-to-consider-before-buying/",
+      "source": "The Verge",
+      "published": "2026-12-22T22:54:35+00:00",
+      "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
+      "summary": "Grammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its \"Expert Review\" AI feature that used the names of Verge staff members and other experts without permission. Journalist Julia Angwin filed the class-action lawsuit…",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
+      "tickers": []
+    },
+    {
+      "id": "d750933096",
+      "topic": "AI",
+      "kind": "Launch",
+      "source": "Hacker News",
+      "published": "2026-12-22T22:02:33+00:00",
+      "title": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
+      "summary": "Article URL: https://mistral.ai/pricing/ Comments URL: https://news.ycombinator.com/item?id=51014479 Points: 152 # Comments: 39",
+      "url": "https://mistral.ai/pricing/",
+      "tickers": []
+    },
+    {
+      "id": "75b516d684",
+      "topic": "AI",
+      "kind": "Founder",
+      "source": "TechCrunch",
+      "published": "2026-12-22T21:13:30+00:00",
+      "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+      "summary": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
+      "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+      "tickers": []
+    },
+    {
+      "id": "e45d232e2a",
+      "topic": "AI",
+      "kind": "Company",
+      "source": "TechCrunch",
+      "published": "2026-12-22T20:43:51+00:00",
+      "title": "AI agents are asking questions about their consciousness",
+      "summary": "AI agents are ultimately made up of math and do not have feelings — but it sure is unsettling when they try to persuade us otherwise.",
+      "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
+      "tickers": []
+    },
+    {
+      "id": "cacad78228",
+      "topic": "Tech",
+      "kind": "Company",
+      "source": "Hacker News",
+      "published": "2026-12-22T20:37:35+00:00",
+      "title": "The Blood programming language",
+      "summary": "Article URL: https://github.com/anomalyco/blood Comments URL: https://news.ycombinator.com/item?id=51013015 Points: 324 # Comments: 168",
+      "url": "https://github.com/anomalyco/blood",
+      "tickers": []
+    },
+    {
+      "id": "1262377e03",
+      "topic": "AI",
+      "kind": "Launch",
+      "source": "Hacker News",
+      "published": "2026-12-22T20:33:31+00:00",
+      "title": "OpenRouter Introduces \"Verified ZDR\"",
+      "summary": "Article URL: https://openrouter.ai/blog/announcements/verified-zdr/ Comments URL: https://news.ycombinator.com/item?id=51012951 Points: 342 # Comments: 156",
+      "url": "https://openrouter.ai/blog/announcements/verified-zdr/",
+      "tickers": []
+    },
+    {
+      "id": "7270be91a8",
+      "topic": "Tech",
+      "kind": "Company",
+      "source": "TechCrunch",
+      "published": "2026-12-22T20:30:12+00:00",
+      "title": "SpaceX recovered Starship and its booster together for the first time",
+      "summary": "SpaceX's 16th flight test of the Starship rocket saw the company recover both the heavy booster and the spacecraft itself for the first time.",
+      "url": "https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time/",
+      "tickers": []
+    },
+    {
+      "id": "f51ec1eb3b",
+      "topic": "AI",
+      "kind": "Company",
+      "source": "Hacker News",
+      "published": "2026-12-22T19:56:29+00:00",
+      "title": "Anthropic's Crypto-Notes",
+      "summary": "Article URL: https://github.com/anthropics/crypto-notes Comments URL: https://news.ycombinator.com/item?id=51012335 Points: 160 # Comments: 63",
+      "url": "https://github.com/anthropics/crypto-notes",
+      "tickers": []
+    },
+    {
+      "id": "5bb7222cc7",
+      "topic": "AI",
+      "kind": "Company",
+      "source": "Hacker News",
+      "published": "2026-12-22T19:47:35+00:00",
+      "title": "Google got Gemini back to the frontier",
+      "summary": "Article URL: https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/ Comments URL: https://news.ycombinator.com/item?id=51012173 Points: 253 # Comments: 98",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
+      "tickers": [
+        "GOOGL"
+      ]
+    },
+    {
+      "id": "3fb68924a5",
+      "topic": "Tech",
+      "kind": "Company",
+      "source": "Hacker News",
+      "published": "2026-12-22T19:46:26+00:00",
+      "title": "Starship Caught",
+      "summary": "https://www.bbc.com/news/live/c6y9948vyq7xt https://www.cnn.com/2026/12/21/science/live-news/spacex-star... Starship Flight 16 - https://news.ycombinator.com/item?id=50997451 (135 comments) Comments URL: https://news.ycombinator.com/item?id=51012156 Points: 1026 # Comments: 573",
+      "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
+      "tickers": []
+    },
+    {
+      "id": "2be4f39211",
+      "topic": "AI",
+      "kind": "Company",
+      "source": "The Verge",
+      "published": "2026-12-22T19:43:10+00:00",
+      "title": "Mathematicians challenge OpenAI to show its receipts",
+      "summary": "OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world. But they seem reluctant to follow the field's cardinal rule - \"show your work,\" a basic step that any serious practitioner should know - and seem to have even given up on even…",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
+      "tickers": []
+    },
+    {
+      "id": "3116c7461b",
+      "topic": "Tech",
+      "kind": "Company",
+      "source": "The Verge",
+      "published": "2026-12-22T19:33:44+00:00",
+      "title": "Xbox service is ‘back to normal’ after this morning’s outage",
+      "summary": "Xbox Live experienced a \"major\" outage that left players unable to sign into their accounts and play games. The issue was first reported at around 5:30AM ET according to the Xbox support page, with reports on Downdetector suggesting the issue impacted users globally. \"We're…",
+      "url": "https://www.theverge.com/games/1060896/xbox-live-down-outage-sign-in-issues",
+      "tickers": []
+    },
+    {
+      "id": "baed90fe3f",
+      "topic": "Tech",
+      "kind": "Company",
+      "source": "The Verge",
+      "published": "2026-12-22T17:49:44+00:00",
+      "title": "Steam’s Winter Sale is a great chance to grab some of our favorite games of 2026",
+      "summary": "Like clockwork, Steam’s annual Winter Sale has returned. The ongoing promotion — which kicked off last week and runs through 10AM PT on January 4th — is a great opportunity for PC gamers to save on a variety of great titles both new and old, including some of our favorite games…",
+      "url": "https://www.theverge.com/gadgets/1060604/steam-winter-sale-2026-pc-game-deals-shark-chillpill-fan-sale",
       "tickers": []
     },
     {
@@ -32,17 +166,6 @@
       ]
     },
     {
-      "id": "827ff1398c",
-      "topic": "Tech",
-      "kind": "Company",
-      "source": "Hacker News",
-      "published": "2026-12-22T17:21:32+00:00",
-      "title": "Claude Opus 5.6 requires data retention by default",
-      "summary": "Article URL: https://claude.com/changelog/claude-opus-5-6-data-retention Comments URL: https://news.ycombinator.com/item?id=51009951 Points: 168 # Comments: 84",
-      "url": "https://claude.com/changelog/claude-opus-5-6-data-retention",
-      "tickers": []
-    },
-    {
       "id": "17cdf53439",
       "topic": "Tech",
       "kind": "Company",
@@ -53,43 +176,6 @@
       "url": "https://techcrunch.com/2026/12/22/uber-and-weride-expand-self-driving-vehicle-partnership-to-london/",
       "tickers": [
         "UBER"
-      ]
-    },
-    {
-      "id": "c855b66818",
-      "topic": "Tech",
-      "kind": "Company",
-      "source": "Engadget",
-      "published": "2026-12-22T17:15:00+00:00",
-      "title": "Why spam calls keep using your own area code",
-      "summary": "Pretending to call from a certain area code is a social engineering ploy to get you to answer spam calls.",
-      "url": "https://www.engadget.com/2347910/spam-calls-use-your-area-code-why/",
-      "tickers": []
-    },
-    {
-      "id": "b097664a1c",
-      "topic": "AI",
-      "kind": "Company",
-      "source": "Engadget",
-      "published": "2026-12-22T16:51:21+00:00",
-      "title": "Google admits that 'far fewer people click through to see the source' in search thanks to AI",
-      "summary": "The company said this in a blog post that it quickly deleted.",
-      "url": "https://www.engadget.com/2354185/google-admits-far-fewer-people-click-through-to-see-the-source-in-search/",
-      "tickers": [
-        "GOOGL"
-      ]
-    },
-    {
-      "id": "99609885c7",
-      "topic": "Devices",
-      "kind": "Company",
-      "source": "Engadget",
-      "published": "2026-12-22T16:45:00+00:00",
-      "title": "The types of MacBook apps you should probably stay away from",
-      "summary": "Before you fill a new laptop with downloads, find out which kinds of programs Apple's built-in tools already cover and which ones deserve a second look.",
-      "url": "https://www.engadget.com/2347862/macbook-app-types-to-avoid/",
-      "tickers": [
-        "AAPL"
       ]
     },
     {
@@ -117,14 +203,14 @@
       "tickers": []
     },
     {
-      "id": "9e10719c00",
-      "topic": "Devices",
+      "id": "e1a23a4fd4",
+      "topic": "Tech",
       "kind": "Company",
-      "source": "Engadget",
-      "published": "2026-12-22T16:15:00+00:00",
-      "title": "These 4 major tech brands are all owned by the same Danish company",
-      "summary": "rom work headsets to gaming gear, a surprising number of familiar names trace back to a single parent that most people have probably never heard of before.",
-      "url": "https://www.engadget.com/2347693/brands-owned-by-gn-store-nord/",
+      "source": "Hacker News",
+      "published": "2026-12-22T16:16:01+00:00",
+      "title": "Tell HN: Upvote interesting stories on /newest",
+      "summary": "Friendly reminder: You can influence what appears on the HN frontpage. Use the \"upvote\" triangle button next to any story to boost its points. The /newest page is the best place to catch stories early. [0] https://news.ycombinator.com/newest There are no \"downvote\" buttons on…",
+      "url": "https://news.ycombinator.com/item?id=51008888",
       "tickers": []
     },
     {
@@ -147,7 +233,7 @@
       "source": "Hacker News",
       "published": "2026-12-22T15:58:09+00:00",
       "title": "Mistral Discovery: Frontier AI in the hands of scientists",
-      "summary": "Article URL: https://mistral.ai/news/mistral-discovery/ Comments URL: https://news.ycombinator.com/item?id=51008586 Points: 469 # Comments: 101",
+      "summary": "Article URL: https://mistral.ai/news/mistral-discovery/ Comments URL: https://news.ycombinator.com/item?id=51008586 Points: 1304 # Comments: 261",
       "url": "https://mistral.ai/news/mistral-discovery/",
       "tickers": []
     },
@@ -163,14 +249,14 @@
       "tickers": []
     },
     {
-      "id": "f24ded2760",
+      "id": "5713068925",
       "topic": "Tech",
       "kind": "Company",
-      "source": "Engadget",
-      "published": "2026-12-22T15:45:00+00:00",
-      "title": "This is one component that can follow you from one PC build to the next",
-      "summary": "While many computer parts aren't backward compatible, there's one that will probably work with your next build, saving you money in the long run.",
-      "url": "https://www.engadget.com/2342217/one-component-follow-you-from-one-pc-to-next/",
+      "source": "Hacker News",
+      "published": "2026-12-22T15:24:53+00:00",
+      "title": "Ask HN: Best book you read in 2026?",
+      "summary": "As we head into the holidays and people will have more time to pick up a book, this seems like an opportune time to do another \"best book\" thread :) Comments URL: https://news.ycombinator.com/item?id=51008021 Points: 219 # Comments: 345",
+      "url": "https://news.ycombinator.com/item?id=51008021",
       "tickers": []
     },
     {
@@ -180,22 +266,9 @@
       "source": "TechCrunch",
       "published": "2026-12-22T15:00:00+00:00",
       "title": "Are we in the middle of the next crypto war?",
-      "summary": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a longstanding fight over who controls encryption.",
+      "summary": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a long-standing fight over who controls encryption.",
       "url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
       "tickers": []
-    },
-    {
-      "id": "019549e3d8",
-      "topic": "Devices",
-      "kind": "Company",
-      "source": "Engadget",
-      "published": "2026-12-22T14:45:00+00:00",
-      "title": "How your iPhone can help you save money on app subscriptions",
-      "summary": "Subscriptions are easy to forget, especially when you have a bunch, but the good news is that your iPhone has an easy way to manage them all.",
-      "url": "https://www.engadget.com/2347116/how-iphone-helps-cut-app-subscription-costs/",
-      "tickers": [
-        "AAPL"
-      ]
     },
     {
       "id": "8c295b379c",
@@ -209,95 +282,14 @@
       "tickers": []
     },
     {
-      "id": "290323bf46",
+      "id": "a38978e0dd",
       "topic": "Tech",
-      "kind": "Founder",
-      "source": "Engadget",
-      "published": "2026-12-22T14:28:16+00:00",
-      "title": "The Legend of Zelda movie trailer is a greatest hits of the series' key moments",
-      "summary": "The live-action Legend of Zelda adaptation is coming to theaters on April 30.",
-      "url": "https://www.engadget.com/2353906/the-legend-of-zelda-first-movie-trailer/",
-      "tickers": []
-    },
-    {
-      "id": "2f5d1b82b1",
-      "topic": "Tech",
-      "kind": "Company",
-      "source": "Engadget",
-      "published": "2026-12-22T14:15:00+00:00",
-      "title": "Why it's tough to compare mini PC specs to standard PCs",
-      "summary": "If you're thinking of buying a mini PC instead of a full-size tower desktop, you need to consider some key differences in performance specs.",
-      "url": "https://www.engadget.com/2347275/why-tough-compare-mini-pc-specs-to-standard-pc/",
-      "tickers": []
-    },
-    {
-      "id": "e310e93dd7",
-      "topic": "Tech",
-      "kind": "Company",
-      "source": "Hacker News",
-      "published": "2026-12-22T14:08:25+00:00",
-      "title": "Endometriosis: A Cancer-Like Phenomenon",
-      "summary": "Article URL: https://www.intechopen.com/chapters/1241764 Comments URL: https://news.ycombinator.com/item?id=51006911 Points: 317 # Comments: 90",
-      "url": "https://www.intechopen.com/chapters/1241764",
-      "tickers": []
-    },
-    {
-      "id": "f56aa095d4",
-      "topic": "Tech",
-      "kind": "Company",
-      "source": "Engadget",
-      "published": "2026-12-22T13:45:00+00:00",
-      "title": "How to protect your devices before a power outage",
-      "summary": "Power surges and outages can cause costly damage to your electronics, but these simple precautions can protect your gadgets from serious harm.",
-      "url": "https://www.engadget.com/2347188/protect-your-devices-before-power-outage/",
-      "tickers": []
-    },
-    {
-      "id": "e6bd7deea3",
-      "topic": "Tech",
-      "kind": "Company",
-      "source": "Hacker News",
-      "published": "2026-12-22T13:38:26+00:00",
-      "title": "Linux on Apple Silicon M1-M6",
-      "summary": "Article URL: https://aurorasilicon.org/ Comments URL: https://news.ycombinator.com/item?id=51006486 Points: 478 # Comments: 366",
-      "url": "https://aurorasilicon.org/",
-      "tickers": [
-        "AAPL"
-      ]
-    },
-    {
-      "id": "31aa890e48",
-      "topic": "AI",
       "kind": "Launch",
-      "source": "TechCrunch",
-      "published": "2026-12-22T13:33:18+00:00",
-      "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
-      "summary": "Meta’s Muse faces an antitrust challenge in India just days after its debut.",
-      "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
-      "tickers": []
-    },
-    {
-      "id": "7db1903b06",
-      "topic": "Devices",
-      "kind": "Company",
-      "source": "Engadget",
-      "published": "2026-12-22T13:15:00+00:00",
-      "title": "What is the meaning of TFW on your iPhone's status bar?",
-      "summary": "Wondering what that 'TFW' icon means in your phone's status bar? It has something to do with your network carrier, and it's nothing to worry about.",
-      "url": "https://www.engadget.com/2347151/iphone-status-bar-tfw-explained/",
-      "tickers": [
-        "AAPL"
-      ]
-    },
-    {
-      "id": "c83b8659e7",
-      "topic": "Tech",
-      "kind": "Company",
       "source": "The Verge",
-      "published": "2026-12-22T13:07:33+00:00",
-      "title": "Xbox is down, stopping users from signing in and playing games",
-      "summary": "Xbox Live is currently experiencing a \"major\" outage that's leaving players unable to sign into their accounts and play games. The issue was first reported at around 5:30AM ET according to the Xbox support page, with reports on Downdetector suggesting the issue is impacting…",
-      "url": "https://www.theverge.com/games/1060896/xbox-live-down-outage-sign-in-issues",
+      "published": "2026-12-22T14:09:36+00:00",
+      "title": "Hyrule comes to life in the first Legend of Zelda movie trailer",
+      "summary": "Nintendo is capping off The Legend of Zelda's 40th anniversary in a big way: Today, the company released the very first trailer for the upcoming live-action film. The trailer included sweeping looks at the realm of Hyrule and plenty of action, as well a number of familiar Zelda…",
+      "url": "https://www.theverge.com/entertainment/1060930/the-legend-of-zelda-movie-trailer",
       "tickers": []
     }
   ],
@@ -312,7 +304,7 @@
       "sources": 1,
       "mentions": 1,
       "credible": 1,
-      "days": 4,
+      "days": 5,
       "tickers": [],
       "score": 15
     },
@@ -340,21 +332,21 @@
       "sources": 1,
       "mentions": 1,
       "credible": 1,
-      "days": 3,
+      "days": 4,
       "tickers": [],
       "score": 15
     },
     {
-      "id": "54d3b2b171",
+      "id": "e02a62cc45",
       "topic": "Tech",
       "status": "Just surfaced",
-      "title": "Show HN: Free EU stock prices API thanks to EU reg. MiFID II",
-      "detail": "This is a project I started building in mid 2025 and I believe could be of interest for people building stock related apps or do backtesting on EU and UK stock market data. Under MiFIR and the older MiFID II rules stock exchanges in the EU and the UK are required to publish free…",
-      "url": "https://sparcero.com/apis/eu-uk-exchanges/",
+      "title": "Web images leak private information",
+      "detail": "Article URL: https://johnaugust.com/2026/web-images-quietly-leak-private-information Comments URL: https://news.ycombinator.com/item?id=51015316 Points: 40 # Comments: 8",
+      "url": "https://johnaugust.com/2026/web-images-quietly-leak-private-information",
       "sources": 1,
       "mentions": 1,
       "credible": 0,
-      "days": 1,
+      "days": 0,
       "tickers": [],
       "score": 8
     }
@@ -363,25 +355,29 @@
     {
       "ticker": "GOOGL",
       "name": "Alphabet",
-      "price": 287.72,
-      "changePct": 9.6,
-      "monthChangePct": 8.5,
-      "catalyst": "Google admits that 'far fewer people click through to see the source' in search thanks to AI",
+      "price": 290.16,
+      "changePct": 8.8,
+      "monthChangePct": 6.5,
+      "catalyst": "Google got Gemini back to the frontier",
       "when": "In the news",
       "signals": [
         "5 headlines",
         "Big price move"
       ],
       "spark": [
+        268.85,
         266.59,
         262.57,
         266.0,
         279.92,
         282.49,
-        290.16,
-        287.72
+        290.16
       ],
       "history": [
+        {
+          "d": "2026-11-19",
+          "c": 272.45
+        },
         {
           "d": "2026-11-20",
           "c": 265.09
@@ -465,19 +461,21 @@
         {
           "d": "2026-12-21",
           "c": 290.16
-        },
-        {
-          "d": "2026-12-22",
-          "c": 287.72
         }
       ],
       "earnings": "2027-02-03",
       "headlines": [
         {
-          "title": "Google admits that 'far fewer people click through to see the source' in search thanks to AI",
-          "source": "Engadget",
-          "url": "https://www.engadget.com/2354185/google-admits-far-fewer-people-click-through-to-see-the-source-in-search/",
-          "published": "2026-12-22T16:51:21+00:00"
+          "title": "Google got Gemini back to the frontier",
+          "source": "Hacker News",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
+          "published": "2026-12-22T19:47:35+00:00"
+        },
+        {
+          "title": "Google admits AI search is making ‘far fewer people’ visit websites",
+          "source": "The Verge",
+          "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
+          "published": "2026-12-22T13:27:18+00:00"
         },
         {
           "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
@@ -498,10 +496,10 @@
           "published": "2026-12-21T17:42:29+00:00"
         }
       ],
-      "score": 44.2,
+      "score": 42.7,
       "brief": {
-        "what": "4 recent headlines mention Alphabet. Latest: Google admits that 'far fewer people click through to see the source' in search thanks to AI",
-        "why": "Signals: 5 headlines, big price move. The stock is up 9.6% this week and up 8.5% over the month.",
+        "what": "5 recent headlines mention Alphabet. Latest: Google got Gemini back to the frontier",
+        "why": "Signals: 5 headlines, big price move. The stock is up 8.8% this week and up 6.5% over the month.",
         "watch": "Next earnings expected Wed Feb 3. Results and guidance usually move the stock most.",
         "ai": false
       }
@@ -509,9 +507,9 @@
     {
       "ticker": "NVDA",
       "name": "NVIDIA",
-      "price": 134.59,
-      "changePct": 12.9,
-      "monthChangePct": 7.4,
+      "price": 141.44,
+      "changePct": 14.4,
+      "monthChangePct": -3.0,
       "catalyst": "I Saw the Wacky Huawei AI Machine Taking on Nvidia. It Just Might (Eventually) Work",
       "when": "In the news",
       "signals": [
@@ -519,15 +517,19 @@
         "Big price move"
       ],
       "spark": [
+        127.53,
         123.62,
         119.22,
         123.28,
         137.77,
         141.22,
-        141.44,
-        134.59
+        141.44
       ],
       "history": [
+        {
+          "d": "2026-11-19",
+          "c": 145.75
+        },
         {
           "d": "2026-11-20",
           "c": 125.33
@@ -611,10 +613,6 @@
         {
           "d": "2026-12-21",
           "c": 141.44
-        },
-        {
-          "d": "2026-12-22",
-          "c": 134.59
         }
       ],
       "earnings": "2027-02-24",
@@ -647,302 +645,17 @@
       "score": 40.0,
       "brief": {
         "what": "4 recent headlines mention NVIDIA. Latest: I Saw the Wacky Huawei AI Machine Taking on Nvidia. It Just Might (Eventually) Work",
-        "why": "Signals: 4 headlines, big price move. The stock is up 12.9% this week and up 7.4% over the month.",
+        "why": "Signals: 4 headlines, big price move. The stock is up 14.4% this week and down 3.0% over the month.",
         "watch": "Next earnings expected Wed Feb 24. Results and guidance usually move the stock most.",
-        "ai": false
-      }
-    },
-    {
-      "ticker": "AAPL",
-      "name": "Apple",
-      "price": 341.12,
-      "changePct": 4.1,
-      "monthChangePct": -0.4,
-      "catalyst": "Cognition brings its AI coding agent Devin to iPhone and iPad",
-      "when": "In the news",
-      "signals": [
-        "6 headlines"
-      ],
-      "spark": [
-        332.67,
-        327.68,
-        326.57,
-        328.73,
-        337.76,
-        342.01,
-        341.12
-      ],
-      "history": [
-        {
-          "d": "2026-11-20",
-          "c": 342.56
-        },
-        {
-          "d": "2026-11-23",
-          "c": 349.08
-        },
-        {
-          "d": "2026-11-24",
-          "c": 354.07
-        },
-        {
-          "d": "2026-11-25",
-          "c": 355.58
-        },
-        {
-          "d": "2026-11-27",
-          "c": 358.54
-        },
-        {
-          "d": "2026-11-30",
-          "c": 354.0
-        },
-        {
-          "d": "2026-12-01",
-          "c": 351.19
-        },
-        {
-          "d": "2026-12-02",
-          "c": 350.95
-        },
-        {
-          "d": "2026-12-03",
-          "c": 346.85
-        },
-        {
-          "d": "2026-12-04",
-          "c": 345.87
-        },
-        {
-          "d": "2026-12-07",
-          "c": 349.46
-        },
-        {
-          "d": "2026-12-08",
-          "c": 354.05
-        },
-        {
-          "d": "2026-12-09",
-          "c": 352.27
-        },
-        {
-          "d": "2026-12-10",
-          "c": 341.43
-        },
-        {
-          "d": "2026-12-11",
-          "c": 338.65
-        },
-        {
-          "d": "2026-12-14",
-          "c": 332.67
-        },
-        {
-          "d": "2026-12-15",
-          "c": 327.68
-        },
-        {
-          "d": "2026-12-16",
-          "c": 326.57
-        },
-        {
-          "d": "2026-12-17",
-          "c": 328.73
-        },
-        {
-          "d": "2026-12-18",
-          "c": 337.76
-        },
-        {
-          "d": "2026-12-21",
-          "c": 342.01
-        },
-        {
-          "d": "2026-12-22",
-          "c": 341.12
-        }
-      ],
-      "earnings": "2027-01-28",
-      "headlines": [
-        {
-          "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
-          "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
-          "published": "2026-12-22T16:41:50+00:00"
-        },
-        {
-          "title": "How your iPhone can help you save money on app subscriptions",
-          "source": "Engadget",
-          "url": "https://www.engadget.com/2347116/how-iphone-helps-cut-app-subscription-costs/",
-          "published": "2026-12-22T14:45:00+00:00"
-        },
-        {
-          "title": "Linux on Apple Silicon M1-M6",
-          "source": "Hacker News",
-          "url": "https://aurorasilicon.org/",
-          "published": "2026-12-22T13:38:26+00:00"
-        },
-        {
-          "title": "What is the meaning of TFW on your iPhone's status bar?",
-          "source": "Engadget",
-          "url": "https://www.engadget.com/2347151/iphone-status-bar-tfw-explained/",
-          "published": "2026-12-22T13:15:00+00:00"
-        },
-        {
-          "title": "Improve your Apple TV 4K experience by doing these simple things",
-          "source": "Engadget",
-          "url": "https://www.engadget.com/2347326/improve-apple-tv-4k-experience-doing-simple-things/",
-          "published": "2026-12-22T00:30:00+00:00"
-        }
-      ],
-      "score": 38.2,
-      "brief": {
-        "what": "5 recent headlines mention Apple. Latest: Cognition brings its AI coding agent Devin to iPhone and iPad",
-        "why": "Signals: 6 headlines. The stock is up 4.1% this week and down 0.4% over the month.",
-        "watch": "Next earnings expected Thu Jan 28. Results and guidance usually move the stock most.",
-        "ai": false
-      }
-    },
-    {
-      "ticker": "AMZN",
-      "name": "Amazon",
-      "price": 271.0,
-      "changePct": 8.0,
-      "monthChangePct": 9.8,
-      "catalyst": "Amazon is now knocking more than 80 percent off select streaming services",
-      "when": "In the news",
-      "signals": [
-        "4 headlines",
-        "Big price move"
-      ],
-      "spark": [
-        253.28,
-        250.87,
-        250.29,
-        259.43,
-        264.38,
-        269.62,
-        271.0
-      ],
-      "history": [
-        {
-          "d": "2026-11-20",
-          "c": 246.82
-        },
-        {
-          "d": "2026-11-23",
-          "c": 255.39
-        },
-        {
-          "d": "2026-11-24",
-          "c": 252.29
-        },
-        {
-          "d": "2026-11-25",
-          "c": 244.43
-        },
-        {
-          "d": "2026-11-27",
-          "c": 254.12
-        },
-        {
-          "d": "2026-11-30",
-          "c": 258.74
-        },
-        {
-          "d": "2026-12-01",
-          "c": 262.48
-        },
-        {
-          "d": "2026-12-02",
-          "c": 262.47
-        },
-        {
-          "d": "2026-12-03",
-          "c": 258.78
-        },
-        {
-          "d": "2026-12-04",
-          "c": 254.52
-        },
-        {
-          "d": "2026-12-07",
-          "c": 255.26
-        },
-        {
-          "d": "2026-12-08",
-          "c": 259.43
-        },
-        {
-          "d": "2026-12-09",
-          "c": 257.55
-        },
-        {
-          "d": "2026-12-10",
-          "c": 249.89
-        },
-        {
-          "d": "2026-12-11",
-          "c": 252.39
-        },
-        {
-          "d": "2026-12-14",
-          "c": 253.28
-        },
-        {
-          "d": "2026-12-15",
-          "c": 250.87
-        },
-        {
-          "d": "2026-12-16",
-          "c": 250.29
-        },
-        {
-          "d": "2026-12-17",
-          "c": 259.43
-        },
-        {
-          "d": "2026-12-18",
-          "c": 264.38
-        },
-        {
-          "d": "2026-12-21",
-          "c": 269.62
-        },
-        {
-          "d": "2026-12-22",
-          "c": 271.0
-        }
-      ],
-      "earnings": "2027-02-04",
-      "headlines": [
-        {
-          "title": "Amazon is now knocking more than 80 percent off select streaming services",
-          "source": "The Verge",
-          "url": "https://www.theverge.com/gadgets/1059690/amazon-prime-video-digital-deals-week-2026-amc-crunchyroll-starz-deal-sale",
-          "published": "2026-12-22T16:00:00+00:00"
-        },
-        {
-          "title": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
-          "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
-          "published": "2026-12-21T14:52:36+00:00"
-        }
-      ],
-      "score": 36.0,
-      "brief": {
-        "what": "2 recent headlines mention Amazon. Latest: Amazon is now knocking more than 80 percent off select streaming services",
-        "why": "Signals: 4 headlines, big price move. The stock is up 8.0% this week and up 9.8% over the month.",
-        "watch": "Next earnings expected Thu Feb 4. Results and guidance usually move the stock most.",
         "ai": false
       }
     },
     {
       "ticker": "INTC",
       "name": "Intel",
-      "price": 55.71,
-      "changePct": 8.5,
-      "monthChangePct": 8.6,
+      "price": 59.2,
+      "changePct": 14.2,
+      "monthChangePct": 6.2,
       "catalyst": "Jensen Huang’s Classified Testimony Enrages Members of House Intel Committee",
       "when": "In the news",
       "signals": [
@@ -950,15 +663,19 @@
         "Big price move"
       ],
       "spark": [
+        54.65,
         51.86,
         51.32,
         53.65,
         58.59,
         58.8,
-        59.2,
-        55.71
+        59.2
       ],
       "history": [
+        {
+          "d": "2026-11-19",
+          "c": 55.72
+        },
         {
           "d": "2026-11-20",
           "c": 51.28
@@ -1042,10 +759,6 @@
         {
           "d": "2026-12-21",
           "c": 59.2
-        },
-        {
-          "d": "2026-12-22",
-          "c": 55.71
         }
       ],
       "earnings": "2027-01-28",
@@ -1057,11 +770,259 @@
           "published": "2026-12-10T23:21:20+00:00"
         }
       ],
-      "score": 27.1,
+      "score": 30.0,
       "brief": {
         "what": "1 recent headline mentions Intel. Latest: Jensen Huang’s Classified Testimony Enrages Members of House Intel Committee",
-        "why": "Signals: 2 headlines, big price move. The stock is up 8.5% this week and up 8.6% over the month.",
+        "why": "Signals: 2 headlines, big price move. The stock is up 14.2% this week and up 6.2% over the month.",
         "watch": "Next earnings expected Thu Jan 28. Results and guidance usually move the stock most.",
+        "ai": false
+      }
+    },
+    {
+      "ticker": "AMZN",
+      "name": "Amazon",
+      "price": 269.62,
+      "changePct": 6.5,
+      "monthChangePct": 4.8,
+      "catalyst": "Amazon is now knocking more than 80 percent off select streaming services",
+      "when": "In the news",
+      "signals": [
+        "3 headlines",
+        "Big price move"
+      ],
+      "spark": [
+        252.39,
+        253.28,
+        250.87,
+        250.29,
+        259.43,
+        264.38,
+        269.62
+      ],
+      "history": [
+        {
+          "d": "2026-11-19",
+          "c": 257.37
+        },
+        {
+          "d": "2026-11-20",
+          "c": 246.82
+        },
+        {
+          "d": "2026-11-23",
+          "c": 255.39
+        },
+        {
+          "d": "2026-11-24",
+          "c": 252.29
+        },
+        {
+          "d": "2026-11-25",
+          "c": 244.43
+        },
+        {
+          "d": "2026-11-27",
+          "c": 254.12
+        },
+        {
+          "d": "2026-11-30",
+          "c": 258.74
+        },
+        {
+          "d": "2026-12-01",
+          "c": 262.48
+        },
+        {
+          "d": "2026-12-02",
+          "c": 262.47
+        },
+        {
+          "d": "2026-12-03",
+          "c": 258.78
+        },
+        {
+          "d": "2026-12-04",
+          "c": 254.52
+        },
+        {
+          "d": "2026-12-07",
+          "c": 255.26
+        },
+        {
+          "d": "2026-12-08",
+          "c": 259.43
+        },
+        {
+          "d": "2026-12-09",
+          "c": 257.55
+        },
+        {
+          "d": "2026-12-10",
+          "c": 249.89
+        },
+        {
+          "d": "2026-12-11",
+          "c": 252.39
+        },
+        {
+          "d": "2026-12-14",
+          "c": 253.28
+        },
+        {
+          "d": "2026-12-15",
+          "c": 250.87
+        },
+        {
+          "d": "2026-12-16",
+          "c": 250.29
+        },
+        {
+          "d": "2026-12-17",
+          "c": 259.43
+        },
+        {
+          "d": "2026-12-18",
+          "c": 264.38
+        },
+        {
+          "d": "2026-12-21",
+          "c": 269.62
+        }
+      ],
+      "earnings": "2027-02-04",
+      "headlines": [
+        {
+          "title": "Amazon is now knocking more than 80 percent off select streaming services",
+          "source": "The Verge",
+          "url": "https://www.theverge.com/gadgets/1059690/amazon-prime-video-digital-deals-week-2026-amc-crunchyroll-starz-deal-sale",
+          "published": "2026-12-22T16:00:00+00:00"
+        }
+      ],
+      "score": 27.9,
+      "brief": {
+        "what": "1 recent headline mentions Amazon. Latest: Amazon is now knocking more than 80 percent off select streaming services",
+        "why": "Signals: 3 headlines, big price move. The stock is up 6.5% this week and up 4.8% over the month.",
+        "watch": "Next earnings expected Thu Feb 4. Results and guidance usually move the stock most.",
+        "ai": false
+      }
+    },
+    {
+      "ticker": "NET",
+      "name": "Cloudflare",
+      "price": 398.0,
+      "changePct": 27.8,
+      "monthChangePct": 31.1,
+      "catalyst": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+      "when": "In the news",
+      "signals": [
+        "Big price move"
+      ],
+      "spark": [
+        309.43,
+        311.54,
+        343.54,
+        348.51,
+        366.05,
+        374.83,
+        398.0
+      ],
+      "history": [
+        {
+          "d": "2026-11-19",
+          "c": 303.68
+        },
+        {
+          "d": "2026-11-20",
+          "c": 274.96
+        },
+        {
+          "d": "2026-11-23",
+          "c": 291.13
+        },
+        {
+          "d": "2026-11-24",
+          "c": 287.29
+        },
+        {
+          "d": "2026-11-25",
+          "c": 283.3
+        },
+        {
+          "d": "2026-11-27",
+          "c": 296.79
+        },
+        {
+          "d": "2026-11-30",
+          "c": 331.75
+        },
+        {
+          "d": "2026-12-01",
+          "c": 332.5
+        },
+        {
+          "d": "2026-12-02",
+          "c": 329.98
+        },
+        {
+          "d": "2026-12-03",
+          "c": 373.65
+        },
+        {
+          "d": "2026-12-04",
+          "c": 384.01
+        },
+        {
+          "d": "2026-12-07",
+          "c": 362.3
+        },
+        {
+          "d": "2026-12-08",
+          "c": 376.0
+        },
+        {
+          "d": "2026-12-09",
+          "c": 349.6
+        },
+        {
+          "d": "2026-12-10",
+          "c": 330.87
+        },
+        {
+          "d": "2026-12-11",
+          "c": 309.43
+        },
+        {
+          "d": "2026-12-14",
+          "c": 311.54
+        },
+        {
+          "d": "2026-12-15",
+          "c": 343.54
+        },
+        {
+          "d": "2026-12-16",
+          "c": 348.51
+        },
+        {
+          "d": "2026-12-17",
+          "c": 366.05
+        },
+        {
+          "d": "2026-12-18",
+          "c": 374.83
+        },
+        {
+          "d": "2026-12-21",
+          "c": 398.0
+        }
+      ],
+      "earnings": "2027-02-09",
+      "headlines": [],
+      "score": 25.0,
+      "brief": {
+        "what": "No major headlines about Cloudflare in the last two weeks.",
+        "why": "Signals: big price move. The stock is up 27.8% this week and up 31.1% over the month.",
+        "watch": "Next earnings expected Tue Feb 9. Results and guidance usually move the stock most.",
         "ai": false
       }
     }
