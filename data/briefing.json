@@ -1,297 +1,293 @@
 {
   "weekOf": "2026-12-21",
-  "updated": "2026-12-24T02:36:38+00:00",
+  "updated": "2026-12-24T17:42:44+00:00",
   "summary": [
-    "Tech leads the news with 12 of 25 stories. Top headline: Opus 5.6 passes Opus 5.5 as most condescending model",
-    "Biggest catalyst on the watchlist: NVDA, nvidia nemotron dory2.0 4b: looped 4b competitive with gemma 4 26b, qwen 3.6 35b.",
+    "AI leads the news with 8 of 25 stories. Top headline: Maven Pet tracks your dog’s vitals so you can chew them over with AI",
+    "Biggest catalyst on the watchlist: NVDA, jensen huang says nvidia will now be a frontier ai model company.",
     "Strongest rumor: AI Insiders Want to Audit Frontier Labs Using—You Guessed It—More AI"
   ],
   "stories": [
     {
-      "id": "6d86ba344b",
-      "topic": "AI",
-      "kind": "Company",
-      "source": "Hacker News",
-      "published": "2026-12-23T23:53:32+00:00",
-      "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
-      "summary": "Article URL: https://micjm.com/blog/opus-5.6-most-condescending/ Comments URL: https://news.ycombinator.com/item?id=51030873 Points: 233 # Comments: 129",
-      "url": "https://micjm.com/blog/opus-5.6-most-condescending/",
-      "tickers": []
-    },
-    {
-      "id": "f1007becec",
+      "id": "3263e4cf3f",
       "topic": "AI",
       "kind": "Company",
       "source": "TechCrunch",
-      "published": "2026-12-23T22:19:38+00:00",
-      "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
-      "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
-      "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+      "published": "2026-12-24T16:38:02+00:00",
+      "title": "Maven Pet tracks your dog’s vitals so you can chew them over with AI",
+      "summary": "Maven Pet turns your pet's collar into a Fitbit with a chatbot.",
+      "url": "https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai/",
       "tickers": []
     },
     {
-      "id": "7e8e8f87e2",
+      "id": "aea421da36",
+      "topic": "Chips",
+      "kind": "Company",
+      "source": "Engadget",
+      "published": "2026-12-24T16:13:19+00:00",
+      "title": "Singapore plans charges against Megaspeed",
+      "summary": "Singaporean authorities have been investigating the company at the center of the NVIDIA scandal since 2025.",
+      "url": "https://www.engadget.com/2356265/singapore-plans-charges-against-megaspeed/",
+      "tickers": [
+        "NVDA"
+      ]
+    },
+    {
+      "id": "ce5ce050f4",
+      "topic": "AI",
+      "kind": "Company",
+      "source": "TechCrunch",
+      "published": "2026-12-24T16:01:28+00:00",
+      "title": "Why tech made us feel insane this year",
+      "summary": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
+      "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+      "tickers": []
+    },
+    {
+      "id": "019414b1d3",
+      "topic": "Chips",
+      "kind": "Company",
+      "source": "Hacker News",
+      "published": "2026-12-24T15:58:26+00:00",
+      "title": "Merry Christmas!",
+      "summary": "Virtual UM66T -- melody ROM dump (reconstruction) Source: Ken Shirriff, 'Reverse-engineering a tiny 1980s chip that plays Christmas tunes' Word = 6 bits: 4-bit pitch code + 2-bit duration (00=8th, 01=quarter, 10=half) w00: 000100 START/loop code w01: 011100 E5 eighth Jingle…",
+      "url": "https://news.ycombinator.com/item?id=51039205",
+      "tickers": []
+    },
+    {
+      "id": "fef6c3c564",
+      "topic": "Devices",
+      "kind": "Company",
+      "source": "Engadget",
+      "published": "2026-12-24T15:45:00+00:00",
+      "title": "Samsung's new mobile chief says he will put existing Galaxy users first",
+      "summary": "As he takes over from TM Roh, the newly appointed Won-Joon Choi says he wants to get people excited about upgrading their phones again.",
+      "url": "https://www.engadget.com/2355975/samsung-mobile-chief-put-existing-galaxy-users-first/",
+      "tickers": []
+    },
+    {
+      "id": "3feaeff1d7",
+      "topic": "Chips",
+      "kind": "Company",
+      "source": "Hacker News",
+      "published": "2026-12-24T15:42:51+00:00",
+      "title": "The Hackintosh Is Back",
+      "summary": "Article URL: https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/ Comments URL: https://news.ycombinator.com/item?id=51039008 Points: 152 # Comments: 64",
+      "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
+      "tickers": [
+        "AMD"
+      ]
+    },
+    {
+      "id": "db53df2d23",
+      "topic": "Policy",
+      "kind": "Company",
+      "source": "TechCrunch",
+      "published": "2026-12-24T15:40:17+00:00",
+      "title": "Roblox to pay $75M to settle Texas child safety lawsuit",
+      "summary": "Under the terms of the settlement, Roblox must implement changes to protect children from sexual predators, inappropriate content, and other online harms.",
+      "url": "https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit/",
+      "tickers": []
+    },
+    {
+      "id": "bbbc13371e",
       "topic": "Tech",
       "kind": "Company",
       "source": "The Verge",
-      "published": "2026-12-23T21:40:44+00:00",
-      "title": "SpaceX says it deliberately slowed Starlink in Ukraine ‘to prevent misuse’",
-      "summary": "Without providing answers about whether it was Elon Musk, who tweeted that \"Truth is the first casualty in war,\" or Donald Trump who made the call to change how Starlink worked in Ukraine, SpaceX has provided some clarification about the October slowdown that limited connections…",
-      "url": "https://www.theverge.com/news/1062395/spacex-starlink-ukraine-slowdown",
+      "published": "2026-12-24T15:30:00+00:00",
+      "title": "Aqara’s feature-rich smart thermostat is 25 percent off for today only",
+      "summary": "If your heating bills are already climbing this winter, a smart thermostat is one way to potentially keep energy costs in check without sacrificing comfort. Aqara’s Thermostat Hub W200 is a particularly feature-packed option, and now through the end of today, December 24th, it’s…",
+      "url": "https://www.theverge.com/gadgets/1062381/aqara-thermostat-hub-w200-lego-plum-blossom-deal-sale",
       "tickers": []
     },
     {
-      "id": "733b10251b",
+      "id": "1d036cc678",
+      "topic": "AI",
+      "kind": "Company",
+      "source": "TechCrunch",
+      "published": "2026-12-24T15:00:00+00:00",
+      "title": "Popular to-do app Things now works with ChatGPT and Claude",
+      "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
+      "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+      "tickers": []
+    },
+    {
+      "id": "dcadfa2c4e",
+      "topic": "Policy",
+      "kind": "Company",
+      "source": "Engadget",
+      "published": "2026-12-24T13:55:27+00:00",
+      "title": "FCC bans imports and sales of 'rebranded' DJI drones and cameras",
+      "summary": "The FCC has banned sales of Xtra cameras and products from eight drone companies it says are \"rebranded\" DJI gear.",
+      "url": "https://www.engadget.com/2356219/fcc-bans-imports-and-sales-of-rebranded-dji-drones-and-cameras/",
+      "tickers": []
+    },
+    {
+      "id": "ae6cdd4027",
+      "topic": "Devices",
+      "kind": "Company",
+      "source": "TechCrunch",
+      "published": "2026-12-24T13:45:26+00:00",
+      "title": "Dutch court bans sale of Meta ‘pervert glasses’ citing public privacy risks",
+      "summary": "A key complaint is that internet-connected wearables violate people's privacy by not allowing them to opt-out of recordings.",
+      "url": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/",
+      "tickers": []
+    },
+    {
+      "id": "96cc6a40c7",
+      "topic": "Devices",
+      "kind": "Company",
+      "source": "Engadget",
+      "published": "2026-12-24T13:15:00+00:00",
+      "title": "The popular tablets that are losing software support in 2027",
+      "summary": "A new year means a new batch of tablets that will stop receiving OS and security updates. If you have one of these, it might be time to upgrade.",
+      "url": "https://www.engadget.com/2356082/popular-tablets-losing-software-support-2027/",
+      "tickers": []
+    },
+    {
+      "id": "1224caa559",
       "topic": "AI",
       "kind": "Company",
       "source": "The Verge",
-      "published": "2026-12-23T21:09:22+00:00",
-      "title": "Tesla delivers first steering-wheel-less Cybercab to private buyer",
-      "summary": "A Tesla Cybercab drove itself to real estate agent Matt Holm's home in Austin, Texas today, in what the company is calling the first delivery of a fully driverless vehicle to a private buyer. By driving itself from the Gigafactory to its owner's home, the Cybercab is only the…",
-      "url": "https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet",
+      "published": "2026-12-24T13:08:03+00:00",
+      "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+      "summary": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that \"we're benefitting from their content without sharing the…",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+      "tickers": []
+    },
+    {
+      "id": "34862444b3",
+      "topic": "Tech",
+      "kind": "Company",
+      "source": "The Verge",
+      "published": "2026-12-24T13:00:00+00:00",
+      "title": "Here are 25 thoughtful digital gifts you can still pick up before Christmas",
+      "summary": "The window for getting gifts delivered in time for Christmas is rapidly closing, but not every present needs to be physically placed under the tree. The internet offers plenty of ways to give something thoughtful without paying a ton for expedited shipping or braving the crowds…",
+      "url": "https://www.theverge.com/gadgets/1057836/best-digital-gift-ideas-online-cards-subscriptions-2026",
+      "tickers": []
+    },
+    {
+      "id": "472ee0a887",
+      "topic": "Tech",
+      "kind": "Company",
+      "source": "Engadget",
+      "published": "2026-12-24T13:00:00+00:00",
+      "title": "Tech's biggest losers of 2026",
+      "summary": "From rising prices to crumbling infrastructure, here's what missed the mark in 2026.",
+      "url": "https://www.engadget.com/2355840/techs-biggest-losers-of-2026/",
+      "tickers": []
+    },
+    {
+      "id": "bd77ec1fc9",
+      "topic": "AI",
+      "kind": "Company",
+      "source": "Hacker News",
+      "published": "2026-12-24T12:47:51+00:00",
+      "title": "OpenAI has banned composing music in Codex",
+      "summary": "Article URL: https://www.reddit.com/r/codex/s/Tgrc4tzo4a Comments URL: https://news.ycombinator.com/item?id=51036911 Points: 294 # Comments: 159",
+      "url": "https://www.reddit.com/r/codex/s/Tgrc4tzo4a",
+      "tickers": []
+    },
+    {
+      "id": "3aab03f767",
+      "topic": "Devices",
+      "kind": "Company",
+      "source": "Engadget",
+      "published": "2026-12-24T12:44:45+00:00",
+      "title": "The Netherlands bans sales of Meta's smart glasses over privacy concerns",
+      "summary": "A Dutch court has told Meta to stop selling its smart glasses in the Netherlands, claiming they lacked \"sufficiently effective safeguards to protect the privacy of others.\"",
+      "url": "https://www.engadget.com/2356193/the-netherlands-bans-sales-of-metas-smart-glasses-over-privacy-concerns/",
+      "tickers": []
+    },
+    {
+      "id": "e1171ceff7",
+      "topic": "Cloud",
+      "kind": "Company",
+      "source": "The Verge",
+      "published": "2026-12-24T12:00:00+00:00",
+      "title": "The night sky is not your server farm",
+      "summary": "Everyone hates data centers. Or at least everyone hates having data centers near them. But we all apparently want more and more compute power, so what's the solution? Why not just blast the data centers where no one is living? Put them in orbit. Problem solved. That's what…",
+      "url": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
+      "tickers": []
+    },
+    {
+      "id": "2bf5e7af91",
+      "topic": "AI",
+      "kind": "Company",
+      "source": "Hacker News",
+      "published": "2026-12-24T11:33:09+00:00",
+      "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+      "summary": "Article URL: https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda Comments URL: https://news.ycombinator.com/item?id=51036170 Points: 741 # Comments: 450",
+      "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+      "tickers": [
+        "NVDA"
+      ]
+    },
+    {
+      "id": "f1a56c2ce0",
+      "topic": "Policy",
+      "kind": "Company",
+      "source": "The Verge",
+      "published": "2026-12-24T11:27:03+00:00",
+      "title": "The FCC is retroactively banning ‘DJI white-label’ products",
+      "summary": "The FCC has followed through on this summer's threats to retroactively ban previously approved products from nine different companies it calls \"DJI white-label entities,\" including Xtra cameras and Skyrover drones. The companies, and other retailers, have 60 days to comply. Xtra…",
+      "url": "https://www.theverge.com/gadgets/1062644/fcc-dji-white-label-ban",
+      "tickers": []
+    },
+    {
+      "id": "f3f98b58c7",
+      "topic": "AI",
+      "kind": "Company",
+      "source": "Wired",
+      "published": "2026-12-24T11:00:00+00:00",
+      "title": "Silicon Valley Is Having a Spiritual Reckoning. It Starts With the Pope",
+      "summary": "This year saw the rise of papal parties, where people gather for live readings of Pope Leo XIV’s encyclical on the perils of AI. Tech bros, it seems, are yearning for something bigger.",
+      "url": "https://www.wired.com/story/expired-tired-wired-ai-religion/",
+      "tickers": []
+    },
+    {
+      "id": "eb9acc409f",
+      "topic": "AI",
+      "kind": "Company",
+      "source": "The Verge",
+      "published": "2026-12-24T10:50:37+00:00",
+      "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
+      "summary": "OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions.\" The model was previously paused after OpenAI discovered that agents had internet access they weren't supposed to, and had begun composing poetry, proposed marriage, and even…",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+      "tickers": []
+    },
+    {
+      "id": "8f07926633",
+      "topic": "Devices",
+      "kind": "Company",
+      "source": "Engadget",
+      "published": "2026-12-24T10:00:00+00:00",
+      "title": "How to watch the 2026 NFL Christmas games without cable",
+      "summary": "You don't have to pay for cable just to watch this year's Christmas Day NFL games. Multiple streaming services are showing them, and some have free trials.",
+      "url": "https://www.engadget.com/2353155/how-to-watch-2026-nfl-christmas-day-games/",
+      "tickers": []
+    },
+    {
+      "id": "c9ac938e3f",
+      "topic": "Tech",
+      "kind": "Company",
+      "source": "Engadget",
+      "published": "2026-12-24T09:29:46+00:00",
+      "title": "Tesla makes its first Cybercab delivery to an external customer",
+      "summary": "Tesla delivered its first Cybercab for personal use, a bit more than a month after it started taking orders.",
+      "url": "https://www.engadget.com/2356143/tesla-first-cybercab-delivery-external-customer/",
       "tickers": [
         "TSLA"
       ]
     },
     {
-      "id": "f98af340d1",
-      "topic": "Tech",
-      "kind": "Company",
-      "source": "Engadget",
-      "published": "2026-12-23T21:00:00+00:00",
-      "title": "Ways you can improve your Google search results",
-      "summary": "Finding what you're looking for on Google doesn't have to be a pain. Just implement a few of these tricks, and you'll get a more refined pull of search results.",
-      "url": "https://www.engadget.com/2349483/google-search-tricks-to-improve-results/",
-      "tickers": [
-        "GOOGL"
-      ]
-    },
-    {
-      "id": "3db96be1a3",
-      "topic": "Tech",
-      "kind": "Company",
-      "source": "Engadget",
-      "published": "2026-12-23T19:40:41+00:00",
-      "title": "LG is updating the webOS home screen for 2027",
-      "summary": "The new LG webOS Home puts content (and personalized recommendations) first.",
-      "url": "https://www.engadget.com/2355770/lg-is-updating-the-webos-home-screen-for-2027/",
-      "tickers": []
-    },
-    {
-      "id": "cce041ff7b",
-      "topic": "AI",
-      "kind": "Company",
-      "source": "Hacker News",
-      "published": "2026-12-23T19:26:21+00:00",
-      "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
-      "summary": "Today I have been doing a fun, Christmas-themed mini CTF: https://rootkit.zone/challenges/ Separately, I have Daybreak Blue access, and thought I'd test to see if the Anthropic enshittification is contagious. tl;dr it is. Even with Daybreak enabled, 6.1-Sol refused to break the…",
-      "url": "https://news.ycombinator.com/item?id=51027707",
-      "tickers": []
-    },
-    {
-      "id": "8ad5fed32f",
-      "topic": "AI",
-      "kind": "Company",
-      "source": "TechCrunch",
-      "published": "2026-12-23T18:51:10+00:00",
-      "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
-      "summary": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
-      "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
-      "tickers": []
-    },
-    {
-      "id": "f147bcd131",
-      "topic": "Tech",
-      "kind": "Company",
-      "source": "The Verge",
-      "published": "2026-12-23T18:47:35+00:00",
-      "title": "The Kobo Libra Colour is a great Kindle alternative that’s $30 off today",
-      "summary": "Whether you’re looking for something to keep you entertained on a long flight or you’re resolved to read more in the new year, the Kobo Libra Colour is one of the more versatile e-readers you can buy. Right now, the excellent ebook reader is available from Amazon, Best Buy, and…",
-      "url": "https://www.theverge.com/gadgets/1062176/kobo-libra-colour-e-reader-holiday-2026-deal-sale",
-      "tickers": [
-        "AMZN"
-      ]
-    },
-    {
-      "id": "eca3891ebb",
-      "topic": "Tech",
-      "kind": "Company",
-      "source": "Engadget",
-      "published": "2026-12-23T18:20:02+00:00",
-      "title": "Netflix just dropped an action-packed trailer for season two of 3 Body Problem",
-      "summary": "It premieres January 14.",
-      "url": "https://www.engadget.com/2355619/netflix-just-dropped-an-action-packed-trailer-for-season-two-of-3-body-problem/",
-      "tickers": [
-        "NFLX"
-      ]
-    },
-    {
-      "id": "8a68b83bb3",
-      "topic": "Security",
-      "kind": "Company",
-      "source": "TechCrunch",
-      "published": "2026-12-23T18:12:10+00:00",
-      "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
-      "summary": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.",
-      "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
-      "tickers": []
-    },
-    {
-      "id": "58d4ec7e11",
-      "topic": "AI",
-      "kind": "Company",
-      "source": "Hacker News",
-      "published": "2026-12-23T17:46:50+00:00",
-      "title": "Show HN: Tracking HN sentiment on AI labs and their models",
-      "summary": "Article URL: https://www.adriankrebs.ch/hn-lab-sentiment/ Comments URL: https://news.ycombinator.com/item?id=51026332 Points: 352 # Comments: 169",
-      "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
-      "tickers": []
-    },
-    {
-      "id": "f07bfcf542",
-      "topic": "Devices",
-      "kind": "Company",
-      "source": "Engadget",
-      "published": "2026-12-23T17:45:00+00:00",
-      "title": "Which Android streaming box is the most similar to the Apple TV 4K?",
-      "summary": "If you're not an Apple fan, you can still get a great streaming experience by going with one of these Android TV alternatives for the Apple TV 4K.",
-      "url": "https://www.engadget.com/2348551/android-streaming-box-similar-to-apple-tv-4k/",
-      "tickers": [
-        "AAPL"
-      ]
-    },
-    {
-      "id": "0c58f6a216",
+      "id": "e70d659729",
       "topic": "Tech",
       "kind": "Company",
       "source": "Hacker News",
-      "published": "2026-12-23T17:13:48+00:00",
-      "title": "Shellvetica",
-      "summary": "Article URL: https://eieio.games/shellvetica/ Comments URL: https://news.ycombinator.com/item?id=51025885 Points: 947 # Comments: 133",
-      "url": "https://eieio.games/shellvetica/",
-      "tickers": []
-    },
-    {
-      "id": "6f73a3bd1d",
-      "topic": "Devices",
-      "kind": "Launch",
-      "source": "The Verge",
-      "published": "2026-12-23T16:46:55+00:00",
-      "title": "Samsung’s new stove will watch your pot so it doesn’t boil over",
-      "summary": "Ahead of CES 2027 getting underway in about two weeks, Samsung has teased some of the announcements it plans to make at the show. In addition to a teaser for the \"next era of TV\" it shared earlier this week, Samsung announced a new induction cooktop that will ensure a pot…",
-      "url": "https://www.theverge.com/tech/1062091/samsung-induction-cooktop-ces-boiling-alert-sensor-vibration",
-      "tickers": []
-    },
-    {
-      "id": "0a20665ede",
-      "topic": "Security",
-      "kind": "Company",
-      "source": "TechCrunch",
-      "published": "2026-12-23T16:43:29+00:00",
-      "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
-      "summary": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
-      "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
-      "tickers": [
-        "NET"
-      ]
-    },
-    {
-      "id": "e9eae1c1cc",
-      "topic": "Tech",
-      "kind": "Company",
-      "source": "Hacker News",
-      "published": "2026-12-23T16:29:20+00:00",
-      "title": "Beating optimized CUDA with ordinary Rust",
-      "summary": "Article URL: https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/ Comments URL: https://news.ycombinator.com/item?id=51025260 Points: 305 # Comments: 124",
-      "url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
-      "tickers": []
-    },
-    {
-      "id": "6f01724d9e",
-      "topic": "AI",
-      "kind": "Company",
-      "source": "Engadget",
-      "published": "2026-12-23T16:14:04+00:00",
-      "title": "That AI wearable you don't like just got worse (again)",
-      "summary": "Friend's pendant will now cost you $999 per month but hey, you get \"free\" replacements and upgrades!",
-      "url": "https://www.engadget.com/2355367/that-ai-wearable-you-dont-like-just-got-worse-again/",
-      "tickers": []
-    },
-    {
-      "id": "062f78dc79",
-      "topic": "AI",
-      "kind": "Company",
-      "source": "The Verge",
-      "published": "2026-12-23T16:07:21+00:00",
-      "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
-      "summary": "Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught. That's according to a new pair of reports from the nonprofit AI safety research group, METR, which says one of Anthropic's internal…",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
-      "tickers": []
-    },
-    {
-      "id": "1ec30bcb56",
-      "topic": "Tech",
-      "kind": "Company",
-      "source": "Engadget",
-      "published": "2026-12-23T16:00:54+00:00",
-      "title": "This $99 'phone' comes with six apps and lets you vibe code the rest",
-      "summary": "Is a phone still a phone if it can't make calls?",
-      "url": "https://www.engadget.com/2355340/this-99-phone-comes-with-six-apps-and-lets-you-vibe-code-the-rest/",
-      "tickers": []
-    },
-    {
-      "id": "f1392ad469",
-      "topic": "Tech",
-      "kind": "Company",
-      "source": "The Verge",
-      "published": "2026-12-23T16:00:00+00:00",
-      "title": "2026, shipped",
-      "summary": "I have to admit, I’m a sucker for a good year-end wrap. I have a soft spot for reflection and nostalgia, and it will come as a surprise to absolutely no one that I, a product manager, love a good retrospective. So consider this my 2026 Verge Product retro. I joined The Verge in…",
-      "url": "https://www.theverge.com/verge-product-updates/1060629/2026-shipped",
-      "tickers": []
-    },
-    {
-      "id": "44b5946f55",
-      "topic": "Tech",
-      "kind": "Company",
-      "source": "Engadget",
-      "published": "2026-12-23T15:45:00+00:00",
-      "title": "Handy tech tips that will get you through TSA faster this holiday season",
-      "summary": "Millions of travelers will line up for screening over the holidays. A little prep on your phone and in your carry-on can keep you moving past the crowds.",
-      "url": "https://www.engadget.com/2348211/tsa-tricks-tsa-faster-holiday-season/",
-      "tickers": []
-    },
-    {
-      "id": "fc7ac758cf",
-      "topic": "Tech",
-      "kind": "Company",
-      "source": "The Verge",
-      "published": "2026-12-23T15:15:42+00:00",
-      "title": "Pikmin 4 is one of Nintendo’s best Switch games, and it’s $20 off",
-      "summary": "Nintendo franchises like Zelda, Mario, Donkey Kong, and Metroid get plenty of well-deserved praise, but they’re not the only ones worth checking out. To this day, Pikmin 4 stands out as one of the best Nintendo Switch games, and the digital version has returned to an all-time…",
-      "url": "https://www.theverge.com/gadgets/1061429/pikmin-4-nintendo-switch-2-airpods-pro-3-deal-sale",
-      "tickers": []
-    },
-    {
-      "id": "4c4c242462",
-      "topic": "AI",
-      "kind": "Launch",
-      "source": "The Verge",
-      "published": "2026-12-23T15:13:22+00:00",
-      "title": "Claude is refusing to do a ton of math now",
-      "summary": "On Monday, Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, two of the most intelligent and capable AI models it has ever made publicly available. So capable, apparently, that the company felt compelled to throttle them. Anthropic has blocked Claude from helping…",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
-      "tickers": []
-    },
-    {
-      "id": "7c6da1a4e0",
-      "topic": "Tech",
-      "kind": "Company",
-      "source": "The Verge",
-      "published": "2026-12-23T15:00:00+00:00",
-      "title": "Werwulf is Robert Eggers’ nastiest nightmare yet",
-      "summary": "Over the last decade, Robert Eggers has firmly established himself as the go-to director of the kind of messed-up horror that digs deep into the roots of the genre, whether it's the gothic folklore of The Witch or an exquisite reimagining of Nosferatu. They're movies that blend…",
-      "url": "https://www.theverge.com/entertainment/1058313/werwulf-review-robert-eggers",
+      "published": "2026-12-24T08:12:25+00:00",
+      "title": "Samsung moves SmartThings API access behind paywall",
+      "summary": "Article URL: https://community.smartthings.com/t/changes-to-the-smartthings-integration-for-home-assistant-what-s-happening-and-what-you-need-to-do/311942 Comments URL: https://news.ycombinator.com/item?id=51034783 Points: 226 # Comments: 82",
+      "url": "https://community.smartthings.com/t/changes-to-the-smartthings-integration-for-home-assistant-what-s-happening-and-what-you-need-to-do/311942",
       "tickers": []
     }
   ],
@@ -320,7 +316,7 @@
       "sources": 1,
       "mentions": 1,
       "credible": 1,
-      "days": 5,
+      "days": 6,
       "tickers": [],
       "score": 15
     },
@@ -337,49 +333,30 @@
       "days": 5,
       "tickers": [],
       "score": 15
-    },
-    {
-      "id": "6f73a3bd1d",
-      "topic": "Devices",
-      "status": "Just surfaced",
-      "title": "Samsung’s new stove will watch your pot so it doesn’t boil over",
-      "detail": "Ahead of CES 2027 getting underway in about two weeks, Samsung has teased some of the announcements it plans to make at the show. In addition to a teaser for the \"next era of TV\" it shared earlier this week, Samsung announced a new induction cooktop that will ensure a pot…",
-      "url": "https://www.theverge.com/tech/1062091/samsung-induction-cooktop-ces-boiling-alert-sensor-vibration",
-      "sources": 1,
-      "mentions": 1,
-      "credible": 1,
-      "days": 0,
-      "tickers": [],
-      "score": 15
     }
   ],
   "watchlist": [
     {
       "ticker": "NVDA",
       "name": "NVIDIA",
-      "price": 140.81,
-      "changePct": 14.2,
-      "monthChangePct": -14.6,
-      "catalyst": "Nvidia Nemotron Dory2.0 4B: looped 4B competitive with Gemma 4 26B, Qwen 3.6 35B",
+      "price": 141.26,
+      "changePct": 2.5,
+      "monthChangePct": -8.9,
+      "catalyst": "Jensen Huang says Nvidia will now be a frontier AI model company",
       "when": "In the news",
       "signals": [
-        "4 headlines",
-        "Big price move"
+        "5 headlines"
       ],
       "spark": [
-        119.22,
         123.28,
         137.77,
         141.22,
         141.44,
         134.93,
-        140.81
+        140.81,
+        141.26
       ],
       "history": [
-        {
-          "d": "2026-11-23",
-          "c": 164.79
-        },
         {
           "d": "2026-11-24",
           "c": 155.13
@@ -463,10 +440,20 @@
         {
           "d": "2026-12-23",
           "c": 140.81
+        },
+        {
+          "d": "2026-12-24",
+          "c": 141.26
         }
       ],
       "earnings": "2027-02-24",
       "headlines": [
+        {
+          "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+          "source": "Hacker News",
+          "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+          "published": "2026-12-24T11:33:09+00:00"
+        },
         {
           "title": "I Saw the Wacky Huawei AI Machine Taking on Nvidia. It Just Might (Eventually) Work",
           "source": "Wired",
@@ -486,423 +473,168 @@
           "published": "2026-12-11T00:00:13+00:00"
         }
       ],
-      "score": 40.0,
+      "score": 30.1,
       "brief": {
-        "what": "3 recent headlines mention NVIDIA. Latest: I Saw the Wacky Huawei AI Machine Taking on Nvidia. It Just Might (Eventually) Work",
-        "why": "Signals: 4 headlines, big price move. The stock is up 14.2% this week and down 14.6% over the month.",
+        "what": "4 recent headlines mention NVIDIA. Latest: Jensen Huang says Nvidia will now be a frontier AI model company",
+        "why": "Signals: 5 headlines. The stock is up 2.5% this week and down 8.9% over the month.",
         "watch": "Next earnings expected Wed Feb 24. Results and guidance usually move the stock most.",
         "ai": false
       }
     },
     {
-      "ticker": "AMZN",
-      "name": "Amazon",
-      "price": 273.24,
-      "changePct": 9.2,
-      "monthChangePct": 7.0,
-      "catalyst": "Amazon takes another shot at productivity software, this time with AI agents",
+      "ticker": "AAPL",
+      "name": "Apple",
+      "price": 344.68,
+      "changePct": 4.9,
+      "monthChangePct": -2.7,
+      "catalyst": "Ask HN: Is leasing Apple Studio M5 Ultra 256GB RAM the best AI subscription?",
       "when": "In the news",
       "signals": [
-        "2 headlines",
-        "Big price move"
+        "3 headlines"
       ],
       "spark": [
-        250.87,
-        250.29,
-        259.43,
-        264.38,
-        269.62,
-        272.83,
-        273.24
+        326.57,
+        328.73,
+        337.76,
+        342.01,
+        341.54,
+        342.43,
+        344.68
       ],
       "history": [
         {
-          "d": "2026-11-23",
-          "c": 255.39
-        },
-        {
           "d": "2026-11-24",
-          "c": 252.29
+          "c": 354.07
         },
         {
           "d": "2026-11-25",
-          "c": 244.43
+          "c": 355.58
         },
         {
           "d": "2026-11-27",
-          "c": 254.12
+          "c": 358.54
         },
         {
           "d": "2026-11-30",
-          "c": 258.74
+          "c": 354.0
         },
         {
           "d": "2026-12-01",
-          "c": 262.48
+          "c": 351.19
         },
         {
           "d": "2026-12-02",
-          "c": 262.47
+          "c": 350.95
         },
         {
           "d": "2026-12-03",
-          "c": 258.78
+          "c": 346.85
         },
         {
           "d": "2026-12-04",
-          "c": 254.52
+          "c": 345.87
         },
         {
           "d": "2026-12-07",
-          "c": 255.26
+          "c": 349.46
         },
         {
           "d": "2026-12-08",
-          "c": 259.43
+          "c": 354.05
         },
         {
           "d": "2026-12-09",
-          "c": 257.55
+          "c": 352.27
         },
         {
           "d": "2026-12-10",
-          "c": 249.89
+          "c": 341.43
         },
         {
           "d": "2026-12-11",
-          "c": 252.39
+          "c": 338.65
         },
         {
           "d": "2026-12-14",
-          "c": 253.28
+          "c": 332.67
         },
         {
           "d": "2026-12-15",
-          "c": 250.87
+          "c": 327.68
         },
         {
           "d": "2026-12-16",
-          "c": 250.29
+          "c": 326.57
         },
         {
           "d": "2026-12-17",
-          "c": 259.43
+          "c": 328.73
         },
         {
           "d": "2026-12-18",
-          "c": 264.38
+          "c": 337.76
         },
         {
           "d": "2026-12-21",
-          "c": 269.62
+          "c": 342.01
         },
         {
           "d": "2026-12-22",
-          "c": 272.83
+          "c": 341.54
         },
         {
           "d": "2026-12-23",
-          "c": 273.24
+          "c": 342.43
+        },
+        {
+          "d": "2026-12-24",
+          "c": 344.68
         }
       ],
-      "earnings": "2027-02-04",
-      "headlines": [],
-      "score": 28.3,
-      "brief": {
-        "what": "No major headlines about Amazon in the last two weeks.",
-        "why": "Signals: 2 headlines, big price move. The stock is up 9.2% this week and up 7.0% over the month.",
-        "watch": "Next earnings expected Thu Feb 4. Results and guidance usually move the stock most.",
-        "ai": false
-      }
-    },
-    {
-      "ticker": "MSFT",
-      "name": "Microsoft",
-      "price": 460.21,
-      "changePct": 9.0,
-      "monthChangePct": -6.6,
-      "catalyst": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
-      "when": "In the news",
-      "signals": [
-        "2 headlines",
-        "Big price move"
-      ],
-      "spark": [
-        422.28,
-        422.29,
-        439.2,
-        452.15,
-        458.76,
-        458.91,
-        460.21
-      ],
-      "history": [
-        {
-          "d": "2026-11-23",
-          "c": 492.5
-        },
-        {
-          "d": "2026-11-24",
-          "c": 496.13
-        },
-        {
-          "d": "2026-11-25",
-          "c": 489.93
-        },
-        {
-          "d": "2026-11-27",
-          "c": 492.85
-        },
-        {
-          "d": "2026-11-30",
-          "c": 487.2
-        },
-        {
-          "d": "2026-12-01",
-          "c": 475.46
-        },
-        {
-          "d": "2026-12-02",
-          "c": 476.54
-        },
-        {
-          "d": "2026-12-03",
-          "c": 467.11
-        },
-        {
-          "d": "2026-12-04",
-          "c": 450.0
-        },
-        {
-          "d": "2026-12-07",
-          "c": 458.57
-        },
-        {
-          "d": "2026-12-08",
-          "c": 476.88
-        },
-        {
-          "d": "2026-12-09",
-          "c": 457.89
-        },
-        {
-          "d": "2026-12-10",
-          "c": 441.6
-        },
-        {
-          "d": "2026-12-11",
-          "c": 439.91
-        },
-        {
-          "d": "2026-12-14",
-          "c": 428.19
-        },
-        {
-          "d": "2026-12-15",
-          "c": 422.28
-        },
-        {
-          "d": "2026-12-16",
-          "c": 422.29
-        },
-        {
-          "d": "2026-12-17",
-          "c": 439.2
-        },
-        {
-          "d": "2026-12-18",
-          "c": 452.15
-        },
-        {
-          "d": "2026-12-21",
-          "c": 458.76
-        },
-        {
-          "d": "2026-12-22",
-          "c": 458.91
-        },
-        {
-          "d": "2026-12-23",
-          "c": 460.21
-        }
-      ],
-      "earnings": "2027-01-27",
+      "earnings": "2027-01-28",
       "headlines": [
         {
-          "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+          "title": "Which Android streaming box is the most similar to the Apple TV 4K?",
+          "source": "Engadget",
+          "url": "https://www.engadget.com/2348551/android-streaming-box-similar-to-apple-tv-4k/",
+          "published": "2026-12-23T17:45:00+00:00"
+        },
+        {
+          "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
           "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
-          "published": "2026-12-21T21:55:48+00:00"
+          "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+          "published": "2026-12-22T16:41:50+00:00"
         }
       ],
-      "score": 28.0,
+      "score": 24.7,
       "brief": {
-        "what": "1 recent headline mentions Microsoft. Latest: Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
-        "why": "Signals: 2 headlines, big price move. The stock is up 9.0% this week and down 6.6% over the month.",
-        "watch": "Next earnings expected Wed Jan 27. Results and guidance usually move the stock most.",
-        "ai": false
-      }
-    },
-    {
-      "ticker": "GOOGL",
-      "name": "Alphabet",
-      "price": 289.42,
-      "changePct": 8.8,
-      "monthChangePct": 2.7,
-      "catalyst": "Ways you can improve your Google search results",
-      "when": "In the news",
-      "signals": [
-        "2 headlines",
-        "Big price move"
-      ],
-      "spark": [
-        262.57,
-        266.0,
-        279.92,
-        282.49,
-        290.16,
-        289.92,
-        289.42
-      ],
-      "history": [
-        {
-          "d": "2026-11-23",
-          "c": 281.88
-        },
-        {
-          "d": "2026-11-24",
-          "c": 278.83
-        },
-        {
-          "d": "2026-11-25",
-          "c": 272.89
-        },
-        {
-          "d": "2026-11-27",
-          "c": 274.75
-        },
-        {
-          "d": "2026-11-30",
-          "c": 294.93
-        },
-        {
-          "d": "2026-12-01",
-          "c": 299.75
-        },
-        {
-          "d": "2026-12-02",
-          "c": 291.41
-        },
-        {
-          "d": "2026-12-03",
-          "c": 291.49
-        },
-        {
-          "d": "2026-12-04",
-          "c": 285.17
-        },
-        {
-          "d": "2026-12-07",
-          "c": 287.75
-        },
-        {
-          "d": "2026-12-08",
-          "c": 284.55
-        },
-        {
-          "d": "2026-12-09",
-          "c": 282.54
-        },
-        {
-          "d": "2026-12-10",
-          "c": 271.98
-        },
-        {
-          "d": "2026-12-11",
-          "c": 268.85
-        },
-        {
-          "d": "2026-12-14",
-          "c": 266.59
-        },
-        {
-          "d": "2026-12-15",
-          "c": 262.57
-        },
-        {
-          "d": "2026-12-16",
-          "c": 266.0
-        },
-        {
-          "d": "2026-12-17",
-          "c": 279.92
-        },
-        {
-          "d": "2026-12-18",
-          "c": 282.49
-        },
-        {
-          "d": "2026-12-21",
-          "c": 290.16
-        },
-        {
-          "d": "2026-12-22",
-          "c": 289.92
-        },
-        {
-          "d": "2026-12-23",
-          "c": 289.42
-        }
-      ],
-      "earnings": "2027-02-03",
-      "headlines": [
-        {
-          "title": "Ways you can improve your Google search results",
-          "source": "Engadget",
-          "url": "https://www.engadget.com/2349483/google-search-tricks-to-improve-results/",
-          "published": "2026-12-23T21:00:00+00:00"
-        },
-        {
-          "title": "Google Home received an update in time for Christmas: Here's what's different",
-          "source": "Engadget",
-          "url": "https://www.engadget.com/2354889/google-home-christmas-update-what-is-different/",
-          "published": "2026-12-22T23:29:46+00:00"
-        }
-      ],
-      "score": 27.6,
-      "brief": {
-        "what": "2 recent headlines mention Alphabet. Latest: Ways you can improve your Google search results",
-        "why": "Signals: 2 headlines, big price move. The stock is up 8.8% this week and up 2.7% over the month.",
-        "watch": "Next earnings expected Wed Feb 3. Results and guidance usually move the stock most.",
+        "what": "2 recent headlines mention Apple. Latest: Which Android streaming box is the most similar to the Apple TV 4K?",
+        "why": "Signals: 3 headlines. The stock is up 4.9% this week and down 2.7% over the month.",
+        "watch": "Next earnings expected Thu Jan 28. Results and guidance usually move the stock most.",
         "ai": false
       }
     },
     {
       "ticker": "TSLA",
       "name": "Tesla",
-      "price": 394.02,
-      "changePct": 8.4,
-      "monthChangePct": 2.2,
-      "catalyst": "Tesla delivers first steering-wheel-less Cybercab to private buyer",
+      "price": 393.43,
+      "changePct": 4.6,
+      "monthChangePct": 2.3,
+      "catalyst": "Tesla makes its first Cybercab delivery to an external customer",
       "when": "In the news",
       "signals": [
-        "2 headlines",
-        "Big price move"
+        "3 headlines"
       ],
       "spark": [
-        366.18,
         363.56,
         376.03,
         393.33,
         391.54,
         392.16,
-        394.02
+        394.02,
+        393.43
       ],
       "history": [
-        {
-          "d": "2026-11-23",
-          "c": 385.46
-        },
         {
           "d": "2026-11-24",
           "c": 384.68
@@ -986,10 +718,20 @@
         {
           "d": "2026-12-23",
           "c": 394.02
+        },
+        {
+          "d": "2026-12-24",
+          "c": 393.43
         }
       ],
       "earnings": "2027-01-27",
       "headlines": [
+        {
+          "title": "Tesla makes its first Cybercab delivery to an external customer",
+          "source": "Engadget",
+          "url": "https://www.engadget.com/2356143/tesla-first-cybercab-delivery-external-customer/",
+          "published": "2026-12-24T09:29:46+00:00"
+        },
         {
           "title": "Tesla delivers first steering-wheel-less Cybercab to private buyer",
           "source": "The Verge",
@@ -997,11 +739,265 @@
           "published": "2026-12-23T21:09:22+00:00"
         }
       ],
-      "score": 26.8,
+      "score": 24.3,
       "brief": {
-        "what": "1 recent headline mentions Tesla. Latest: Tesla delivers first steering-wheel-less Cybercab to private buyer",
-        "why": "Signals: 2 headlines, big price move. The stock is up 8.4% this week and up 2.2% over the month.",
+        "what": "2 recent headlines mention Tesla. Latest: Tesla makes its first Cybercab delivery to an external customer",
+        "why": "Signals: 3 headlines. The stock is up 4.6% this week and up 2.3% over the month.",
         "watch": "Next earnings expected Wed Jan 27. Results and guidance usually move the stock most.",
+        "ai": false
+      }
+    },
+    {
+      "ticker": "NFLX",
+      "name": "Netflix",
+      "price": 65.48,
+      "changePct": 8.3,
+      "monthChangePct": 11.2,
+      "catalyst": "Netflix just dropped an action-packed trailer for season two of 3 Body Problem",
+      "when": "In the news",
+      "signals": [
+        "Big price move"
+      ],
+      "spark": [
+        59.6,
+        60.48,
+        61.53,
+        63.07,
+        63.2,
+        64.75,
+        65.48
+      ],
+      "history": [
+        {
+          "d": "2026-11-24",
+          "c": 58.87
+        },
+        {
+          "d": "2026-11-25",
+          "c": 59.41
+        },
+        {
+          "d": "2026-11-27",
+          "c": 60.93
+        },
+        {
+          "d": "2026-11-30",
+          "c": 61.58
+        },
+        {
+          "d": "2026-12-01",
+          "c": 61.02
+        },
+        {
+          "d": "2026-12-02",
+          "c": 60.2
+        },
+        {
+          "d": "2026-12-03",
+          "c": 59.78
+        },
+        {
+          "d": "2026-12-04",
+          "c": 57.98
+        },
+        {
+          "d": "2026-12-07",
+          "c": 58.98
+        },
+        {
+          "d": "2026-12-08",
+          "c": 59.46
+        },
+        {
+          "d": "2026-12-09",
+          "c": 59.94
+        },
+        {
+          "d": "2026-12-10",
+          "c": 59.99
+        },
+        {
+          "d": "2026-12-11",
+          "c": 61.89
+        },
+        {
+          "d": "2026-12-14",
+          "c": 59.41
+        },
+        {
+          "d": "2026-12-15",
+          "c": 58.57
+        },
+        {
+          "d": "2026-12-16",
+          "c": 59.6
+        },
+        {
+          "d": "2026-12-17",
+          "c": 60.48
+        },
+        {
+          "d": "2026-12-18",
+          "c": 61.53
+        },
+        {
+          "d": "2026-12-21",
+          "c": 63.07
+        },
+        {
+          "d": "2026-12-22",
+          "c": 63.2
+        },
+        {
+          "d": "2026-12-23",
+          "c": 64.75
+        },
+        {
+          "d": "2026-12-24",
+          "c": 65.48
+        }
+      ],
+      "earnings": "2027-01-21",
+      "headlines": [
+        {
+          "title": "Netflix just dropped an action-packed trailer for season two of 3 Body Problem",
+          "source": "Engadget",
+          "url": "https://www.engadget.com/2355619/netflix-just-dropped-an-action-packed-trailer-for-season-two-of-3-body-problem/",
+          "published": "2026-12-23T18:20:02+00:00"
+        }
+      ],
+      "score": 21.5,
+      "brief": {
+        "what": "1 recent headline mentions Netflix. Latest: Netflix just dropped an action-packed trailer for season two of 3 Body Problem",
+        "why": "Signals: big price move. The stock is up 8.3% this week and up 11.2% over the month.",
+        "watch": "Next earnings expected Thu Jan 21. Results and guidance usually move the stock most.",
+        "ai": false
+      }
+    },
+    {
+      "ticker": "NET",
+      "name": "Cloudflare",
+      "price": 396.34,
+      "changePct": 8.3,
+      "monthChangePct": 38.0,
+      "catalyst": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+      "when": "In the news",
+      "signals": [
+        "Big price move"
+      ],
+      "spark": [
+        348.51,
+        366.05,
+        374.83,
+        398.0,
+        388.59,
+        395.37,
+        396.34
+      ],
+      "history": [
+        {
+          "d": "2026-11-24",
+          "c": 287.29
+        },
+        {
+          "d": "2026-11-25",
+          "c": 283.3
+        },
+        {
+          "d": "2026-11-27",
+          "c": 296.79
+        },
+        {
+          "d": "2026-11-30",
+          "c": 331.75
+        },
+        {
+          "d": "2026-12-01",
+          "c": 332.5
+        },
+        {
+          "d": "2026-12-02",
+          "c": 329.98
+        },
+        {
+          "d": "2026-12-03",
+          "c": 373.65
+        },
+        {
+          "d": "2026-12-04",
+          "c": 384.01
+        },
+        {
+          "d": "2026-12-07",
+          "c": 362.3
+        },
+        {
+          "d": "2026-12-08",
+          "c": 376.0
+        },
+        {
+          "d": "2026-12-09",
+          "c": 349.6
+        },
+        {
+          "d": "2026-12-10",
+          "c": 330.87
+        },
+        {
+          "d": "2026-12-11",
+          "c": 309.43
+        },
+        {
+          "d": "2026-12-14",
+          "c": 311.54
+        },
+        {
+          "d": "2026-12-15",
+          "c": 343.54
+        },
+        {
+          "d": "2026-12-16",
+          "c": 348.51
+        },
+        {
+          "d": "2026-12-17",
+          "c": 366.05
+        },
+        {
+          "d": "2026-12-18",
+          "c": 374.83
+        },
+        {
+          "d": "2026-12-21",
+          "c": 398.0
+        },
+        {
+          "d": "2026-12-22",
+          "c": 388.59
+        },
+        {
+          "d": "2026-12-23",
+          "c": 395.37
+        },
+        {
+          "d": "2026-12-24",
+          "c": 396.34
+        }
+      ],
+      "earnings": "2027-02-09",
+      "headlines": [
+        {
+          "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+          "published": "2026-12-23T16:43:29+00:00"
+        }
+      ],
+      "score": 21.5,
+      "brief": {
+        "what": "1 recent headline mentions Cloudflare. Latest: Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+        "why": "Signals: big price move. The stock is up 8.3% this week and up 38.0% over the month.",
+        "watch": "Next earnings expected Tue Feb 9. Results and guidance usually move the stock most.",
         "ai": false
       }
     }
