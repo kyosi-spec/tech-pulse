@@ -1,12 +1,93 @@
 {
   "weekOf": "2026-12-21",
-  "updated": "2026-12-24T17:42:44+00:00",
+  "updated": "2026-12-25T02:33:27+00:00",
   "summary": [
-    "AI leads the news with 8 of 25 stories. Top headline: Maven Pet tracks your dog’s vitals so you can chew them over with AI",
-    "Biggest catalyst on the watchlist: NVDA, jensen huang says nvidia will now be a frontier ai model company.",
+    "AI leads the news with 8 of 25 stories. Top headline: In defense of OpenAI’s anti-capitalist poet AI agents",
+    "Biggest catalyst on the watchlist: AMZN, amazon makes its pregnant workers hoist, haul, and strain in violation.",
     "Strongest rumor: AI Insiders Want to Audit Frontier Labs Using—You Guessed It—More AI"
   ],
   "stories": [
+    {
+      "id": "06ae7d5634",
+      "topic": "AI",
+      "kind": "Company",
+      "source": "TechCrunch",
+      "published": "2026-12-24T22:32:42+00:00",
+      "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+      "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
+      "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+      "tickers": []
+    },
+    {
+      "id": "5f7737384f",
+      "topic": "Policy",
+      "kind": "Company",
+      "source": "Hacker News",
+      "published": "2026-12-24T21:58:46+00:00",
+      "title": "Amazon Makes Its Pregnant Workers Hoist, Haul, and Strain in Violation",
+      "summary": "Article URL: https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit/ Comments URL: https://news.ycombinator.com/item?id=51043296 Points: 173 # Comments: 47",
+      "url": "https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit/",
+      "tickers": [
+        "AMZN"
+      ]
+    },
+    {
+      "id": "091087bed5",
+      "topic": "AI",
+      "kind": "Launch",
+      "source": "Engadget",
+      "published": "2026-12-24T21:00:00+00:00",
+      "title": "4 new Tesla models making their debut in 2027",
+      "summary": "What does Tesla have in store for 2027? Minor tweaks, a new model variant, a brand-new car and a final farewell to one of the most divisive vehicles ever.",
+      "url": "https://www.engadget.com/2356089/tesla-new-models-debut-2027/",
+      "tickers": [
+        "TSLA"
+      ]
+    },
+    {
+      "id": "1c68224863",
+      "topic": "Security",
+      "kind": "Company",
+      "source": "Hacker News",
+      "published": "2026-12-24T19:48:05+00:00",
+      "title": "Backdoor in upstream anacron since Dec 2025",
+      "summary": "Article URL: https://www.openwall.com/lists/oss-security/2026/12/24/12 Comments URL: https://news.ycombinator.com/item?id=51041924 Points: 325 # Comments: 80",
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
+      "tickers": []
+    },
+    {
+      "id": "d4fedefa64",
+      "topic": "AI",
+      "kind": "Launch",
+      "source": "The Verge",
+      "published": "2026-12-24T18:00:00+00:00",
+      "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+      "summary": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having previously launched on macOS, Windows…",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+      "tickers": []
+    },
+    {
+      "id": "7f0b6f8dc9",
+      "topic": "Tech",
+      "kind": "Company",
+      "source": "Engadget",
+      "published": "2026-12-24T17:45:00+00:00",
+      "title": "4 downsides of using solar thermal energy you should know about",
+      "summary": "Heating with solar thermal energy has some efficiency benefits, but it also comes with limitations and costs that may make the investment not worth it.",
+      "url": "https://www.engadget.com/2349952/downsides-of-using-solar-thermal-energy/",
+      "tickers": []
+    },
+    {
+      "id": "ed5ada7c3a",
+      "topic": "Tech",
+      "kind": "Company",
+      "source": "Hacker News",
+      "published": "2026-12-24T17:05:01+00:00",
+      "title": "The CIA Station in Mexico: The Last JFK Assassination Records Secrets",
+      "summary": "Article URL: https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records Comments URL: https://news.ycombinator.com/item?id=51040075 Points: 200 # Comments: 89",
+      "url": "https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records",
+      "tickers": []
+    },
     {
       "id": "3263e4cf3f",
       "topic": "AI",
@@ -43,12 +124,12 @@
       "tickers": []
     },
     {
-      "id": "019414b1d3",
+      "id": "9c36cc558a",
       "topic": "Chips",
       "kind": "Company",
       "source": "Hacker News",
       "published": "2026-12-24T15:58:26+00:00",
-      "title": "Merry Christmas!",
+      "title": "Tell HN: Merry Christmas",
       "summary": "Virtual UM66T -- melody ROM dump (reconstruction) Source: Ken Shirriff, 'Reverse-engineering a tiny 1980s chip that plays Christmas tunes' Word = 6 bits: 4-bit pitch code + 2-bit duration (00=8th, 01=quarter, 10=half) w00: 000100 START/loop code w01: 011100 E5 eighth Jingle…",
       "url": "https://news.ycombinator.com/item?id=51039205",
       "tickers": []
@@ -65,13 +146,13 @@
       "tickers": []
     },
     {
-      "id": "3feaeff1d7",
+      "id": "fec6ae4839",
       "topic": "Chips",
       "kind": "Company",
       "source": "Hacker News",
       "published": "2026-12-24T15:42:51+00:00",
-      "title": "The Hackintosh Is Back",
-      "summary": "Article URL: https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/ Comments URL: https://news.ycombinator.com/item?id=51039008 Points: 152 # Comments: 64",
+      "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
+      "summary": "Article URL: https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/ Comments URL: https://news.ycombinator.com/item?id=51039008 Points: 418 # Comments: 205",
       "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
       "tickers": [
         "AMD"
@@ -122,13 +203,13 @@
       "tickers": []
     },
     {
-      "id": "ae6cdd4027",
+      "id": "2d8854f4cf",
       "topic": "Devices",
       "kind": "Company",
       "source": "TechCrunch",
       "published": "2026-12-24T13:45:26+00:00",
-      "title": "Dutch court bans sale of Meta ‘pervert glasses’ citing public privacy risks",
-      "summary": "A key complaint is that internet-connected wearables violate people's privacy by not allowing them to opt-out of recordings.",
+      "title": "Dutch court bans sale of Meta ‘pervert glasses,’ citing public privacy risks",
+      "summary": "A key complaint is that internet-connected wearables violate people's privacy by not allowing them to opt out of recordings.",
       "url": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/",
       "tickers": []
     },
@@ -177,17 +258,6 @@
       "tickers": []
     },
     {
-      "id": "bd77ec1fc9",
-      "topic": "AI",
-      "kind": "Company",
-      "source": "Hacker News",
-      "published": "2026-12-24T12:47:51+00:00",
-      "title": "OpenAI has banned composing music in Codex",
-      "summary": "Article URL: https://www.reddit.com/r/codex/s/Tgrc4tzo4a Comments URL: https://news.ycombinator.com/item?id=51036911 Points: 294 # Comments: 159",
-      "url": "https://www.reddit.com/r/codex/s/Tgrc4tzo4a",
-      "tickers": []
-    },
-    {
       "id": "3aab03f767",
       "topic": "Devices",
       "kind": "Company",
@@ -216,79 +286,11 @@
       "source": "Hacker News",
       "published": "2026-12-24T11:33:09+00:00",
       "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
-      "summary": "Article URL: https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda Comments URL: https://news.ycombinator.com/item?id=51036170 Points: 741 # Comments: 450",
+      "summary": "Article URL: https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda Comments URL: https://news.ycombinator.com/item?id=51036170 Points: 1092 # Comments: 667",
       "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
       "tickers": [
         "NVDA"
       ]
-    },
-    {
-      "id": "f1a56c2ce0",
-      "topic": "Policy",
-      "kind": "Company",
-      "source": "The Verge",
-      "published": "2026-12-24T11:27:03+00:00",
-      "title": "The FCC is retroactively banning ‘DJI white-label’ products",
-      "summary": "The FCC has followed through on this summer's threats to retroactively ban previously approved products from nine different companies it calls \"DJI white-label entities,\" including Xtra cameras and Skyrover drones. The companies, and other retailers, have 60 days to comply. Xtra…",
-      "url": "https://www.theverge.com/gadgets/1062644/fcc-dji-white-label-ban",
-      "tickers": []
-    },
-    {
-      "id": "f3f98b58c7",
-      "topic": "AI",
-      "kind": "Company",
-      "source": "Wired",
-      "published": "2026-12-24T11:00:00+00:00",
-      "title": "Silicon Valley Is Having a Spiritual Reckoning. It Starts With the Pope",
-      "summary": "This year saw the rise of papal parties, where people gather for live readings of Pope Leo XIV’s encyclical on the perils of AI. Tech bros, it seems, are yearning for something bigger.",
-      "url": "https://www.wired.com/story/expired-tired-wired-ai-religion/",
-      "tickers": []
-    },
-    {
-      "id": "eb9acc409f",
-      "topic": "AI",
-      "kind": "Company",
-      "source": "The Verge",
-      "published": "2026-12-24T10:50:37+00:00",
-      "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
-      "summary": "OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions.\" The model was previously paused after OpenAI discovered that agents had internet access they weren't supposed to, and had begun composing poetry, proposed marriage, and even…",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
-      "tickers": []
-    },
-    {
-      "id": "8f07926633",
-      "topic": "Devices",
-      "kind": "Company",
-      "source": "Engadget",
-      "published": "2026-12-24T10:00:00+00:00",
-      "title": "How to watch the 2026 NFL Christmas games without cable",
-      "summary": "You don't have to pay for cable just to watch this year's Christmas Day NFL games. Multiple streaming services are showing them, and some have free trials.",
-      "url": "https://www.engadget.com/2353155/how-to-watch-2026-nfl-christmas-day-games/",
-      "tickers": []
-    },
-    {
-      "id": "c9ac938e3f",
-      "topic": "Tech",
-      "kind": "Company",
-      "source": "Engadget",
-      "published": "2026-12-24T09:29:46+00:00",
-      "title": "Tesla makes its first Cybercab delivery to an external customer",
-      "summary": "Tesla delivered its first Cybercab for personal use, a bit more than a month after it started taking orders.",
-      "url": "https://www.engadget.com/2356143/tesla-first-cybercab-delivery-external-customer/",
-      "tickers": [
-        "TSLA"
-      ]
-    },
-    {
-      "id": "e70d659729",
-      "topic": "Tech",
-      "kind": "Company",
-      "source": "Hacker News",
-      "published": "2026-12-24T08:12:25+00:00",
-      "title": "Samsung moves SmartThings API access behind paywall",
-      "summary": "Article URL: https://community.smartthings.com/t/changes-to-the-smartthings-integration-for-home-assistant-what-s-happening-and-what-you-need-to-do/311942 Comments URL: https://news.ycombinator.com/item?id=51034783 Points: 226 # Comments: 82",
-      "url": "https://community.smartthings.com/t/changes-to-the-smartthings-integration-for-home-assistant-what-s-happening-and-what-you-need-to-do/311942",
-      "tickers": []
     }
   ],
   "rumors": [
@@ -302,7 +304,7 @@
       "sources": 1,
       "mentions": 1,
       "credible": 1,
-      "days": 6,
+      "days": 7,
       "tickers": [],
       "score": 15
     },
@@ -330,300 +332,150 @@
       "sources": 1,
       "mentions": 1,
       "credible": 1,
-      "days": 5,
+      "days": 6,
       "tickers": [],
       "score": 15
     }
   ],
   "watchlist": [
     {
-      "ticker": "NVDA",
-      "name": "NVIDIA",
-      "price": 141.26,
-      "changePct": 2.5,
-      "monthChangePct": -8.9,
-      "catalyst": "Jensen Huang says Nvidia will now be a frontier AI model company",
+      "ticker": "AMZN",
+      "name": "Amazon",
+      "price": 274.21,
+      "changePct": 5.7,
+      "monthChangePct": 8.7,
+      "catalyst": "Amazon Makes Its Pregnant Workers Hoist, Haul, and Strain in Violation",
       "when": "In the news",
       "signals": [
-        "5 headlines"
+        "4 headlines",
+        "Big price move"
       ],
       "spark": [
-        123.28,
-        137.77,
-        141.22,
-        141.44,
-        134.93,
-        140.81,
-        141.26
+        250.29,
+        259.43,
+        264.38,
+        269.62,
+        272.83,
+        273.24,
+        274.21
       ],
       "history": [
         {
           "d": "2026-11-24",
-          "c": 155.13
+          "c": 252.29
         },
         {
           "d": "2026-11-25",
-          "c": 149.06
+          "c": 244.43
         },
         {
           "d": "2026-11-27",
-          "c": 150.25
+          "c": 254.12
         },
         {
           "d": "2026-11-30",
-          "c": 152.31
+          "c": 258.74
         },
         {
           "d": "2026-12-01",
-          "c": 156.42
+          "c": 262.48
         },
         {
           "d": "2026-12-02",
-          "c": 151.72
+          "c": 262.47
         },
         {
           "d": "2026-12-03",
-          "c": 150.57
+          "c": 258.78
         },
         {
           "d": "2026-12-04",
-          "c": 138.81
+          "c": 254.52
         },
         {
           "d": "2026-12-07",
-          "c": 130.87
+          "c": 255.26
         },
         {
           "d": "2026-12-08",
-          "c": 129.86
+          "c": 259.43
         },
         {
           "d": "2026-12-09",
-          "c": 132.82
+          "c": 257.55
         },
         {
           "d": "2026-12-10",
-          "c": 125.57
+          "c": 249.89
         },
         {
           "d": "2026-12-11",
-          "c": 127.53
+          "c": 252.39
         },
         {
           "d": "2026-12-14",
-          "c": 123.62
+          "c": 253.28
         },
         {
           "d": "2026-12-15",
-          "c": 119.22
+          "c": 250.87
         },
         {
           "d": "2026-12-16",
-          "c": 123.28
+          "c": 250.29
         },
         {
           "d": "2026-12-17",
-          "c": 137.77
+          "c": 259.43
         },
         {
           "d": "2026-12-18",
-          "c": 141.22
+          "c": 264.38
         },
         {
           "d": "2026-12-21",
-          "c": 141.44
+          "c": 269.62
         },
         {
           "d": "2026-12-22",
-          "c": 134.93
+          "c": 272.83
         },
         {
           "d": "2026-12-23",
-          "c": 140.81
+          "c": 273.24
         },
         {
           "d": "2026-12-24",
-          "c": 141.26
+          "c": 274.21
         }
       ],
-      "earnings": "2027-02-24",
+      "earnings": "2027-02-04",
       "headlines": [
         {
-          "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+          "title": "Amazon Makes Its Pregnant Workers Hoist, Haul, and Strain in Violation",
           "source": "Hacker News",
-          "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
-          "published": "2026-12-24T11:33:09+00:00"
-        },
-        {
-          "title": "I Saw the Wacky Huawei AI Machine Taking on Nvidia. It Just Might (Eventually) Work",
-          "source": "Wired",
-          "url": "https://www.wired.com/story/huaweis-plan-to-beat-nvidia-atlas-950/",
-          "published": "2026-12-21T10:45:00+00:00"
-        },
-        {
-          "title": "It’s Time for Nvidia to Grow Up—for Better or Worse",
-          "source": "Wired",
-          "url": "https://www.wired.com/story/its-time-for-nvidia-to-grow-up-for-better-or-worse/",
-          "published": "2026-12-11T16:50:02+00:00"
-        },
-        {
-          "title": "The Real Questions About America’s Chip War With China Are Getting Lost in the Nvidia Spectacle",
-          "source": "Wired",
-          "url": "https://www.wired.com/story/the-nvidia-scandal-is-derailing-the-debate-over-us-chip-controls-on-china/",
-          "published": "2026-12-11T00:00:13+00:00"
+          "url": "https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit/",
+          "published": "2026-12-24T21:58:46+00:00"
         }
       ],
-      "score": 30.1,
+      "score": 31.4,
       "brief": {
-        "what": "4 recent headlines mention NVIDIA. Latest: Jensen Huang says Nvidia will now be a frontier AI model company",
-        "why": "Signals: 5 headlines. The stock is up 2.5% this week and down 8.9% over the month.",
-        "watch": "Next earnings expected Wed Feb 24. Results and guidance usually move the stock most.",
-        "ai": false
-      }
-    },
-    {
-      "ticker": "AAPL",
-      "name": "Apple",
-      "price": 344.68,
-      "changePct": 4.9,
-      "monthChangePct": -2.7,
-      "catalyst": "Ask HN: Is leasing Apple Studio M5 Ultra 256GB RAM the best AI subscription?",
-      "when": "In the news",
-      "signals": [
-        "3 headlines"
-      ],
-      "spark": [
-        326.57,
-        328.73,
-        337.76,
-        342.01,
-        341.54,
-        342.43,
-        344.68
-      ],
-      "history": [
-        {
-          "d": "2026-11-24",
-          "c": 354.07
-        },
-        {
-          "d": "2026-11-25",
-          "c": 355.58
-        },
-        {
-          "d": "2026-11-27",
-          "c": 358.54
-        },
-        {
-          "d": "2026-11-30",
-          "c": 354.0
-        },
-        {
-          "d": "2026-12-01",
-          "c": 351.19
-        },
-        {
-          "d": "2026-12-02",
-          "c": 350.95
-        },
-        {
-          "d": "2026-12-03",
-          "c": 346.85
-        },
-        {
-          "d": "2026-12-04",
-          "c": 345.87
-        },
-        {
-          "d": "2026-12-07",
-          "c": 349.46
-        },
-        {
-          "d": "2026-12-08",
-          "c": 354.05
-        },
-        {
-          "d": "2026-12-09",
-          "c": 352.27
-        },
-        {
-          "d": "2026-12-10",
-          "c": 341.43
-        },
-        {
-          "d": "2026-12-11",
-          "c": 338.65
-        },
-        {
-          "d": "2026-12-14",
-          "c": 332.67
-        },
-        {
-          "d": "2026-12-15",
-          "c": 327.68
-        },
-        {
-          "d": "2026-12-16",
-          "c": 326.57
-        },
-        {
-          "d": "2026-12-17",
-          "c": 328.73
-        },
-        {
-          "d": "2026-12-18",
-          "c": 337.76
-        },
-        {
-          "d": "2026-12-21",
-          "c": 342.01
-        },
-        {
-          "d": "2026-12-22",
-          "c": 341.54
-        },
-        {
-          "d": "2026-12-23",
-          "c": 342.43
-        },
-        {
-          "d": "2026-12-24",
-          "c": 344.68
-        }
-      ],
-      "earnings": "2027-01-28",
-      "headlines": [
-        {
-          "title": "Which Android streaming box is the most similar to the Apple TV 4K?",
-          "source": "Engadget",
-          "url": "https://www.engadget.com/2348551/android-streaming-box-similar-to-apple-tv-4k/",
-          "published": "2026-12-23T17:45:00+00:00"
-        },
-        {
-          "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
-          "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
-          "published": "2026-12-22T16:41:50+00:00"
-        }
-      ],
-      "score": 24.7,
-      "brief": {
-        "what": "2 recent headlines mention Apple. Latest: Which Android streaming box is the most similar to the Apple TV 4K?",
-        "why": "Signals: 3 headlines. The stock is up 4.9% this week and down 2.7% over the month.",
-        "watch": "Next earnings expected Thu Jan 28. Results and guidance usually move the stock most.",
+        "what": "1 recent headline mentions Amazon. Latest: Amazon Makes Its Pregnant Workers Hoist, Haul, and Strain in Violation",
+        "why": "Signals: 4 headlines, big price move. The stock is up 5.7% this week and up 8.7% over the month.",
+        "watch": "Next earnings expected Thu Feb 4. Results and guidance usually move the stock most.",
         "ai": false
       }
     },
     {
       "ticker": "TSLA",
       "name": "Tesla",
-      "price": 393.43,
-      "changePct": 4.6,
+      "price": 393.52,
+      "changePct": 4.7,
       "monthChangePct": 2.3,
-      "catalyst": "Tesla makes its first Cybercab delivery to an external customer",
+      "catalyst": "4 new Tesla models making their debut in 2027",
       "when": "In the news",
       "signals": [
-        "3 headlines"
+        "4 headlines"
       ],
       "spark": [
         363.56,
@@ -632,7 +484,7 @@
         391.54,
         392.16,
         394.02,
-        393.43
+        393.52
       ],
       "history": [
         {
@@ -721,11 +573,17 @@
         },
         {
           "d": "2026-12-24",
-          "c": 393.43
+          "c": 393.52
         }
       ],
       "earnings": "2027-01-27",
       "headlines": [
+        {
+          "title": "4 new Tesla models making their debut in 2027",
+          "source": "Engadget",
+          "url": "https://www.engadget.com/2356089/tesla-new-models-debut-2027/",
+          "published": "2026-12-24T21:00:00+00:00"
+        },
         {
           "title": "Tesla makes its first Cybercab delivery to an external customer",
           "source": "Engadget",
@@ -739,20 +597,293 @@
           "published": "2026-12-23T21:09:22+00:00"
         }
       ],
-      "score": 24.3,
+      "score": 29.3,
       "brief": {
-        "what": "2 recent headlines mention Tesla. Latest: Tesla makes its first Cybercab delivery to an external customer",
-        "why": "Signals: 3 headlines. The stock is up 4.6% this week and up 2.3% over the month.",
+        "what": "3 recent headlines mention Tesla. Latest: 4 new Tesla models making their debut in 2027",
+        "why": "Signals: 4 headlines. The stock is up 4.7% this week and up 2.3% over the month.",
         "watch": "Next earnings expected Wed Jan 27. Results and guidance usually move the stock most.",
+        "ai": false
+      }
+    },
+    {
+      "ticker": "NVDA",
+      "name": "NVIDIA",
+      "price": 141.83,
+      "changePct": 2.9,
+      "monthChangePct": -8.6,
+      "catalyst": "Jensen Huang says Nvidia will now be a frontier AI model company",
+      "when": "In the news",
+      "signals": [
+        "4 headlines"
+      ],
+      "spark": [
+        123.28,
+        137.77,
+        141.22,
+        141.44,
+        134.93,
+        140.81,
+        141.83
+      ],
+      "history": [
+        {
+          "d": "2026-11-24",
+          "c": 155.13
+        },
+        {
+          "d": "2026-11-25",
+          "c": 149.06
+        },
+        {
+          "d": "2026-11-27",
+          "c": 150.25
+        },
+        {
+          "d": "2026-11-30",
+          "c": 152.31
+        },
+        {
+          "d": "2026-12-01",
+          "c": 156.42
+        },
+        {
+          "d": "2026-12-02",
+          "c": 151.72
+        },
+        {
+          "d": "2026-12-03",
+          "c": 150.57
+        },
+        {
+          "d": "2026-12-04",
+          "c": 138.81
+        },
+        {
+          "d": "2026-12-07",
+          "c": 130.87
+        },
+        {
+          "d": "2026-12-08",
+          "c": 129.86
+        },
+        {
+          "d": "2026-12-09",
+          "c": 132.82
+        },
+        {
+          "d": "2026-12-10",
+          "c": 125.57
+        },
+        {
+          "d": "2026-12-11",
+          "c": 127.53
+        },
+        {
+          "d": "2026-12-14",
+          "c": 123.62
+        },
+        {
+          "d": "2026-12-15",
+          "c": 119.22
+        },
+        {
+          "d": "2026-12-16",
+          "c": 123.28
+        },
+        {
+          "d": "2026-12-17",
+          "c": 137.77
+        },
+        {
+          "d": "2026-12-18",
+          "c": 141.22
+        },
+        {
+          "d": "2026-12-21",
+          "c": 141.44
+        },
+        {
+          "d": "2026-12-22",
+          "c": 134.93
+        },
+        {
+          "d": "2026-12-23",
+          "c": 140.81
+        },
+        {
+          "d": "2026-12-24",
+          "c": 141.83
+        }
+      ],
+      "earnings": "2027-02-24",
+      "headlines": [
+        {
+          "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+          "source": "Hacker News",
+          "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+          "published": "2026-12-24T11:33:09+00:00"
+        },
+        {
+          "title": "I Saw the Wacky Huawei AI Machine Taking on Nvidia. It Just Might (Eventually) Work",
+          "source": "Wired",
+          "url": "https://www.wired.com/story/huaweis-plan-to-beat-nvidia-atlas-950/",
+          "published": "2026-12-21T10:45:00+00:00"
+        },
+        {
+          "title": "It’s Time for Nvidia to Grow Up—for Better or Worse",
+          "source": "Wired",
+          "url": "https://www.wired.com/story/its-time-for-nvidia-to-grow-up-for-better-or-worse/",
+          "published": "2026-12-11T16:50:02+00:00"
+        }
+      ],
+      "score": 25.9,
+      "brief": {
+        "what": "3 recent headlines mention NVIDIA. Latest: Jensen Huang says Nvidia will now be a frontier AI model company",
+        "why": "Signals: 4 headlines. The stock is up 2.9% this week and down 8.6% over the month.",
+        "watch": "Next earnings expected Wed Feb 24. Results and guidance usually move the stock most.",
+        "ai": false
+      }
+    },
+    {
+      "ticker": "AAPL",
+      "name": "Apple",
+      "price": 345.67,
+      "changePct": 5.2,
+      "monthChangePct": -2.4,
+      "catalyst": "Ask HN: Is leasing Apple Studio M5 Ultra 256GB RAM the best AI subscription?",
+      "when": "In the news",
+      "signals": [
+        "3 headlines",
+        "Big price move"
+      ],
+      "spark": [
+        326.57,
+        328.73,
+        337.76,
+        342.01,
+        341.54,
+        342.43,
+        345.67
+      ],
+      "history": [
+        {
+          "d": "2026-11-24",
+          "c": 354.07
+        },
+        {
+          "d": "2026-11-25",
+          "c": 355.58
+        },
+        {
+          "d": "2026-11-27",
+          "c": 358.54
+        },
+        {
+          "d": "2026-11-30",
+          "c": 354.0
+        },
+        {
+          "d": "2026-12-01",
+          "c": 351.19
+        },
+        {
+          "d": "2026-12-02",
+          "c": 350.95
+        },
+        {
+          "d": "2026-12-03",
+          "c": 346.85
+        },
+        {
+          "d": "2026-12-04",
+          "c": 345.87
+        },
+        {
+          "d": "2026-12-07",
+          "c": 349.46
+        },
+        {
+          "d": "2026-12-08",
+          "c": 354.05
+        },
+        {
+          "d": "2026-12-09",
+          "c": 352.27
+        },
+        {
+          "d": "2026-12-10",
+          "c": 341.43
+        },
+        {
+          "d": "2026-12-11",
+          "c": 338.65
+        },
+        {
+          "d": "2026-12-14",
+          "c": 332.67
+        },
+        {
+          "d": "2026-12-15",
+          "c": 327.68
+        },
+        {
+          "d": "2026-12-16",
+          "c": 326.57
+        },
+        {
+          "d": "2026-12-17",
+          "c": 328.73
+        },
+        {
+          "d": "2026-12-18",
+          "c": 337.76
+        },
+        {
+          "d": "2026-12-21",
+          "c": 342.01
+        },
+        {
+          "d": "2026-12-22",
+          "c": 341.54
+        },
+        {
+          "d": "2026-12-23",
+          "c": 342.43
+        },
+        {
+          "d": "2026-12-24",
+          "c": 345.67
+        }
+      ],
+      "earnings": "2027-01-28",
+      "headlines": [
+        {
+          "title": "Which Android streaming box is the most similar to the Apple TV 4K?",
+          "source": "Engadget",
+          "url": "https://www.engadget.com/2348551/android-streaming-box-similar-to-apple-tv-4k/",
+          "published": "2026-12-23T17:45:00+00:00"
+        },
+        {
+          "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+          "published": "2026-12-22T16:41:50+00:00"
+        }
+      ],
+      "score": 25.3,
+      "brief": {
+        "what": "2 recent headlines mention Apple. Latest: Which Android streaming box is the most similar to the Apple TV 4K?",
+        "why": "Signals: 3 headlines, big price move. The stock is up 5.2% this week and down 2.4% over the month.",
+        "watch": "Next earnings expected Thu Jan 28. Results and guidance usually move the stock most.",
         "ai": false
       }
     },
     {
       "ticker": "NFLX",
       "name": "Netflix",
-      "price": 65.48,
-      "changePct": 8.3,
-      "monthChangePct": 11.2,
+      "price": 65.59,
+      "changePct": 8.4,
+      "monthChangePct": 11.4,
       "catalyst": "Netflix just dropped an action-packed trailer for season two of 3 Body Problem",
       "when": "In the news",
       "signals": [
@@ -765,7 +896,7 @@
         63.07,
         63.2,
         64.75,
-        65.48
+        65.59
       ],
       "history": [
         {
@@ -854,7 +985,7 @@
         },
         {
           "d": "2026-12-24",
-          "c": 65.48
+          "c": 65.59
         }
       ],
       "earnings": "2027-01-21",
@@ -866,138 +997,11 @@
           "published": "2026-12-23T18:20:02+00:00"
         }
       ],
-      "score": 21.5,
+      "score": 21.9,
       "brief": {
         "what": "1 recent headline mentions Netflix. Latest: Netflix just dropped an action-packed trailer for season two of 3 Body Problem",
-        "why": "Signals: big price move. The stock is up 8.3% this week and up 11.2% over the month.",
+        "why": "Signals: big price move. The stock is up 8.4% this week and up 11.4% over the month.",
         "watch": "Next earnings expected Thu Jan 21. Results and guidance usually move the stock most.",
-        "ai": false
-      }
-    },
-    {
-      "ticker": "NET",
-      "name": "Cloudflare",
-      "price": 396.34,
-      "changePct": 8.3,
-      "monthChangePct": 38.0,
-      "catalyst": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
-      "when": "In the news",
-      "signals": [
-        "Big price move"
-      ],
-      "spark": [
-        348.51,
-        366.05,
-        374.83,
-        398.0,
-        388.59,
-        395.37,
-        396.34
-      ],
-      "history": [
-        {
-          "d": "2026-11-24",
-          "c": 287.29
-        },
-        {
-          "d": "2026-11-25",
-          "c": 283.3
-        },
-        {
-          "d": "2026-11-27",
-          "c": 296.79
-        },
-        {
-          "d": "2026-11-30",
-          "c": 331.75
-        },
-        {
-          "d": "2026-12-01",
-          "c": 332.5
-        },
-        {
-          "d": "2026-12-02",
-          "c": 329.98
-        },
-        {
-          "d": "2026-12-03",
-          "c": 373.65
-        },
-        {
-          "d": "2026-12-04",
-          "c": 384.01
-        },
-        {
-          "d": "2026-12-07",
-          "c": 362.3
-        },
-        {
-          "d": "2026-12-08",
-          "c": 376.0
-        },
-        {
-          "d": "2026-12-09",
-          "c": 349.6
-        },
-        {
-          "d": "2026-12-10",
-          "c": 330.87
-        },
-        {
-          "d": "2026-12-11",
-          "c": 309.43
-        },
-        {
-          "d": "2026-12-14",
-          "c": 311.54
-        },
-        {
-          "d": "2026-12-15",
-          "c": 343.54
-        },
-        {
-          "d": "2026-12-16",
-          "c": 348.51
-        },
-        {
-          "d": "2026-12-17",
-          "c": 366.05
-        },
-        {
-          "d": "2026-12-18",
-          "c": 374.83
-        },
-        {
-          "d": "2026-12-21",
-          "c": 398.0
-        },
-        {
-          "d": "2026-12-22",
-          "c": 388.59
-        },
-        {
-          "d": "2026-12-23",
-          "c": 395.37
-        },
-        {
-          "d": "2026-12-24",
-          "c": 396.34
-        }
-      ],
-      "earnings": "2027-02-09",
-      "headlines": [
-        {
-          "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
-          "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
-          "published": "2026-12-23T16:43:29+00:00"
-        }
-      ],
-      "score": 21.5,
-      "brief": {
-        "what": "1 recent headline mentions Cloudflare. Latest: Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
-        "why": "Signals: big price move. The stock is up 8.3% this week and up 38.0% over the month.",
-        "watch": "Next earnings expected Tue Feb 9. Results and guidance usually move the stock most.",
         "ai": false
       }
     }
