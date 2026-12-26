@@ -1,12 +1,282 @@
 {
   "weekOf": "2026-12-21",
-  "updated": "2026-12-26T02:20:02+00:00",
+  "updated": "2026-12-26T16:51:03+00:00",
   "summary": [
-    "Tech leads the news with 10 of 25 stories. Top headline: A look back at the European unicorns of 2026",
-    "Biggest catalyst on the watchlist: AAPL, common reasons your iphone battery can drain while charging.",
+    "Tech leads the news with 16 of 25 stories. Top headline: Avoid this costly mistake when buying an external SSD",
+    "Biggest catalyst on the watchlist: NET, cloudflare reports 3,000% jump in cyberattack response calls in december as ai hacking takes off.",
     "Strongest rumor: AI Insiders Want to Audit Frontier Labs Using—You Guessed It—More AI"
   ],
   "stories": [
+    {
+      "id": "a627689839",
+      "topic": "Tech",
+      "kind": "Company",
+      "source": "Engadget",
+      "published": "2026-12-26T16:30:00+00:00",
+      "title": "Avoid this costly mistake when buying an external SSD",
+      "summary": "Shopping for an external SSD for storage or gaming? There's more to consider than the drive's capacity. Here's the most important feature to look for.",
+      "url": "https://www.engadget.com/2342318/avoid-costly-mistake-when-buying-external-ssd-write-speed-metric/",
+      "tickers": []
+    },
+    {
+      "id": "8e5a1e8ce7",
+      "topic": "Tech",
+      "kind": "Launch",
+      "source": "Engadget",
+      "published": "2026-12-26T16:15:00+00:00",
+      "title": "Your Wear OS smartwatch can use your phone to save battery when finding your location",
+      "summary": "A new Google Play Services release changes how Wear OS handles outdoor tracking. See who benefits most, what you give up and how to check that you have it.",
+      "url": "https://www.engadget.com/2352582/wear-os-watches-save-battery-using-phone-gps/",
+      "tickers": [
+        "GOOGL"
+      ]
+    },
+    {
+      "id": "881ec7d1f7",
+      "topic": "Startups",
+      "kind": "Founder",
+      "source": "TechCrunch",
+      "published": "2026-12-26T16:00:00+00:00",
+      "title": "The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield",
+      "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the auto/transportation and space Startup Battlefield 200 selectees, along with a note on what makes them special.",
+      "url": "https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield/",
+      "tickers": []
+    },
+    {
+      "id": "024fa2fbc8",
+      "topic": "AI",
+      "kind": "Company",
+      "source": "Engadget",
+      "published": "2026-12-26T16:00:00+00:00",
+      "title": "Using ChatGPT in CarPlay is great, but there are some limitations",
+      "summary": "Free to use and ready on recent iPhones, ChatGPT is one of the more interesting apps to hit your car's screen. Here's what the experience is really like.",
+      "url": "https://www.engadget.com/2352575/using-chatgpt-in-carplay-great-but-limited/",
+      "tickers": [
+        "AAPL"
+      ]
+    },
+    {
+      "id": "7b304d78b8",
+      "topic": "Tech",
+      "kind": "Company",
+      "source": "Engadget",
+      "published": "2026-12-26T15:45:00+00:00",
+      "title": "Your 2027 phone may have refurbished parts thanks to a cost-cutting trick",
+      "summary": "According to Counterpoint Research, you can expect to see a lot more phones with refurbished memory components next year.",
+      "url": "https://www.engadget.com/2356738/refurbished-ram-cost-cutting-trick-for-2027-phones/",
+      "tickers": []
+    },
+    {
+      "id": "cfeae511d3",
+      "topic": "Tech",
+      "kind": "Company",
+      "source": "Engadget",
+      "published": "2026-12-26T15:30:00+00:00",
+      "title": "The pros and cons of using smart heaters to warm up your home",
+      "summary": "Before you invest in one to heat your home, consider what a smart heater can and can't do, and what limitations your home itself may bring to the equation.",
+      "url": "https://www.engadget.com/2352558/smart-heaters-warm-home-pros-and-cons/",
+      "tickers": []
+    },
+    {
+      "id": "97105c9fa0",
+      "topic": "Tech",
+      "kind": "Company",
+      "source": "Engadget",
+      "published": "2026-12-26T15:15:00+00:00",
+      "title": "Firefox is more secure and private than Chrome with these 8 tweaks",
+      "summary": "Firefox is a more private alternative to Chrome, especially once you configure its many options to go beyond the defaults.",
+      "url": "https://www.engadget.com/2352433/firefox-tweaks-more-secure-than-google-chrome/",
+      "tickers": []
+    },
+    {
+      "id": "0d93adf1dd",
+      "topic": "Tech",
+      "kind": "Company",
+      "source": "Engadget",
+      "published": "2026-12-26T15:15:00+00:00",
+      "title": "The most helpful updates in Windows 11's December patch",
+      "summary": "Skipping the slow parts of your PC is the goal this time. Here's where the latest Windows 11 patch saves you clicks and seconds, and where it still falls short.",
+      "url": "https://www.engadget.com/2352550/most-helpful-updates-windows-11-december-patch/",
+      "tickers": []
+    },
+    {
+      "id": "579514e71e",
+      "topic": "Tech",
+      "kind": "Launch",
+      "source": "Hacker News",
+      "published": "2026-12-26T15:10:46+00:00",
+      "title": "Everyone is building something and no one is using anything",
+      "summary": "We have a serious supply and demand problem in software right now. There are thousands of amazing non \"fire and forget slop\" projects being released every single day but no one is actually installing and using any of it. Every person that is part of a niche community or used to…",
+      "url": "https://news.ycombinator.com/item?id=51061881",
+      "tickers": []
+    },
+    {
+      "id": "4d30e9a4e6",
+      "topic": "Tech",
+      "kind": "Company",
+      "source": "Engadget",
+      "published": "2026-12-26T15:00:00+00:00",
+      "title": "Why your USB ports stop working after your PC wakes from sleep",
+      "summary": "If the USB accessories you plugged into your PC suddenly aren't working after a sleep session, it may be the fault of one of Windows' USB power quirks.",
+      "url": "https://www.engadget.com/2352546/usb-ports-stop-working-pc-wakes-from-sleep/",
+      "tickers": []
+    },
+    {
+      "id": "805c63c459",
+      "topic": "Tech",
+      "kind": "Company",
+      "source": "Engadget",
+      "published": "2026-12-26T14:45:00+00:00",
+      "title": "What do your phone's service bars actually mean?",
+      "summary": "Two phones on the same carrier can report very different readings, and a fancy new badge doesn't always deliver what it promises. Here's how to sort it out.",
+      "url": "https://www.engadget.com/2352529/what-phone-service-bars-actually-mean/",
+      "tickers": []
+    },
+    {
+      "id": "ae8cad063c",
+      "topic": "Tech",
+      "kind": "Company",
+      "source": "Engadget",
+      "published": "2026-12-26T14:15:00+00:00",
+      "title": "7 types of home appliances you can power with a 3000 watt-hour solar generator",
+      "summary": "3,000Wh solar generators aren't the highest-capacity units on the market, but they're still more than enough to power many of your home appliances.",
+      "url": "https://www.engadget.com/2352519/home-appliances-can-power-with-3000-wh-solar-generator/",
+      "tickers": []
+    },
+    {
+      "id": "e5a87868d3",
+      "topic": "Devices",
+      "kind": "Company",
+      "source": "Engadget",
+      "published": "2026-12-26T14:00:00+00:00",
+      "title": "Think twice before letting your phone or laptop batteries fully discharge",
+      "summary": "If you run your device battery down to zero, it can wear out faster, but a few settings and habits can help it last longer.",
+      "url": "https://www.engadget.com/2352512/avoid-fully-discharging-phone-laptop-battery/",
+      "tickers": []
+    },
+    {
+      "id": "dd3e604748",
+      "topic": "Devices",
+      "kind": "Company",
+      "source": "Engadget",
+      "published": "2026-12-26T13:45:00+00:00",
+      "title": "6 changes coming to Android phones in 2027",
+      "summary": "Android and the phone manufacturers that use it are doing big things in the coming year. Here's what we're looking forward to.",
+      "url": "https://www.engadget.com/2352505/android-phones-upcoming-changes-2027/",
+      "tickers": []
+    },
+    {
+      "id": "03f7c2eb1f",
+      "topic": "Policy",
+      "kind": "Company",
+      "source": "Engadget",
+      "published": "2026-12-26T13:30:00+00:00",
+      "title": "New laws were supposed to stop spam calls, so why are you getting more of them?",
+      "summary": "Congress keeps passing robocall laws, yet spam calls keep climbing. Here's where enforcement falls short and what you can do to block them yourself.",
+      "url": "https://www.engadget.com/2352323/why-are-spam-calls-getting-worse/",
+      "tickers": []
+    },
+    {
+      "id": "832e441173",
+      "topic": "Devices",
+      "kind": "Company",
+      "source": "Engadget",
+      "published": "2026-12-26T13:15:00+00:00",
+      "title": "Which smart glasses have the best battery life?",
+      "summary": "Smart glasses battery life varies by category, not just brand. We sort audio-only, camera and display frames so their ratings can be compared fairly.",
+      "url": "https://www.engadget.com/2352069/smart-glasses-with-best-battery-life/",
+      "tickers": []
+    },
+    {
+      "id": "92fddd5f16",
+      "topic": "Tech",
+      "kind": "Company",
+      "source": "Engadget",
+      "published": "2026-12-26T13:15:00+00:00",
+      "title": "6 surprising things you can do with your Ring camera",
+      "summary": "How to use a Ring doorbell camera beyond motion alerts: Alexa routines, Quick Replies, Search Party, Snapshot Capture and Familiar Faces, explained.",
+      "url": "https://www.engadget.com/2352426/ring-camera-surprising-uses/",
+      "tickers": []
+    },
+    {
+      "id": "712a5dcd76",
+      "topic": "Tech",
+      "kind": "Company",
+      "source": "Hacker News",
+      "published": "2026-12-26T13:08:10+00:00",
+      "title": "Simpler, Faster, Alternative to Nix",
+      "summary": "Article URL: https://namios.dev/# Comments URL: https://news.ycombinator.com/item?id=51060641 Points: 181 # Comments: 94",
+      "url": "https://namios.dev/#",
+      "tickers": []
+    },
+    {
+      "id": "0615f86267",
+      "topic": "Cloud",
+      "kind": "Company",
+      "source": "Hacker News",
+      "published": "2026-12-26T13:05:59+00:00",
+      "title": "Lost our home in Georgia to eminent domain for a data center",
+      "summary": "Article URL: https://twitter.com/Ansleysgarden/status/2135831753877016946 Comments URL: https://news.ycombinator.com/item?id=51060623 Points: 230 # Comments: 214",
+      "url": "https://twitter.com/Ansleysgarden/status/2135831753877016946",
+      "tickers": []
+    },
+    {
+      "id": "d4e755bb9b",
+      "topic": "Policy",
+      "kind": "Company",
+      "source": "The Verge",
+      "published": "2026-12-26T13:00:00+00:00",
+      "title": "One company says Congress just gave it a green light for deep-sea mining",
+      "summary": "The Trump administration just certified one company's plans to mine the deep sea, the latest step in a contentious saga over what rules would govern such an endeavor. Democrats and lawmakers from other countries have criticized the Trump administration for attempting to…",
+      "url": "https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit",
+      "tickers": []
+    },
+    {
+      "id": "f2f39e087c",
+      "topic": "AI",
+      "kind": "Company",
+      "source": "The Verge",
+      "published": "2026-12-26T12:00:00+00:00",
+      "title": "Europe finally builds world-class EVs — but will Americans pay the price?",
+      "summary": "Driven gently, the 2027 BMW iX3 50 xDrive can range for a class-whipping 430 miles in the real world, about 130 more than a Tesla Model Y Performance - enough for useful extra hours on the road before you recharge, especially around town. I tested BMW's much-hyped \"Neue Klasse\"…",
+      "url": "https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs",
+      "tickers": [
+        "TSLA"
+      ]
+    },
+    {
+      "id": "f71e5e4e52",
+      "topic": "Tech",
+      "kind": "Company",
+      "source": "Wired",
+      "published": "2026-12-26T11:00:00+00:00",
+      "title": "Social Media Is Experiencing Its Big Tobacco Moment",
+      "summary": "Five years after Frances Haugen blew the whistle on Meta, social media companies are being compelled for the first time to make wholesale changes to better protect kids on their platforms.",
+      "url": "https://www.wired.com/story/expired-tired-wired-social-media-tobacco-moment/",
+      "tickers": []
+    },
+    {
+      "id": "d255c958d9",
+      "topic": "Tech",
+      "kind": "Company",
+      "source": "Wired",
+      "published": "2026-12-26T11:00:00+00:00",
+      "title": "Prediction Markets Are Ruining Reality TV",
+      "summary": "Your favorite competition show is now a prediction market. But when spoiled insiders cash in, everyone else loses—and Jeff Probst gets pissed.",
+      "url": "https://www.wired.com/story/expired-tired-wired-reality-tv-prediction-markets/",
+      "tickers": []
+    },
+    {
+      "id": "65e2b0c631",
+      "topic": "Tech",
+      "kind": "Company",
+      "source": "Hacker News",
+      "published": "2026-12-26T10:26:18+00:00",
+      "title": "Show HN: Touch screens for Home Assistant – esphome / lvgl",
+      "summary": "Best solution so far for configuring touch screens for Home Assistant - easy and beautiful! Would anyone recommend another solution? Comments URL: https://news.ycombinator.com/item?id=51059526 Points: 172 # Comments: 47",
+      "url": "https://github.com/MaxGramser/homeassistant_espscreen",
+      "tickers": []
+    },
     {
       "id": "f0d3e58a7b",
       "topic": "Tech",
@@ -16,284 +286,6 @@
       "title": "A look back at the European unicorns of 2026",
       "summary": "57 new unicorns were born out of Europe in 2026 — more than one a week.",
       "url": "https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/",
-      "tickers": []
-    },
-    {
-      "id": "62443ddfcb",
-      "topic": "AI",
-      "kind": "Company",
-      "source": "TechCrunch",
-      "published": "2026-12-25T23:25:29+00:00",
-      "title": "2026 was the year AI pace-quitting became a thing",
-      "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
-      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
-      "tickers": []
-    },
-    {
-      "id": "a609174dd2",
-      "topic": "Tech",
-      "kind": "Company",
-      "source": "Engadget",
-      "published": "2026-12-25T21:00:00+00:00",
-      "title": "Your next set of power tools may include Bluetooth — here's why",
-      "summary": "Bluetooth power tools have some legitimate perks, but not everyone needs to purchase them.",
-      "url": "https://www.engadget.com/2356418/why-set-power-tools-may-include-bluetooth/",
-      "tickers": []
-    },
-    {
-      "id": "4ab2432281",
-      "topic": "AI",
-      "kind": "Company",
-      "source": "Hacker News",
-      "published": "2026-12-25T19:58:31+00:00",
-      "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
-      "summary": "Article URL: https://twitter.com/_sholtodouglas/status/2136543791209455758 Comments URL: https://news.ycombinator.com/item?id=51053188 Points: 225 # Comments: 128",
-      "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
-      "tickers": []
-    },
-    {
-      "id": "6ac5fcea1c",
-      "topic": "Tech",
-      "kind": "Company",
-      "source": "Hacker News",
-      "published": "2026-12-25T19:53:20+00:00",
-      "title": "Ask HN: What fiction books have you been reading in 2026?",
-      "summary": "Other book threads lean heavily, almost exclusively, towards non-fiction. However I'm interested in fiction novels hackers are reading. Whether they be ancient classics, 19th century authors, recently published novels, serious literary works or lighthearted fun summer readings.…",
-      "url": "https://news.ycombinator.com/item?id=51053147",
-      "tickers": []
-    },
-    {
-      "id": "5ac7a32562",
-      "topic": "Tech",
-      "kind": "Company",
-      "source": "Hacker News",
-      "published": "2026-12-25T18:01:56+00:00",
-      "title": "Freenet 1.0",
-      "summary": "Article URL: https://freenet.org/about/news/freenet-1-0/ Comments URL: https://news.ycombinator.com/item?id=51052051 Points: 754 # Comments: 252",
-      "url": "https://freenet.org/about/news/freenet-1-0/",
-      "tickers": []
-    },
-    {
-      "id": "1554bdceb8",
-      "topic": "Devices",
-      "kind": "Company",
-      "source": "Engadget",
-      "published": "2026-12-25T17:45:00+00:00",
-      "title": "Here's how much AppleCare cost in 2020 vs. 2026",
-      "summary": "AppleCare plans have turned from a one-time purchase into a subscription, and covering a Pro iPhone now costs about 50 percent more.",
-      "url": "https://www.engadget.com/2356416/how-much-applecare-cost-2020-vs-2026/",
-      "tickers": [
-        "AAPL"
-      ]
-    },
-    {
-      "id": "198d19a8c7",
-      "topic": "Tech",
-      "kind": "Company",
-      "source": "Hacker News",
-      "published": "2026-12-25T15:49:54+00:00",
-      "title": "Inference Cooperative",
-      "summary": "Article URL: https://docs.inference.coop/ Comments URL: https://news.ycombinator.com/item?id=51050669 Points: 295 # Comments: 111",
-      "url": "https://docs.inference.coop/",
-      "tickers": []
-    },
-    {
-      "id": "4804e8ec34",
-      "topic": "Devices",
-      "kind": "Company",
-      "source": "Engadget",
-      "published": "2026-12-25T15:45:00+00:00",
-      "title": "Common reasons your iPhone battery can drain while charging",
-      "summary": "You wouldn't expect your iPhone to lose power while plugged in, but it can happen when charging conditions aren't right.",
-      "url": "https://www.engadget.com/2354480/iphone-battery-drains-while-charging-common-reasons/",
-      "tickers": [
-        "AAPL"
-      ]
-    },
-    {
-      "id": "2dd3d1cdb3",
-      "topic": "AI",
-      "kind": "Company",
-      "source": "Hacker News",
-      "published": "2026-12-25T15:34:21+00:00",
-      "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
-      "summary": "Just read through Anthropic’s privacy policy https://www.anthropic.com/legal/privacy Section 10 says about my inputs and outputs: To improve the Services and conduct research (excluding model training) Section 2 says: ...to train and improve Anthropic AI models, unless you opt…",
-      "url": "https://news.ycombinator.com/item?id=51050528",
-      "tickers": []
-    },
-    {
-      "id": "6db17bd257",
-      "topic": "Devices",
-      "kind": "Company",
-      "source": "Hacker News",
-      "published": "2026-12-25T14:59:10+00:00",
-      "title": "Found a backdoor on my NixOS laptop",
-      "summary": "Article URL: https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793 Comments URL: https://news.ycombinator.com/item?id=51050196 Points: 526 # Comments: 415",
-      "url": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
-      "tickers": []
-    },
-    {
-      "id": "d8386ad941",
-      "topic": "Tech",
-      "kind": "Company",
-      "source": "Hacker News",
-      "published": "2026-12-25T13:35:44+00:00",
-      "title": "The Grug Brained Developer (2022)",
-      "summary": "Article URL: https://grugbrain.dev/ Comments URL: https://news.ycombinator.com/item?id=51049398 Points: 581 # Comments: 191",
-      "url": "https://grugbrain.dev/",
-      "tickers": []
-    },
-    {
-      "id": "3c75022c03",
-      "topic": "AI",
-      "kind": "Company",
-      "source": "Engadget",
-      "published": "2026-12-25T13:15:00+00:00",
-      "title": "5 ways Apple's accessibility features have updated with iOS 27",
-      "summary": "Apple was already strong when it came to accessibility features that make life easier for persons with disabilities. iOS 27 is using AI to supercharge it.",
-      "url": "https://www.engadget.com/2356414/apple-accessibility-features-updated-with-ios-27/",
-      "tickers": [
-        "AAPL"
-      ]
-    },
-    {
-      "id": "b1f4012af1",
-      "topic": "Tech",
-      "kind": "Company",
-      "source": "The Verge",
-      "published": "2026-12-25T13:00:00+00:00",
-      "title": "I tried Adam Mosseri’s $300 Negroni and unfortunately it’s very good",
-      "summary": "I was tapping idly through Instagram stories earlier this year when a Negroni recipe stopped me in my tracks. Adam Mosseri, Meta's head of Instagram, was the author of the post. He and his friends, it said, had been working on a \"dialed\" Negroni recipe. For the uninitiated, a…",
-      "url": "https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni",
-      "tickers": [
-        "META"
-      ]
-    },
-    {
-      "id": "1e5ea0d649",
-      "topic": "Chips",
-      "kind": "Founder",
-      "source": "The Verge",
-      "published": "2026-12-25T12:00:00+00:00",
-      "title": "Jensen Huang and the dark side of the founder myth",
-      "summary": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to come back signaled his regret at…",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
-      "tickers": [
-        "NVDA"
-      ]
-    },
-    {
-      "id": "adec13df2e",
-      "topic": "Tech",
-      "kind": "Company",
-      "source": "The Verge",
-      "published": "2026-12-25T12:00:00+00:00",
-      "title": "Volkswagen is the canary in China’s automotive coal mine",
-      "summary": "Volkswagen Group is in crisis right now. The German auto giant is reeling from a $6.5 billion quarterly loss - and facing an existential threat that money alone can't fix. Some have even questioned whether it will live to see its 90th anniversary next year. Given this is a…",
-      "url": "https://www.theverge.com/transportation/1058612/vw-china-ev-crisis-western-automakers-warning",
-      "tickers": []
-    },
-    {
-      "id": "74417928bf",
-      "topic": "Tech",
-      "kind": "Company",
-      "source": "Engadget",
-      "published": "2026-12-25T11:02:53+00:00",
-      "title": "X's free users can now post long-form articles",
-      "summary": "X has made long posts accessible to its free users. The feature used to be limited to paying subscribers.",
-      "url": "https://www.engadget.com/2356544/x-free-users-long-form-articles/",
-      "tickers": []
-    },
-    {
-      "id": "06ae7d5634",
-      "topic": "AI",
-      "kind": "Company",
-      "source": "TechCrunch",
-      "published": "2026-12-24T22:32:42+00:00",
-      "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
-      "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
-      "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
-      "tickers": []
-    },
-    {
-      "id": "091087bed5",
-      "topic": "AI",
-      "kind": "Launch",
-      "source": "Engadget",
-      "published": "2026-12-24T21:00:00+00:00",
-      "title": "4 new Tesla models making their debut in 2027",
-      "summary": "What does Tesla have in store for 2027? Minor tweaks, a new model variant, a brand-new car and a final farewell to one of the most divisive vehicles ever.",
-      "url": "https://www.engadget.com/2356089/tesla-new-models-debut-2027/",
-      "tickers": [
-        "TSLA"
-      ]
-    },
-    {
-      "id": "d4fedefa64",
-      "topic": "AI",
-      "kind": "Launch",
-      "source": "The Verge",
-      "published": "2026-12-24T18:00:00+00:00",
-      "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
-      "summary": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having previously launched on macOS, Windows…",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
-      "tickers": []
-    },
-    {
-      "id": "7f0b6f8dc9",
-      "topic": "Tech",
-      "kind": "Company",
-      "source": "Engadget",
-      "published": "2026-12-24T17:45:00+00:00",
-      "title": "4 downsides of using solar thermal energy you should know about",
-      "summary": "Heating with solar thermal energy has some efficiency benefits, but it also comes with limitations and costs that may make the investment not worth it.",
-      "url": "https://www.engadget.com/2349952/downsides-of-using-solar-thermal-energy/",
-      "tickers": []
-    },
-    {
-      "id": "3263e4cf3f",
-      "topic": "AI",
-      "kind": "Company",
-      "source": "TechCrunch",
-      "published": "2026-12-24T16:38:02+00:00",
-      "title": "Maven Pet tracks your dog’s vitals so you can chew them over with AI",
-      "summary": "Maven Pet turns your pet's collar into a Fitbit with a chatbot.",
-      "url": "https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai/",
-      "tickers": []
-    },
-    {
-      "id": "aea421da36",
-      "topic": "Chips",
-      "kind": "Company",
-      "source": "Engadget",
-      "published": "2026-12-24T16:13:19+00:00",
-      "title": "Singapore plans charges against Megaspeed",
-      "summary": "Singaporean authorities have been investigating the company at the center of the NVIDIA scandal since 2025.",
-      "url": "https://www.engadget.com/2356265/singapore-plans-charges-against-megaspeed/",
-      "tickers": [
-        "NVDA"
-      ]
-    },
-    {
-      "id": "ce5ce050f4",
-      "topic": "AI",
-      "kind": "Company",
-      "source": "TechCrunch",
-      "published": "2026-12-24T16:01:28+00:00",
-      "title": "Why tech made us feel insane this year",
-      "summary": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
-      "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
-      "tickers": []
-    },
-    {
-      "id": "fef6c3c564",
-      "topic": "Devices",
-      "kind": "Company",
-      "source": "Engadget",
-      "published": "2026-12-24T15:45:00+00:00",
-      "title": "Samsung's new mobile chief says he will put existing Galaxy users first",
-      "summary": "As he takes over from TM Roh, the newly appointed Won-Joon Choi says he wants to get people excited about upgrading their phones again.",
-      "url": "https://www.engadget.com/2355975/samsung-mobile-chief-put-existing-galaxy-users-first/",
       "tickers": []
     }
   ],
@@ -322,7 +314,7 @@
       "sources": 1,
       "mentions": 1,
       "credible": 1,
-      "days": 7,
+      "days": 8,
       "tickers": [],
       "score": 15
     },
@@ -339,406 +331,161 @@
       "days": 7,
       "tickers": [],
       "score": 15
+    },
+    {
+      "id": "d255c958d9",
+      "topic": "Tech",
+      "status": "Just surfaced",
+      "title": "Prediction Markets Are Ruining Reality TV",
+      "detail": "Your favorite competition show is now a prediction market. But when spoiled insiders cash in, everyone else loses—and Jeff Probst gets pissed.",
+      "url": "https://www.wired.com/story/expired-tired-wired-reality-tv-prediction-markets/",
+      "sources": 1,
+      "mentions": 1,
+      "credible": 1,
+      "days": 0,
+      "tickers": [],
+      "score": 15
+    },
+    {
+      "id": "d4e755bb9b",
+      "topic": "Policy",
+      "status": "Just surfaced",
+      "title": "One company says Congress just gave it a green light for deep-sea mining",
+      "detail": "The Trump administration just certified one company's plans to mine the deep sea, the latest step in a contentious saga over what rules would govern such an endeavor. Democrats and lawmakers from other countries have criticized the Trump administration for attempting to…",
+      "url": "https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit",
+      "sources": 1,
+      "mentions": 1,
+      "credible": 1,
+      "days": 0,
+      "tickers": [],
+      "score": 15
     }
   ],
   "watchlist": [
     {
-      "ticker": "AAPL",
-      "name": "Apple",
-      "price": 345.67,
-      "changePct": 5.2,
-      "monthChangePct": -2.4,
-      "catalyst": "Common reasons your iPhone battery can drain while charging",
-      "when": "In the news",
-      "signals": [
-        "3 headlines",
-        "Big price move"
-      ],
-      "spark": [
-        326.57,
-        328.73,
-        337.76,
-        342.01,
-        341.54,
-        342.43,
-        345.67
-      ],
-      "history": [
-        {
-          "d": "2026-11-24",
-          "c": 354.07
-        },
-        {
-          "d": "2026-11-25",
-          "c": 355.58
-        },
-        {
-          "d": "2026-11-27",
-          "c": 358.54
-        },
-        {
-          "d": "2026-11-30",
-          "c": 354.0
-        },
-        {
-          "d": "2026-12-01",
-          "c": 351.19
-        },
-        {
-          "d": "2026-12-02",
-          "c": 350.95
-        },
-        {
-          "d": "2026-12-03",
-          "c": 346.85
-        },
-        {
-          "d": "2026-12-04",
-          "c": 345.87
-        },
-        {
-          "d": "2026-12-07",
-          "c": 349.46
-        },
-        {
-          "d": "2026-12-08",
-          "c": 354.05
-        },
-        {
-          "d": "2026-12-09",
-          "c": 352.27
-        },
-        {
-          "d": "2026-12-10",
-          "c": 341.43
-        },
-        {
-          "d": "2026-12-11",
-          "c": 338.65
-        },
-        {
-          "d": "2026-12-14",
-          "c": 332.67
-        },
-        {
-          "d": "2026-12-15",
-          "c": 327.68
-        },
-        {
-          "d": "2026-12-16",
-          "c": 326.57
-        },
-        {
-          "d": "2026-12-17",
-          "c": 328.73
-        },
-        {
-          "d": "2026-12-18",
-          "c": 337.76
-        },
-        {
-          "d": "2026-12-21",
-          "c": 342.01
-        },
-        {
-          "d": "2026-12-22",
-          "c": 341.54
-        },
-        {
-          "d": "2026-12-23",
-          "c": 342.43
-        },
-        {
-          "d": "2026-12-24",
-          "c": 345.67
-        }
-      ],
-      "earnings": "2027-01-28",
-      "headlines": [
-        {
-          "title": "Common reasons your iPhone battery can drain while charging",
-          "source": "Engadget",
-          "url": "https://www.engadget.com/2354480/iphone-battery-drains-while-charging-common-reasons/",
-          "published": "2026-12-25T15:45:00+00:00"
-        },
-        {
-          "title": "5 ways Apple's accessibility features have updated with iOS 27",
-          "source": "Engadget",
-          "url": "https://www.engadget.com/2356414/apple-accessibility-features-updated-with-ios-27/",
-          "published": "2026-12-25T13:15:00+00:00"
-        },
-        {
-          "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
-          "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
-          "published": "2026-12-22T16:41:50+00:00"
-        }
-      ],
-      "score": 25.3,
-      "brief": {
-        "what": "3 recent headlines mention Apple. Latest: Common reasons your iPhone battery can drain while charging",
-        "why": "Signals: 3 headlines, big price move. The stock is up 5.2% this week and down 2.4% over the month.",
-        "watch": "Next earnings expected Thu Jan 28. Results and guidance usually move the stock most.",
-        "ai": false
-      }
-    },
-    {
-      "ticker": "TSLA",
-      "name": "Tesla",
-      "price": 393.52,
-      "changePct": 4.7,
-      "monthChangePct": 2.3,
-      "catalyst": "4 new Tesla models making their debut in 2027",
-      "when": "In the news",
-      "signals": [
-        "3 headlines"
-      ],
-      "spark": [
-        363.56,
-        376.03,
-        393.33,
-        391.54,
-        392.16,
-        394.02,
-        393.52
-      ],
-      "history": [
-        {
-          "d": "2026-11-24",
-          "c": 384.68
-        },
-        {
-          "d": "2026-11-25",
-          "c": 380.14
-        },
-        {
-          "d": "2026-11-27",
-          "c": 400.0
-        },
-        {
-          "d": "2026-11-30",
-          "c": 413.73
-        },
-        {
-          "d": "2026-12-01",
-          "c": 424.46
-        },
-        {
-          "d": "2026-12-02",
-          "c": 424.59
-        },
-        {
-          "d": "2026-12-03",
-          "c": 424.76
-        },
-        {
-          "d": "2026-12-04",
-          "c": 410.65
-        },
-        {
-          "d": "2026-12-07",
-          "c": 368.12
-        },
-        {
-          "d": "2026-12-08",
-          "c": 364.7
-        },
-        {
-          "d": "2026-12-09",
-          "c": 349.02
-        },
-        {
-          "d": "2026-12-10",
-          "c": 347.87
-        },
-        {
-          "d": "2026-12-11",
-          "c": 349.17
-        },
-        {
-          "d": "2026-12-14",
-          "c": 362.57
-        },
-        {
-          "d": "2026-12-15",
-          "c": 366.18
-        },
-        {
-          "d": "2026-12-16",
-          "c": 363.56
-        },
-        {
-          "d": "2026-12-17",
-          "c": 376.03
-        },
-        {
-          "d": "2026-12-18",
-          "c": 393.33
-        },
-        {
-          "d": "2026-12-21",
-          "c": 391.54
-        },
-        {
-          "d": "2026-12-22",
-          "c": 392.16
-        },
-        {
-          "d": "2026-12-23",
-          "c": 394.02
-        },
-        {
-          "d": "2026-12-24",
-          "c": 393.52
-        }
-      ],
-      "earnings": "2027-01-27",
-      "headlines": [
-        {
-          "title": "4 new Tesla models making their debut in 2027",
-          "source": "Engadget",
-          "url": "https://www.engadget.com/2356089/tesla-new-models-debut-2027/",
-          "published": "2026-12-24T21:00:00+00:00"
-        },
-        {
-          "title": "Tesla makes its first Cybercab delivery to an external customer",
-          "source": "Engadget",
-          "url": "https://www.engadget.com/2356143/tesla-first-cybercab-delivery-external-customer/",
-          "published": "2026-12-24T09:29:46+00:00"
-        }
-      ],
-      "score": 24.3,
-      "brief": {
-        "what": "2 recent headlines mention Tesla. Latest: 4 new Tesla models making their debut in 2027",
-        "why": "Signals: 3 headlines. The stock is up 4.7% this week and up 2.3% over the month.",
-        "watch": "Next earnings expected Wed Jan 27. Results and guidance usually move the stock most.",
-        "ai": false
-      }
-    },
-    {
-      "ticker": "NFLX",
-      "name": "Netflix",
-      "price": 65.59,
+      "ticker": "NET",
+      "name": "Cloudflare",
+      "price": 396.92,
       "changePct": 8.4,
-      "monthChangePct": 11.4,
-      "catalyst": "Netflix just dropped an action-packed trailer for season two of 3 Body Problem",
+      "monthChangePct": 38.2,
+      "catalyst": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
       "when": "In the news",
       "signals": [
         "Big price move"
       ],
       "spark": [
-        59.6,
-        60.48,
-        61.53,
-        63.07,
-        63.2,
-        64.75,
-        65.59
+        348.51,
+        366.05,
+        374.83,
+        398.0,
+        388.59,
+        395.37,
+        396.92
       ],
       "history": [
         {
           "d": "2026-11-24",
-          "c": 58.87
+          "c": 287.29
         },
         {
           "d": "2026-11-25",
-          "c": 59.41
+          "c": 283.3
         },
         {
           "d": "2026-11-27",
-          "c": 60.93
+          "c": 296.79
         },
         {
           "d": "2026-11-30",
-          "c": 61.58
+          "c": 331.75
         },
         {
           "d": "2026-12-01",
-          "c": 61.02
+          "c": 332.5
         },
         {
           "d": "2026-12-02",
-          "c": 60.2
+          "c": 329.98
         },
         {
           "d": "2026-12-03",
-          "c": 59.78
+          "c": 373.65
         },
         {
           "d": "2026-12-04",
-          "c": 57.98
+          "c": 384.01
         },
         {
           "d": "2026-12-07",
-          "c": 58.98
+          "c": 362.3
         },
         {
           "d": "2026-12-08",
-          "c": 59.46
+          "c": 376.0
         },
         {
           "d": "2026-12-09",
-          "c": 59.94
+          "c": 349.6
         },
         {
           "d": "2026-12-10",
-          "c": 59.99
+          "c": 330.87
         },
         {
           "d": "2026-12-11",
-          "c": 61.89
+          "c": 309.43
         },
         {
           "d": "2026-12-14",
-          "c": 59.41
+          "c": 311.54
         },
         {
           "d": "2026-12-15",
-          "c": 58.57
+          "c": 343.54
         },
         {
           "d": "2026-12-16",
-          "c": 59.6
+          "c": 348.51
         },
         {
           "d": "2026-12-17",
-          "c": 60.48
+          "c": 366.05
         },
         {
           "d": "2026-12-18",
-          "c": 61.53
+          "c": 374.83
         },
         {
           "d": "2026-12-21",
-          "c": 63.07
+          "c": 398.0
         },
         {
           "d": "2026-12-22",
-          "c": 63.2
+          "c": 388.59
         },
         {
           "d": "2026-12-23",
-          "c": 64.75
+          "c": 395.37
         },
         {
           "d": "2026-12-24",
-          "c": 65.59
+          "c": 396.92
         }
       ],
-      "earnings": "2027-01-21",
+      "earnings": "2027-02-09",
       "headlines": [
         {
-          "title": "Netflix just dropped an action-packed trailer for season two of 3 Body Problem",
-          "source": "Engadget",
-          "url": "https://www.engadget.com/2355619/netflix-just-dropped-an-action-packed-trailer-for-season-two-of-3-body-problem/",
-          "published": "2026-12-23T18:20:02+00:00"
+          "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+          "published": "2026-12-23T16:43:29+00:00"
         }
       ],
       "score": 21.9,
       "brief": {
-        "what": "1 recent headline mentions Netflix. Latest: Netflix just dropped an action-packed trailer for season two of 3 Body Problem",
-        "why": "Signals: big price move. The stock is up 8.4% this week and up 11.4% over the month.",
-        "watch": "Next earnings expected Thu Jan 21. Results and guidance usually move the stock most.",
+        "what": "1 recent headline mentions Cloudflare. Latest: Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+        "why": "Signals: big price move. The stock is up 8.4% this week and up 38.2% over the month.",
+        "watch": "Next earnings expected Tue Feb 9. Results and guidance usually move the stock most.",
         "ai": false
       }
     },
@@ -864,129 +611,376 @@
       }
     },
     {
-      "ticker": "NVDA",
-      "name": "NVIDIA",
-      "price": 141.83,
-      "changePct": 2.9,
-      "monthChangePct": -8.6,
-      "catalyst": "I Saw the Wacky Huawei AI Machine Taking on Nvidia. It Just Might (Eventually) Work",
+      "ticker": "AAPL",
+      "name": "Apple",
+      "price": 345.67,
+      "changePct": 5.2,
+      "monthChangePct": -2.4,
+      "catalyst": "Common reasons your iPhone battery can drain while charging",
       "when": "In the news",
       "signals": [
-        "3 headlines"
+        "2 headlines",
+        "Big price move"
       ],
       "spark": [
-        123.28,
-        137.77,
-        141.22,
-        141.44,
-        134.93,
-        140.81,
-        141.83
+        326.57,
+        328.73,
+        337.76,
+        342.01,
+        341.54,
+        342.43,
+        345.67
       ],
       "history": [
         {
           "d": "2026-11-24",
-          "c": 155.13
+          "c": 354.07
         },
         {
           "d": "2026-11-25",
-          "c": 149.06
+          "c": 355.58
         },
         {
           "d": "2026-11-27",
-          "c": 150.25
+          "c": 358.54
         },
         {
           "d": "2026-11-30",
-          "c": 152.31
+          "c": 354.0
         },
         {
           "d": "2026-12-01",
-          "c": 156.42
+          "c": 351.19
         },
         {
           "d": "2026-12-02",
-          "c": 151.72
+          "c": 350.95
         },
         {
           "d": "2026-12-03",
-          "c": 150.57
+          "c": 346.85
         },
         {
           "d": "2026-12-04",
-          "c": 138.81
+          "c": 345.87
         },
         {
           "d": "2026-12-07",
-          "c": 130.87
+          "c": 349.46
         },
         {
           "d": "2026-12-08",
-          "c": 129.86
+          "c": 354.05
         },
         {
           "d": "2026-12-09",
-          "c": 132.82
+          "c": 352.27
         },
         {
           "d": "2026-12-10",
-          "c": 125.57
+          "c": 341.43
         },
         {
           "d": "2026-12-11",
-          "c": 127.53
+          "c": 338.65
         },
         {
           "d": "2026-12-14",
-          "c": 123.62
+          "c": 332.67
         },
         {
           "d": "2026-12-15",
-          "c": 119.22
+          "c": 327.68
         },
         {
           "d": "2026-12-16",
-          "c": 123.28
+          "c": 326.57
         },
         {
           "d": "2026-12-17",
-          "c": 137.77
+          "c": 328.73
         },
         {
           "d": "2026-12-18",
-          "c": 141.22
+          "c": 337.76
         },
         {
           "d": "2026-12-21",
-          "c": 141.44
+          "c": 342.01
         },
         {
           "d": "2026-12-22",
-          "c": 134.93
+          "c": 341.54
         },
         {
           "d": "2026-12-23",
-          "c": 140.81
+          "c": 342.43
         },
         {
           "d": "2026-12-24",
-          "c": 141.83
+          "c": 345.67
         }
       ],
-      "earnings": "2027-02-24",
+      "earnings": "2027-01-28",
       "headlines": [
         {
-          "title": "I Saw the Wacky Huawei AI Machine Taking on Nvidia. It Just Might (Eventually) Work",
-          "source": "Wired",
-          "url": "https://www.wired.com/story/huaweis-plan-to-beat-nvidia-atlas-950/",
-          "published": "2026-12-21T10:45:00+00:00"
+          "title": "Common reasons your iPhone battery can drain while charging",
+          "source": "Engadget",
+          "url": "https://www.engadget.com/2354480/iphone-battery-drains-while-charging-common-reasons/",
+          "published": "2026-12-25T15:45:00+00:00"
+        },
+        {
+          "title": "5 ways Apple's accessibility features have updated with iOS 27",
+          "source": "Engadget",
+          "url": "https://www.engadget.com/2356414/apple-accessibility-features-updated-with-ios-27/",
+          "published": "2026-12-25T13:15:00+00:00"
         }
       ],
-      "score": 20.9,
+      "score": 20.3,
       "brief": {
-        "what": "1 recent headline mentions NVIDIA. Latest: I Saw the Wacky Huawei AI Machine Taking on Nvidia. It Just Might (Eventually) Work",
-        "why": "Signals: 3 headlines. The stock is up 2.9% this week and down 8.6% over the month.",
-        "watch": "Next earnings expected Wed Feb 24. Results and guidance usually move the stock most.",
+        "what": "2 recent headlines mention Apple. Latest: Common reasons your iPhone battery can drain while charging",
+        "why": "Signals: 2 headlines, big price move. The stock is up 5.2% this week and down 2.4% over the month.",
+        "watch": "Next earnings expected Thu Jan 28. Results and guidance usually move the stock most.",
+        "ai": false
+      }
+    },
+    {
+      "ticker": "COIN",
+      "name": "Coinbase",
+      "price": 101.72,
+      "changePct": 9.5,
+      "monthChangePct": -0.6,
+      "catalyst": "Up 10% this week",
+      "when": "Price",
+      "signals": [
+        "Big price move"
+      ],
+      "spark": [
+        86.57,
+        92.87,
+        93.67,
+        96.83,
+        97.08,
+        98.23,
+        101.72
+      ],
+      "history": [
+        {
+          "d": "2026-11-24",
+          "c": 102.35
+        },
+        {
+          "d": "2026-11-25",
+          "c": 103.72
+        },
+        {
+          "d": "2026-11-27",
+          "c": 107.04
+        },
+        {
+          "d": "2026-11-30",
+          "c": 103.91
+        },
+        {
+          "d": "2026-12-01",
+          "c": 109.59
+        },
+        {
+          "d": "2026-12-02",
+          "c": 108.1
+        },
+        {
+          "d": "2026-12-03",
+          "c": 97.38
+        },
+        {
+          "d": "2026-12-04",
+          "c": 91.32
+        },
+        {
+          "d": "2026-12-07",
+          "c": 98.55
+        },
+        {
+          "d": "2026-12-08",
+          "c": 98.67
+        },
+        {
+          "d": "2026-12-09",
+          "c": 107.39
+        },
+        {
+          "d": "2026-12-10",
+          "c": 100.59
+        },
+        {
+          "d": "2026-12-11",
+          "c": 97.53
+        },
+        {
+          "d": "2026-12-14",
+          "c": 94.69
+        },
+        {
+          "d": "2026-12-15",
+          "c": 90.3
+        },
+        {
+          "d": "2026-12-16",
+          "c": 86.57
+        },
+        {
+          "d": "2026-12-17",
+          "c": 92.87
+        },
+        {
+          "d": "2026-12-18",
+          "c": 93.67
+        },
+        {
+          "d": "2026-12-21",
+          "c": 96.83
+        },
+        {
+          "d": "2026-12-22",
+          "c": 97.08
+        },
+        {
+          "d": "2026-12-23",
+          "c": 98.23
+        },
+        {
+          "d": "2026-12-24",
+          "c": 101.72
+        }
+      ],
+      "earnings": "2027-02-11",
+      "headlines": [],
+      "score": 19.1,
+      "brief": {
+        "what": "No major headlines about Coinbase in the last two weeks.",
+        "why": "Signals: big price move. The stock is up 9.5% this week and down 0.6% over the month.",
+        "watch": "Next earnings expected Thu Feb 11. Results and guidance usually move the stock most.",
+        "ai": false
+      }
+    },
+    {
+      "ticker": "SMCI",
+      "name": "Supermicro",
+      "price": 27.68,
+      "changePct": 8.8,
+      "monthChangePct": 22.4,
+      "catalyst": "Up 9% this week",
+      "when": "Price",
+      "signals": [
+        "Big price move"
+      ],
+      "spark": [
+        23.04,
+        25.44,
+        26.06,
+        26.45,
+        25.98,
+        27.4,
+        27.68
+      ],
+      "history": [
+        {
+          "d": "2026-11-24",
+          "c": 22.62
+        },
+        {
+          "d": "2026-11-25",
+          "c": 23.31
+        },
+        {
+          "d": "2026-11-27",
+          "c": 23.76
+        },
+        {
+          "d": "2026-11-30",
+          "c": 23.78
+        },
+        {
+          "d": "2026-12-01",
+          "c": 25.63
+        },
+        {
+          "d": "2026-12-02",
+          "c": 25.58
+        },
+        {
+          "d": "2026-12-03",
+          "c": 25.93
+        },
+        {
+          "d": "2026-12-04",
+          "c": 24.53
+        },
+        {
+          "d": "2026-12-07",
+          "c": 23.08
+        },
+        {
+          "d": "2026-12-08",
+          "c": 22.34
+        },
+        {
+          "d": "2026-12-09",
+          "c": 23.87
+        },
+        {
+          "d": "2026-12-10",
+          "c": 22.37
+        },
+        {
+          "d": "2026-12-11",
+          "c": 21.58
+        },
+        {
+          "d": "2026-12-14",
+          "c": 21.2
+        },
+        {
+          "d": "2026-12-15",
+          "c": 21.09
+        },
+        {
+          "d": "2026-12-16",
+          "c": 23.04
+        },
+        {
+          "d": "2026-12-17",
+          "c": 25.44
+        },
+        {
+          "d": "2026-12-18",
+          "c": 26.06
+        },
+        {
+          "d": "2026-12-21",
+          "c": 26.45
+        },
+        {
+          "d": "2026-12-22",
+          "c": 25.98
+        },
+        {
+          "d": "2026-12-23",
+          "c": 27.4
+        },
+        {
+          "d": "2026-12-24",
+          "c": 27.68
+        }
+      ],
+      "earnings": "2027-02-02",
+      "headlines": [],
+      "score": 17.6,
+      "brief": {
+        "what": "No major headlines about Supermicro in the last two weeks.",
+        "why": "Signals: big price move. The stock is up 8.8% this week and up 22.4% over the month.",
+        "watch": "Next earnings expected Tue Feb 2. Results and guidance usually move the stock most.",
         "ai": false
       }
     }
