@@ -1,12 +1,102 @@
 {
   "weekOf": "2026-12-21",
-  "updated": "2026-12-25T17:43:40+00:00",
+  "updated": "2026-12-26T02:20:02+00:00",
   "summary": [
-    "Tech leads the news with 9 of 25 stories. Top headline: Common reasons your iPhone battery can drain while charging",
+    "Tech leads the news with 10 of 25 stories. Top headline: A look back at the European unicorns of 2026",
     "Biggest catalyst on the watchlist: AAPL, common reasons your iphone battery can drain while charging.",
     "Strongest rumor: AI Insiders Want to Audit Frontier Labs Using—You Guessed It—More AI"
   ],
   "stories": [
+    {
+      "id": "f0d3e58a7b",
+      "topic": "Tech",
+      "kind": "Company",
+      "source": "TechCrunch",
+      "published": "2026-12-25T23:45:00+00:00",
+      "title": "A look back at the European unicorns of 2026",
+      "summary": "57 new unicorns were born out of Europe in 2026 — more than one a week.",
+      "url": "https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/",
+      "tickers": []
+    },
+    {
+      "id": "62443ddfcb",
+      "topic": "AI",
+      "kind": "Company",
+      "source": "TechCrunch",
+      "published": "2026-12-25T23:25:29+00:00",
+      "title": "2026 was the year AI pace-quitting became a thing",
+      "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
+      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+      "tickers": []
+    },
+    {
+      "id": "a609174dd2",
+      "topic": "Tech",
+      "kind": "Company",
+      "source": "Engadget",
+      "published": "2026-12-25T21:00:00+00:00",
+      "title": "Your next set of power tools may include Bluetooth — here's why",
+      "summary": "Bluetooth power tools have some legitimate perks, but not everyone needs to purchase them.",
+      "url": "https://www.engadget.com/2356418/why-set-power-tools-may-include-bluetooth/",
+      "tickers": []
+    },
+    {
+      "id": "4ab2432281",
+      "topic": "AI",
+      "kind": "Company",
+      "source": "Hacker News",
+      "published": "2026-12-25T19:58:31+00:00",
+      "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+      "summary": "Article URL: https://twitter.com/_sholtodouglas/status/2136543791209455758 Comments URL: https://news.ycombinator.com/item?id=51053188 Points: 225 # Comments: 128",
+      "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+      "tickers": []
+    },
+    {
+      "id": "6ac5fcea1c",
+      "topic": "Tech",
+      "kind": "Company",
+      "source": "Hacker News",
+      "published": "2026-12-25T19:53:20+00:00",
+      "title": "Ask HN: What fiction books have you been reading in 2026?",
+      "summary": "Other book threads lean heavily, almost exclusively, towards non-fiction. However I'm interested in fiction novels hackers are reading. Whether they be ancient classics, 19th century authors, recently published novels, serious literary works or lighthearted fun summer readings.…",
+      "url": "https://news.ycombinator.com/item?id=51053147",
+      "tickers": []
+    },
+    {
+      "id": "5ac7a32562",
+      "topic": "Tech",
+      "kind": "Company",
+      "source": "Hacker News",
+      "published": "2026-12-25T18:01:56+00:00",
+      "title": "Freenet 1.0",
+      "summary": "Article URL: https://freenet.org/about/news/freenet-1-0/ Comments URL: https://news.ycombinator.com/item?id=51052051 Points: 754 # Comments: 252",
+      "url": "https://freenet.org/about/news/freenet-1-0/",
+      "tickers": []
+    },
+    {
+      "id": "1554bdceb8",
+      "topic": "Devices",
+      "kind": "Company",
+      "source": "Engadget",
+      "published": "2026-12-25T17:45:00+00:00",
+      "title": "Here's how much AppleCare cost in 2020 vs. 2026",
+      "summary": "AppleCare plans have turned from a one-time purchase into a subscription, and covering a Pro iPhone now costs about 50 percent more.",
+      "url": "https://www.engadget.com/2356416/how-much-applecare-cost-2020-vs-2026/",
+      "tickers": [
+        "AAPL"
+      ]
+    },
+    {
+      "id": "198d19a8c7",
+      "topic": "Tech",
+      "kind": "Company",
+      "source": "Hacker News",
+      "published": "2026-12-25T15:49:54+00:00",
+      "title": "Inference Cooperative",
+      "summary": "Article URL: https://docs.inference.coop/ Comments URL: https://news.ycombinator.com/item?id=51050669 Points: 295 # Comments: 111",
+      "url": "https://docs.inference.coop/",
+      "tickers": []
+    },
     {
       "id": "4804e8ec34",
       "topic": "Devices",
@@ -21,28 +111,26 @@
       ]
     },
     {
+      "id": "2dd3d1cdb3",
+      "topic": "AI",
+      "kind": "Company",
+      "source": "Hacker News",
+      "published": "2026-12-25T15:34:21+00:00",
+      "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+      "summary": "Just read through Anthropic’s privacy policy https://www.anthropic.com/legal/privacy Section 10 says about my inputs and outputs: To improve the Services and conduct research (excluding model training) Section 2 says: ...to train and improve Anthropic AI models, unless you opt…",
+      "url": "https://news.ycombinator.com/item?id=51050528",
+      "tickers": []
+    },
+    {
       "id": "6db17bd257",
       "topic": "Devices",
       "kind": "Company",
       "source": "Hacker News",
       "published": "2026-12-25T14:59:10+00:00",
       "title": "Found a backdoor on my NixOS laptop",
-      "summary": "Article URL: https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793 Comments URL: https://news.ycombinator.com/item?id=51050196 Points: 271 # Comments: 151",
+      "summary": "Article URL: https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793 Comments URL: https://news.ycombinator.com/item?id=51050196 Points: 526 # Comments: 415",
       "url": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
       "tickers": []
-    },
-    {
-      "id": "979fca2f34",
-      "topic": "Security",
-      "kind": "Company",
-      "source": "Hacker News",
-      "published": "2026-12-25T14:24:43+00:00",
-      "title": "Coinbase Hack – $80M+ Stolen",
-      "summary": "Article URL: https://crypto.news/coinbase-confirms-corporate-funds-theft/ Comments URL: https://news.ycombinator.com/item?id=51049880 Points: 159 # Comments: 24",
-      "url": "https://crypto.news/coinbase-confirms-corporate-funds-theft/",
-      "tickers": [
-        "COIN"
-      ]
     },
     {
       "id": "d8386ad941",
@@ -51,7 +139,7 @@
       "source": "Hacker News",
       "published": "2026-12-25T13:35:44+00:00",
       "title": "The Grug Brained Developer (2022)",
-      "summary": "Article URL: https://grugbrain.dev/ Comments URL: https://news.ycombinator.com/item?id=51049398 Points: 384 # Comments: 131",
+      "summary": "Article URL: https://grugbrain.dev/ Comments URL: https://news.ycombinator.com/item?id=51049398 Points: 581 # Comments: 191",
       "url": "https://grugbrain.dev/",
       "tickers": []
     },
@@ -82,17 +170,6 @@
       ]
     },
     {
-      "id": "b92a54f141",
-      "topic": "Tech",
-      "kind": "Company",
-      "source": "Hacker News",
-      "published": "2026-12-25T12:45:18+00:00",
-      "title": "Opus disagreed with my decisions changed my project and lied about it",
-      "summary": "Article URL: https://twitter.com/ky__zo/status/2136193907243286847 Comments URL: https://news.ycombinator.com/item?id=51048937 Points: 583 # Comments: 229",
-      "url": "https://twitter.com/ky__zo/status/2136193907243286847",
-      "tickers": []
-    },
-    {
       "id": "1e5ea0d649",
       "topic": "Chips",
       "kind": "Founder",
@@ -117,17 +194,6 @@
       "tickers": []
     },
     {
-      "id": "c75a3216fc",
-      "topic": "Security",
-      "kind": "Company",
-      "source": "Hacker News",
-      "published": "2026-12-25T11:12:12+00:00",
-      "title": "KFC Japan breach exposes up to 17.45M app accounts",
-      "summary": "Article URL: https://japan.kfc.co.jp/news_release/8208 Comments URL: https://news.ycombinator.com/item?id=51048325 Points: 166 # Comments: 91",
-      "url": "https://japan.kfc.co.jp/news_release/8208",
-      "tickers": []
-    },
-    {
       "id": "74417928bf",
       "topic": "Tech",
       "kind": "Company",
@@ -136,39 +202,6 @@
       "title": "X's free users can now post long-form articles",
       "summary": "X has made long posts accessible to its free users. The feature used to be limited to paying subscribers.",
       "url": "https://www.engadget.com/2356544/x-free-users-long-form-articles/",
-      "tickers": []
-    },
-    {
-      "id": "4bebf0fcff",
-      "topic": "Tech",
-      "kind": "Company",
-      "source": "Hacker News",
-      "published": "2026-12-25T05:34:38+00:00",
-      "title": "Opus had silently removed full protein sequences from our mutation SFT data",
-      "summary": "Article URL: https://twitter.com/wufang40615703/status/2136311263143874671 Comments URL: https://news.ycombinator.com/item?id=51046440 Points: 1261 # Comments: 381",
-      "url": "https://twitter.com/wufang40615703/status/2136311263143874671",
-      "tickers": []
-    },
-    {
-      "id": "6a1bafe59c",
-      "topic": "Tech",
-      "kind": "Company",
-      "source": "Hacker News",
-      "published": "2026-12-25T03:05:17+00:00",
-      "title": "Anacron was backdoored, what now",
-      "summary": "Article URL: https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now/ Comments URL: https://news.ycombinator.com/item?id=51045657 Points: 203 # Comments: 126",
-      "url": "https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now/",
-      "tickers": []
-    },
-    {
-      "id": "043e832a29",
-      "topic": "Tech",
-      "kind": "Company",
-      "source": "Hacker News",
-      "published": "2026-12-25T02:58:54+00:00",
-      "title": "What's New in Ruby 4.1",
-      "summary": "Article URL: https://nithinbekal.com/posts/ruby-4-1/ Comments URL: https://news.ycombinator.com/item?id=51045612 Points: 253 # Comments: 114",
-      "url": "https://nithinbekal.com/posts/ruby-4-1/",
       "tickers": []
     },
     {
@@ -194,17 +227,6 @@
       "tickers": [
         "TSLA"
       ]
-    },
-    {
-      "id": "1c68224863",
-      "topic": "Security",
-      "kind": "Company",
-      "source": "Hacker News",
-      "published": "2026-12-24T19:48:05+00:00",
-      "title": "Backdoor in upstream anacron since Dec 2025",
-      "summary": "Article URL: https://www.openwall.com/lists/oss-security/2026/12/24/12 Comments URL: https://news.ycombinator.com/item?id=51041924 Points: 677 # Comments: 258",
-      "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
-      "tickers": []
     },
     {
       "id": "d4fedefa64",
@@ -264,17 +286,6 @@
       "tickers": []
     },
     {
-      "id": "9c36cc558a",
-      "topic": "Chips",
-      "kind": "Company",
-      "source": "Hacker News",
-      "published": "2026-12-24T15:58:26+00:00",
-      "title": "Tell HN: Merry Christmas",
-      "summary": "Virtual UM66T -- melody ROM dump (reconstruction) Source: Ken Shirriff, 'Reverse-engineering a tiny 1980s chip that plays Christmas tunes' Word = 6 bits: 4-bit pitch code + 2-bit duration (00=8th, 01=quarter, 10=half) w00: 000100 START/loop code w01: 011100 E5 eighth Jingle…",
-      "url": "https://news.ycombinator.com/item?id=51039205",
-      "tickers": []
-    },
-    {
       "id": "fef6c3c564",
       "topic": "Devices",
       "kind": "Company",
@@ -283,17 +294,6 @@
       "title": "Samsung's new mobile chief says he will put existing Galaxy users first",
       "summary": "As he takes over from TM Roh, the newly appointed Won-Joon Choi says he wants to get people excited about upgrading their phones again.",
       "url": "https://www.engadget.com/2355975/samsung-mobile-chief-put-existing-galaxy-users-first/",
-      "tickers": []
-    },
-    {
-      "id": "db53df2d23",
-      "topic": "Policy",
-      "kind": "Company",
-      "source": "TechCrunch",
-      "published": "2026-12-24T15:40:17+00:00",
-      "title": "Roblox to pay $75M to settle Texas child safety lawsuit",
-      "summary": "Under the terms of the settlement, Roblox must implement changes to protect children from sexual predators, inappropriate content, and other online harms.",
-      "url": "https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit/",
       "tickers": []
     }
   ],
@@ -308,7 +308,7 @@
       "sources": 1,
       "mentions": 1,
       "credible": 1,
-      "days": 7,
+      "days": 8,
       "tickers": [],
       "score": 15
     },
@@ -336,23 +336,9 @@
       "sources": 1,
       "mentions": 1,
       "credible": 1,
-      "days": 6,
+      "days": 7,
       "tickers": [],
       "score": 15
-    },
-    {
-      "id": "2a1122123b",
-      "topic": "Tech",
-      "status": "Just surfaced",
-      "title": "Windows 3.1 source code from OS/2 leaked",
-      "detail": "Article URL: https://archive.org/details/ibm-os2-v2.x-windows-3.1-source-code Comments URL: https://news.ycombinator.com/item?id=51046210 Points: 149 # Comments: 45",
-      "url": "https://archive.org/details/ibm-os2-v2.x-windows-3.1-source-code",
-      "sources": 1,
-      "mentions": 1,
-      "credible": 0,
-      "days": 0,
-      "tickers": [],
-      "score": 8
     }
   ],
   "watchlist": [
@@ -365,7 +351,7 @@
       "catalyst": "Common reasons your iPhone battery can drain while charging",
       "when": "In the news",
       "signals": [
-        "4 headlines",
+        "3 headlines",
         "Big price move"
       ],
       "spark": [
@@ -482,151 +468,17 @@
           "published": "2026-12-25T13:15:00+00:00"
         },
         {
-          "title": "Which Android streaming box is the most similar to the Apple TV 4K?",
-          "source": "Engadget",
-          "url": "https://www.engadget.com/2348551/android-streaming-box-similar-to-apple-tv-4k/",
-          "published": "2026-12-23T17:45:00+00:00"
-        },
-        {
           "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
           "source": "TechCrunch",
           "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
           "published": "2026-12-22T16:41:50+00:00"
         }
       ],
-      "score": 30.3,
+      "score": 25.3,
       "brief": {
-        "what": "4 recent headlines mention Apple. Latest: Common reasons your iPhone battery can drain while charging",
-        "why": "Signals: 4 headlines, big price move. The stock is up 5.2% this week and down 2.4% over the month.",
+        "what": "3 recent headlines mention Apple. Latest: Common reasons your iPhone battery can drain while charging",
+        "why": "Signals: 3 headlines, big price move. The stock is up 5.2% this week and down 2.4% over the month.",
         "watch": "Next earnings expected Thu Jan 28. Results and guidance usually move the stock most.",
-        "ai": false
-      }
-    },
-    {
-      "ticker": "COIN",
-      "name": "Coinbase",
-      "price": 101.72,
-      "changePct": 9.5,
-      "monthChangePct": -0.6,
-      "catalyst": "Coinbase Hack – $80M+ Stolen",
-      "when": "In the news",
-      "signals": [
-        "2 headlines",
-        "Big price move"
-      ],
-      "spark": [
-        86.57,
-        92.87,
-        93.67,
-        96.83,
-        97.08,
-        98.23,
-        101.72
-      ],
-      "history": [
-        {
-          "d": "2026-11-24",
-          "c": 102.35
-        },
-        {
-          "d": "2026-11-25",
-          "c": 103.72
-        },
-        {
-          "d": "2026-11-27",
-          "c": 107.04
-        },
-        {
-          "d": "2026-11-30",
-          "c": 103.91
-        },
-        {
-          "d": "2026-12-01",
-          "c": 109.59
-        },
-        {
-          "d": "2026-12-02",
-          "c": 108.1
-        },
-        {
-          "d": "2026-12-03",
-          "c": 97.38
-        },
-        {
-          "d": "2026-12-04",
-          "c": 91.32
-        },
-        {
-          "d": "2026-12-07",
-          "c": 98.55
-        },
-        {
-          "d": "2026-12-08",
-          "c": 98.67
-        },
-        {
-          "d": "2026-12-09",
-          "c": 107.39
-        },
-        {
-          "d": "2026-12-10",
-          "c": 100.59
-        },
-        {
-          "d": "2026-12-11",
-          "c": 97.53
-        },
-        {
-          "d": "2026-12-14",
-          "c": 94.69
-        },
-        {
-          "d": "2026-12-15",
-          "c": 90.3
-        },
-        {
-          "d": "2026-12-16",
-          "c": 86.57
-        },
-        {
-          "d": "2026-12-17",
-          "c": 92.87
-        },
-        {
-          "d": "2026-12-18",
-          "c": 93.67
-        },
-        {
-          "d": "2026-12-21",
-          "c": 96.83
-        },
-        {
-          "d": "2026-12-22",
-          "c": 97.08
-        },
-        {
-          "d": "2026-12-23",
-          "c": 98.23
-        },
-        {
-          "d": "2026-12-24",
-          "c": 101.72
-        }
-      ],
-      "earnings": "2027-02-11",
-      "headlines": [
-        {
-          "title": "Coinbase Hack – $80M+ Stolen",
-          "source": "Hacker News",
-          "url": "https://crypto.news/coinbase-confirms-corporate-funds-theft/",
-          "published": "2026-12-25T14:24:43+00:00"
-        }
-      ],
-      "score": 29.1,
-      "brief": {
-        "what": "1 recent headline mentions Coinbase. Latest: Coinbase Hack – $80M+ Stolen",
-        "why": "Signals: 2 headlines, big price move. The stock is up 9.5% this week and down 0.6% over the month.",
-        "watch": "Next earnings expected Thu Feb 11. Results and guidance usually move the stock most.",
         "ai": false
       }
     },
@@ -891,129 +743,250 @@
       }
     },
     {
-      "ticker": "NET",
-      "name": "Cloudflare",
-      "price": 396.92,
-      "changePct": 8.4,
-      "monthChangePct": 38.2,
-      "catalyst": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+      "ticker": "AMZN",
+      "name": "Amazon",
+      "price": 274.21,
+      "changePct": 5.7,
+      "monthChangePct": 8.7,
+      "catalyst": "Amazon takes another shot at productivity software, this time with AI agents",
       "when": "In the news",
       "signals": [
+        "2 headlines",
         "Big price move"
       ],
       "spark": [
-        348.51,
-        366.05,
-        374.83,
-        398.0,
-        388.59,
-        395.37,
-        396.92
+        250.29,
+        259.43,
+        264.38,
+        269.62,
+        272.83,
+        273.24,
+        274.21
       ],
       "history": [
         {
           "d": "2026-11-24",
-          "c": 287.29
+          "c": 252.29
         },
         {
           "d": "2026-11-25",
-          "c": 283.3
+          "c": 244.43
         },
         {
           "d": "2026-11-27",
-          "c": 296.79
+          "c": 254.12
         },
         {
           "d": "2026-11-30",
-          "c": 331.75
+          "c": 258.74
         },
         {
           "d": "2026-12-01",
-          "c": 332.5
+          "c": 262.48
         },
         {
           "d": "2026-12-02",
-          "c": 329.98
+          "c": 262.47
         },
         {
           "d": "2026-12-03",
-          "c": 373.65
+          "c": 258.78
         },
         {
           "d": "2026-12-04",
-          "c": 384.01
+          "c": 254.52
         },
         {
           "d": "2026-12-07",
-          "c": 362.3
+          "c": 255.26
         },
         {
           "d": "2026-12-08",
-          "c": 376.0
+          "c": 259.43
         },
         {
           "d": "2026-12-09",
-          "c": 349.6
+          "c": 257.55
         },
         {
           "d": "2026-12-10",
-          "c": 330.87
+          "c": 249.89
         },
         {
           "d": "2026-12-11",
-          "c": 309.43
+          "c": 252.39
         },
         {
           "d": "2026-12-14",
-          "c": 311.54
+          "c": 253.28
         },
         {
           "d": "2026-12-15",
-          "c": 343.54
+          "c": 250.87
         },
         {
           "d": "2026-12-16",
-          "c": 348.51
+          "c": 250.29
         },
         {
           "d": "2026-12-17",
-          "c": 366.05
+          "c": 259.43
         },
         {
           "d": "2026-12-18",
-          "c": 374.83
+          "c": 264.38
         },
         {
           "d": "2026-12-21",
-          "c": 398.0
+          "c": 269.62
         },
         {
           "d": "2026-12-22",
-          "c": 388.59
+          "c": 272.83
         },
         {
           "d": "2026-12-23",
-          "c": 395.37
+          "c": 273.24
         },
         {
           "d": "2026-12-24",
-          "c": 396.92
+          "c": 274.21
         }
       ],
-      "earnings": "2027-02-09",
+      "earnings": "2027-02-04",
+      "headlines": [],
+      "score": 21.4,
+      "brief": {
+        "what": "No major headlines about Amazon in the last two weeks.",
+        "why": "Signals: 2 headlines, big price move. The stock is up 5.7% this week and up 8.7% over the month.",
+        "watch": "Next earnings expected Thu Feb 4. Results and guidance usually move the stock most.",
+        "ai": false
+      }
+    },
+    {
+      "ticker": "NVDA",
+      "name": "NVIDIA",
+      "price": 141.83,
+      "changePct": 2.9,
+      "monthChangePct": -8.6,
+      "catalyst": "I Saw the Wacky Huawei AI Machine Taking on Nvidia. It Just Might (Eventually) Work",
+      "when": "In the news",
+      "signals": [
+        "3 headlines"
+      ],
+      "spark": [
+        123.28,
+        137.77,
+        141.22,
+        141.44,
+        134.93,
+        140.81,
+        141.83
+      ],
+      "history": [
+        {
+          "d": "2026-11-24",
+          "c": 155.13
+        },
+        {
+          "d": "2026-11-25",
+          "c": 149.06
+        },
+        {
+          "d": "2026-11-27",
+          "c": 150.25
+        },
+        {
+          "d": "2026-11-30",
+          "c": 152.31
+        },
+        {
+          "d": "2026-12-01",
+          "c": 156.42
+        },
+        {
+          "d": "2026-12-02",
+          "c": 151.72
+        },
+        {
+          "d": "2026-12-03",
+          "c": 150.57
+        },
+        {
+          "d": "2026-12-04",
+          "c": 138.81
+        },
+        {
+          "d": "2026-12-07",
+          "c": 130.87
+        },
+        {
+          "d": "2026-12-08",
+          "c": 129.86
+        },
+        {
+          "d": "2026-12-09",
+          "c": 132.82
+        },
+        {
+          "d": "2026-12-10",
+          "c": 125.57
+        },
+        {
+          "d": "2026-12-11",
+          "c": 127.53
+        },
+        {
+          "d": "2026-12-14",
+          "c": 123.62
+        },
+        {
+          "d": "2026-12-15",
+          "c": 119.22
+        },
+        {
+          "d": "2026-12-16",
+          "c": 123.28
+        },
+        {
+          "d": "2026-12-17",
+          "c": 137.77
+        },
+        {
+          "d": "2026-12-18",
+          "c": 141.22
+        },
+        {
+          "d": "2026-12-21",
+          "c": 141.44
+        },
+        {
+          "d": "2026-12-22",
+          "c": 134.93
+        },
+        {
+          "d": "2026-12-23",
+          "c": 140.81
+        },
+        {
+          "d": "2026-12-24",
+          "c": 141.83
+        }
+      ],
+      "earnings": "2027-02-24",
       "headlines": [
         {
-          "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
-          "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
-          "published": "2026-12-23T16:43:29+00:00"
+          "title": "I Saw the Wacky Huawei AI Machine Taking on Nvidia. It Just Might (Eventually) Work",
+          "source": "Wired",
+          "url": "https://www.wired.com/story/huaweis-plan-to-beat-nvidia-atlas-950/",
+          "published": "2026-12-21T10:45:00+00:00"
         }
       ],
-      "score": 21.9,
+      "score": 20.9,
       "brief": {
-        "what": "1 recent headline mentions Cloudflare. Latest: Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
-        "why": "Signals: big price move. The stock is up 8.4% this week and up 38.2% over the month.",
-        "watch": "Next earnings expected Tue Feb 9. Results and guidance usually move the stock most.",
+        "what": "1 recent headline mentions NVIDIA. Latest: I Saw the Wacky Huawei AI Machine Taking on Nvidia. It Just Might (Eventually) Work",
+        "why": "Signals: 3 headlines. The stock is up 2.9% this week and down 8.6% over the month.",
+        "watch": "Next earnings expected Wed Feb 24. Results and guidance usually move the stock most.",
         "ai": false
       }
     }
