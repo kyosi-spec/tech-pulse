@@ -1,310 +1,313 @@
 {
   "weekOf": "2026-12-28",
-  "updated": "2026-12-28T02:08:15+00:00",
+  "updated": "2026-12-28T21:29:11+00:00",
   "summary": [
-    "Tech leads the news with 12 of 25 stories. Top headline: The One UI 9 features missing from the Samsung Galaxy S24 Ultra",
-    "Biggest catalyst on the watchlist: AAPL, 5 creative ways to use ios shortcuts on your iphone.",
-    "Strongest rumor: A Kill Switch for AI Chips Is a Security Nightmare"
+    "Tech leads the news with 11 of 25 stories. Top headline: Can a word-guessing game keep AI under control?",
+    "Biggest catalyst on the watchlist: AMZN, with the echo show 16, amazon finally put a computer in my kitchen.",
+    "Strongest rumor: Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’"
   ],
   "stories": [
     {
-      "id": "078995eb32",
-      "topic": "Devices",
+      "id": "427375e774",
+      "topic": "AI",
       "kind": "Company",
-      "source": "Engadget",
-      "published": "2026-12-28T01:30:00+00:00",
-      "title": "The One UI 9 features missing from the Samsung Galaxy S24 Ultra",
-      "summary": "Despite having the hardware capabilities, the S24 isn't getting several of the new features.",
-      "url": "https://www.engadget.com/2354146/one-ui-9-features-missing-samsung-galaxy-s24-ultra/",
+      "source": "TechCrunch",
+      "published": "2026-12-28T21:27:00+00:00",
+      "title": "Can a word-guessing game keep AI under control?",
+      "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+      "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
       "tickers": []
     },
     {
-      "id": "8c838c9b8a",
-      "topic": "Tech",
-      "kind": "Company",
-      "source": "Engadget",
-      "published": "2026-12-28T01:00:00+00:00",
-      "title": "The sound system setup mistakes you do not want to make",
-      "summary": "Spending more on gear won't fix a poor setup. Find out which common sound system mistakes could be hurting your music and how to correct them.",
-      "url": "https://www.engadget.com/2354144/sound-system-setup-mistakes/",
-      "tickers": []
-    },
-    {
-      "id": "011a546fd8",
-      "topic": "Devices",
-      "kind": "Company",
-      "source": "Engadget",
-      "published": "2026-12-28T00:30:00+00:00",
-      "title": "5 creative ways to use iOS Shortcuts on your iPhone",
-      "summary": "The Shortcuts app on iPhone is powerful but can be overwhelming. Try these practical workflows to put it to good use.",
-      "url": "https://www.engadget.com/2354141/creative-ways-to-use-ios-shortcuts-iphone/",
-      "tickers": [
-        "AAPL"
-      ]
-    },
-    {
-      "id": "b1f1ba13bb",
-      "topic": "Tech",
-      "kind": "Launch",
-      "source": "Engadget",
-      "published": "2026-12-28T00:15:00+00:00",
-      "title": "The best small ereaders that aren't a Kindle",
-      "summary": "If you're looking to jump ship from the Kindle, here are the best small ereaders out there.",
-      "url": "https://www.engadget.com/2352447/best-small-ereaders/",
-      "tickers": []
-    },
-    {
-      "id": "b1a794eb6b",
-      "topic": "Tech",
-      "kind": "Company",
-      "source": "Engadget",
-      "published": "2026-12-28T00:00:00+00:00",
-      "title": "Your Apple AirPods can warn you when you leave them behind – here's how",
-      "summary": "AirPods are tiny, making them easy to leave behind. Thankfully, Apple has a feature that means the days of lost earbuds is coming to a close.",
-      "url": "https://www.engadget.com/2354129/apple-airpods-warn-you-before-leaving-them-behind/",
-      "tickers": [
-        "AAPL"
-      ]
-    },
-    {
-      "id": "4ad62e5c78",
-      "topic": "Tech",
-      "kind": "Company",
-      "source": "Engadget",
-      "published": "2026-12-27T23:30:00+00:00",
-      "title": "The pros and cons of using dual SIM instead of two separate phones",
-      "summary": "Before you cancel that second phone plan, here's what daily life really looks like when two numbers have to share a pocket, a signal and a little patience.",
-      "url": "https://www.engadget.com/2354124/pros-cons-using-dual-sim-instead-two-separate-phones/",
-      "tickers": []
-    },
-    {
-      "id": "835dcc0343",
-      "topic": "Tech",
-      "kind": "Company",
-      "source": "Engadget",
-      "published": "2026-12-27T23:00:00+00:00",
-      "title": "What is a SATA drive and how long do they typically last?",
-      "summary": "Whether you're connecting a SATA drive directly to your PC or inside a USB-connected enclosure, it's important to keep drive's average lifespan in mind.",
-      "url": "https://www.engadget.com/2353073/sata-hard-drive-what-is-why-outdated/",
-      "tickers": []
-    },
-    {
-      "id": "49c2bc091f",
-      "topic": "Devices",
-      "kind": "Company",
-      "source": "Engadget",
-      "published": "2026-12-27T23:00:00+00:00",
-      "title": "4 cool ways to use your Android phone with your Googlebook laptop",
-      "summary": "Googlebooks work best with an Android phone. Here's what they can do, together.",
-      "url": "https://www.engadget.com/2354121/cool-ways-use-android-phone-with-googlebook-laptop/",
-      "tickers": []
-    },
-    {
-      "id": "11eda3ce93",
-      "topic": "Devices",
-      "kind": "Company",
-      "source": "Engadget",
-      "published": "2026-12-27T22:30:00+00:00",
-      "title": "Why some TSA checkpoints make you take your laptop out of your bag",
-      "summary": "It all has to do with the type of scanners being used.",
-      "url": "https://www.engadget.com/2354120/tsa-checkpoint-laptop-out-of-bag-why/",
-      "tickers": []
-    },
-    {
-      "id": "54d71e007d",
+      "id": "914b536605",
       "topic": "Chips",
       "kind": "Company",
       "source": "TechCrunch",
-      "published": "2026-12-27T22:15:00+00:00",
-      "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
-      "summary": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
-      "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
-      "tickers": []
-    },
-    {
-      "id": "a497dd7248",
-      "topic": "Tech",
-      "kind": "Company",
-      "source": "TechCrunch",
-      "published": "2026-12-27T22:00:00+00:00",
-      "title": "Tired of doomscrolling? Try these apps instead",
-      "summary": "It's hard to break the cycle of doomscrolling, but there are plenty of apps that can help you spend more time on content that’s engaging and productive.",
-      "url": "https://techcrunch.com/2026/12/27/apps-to-distract-you-from-the-endless-cycle-of-doomscrolling/",
-      "tickers": []
-    },
-    {
-      "id": "0e4f9e9890",
-      "topic": "AI",
-      "kind": "Company",
-      "source": "Engadget",
-      "published": "2026-12-27T22:00:00+00:00",
-      "title": "The pros and cons of buying an unlocked phone vs. one locked to a carrier",
-      "summary": "Deciding between an unlocked phone and a carrier-locked model? Weigh the pros and cons of upfront costs, carrier deals, travel freedom and resale value.",
-      "url": "https://www.engadget.com/2354119/pros-cons-unlocked-phones-vs-locked/",
-      "tickers": []
-    },
-    {
-      "id": "8908973a06",
-      "topic": "Devices",
-      "kind": "Company",
-      "source": "Engadget",
-      "published": "2026-12-27T21:30:00+00:00",
-      "title": "How to format a USB drive on your MacBook",
-      "summary": "You should also consider which file system is best for your needs.",
-      "url": "https://www.engadget.com/2354118/how-to-format-usb-drive-macbook/",
-      "tickers": []
-    },
-    {
-      "id": "35fd64ecbc",
-      "topic": "Devices",
-      "kind": "Company",
-      "source": "Engadget",
-      "published": "2026-12-27T21:15:00+00:00",
-      "title": "Every new iPhone expected in 2027",
-      "summary": "The iPhone is celebrating 20 years in 2027, and Apple has a lot planned for the big anniversary.",
-      "url": "https://www.engadget.com/2354325/every-new-iphone-expected-in-2027/",
+      "published": "2026-12-28T21:24:37+00:00",
+      "title": "Megaspeed now faces criminal charges in Singapore",
+      "summary": "Singapore has charged Megaspeed, the company tied to the Nvidia scandal, over the alleged illegal transfer of about $162 million in servers containing Nvidia chips. The case is separate from the U.S. export investigation, and the company is due back in court in late February.",
+      "url": "https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/",
       "tickers": [
-        "AAPL"
+        "NVDA"
       ]
     },
     {
-      "id": "da73eb6981",
+      "id": "4fe86ac2f2",
       "topic": "Tech",
       "kind": "Company",
       "source": "Engadget",
-      "published": "2026-12-27T21:00:00+00:00",
-      "title": "What is an equalizer and how is it different from an amplifier for your audio settings?",
-      "summary": "If you're looking to maximize your music listening experience, an equalizer can give you much more fine-tuned control over your audio than an amp.",
-      "url": "https://www.engadget.com/2354117/equalizer-vs-amplifier-for-audio-settings/",
-      "tickers": []
-    },
-    {
-      "id": "fac3fe250b",
-      "topic": "Tech",
-      "kind": "Founder",
-      "source": "TechCrunch",
-      "published": "2026-12-27T20:46:37+00:00",
-      "title": "Elizabeth Holmes has a new legal team",
-      "summary": "Elizabeth Holmes’ longtime law firm says it's withdrawing as the Theranos founder’s legal counsel.",
-      "url": "https://techcrunch.com/2026/12/27/elizabeth-holmes-has-a-new-legal-team/",
-      "tickers": []
-    },
-    {
-      "id": "4d53af3dc8",
-      "topic": "Tech",
-      "kind": "Company",
-      "source": "Engadget",
-      "published": "2026-12-27T20:30:00+00:00",
-      "title": "4 ways to help extend the life of your power banks",
-      "summary": "hat battery in your bag loses capacity every time you use it, and where it sits between trips matters more than most people think. Here's how to slow the wear.",
-      "url": "https://www.engadget.com/2354115/ways-extend-power-bank-life/",
-      "tickers": []
-    },
-    {
-      "id": "09e13cd7ce",
-      "topic": "Devices",
-      "kind": "Company",
-      "source": "Engadget",
-      "published": "2026-12-27T20:00:00+00:00",
-      "title": "How to access your Galaxy phone notifications by swiping anywhere",
-      "summary": "Stop stretching your thumb to the top of your screen. Learn how to enable the Galaxy home screen swipe-down gesture for easier one-handed notifications.",
-      "url": "https://www.engadget.com/2354114/how-change-home-screen-notification-gesture-galaxy-phone/",
-      "tickers": []
-    },
-    {
-      "id": "090eed86bc",
-      "topic": "Tech",
-      "kind": "Company",
-      "source": "Engadget",
-      "published": "2026-12-27T19:45:00+00:00",
-      "title": "5 clever Raspberry Pi ideas for a better bedroom setup",
-      "summary": "Sleep more soundly with a white noise machine or sunrise alarm clock powered by Pi.",
-      "url": "https://www.engadget.com/2354112/clever-raspberry-pi-ideas-better-bedroom-setup/",
-      "tickers": []
-    },
-    {
-      "id": "c8bfdc736a",
-      "topic": "AI",
-      "kind": "Company",
-      "source": "TechCrunch",
-      "published": "2026-12-27T19:32:22+00:00",
-      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
-      "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
-      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+      "published": "2026-12-28T21:00:00+00:00",
+      "title": "Don't throw away your old Fitbit: Here's what still works after the Google Health switch",
+      "summary": "Your old Fitbit still tracks steps, sleep, and heart rate in the Google Health app. Here's what works, what doesn't and how to reconnect third-party apps.",
+      "url": "https://www.engadget.com/2354155/dont-throw-away-your-old-fitbit/",
       "tickers": [
         "GOOGL"
       ]
     },
     {
-      "id": "a9a01807f4",
+      "id": "394b7a233d",
       "topic": "Tech",
       "kind": "Company",
-      "source": "Engadget",
-      "published": "2026-12-27T19:30:00+00:00",
-      "title": "How long can you expect your EV charger to actually last?",
-      "summary": "A home EV charger should last a decade or more. Here's what affects longevity - location, heat, maintenance - and how to avoid an early replacement.",
-      "url": "https://www.engadget.com/2354111/how-long-ev-charger-lasts-lifespan/",
+      "source": "Hacker News",
+      "published": "2026-12-28T20:36:07+00:00",
+      "title": "Time to DeClaude",
+      "summary": "Article URL: https://de-claude.net/ Comments URL: https://news.ycombinator.com/item?id=51093837 Points: 153 # Comments: 22",
+      "url": "https://de-claude.net/",
       "tickers": []
     },
     {
-      "id": "b156dbf540",
+      "id": "fad98e4e63",
+      "topic": "AI",
+      "kind": "Launch",
+      "source": "TechCrunch",
+      "published": "2026-12-28T20:33:01+00:00",
+      "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+      "summary": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
+      "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+      "tickers": []
+    },
+    {
+      "id": "32bba6e218",
+      "topic": "Startups",
+      "kind": "Founder",
+      "source": "Hacker News",
+      "published": "2026-12-28T20:16:25+00:00",
+      "title": "Linux man-pages are no longer maintained due to lack of funding",
+      "summary": "Article URL: https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/ Comments URL: https://news.ycombinator.com/item?id=51093501 Points: 195 # Comments: 99",
+      "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
+      "tickers": []
+    },
+    {
+      "id": "f146b9acd3",
+      "topic": "Tech",
+      "kind": "Company",
+      "source": "TechCrunch",
+      "published": "2026-12-28T19:41:10+00:00",
+      "title": "Talk softly and carry a smart ring? Six dictation gadgets for the new year",
+      "summary": "Dictation gadgets are coming in different form factors, like rings, keypads, and earbuds.",
+      "url": "https://techcrunch.com/2026/12/28/talk-softly-and-carry-a-smart-ring-six-dictation-gadgets-for-the-new-year/",
+      "tickers": []
+    },
+    {
+      "id": "931d665c27",
+      "topic": "Tech",
+      "kind": "Company",
+      "source": "Engadget",
+      "published": "2026-12-28T19:30:00+00:00",
+      "title": "There's a good reason why USBs have decimal point formats",
+      "summary": "Not all USB cords, ports and peripherals are created equal. But there's an easy way to tell which ones are better. Here's the DL on USB numbers.",
+      "url": "https://www.engadget.com/2354156/why-usb-have-decimal-point-formats/",
+      "tickers": []
+    },
+    {
+      "id": "7ef24fbfb7",
+      "topic": "AI",
+      "kind": "Founder",
+      "source": "TechCrunch",
+      "published": "2026-12-28T19:08:14+00:00",
+      "title": "How Hinge is courting an AI-wary Gen Z",
+      "summary": "Hinge is still growing while the dating app business struggles, and CEO Jackie Jantos says that comes from focusing on what users want, which includes going easy on AI for a wary Gen Z, beefing up safety in India, and keeping the free version of the app front and center.",
+      "url": "https://techcrunch.com/2026/12/28/how-hinge-is-courting-an-ai-wary-gen-z/",
+      "tickers": []
+    },
+    {
+      "id": "24e5dcff5b",
+      "topic": "Devices",
+      "kind": "Company",
+      "source": "Engadget",
+      "published": "2026-12-28T19:00:00+00:00",
+      "title": "The simple way to stop videos from automatically playing in any browser",
+      "summary": "Tired of your watch habits becoming public knowledge? See which browsers allow you to disable video autoplay and which set you up for awkward moments.",
+      "url": "https://www.engadget.com/2354192/simple-way-stop-autoplay-video-any-browser/",
+      "tickers": []
+    },
+    {
+      "id": "485b95271b",
+      "topic": "Tech",
+      "kind": "Company",
+      "source": "Engadget",
+      "published": "2026-12-28T18:15:00+00:00",
+      "title": "5 disadvantages of using an OLED monitor (other than burn-in)",
+      "summary": "Looking to make the upgrade from LCD to OLED on your monitor? Whether its for work or play, there are some things to consider.",
+      "url": "https://www.engadget.com/2343353/disadvantages-of-using-oled-monitor/",
+      "tickers": []
+    },
+    {
+      "id": "e64d58287f",
+      "topic": "Tech",
+      "kind": "Company",
+      "source": "Engadget",
+      "published": "2026-12-28T17:45:00+00:00",
+      "title": "The clever trick Costco and other retailers use to sell TVs",
+      "summary": "Costco's TVs look just like the ones at Walmart or Best Buy, but one small detail changes how you shop. Here's what to check before you buy.",
+      "url": "https://www.engadget.com/2354293/costco-tv-models-different-than-anywhere-else/",
+      "tickers": []
+    },
+    {
+      "id": "0e145837e7",
+      "topic": "Tech",
+      "kind": "Company",
+      "source": "Engadget",
+      "published": "2026-12-28T17:24:27+00:00",
+      "title": "Samsung is bringing an OLED display to CES with an astounding 1,100Hz refresh rate",
+      "summary": "It's as cool as it is unnecessary.",
+      "url": "https://www.engadget.com/2357835/samsung-is-bringing-an-oled-display-to-ces-with-an-astounding-1100hz-refresh-rate/",
+      "tickers": []
+    },
+    {
+      "id": "c918081288",
+      "topic": "Devices",
+      "kind": "Founder",
+      "source": "The Verge",
+      "published": "2026-12-28T17:16:06+00:00",
+      "title": "The Apple Watch Series 12 is back to its best price ahead of the new year",
+      "summary": "If you didn’t get the Apple Watch you were hoping for this Christmas, you can still treat yourself to one for considerably less ahead of the new year. Right now, Amazon, Best Buy, and Target are once again selling the 42mm, GPS-enabled Apple Watch Series 12 for $299 ($100 off)…",
+      "url": "https://www.theverge.com/gadgets/1062901/apple-watch-series-12-crunchyroll-deal-sale",
+      "tickers": [
+        "AAPL",
+        "AMZN"
+      ]
+    },
+    {
+      "id": "6d6ee2b7f0",
+      "topic": "Devices",
+      "kind": "Company",
+      "source": "Engadget",
+      "published": "2026-12-28T17:15:00+00:00",
+      "title": "How to copy text from photos on your iPhone or Android",
+      "summary": "We've come a long way from having to type out text you see in a photo or video. Here's how to grab the text directly, whether you're on Android or iOS.",
+      "url": "https://www.engadget.com/2354292/copy-text-from-photos-on-iphone-and-android/",
+      "tickers": [
+        "AAPL"
+      ]
+    },
+    {
+      "id": "baf98e1bec",
+      "topic": "Security",
+      "kind": "Company",
+      "source": "Hacker News",
+      "published": "2026-12-28T17:00:54+00:00",
+      "title": "Major breach of Ansible's official registry",
+      "summary": "Article URL: https://lava.security/blog/ansible-galaxy-compromise Comments URL: https://news.ycombinator.com/item?id=51090466 Points: 309 # Comments: 72",
+      "url": "https://lava.security/blog/ansible-galaxy-compromise",
+      "tickers": []
+    },
+    {
+      "id": "7b84f3001f",
+      "topic": "Tech",
+      "kind": "Company",
+      "source": "Hacker News",
+      "published": "2026-12-28T16:52:49+00:00",
+      "title": "Claymation with Three.js",
+      "summary": "Article URL: https://github.com/fournarin/claymation Comments URL: https://news.ycombinator.com/item?id=51090336 Points: 445 # Comments: 83",
+      "url": "https://github.com/fournarin/claymation",
+      "tickers": []
+    },
+    {
+      "id": "b281da00dc",
       "topic": "AI",
       "kind": "Company",
       "source": "Hacker News",
-      "published": "2026-12-27T19:28:49+00:00",
-      "title": "AI debt insurance cost surges to record level",
-      "summary": "Article URL: https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de Comments URL: https://news.ycombinator.com/item?id=51077249 Points: 178 # Comments: 113",
-      "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+      "published": "2026-12-28T16:47:41+00:00",
+      "title": "Geoffrey Hinton wants open weights banned",
+      "summary": "Article URL: https://thenextweb.com/news/geoffrey-hinton-ai-chernobyl-2027-open-weights-ban Comments URL: https://news.ycombinator.com/item?id=51090253 Points: 206 # Comments: 288",
+      "url": "https://thenextweb.com/news/geoffrey-hinton-ai-chernobyl-2027-open-weights-ban",
       "tickers": []
     },
     {
-      "id": "d166a190bc",
+      "id": "716231ed53",
       "topic": "Tech",
       "kind": "Company",
       "source": "Engadget",
-      "published": "2026-12-27T19:15:00+00:00",
-      "title": "3 tips to make your SSD perform better and extend its lifespan",
-      "summary": "Keep your SSD running at peak performance with our practical guide to storage management, thermal control, and essential maintenance tips.",
-      "url": "https://www.engadget.com/2354110/ssd-tips-perform-better-extend-lifespan/",
+      "published": "2026-12-28T16:45:00+00:00",
+      "title": "The pros and cons of enabling XMP or EXPO on your RAM",
+      "summary": "Speed up your RAM without having to shell out for an upgrade",
+      "url": "https://www.engadget.com/2354291/enabling-xmp-expo-ram-pros-and-cons/",
       "tickers": []
     },
     {
-      "id": "2fa419ddc6",
-      "topic": "Devices",
+      "id": "dd240b64d7",
+      "topic": "Policy",
       "kind": "Company",
       "source": "Engadget",
-      "published": "2026-12-27T19:15:00+00:00",
-      "title": "6 of the biggest issues with buying digital-only PS5 and Xbox consoles",
-      "summary": "A digital-only console locks you out of playing discs, so you should know what you're getting into to avoid regrets later.",
-      "url": "https://www.engadget.com/2354321/biggest-issues-buying-digital-ps5-xbox-consoles/",
+      "published": "2026-12-28T16:15:00+00:00",
+      "title": "This car gadget might be illegal to use in your state",
+      "summary": "Some states ban this speeding-related device, but fortunately, there's probably already an app on your phone that accomplishes a similar goal.",
+      "url": "https://www.engadget.com/2354288/car-gadget-laser-jammer-might-be-illegal-in-your-state/",
       "tickers": []
     },
     {
-      "id": "bb61e13e80",
+      "id": "ebe3cffddd",
+      "topic": "Startups",
+      "kind": "Founder",
+      "source": "TechCrunch",
+      "published": "2026-12-28T16:00:00+00:00",
+      "title": "The 16 top e-commerce, retail, marketing, advertising, entertainment, and media startups from Disrupt Startup Battlefield",
+      "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the e-commerce, retail, ad, and entertainment Startup Battlefield 200 selectees, along with a note on what makes them special.",
+      "url": "https://techcrunch.com/2026/12/28/the-16-top-e-commerce-retail-marketing-advertising-entertainment-and-media-startups-from-disrupt-startup-battlefield/",
+      "tickers": []
+    },
+    {
+      "id": "3e035cd26d",
+      "topic": "Tech",
+      "kind": "Company",
+      "source": "The Verge",
+      "published": "2026-12-28T15:46:39+00:00",
+      "title": "Springer Nature’s websites have been offline for days after a cyberattack",
+      "summary": "Nature, BioMed Central, and other websites from Springer Nature have been unavailable for three days after the publisher detected a cyberattack on December 24th, Bleeping Computer reports. Springer Nature said in a LinkedIn post on Friday that it had \"proactively suspended some…",
+      "url": "https://www.theverge.com/tech/1062898/springer-nature-outage-cyberattack",
+      "tickers": []
+    },
+    {
+      "id": "27c42aa69e",
       "topic": "Devices",
       "kind": "Company",
       "source": "Engadget",
-      "published": "2026-12-27T19:00:00+00:00",
-      "title": "This annoying MacBook Pro desktop feature has an easy fix",
-      "summary": "By default, recent versions of macOS will hide all open windows when you click on the desktop. Not a fan? It's thankfully very easy to change.",
-      "url": "https://www.engadget.com/2353663/how-stop-macbook-pro-windows-disappearing-when-clicking-desktop/",
+      "published": "2026-12-28T15:45:00+00:00",
+      "title": "7 things you can do with your iPhone while it's locked",
+      "summary": "There are a surprisingly large number of things somebody could do and see on your iPhone without unlocking it. Some are helpful, but others not so much.",
+      "url": "https://www.engadget.com/2354287/iphone-locked-screen-features-things-can-do/",
+      "tickers": [
+        "AAPL"
+      ]
+    },
+    {
+      "id": "7bb97a49a7",
+      "topic": "Tech",
+      "kind": "Company",
+      "source": "Hacker News",
+      "published": "2026-12-28T15:40:59+00:00",
+      "title": "QBasically",
+      "summary": "Article URL: https://www.qbasically.com/ Comments URL: https://news.ycombinator.com/item?id=51089265 Points: 170 # Comments: 75",
+      "url": "https://www.qbasically.com/",
+      "tickers": []
+    },
+    {
+      "id": "024d15a9d9",
+      "topic": "AI",
+      "kind": "Company",
+      "source": "The Verge",
+      "published": "2026-12-28T15:13:10+00:00",
+      "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+      "summary": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on Sunday, Trump writes that the new legislation is \"misguided\" and will do…",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
       "tickers": []
     }
   ],
   "rumors": [
     {
-      "id": "f797b08ae6",
-      "topic": "AI",
-      "status": "Unconfirmed",
-      "title": "A Kill Switch for AI Chips Is a Security Nightmare",
-      "detail": "The US government is considering a mandate that would brick AI chips if they cross into blacklisted territories. Security experts (and Nvidia) hate the idea.",
-      "url": "https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare/",
+      "id": "54d71e007d",
+      "topic": "Chips",
+      "status": "Just surfaced",
+      "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+      "detail": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
+      "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
       "sources": 1,
-      "mentions": 1,
+      "mentions": 2,
       "credible": 1,
-      "days": 9,
+      "days": 0,
       "tickers": [],
-      "score": 15
+      "score": 18
     },
     {
       "id": "aafb459dfc",
@@ -323,28 +326,14 @@
     {
       "id": "d255c958d9",
       "topic": "Tech",
-      "status": "Just surfaced",
+      "status": "Unconfirmed",
       "title": "Prediction Markets Are Ruining Reality TV",
       "detail": "Your favorite competition show is now a prediction market. But when spoiled insiders cash in, everyone else loses—and Jeff Probst gets pissed.",
       "url": "https://www.wired.com/story/expired-tired-wired-reality-tv-prediction-markets/",
       "sources": 1,
       "mentions": 1,
       "credible": 1,
-      "days": 1,
-      "tickers": [],
-      "score": 15
-    },
-    {
-      "id": "d4e755bb9b",
-      "topic": "Policy",
-      "status": "Just surfaced",
-      "title": "One company says Congress just gave it a green light for deep-sea mining",
-      "detail": "The Trump administration just certified one company's plans to mine the deep sea, the latest step in a contentious saga over what rules would govern such an endeavor. Democrats and lawmakers from other countries have criticized the Trump administration for attempting to…",
-      "url": "https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit",
-      "sources": 1,
-      "mentions": 1,
-      "credible": 1,
-      "days": 1,
+      "days": 2,
       "tickers": [],
       "score": 15
     },
@@ -353,26 +342,12 @@
       "topic": "AI",
       "status": "Just surfaced",
       "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
-      "detail": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
+      "detail": "Even before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
       "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
       "sources": 1,
       "mentions": 1,
       "credible": 1,
       "days": 1,
-      "tickers": [],
-      "score": 15
-    },
-    {
-      "id": "54d71e007d",
-      "topic": "Chips",
-      "status": "Just surfaced",
-      "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
-      "detail": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
-      "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
-      "sources": 1,
-      "mentions": 1,
-      "credible": 1,
-      "days": 0,
       "tickers": [],
       "score": 15
     },
@@ -389,189 +364,30 @@
       "days": 0,
       "tickers": [],
       "score": 15
-    },
-    {
-      "id": "3cbb2cb900",
-      "topic": "Tech",
-      "status": "Just surfaced",
-      "title": "Windows 3.1 source code leaked",
-      "detail": "Article URL: https://www.osnews.com/story/147188/windows-3-1-source-code-leaked/ Comments URL: https://news.ycombinator.com/item?id=51075782 Points: 155 # Comments: 32",
-      "url": "https://www.osnews.com/story/147188/windows-3-1-source-code-leaked/",
-      "sources": 1,
-      "mentions": 1,
-      "credible": 0,
-      "days": 0,
-      "tickers": [],
-      "score": 8
     }
   ],
   "watchlist": [
     {
-      "ticker": "AAPL",
-      "name": "Apple",
-      "price": 345.67,
-      "changePct": 5.2,
-      "monthChangePct": -2.4,
-      "catalyst": "5 creative ways to use iOS Shortcuts on your iPhone",
-      "when": "In the news",
-      "signals": [
-        "3 headlines",
-        "Big price move"
-      ],
-      "spark": [
-        326.57,
-        328.73,
-        337.76,
-        342.01,
-        341.54,
-        342.43,
-        345.67
-      ],
-      "history": [
-        {
-          "d": "2026-11-24",
-          "c": 354.07
-        },
-        {
-          "d": "2026-11-25",
-          "c": 355.58
-        },
-        {
-          "d": "2026-11-27",
-          "c": 358.54
-        },
-        {
-          "d": "2026-11-30",
-          "c": 354.0
-        },
-        {
-          "d": "2026-12-01",
-          "c": 351.19
-        },
-        {
-          "d": "2026-12-02",
-          "c": 350.95
-        },
-        {
-          "d": "2026-12-03",
-          "c": 346.85
-        },
-        {
-          "d": "2026-12-04",
-          "c": 345.87
-        },
-        {
-          "d": "2026-12-07",
-          "c": 349.46
-        },
-        {
-          "d": "2026-12-08",
-          "c": 354.05
-        },
-        {
-          "d": "2026-12-09",
-          "c": 352.27
-        },
-        {
-          "d": "2026-12-10",
-          "c": 341.43
-        },
-        {
-          "d": "2026-12-11",
-          "c": 338.65
-        },
-        {
-          "d": "2026-12-14",
-          "c": 332.67
-        },
-        {
-          "d": "2026-12-15",
-          "c": 327.68
-        },
-        {
-          "d": "2026-12-16",
-          "c": 326.57
-        },
-        {
-          "d": "2026-12-17",
-          "c": 328.73
-        },
-        {
-          "d": "2026-12-18",
-          "c": 337.76
-        },
-        {
-          "d": "2026-12-21",
-          "c": 342.01
-        },
-        {
-          "d": "2026-12-22",
-          "c": 341.54
-        },
-        {
-          "d": "2026-12-23",
-          "c": 342.43
-        },
-        {
-          "d": "2026-12-24",
-          "c": 345.67
-        }
-      ],
-      "earnings": null,
-      "headlines": [
-        {
-          "title": "5 creative ways to use iOS Shortcuts on your iPhone",
-          "source": "Engadget",
-          "url": "https://www.engadget.com/2354141/creative-ways-to-use-ios-shortcuts-iphone/",
-          "published": "2026-12-28T00:30:00+00:00"
-        },
-        {
-          "title": "Your Apple AirPods can warn you when you leave them behind – here's how",
-          "source": "Engadget",
-          "url": "https://www.engadget.com/2354129/apple-airpods-warn-you-before-leaving-them-behind/",
-          "published": "2026-12-28T00:00:00+00:00"
-        },
-        {
-          "title": "Every new iPhone expected in 2027",
-          "source": "Engadget",
-          "url": "https://www.engadget.com/2354325/every-new-iphone-expected-in-2027/",
-          "published": "2026-12-27T21:15:00+00:00"
-        }
-      ],
-      "score": 25.3,
-      "brief": {
-        "what": "3 recent headlines mention Apple. Latest: 5 creative ways to use iOS Shortcuts on your iPhone",
-        "why": "Signals: 3 headlines, big price move. The stock is up 5.2% this week and down 2.4% over the month.",
-        "watch": "No earnings date announced yet. Watch for follow-up coverage of the stories above.",
-        "ai": false
-      }
-    },
-    {
       "ticker": "AMZN",
       "name": "Amazon",
-      "price": 274.21,
-      "changePct": 5.7,
-      "monthChangePct": 8.7,
-      "catalyst": "Amazon takes another shot at productivity software, this time with AI agents",
+      "price": 274.04,
+      "changePct": 3.7,
+      "monthChangePct": 12.1,
+      "catalyst": "With the Echo Show 16, Amazon finally put a computer in my kitchen",
       "when": "In the news",
       "signals": [
-        "2 headlines",
-        "Big price move"
+        "4 headlines"
       ],
       "spark": [
-        250.29,
         259.43,
         264.38,
         269.62,
         272.83,
         273.24,
-        274.21
+        274.21,
+        274.04
       ],
       "history": [
-        {
-          "d": "2026-11-24",
-          "c": 252.29
-        },
         {
           "d": "2026-11-25",
           "c": 244.43
@@ -655,176 +471,334 @@
         {
           "d": "2026-12-24",
           "c": 274.21
+        },
+        {
+          "d": "2026-12-28",
+          "c": 274.04
         }
       ],
-      "earnings": null,
-      "headlines": [],
-      "score": 21.4,
+      "earnings": "2027-02-04",
+      "headlines": [
+        {
+          "title": "With the Echo Show 16, Amazon finally put a computer in my kitchen",
+          "source": "The Verge",
+          "url": "https://www.theverge.com/tech/1062769/echo-show-16-review-amazon-alexa-plus-smart-display",
+          "published": "2026-12-28T14:00:00+00:00"
+        },
+        {
+          "title": "You don't need a Kindle to read Amazon ebooks",
+          "source": "Engadget",
+          "url": "https://www.engadget.com/2354281/amazon-ebooks-without-kindle/",
+          "published": "2026-12-28T13:45:00+00:00"
+        }
+      ],
+      "score": 27.3,
       "brief": {
-        "what": "No major headlines about Amazon in the last two weeks.",
-        "why": "Signals: 2 headlines, big price move. The stock is up 5.7% this week and up 8.7% over the month.",
-        "watch": "No earnings date announced yet. Watch for follow-up coverage of the stories above.",
+        "what": "2 recent headlines mention Amazon. Latest: With the Echo Show 16, Amazon finally put a computer in my kitchen",
+        "why": "Signals: 4 headlines. The stock is up 3.7% this week and up 12.1% over the month.",
+        "watch": "Next earnings expected Thu Feb 4. Results and guidance usually move the stock most.",
         "ai": false
       }
     },
     {
-      "ticker": "NVDA",
-      "name": "NVIDIA",
-      "price": 141.83,
-      "changePct": 2.9,
-      "monthChangePct": -8.6,
-      "catalyst": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+      "ticker": "AAPL",
+      "name": "Apple",
+      "price": 343.76,
+      "changePct": 1.8,
+      "monthChangePct": -3.3,
+      "catalyst": "The Apple Watch Series 12 is back to its best price ahead of the new year",
       "when": "In the news",
       "signals": [
-        "3 headlines"
+        "4 headlines"
       ],
       "spark": [
-        123.28,
-        137.77,
-        141.22,
-        141.44,
-        134.93,
-        140.81,
-        141.83
+        328.73,
+        337.76,
+        342.01,
+        341.54,
+        342.43,
+        345.67,
+        343.76
       ],
       "history": [
         {
-          "d": "2026-11-24",
-          "c": 155.13
-        },
-        {
           "d": "2026-11-25",
-          "c": 149.06
+          "c": 355.58
         },
         {
           "d": "2026-11-27",
-          "c": 150.25
+          "c": 358.54
         },
         {
           "d": "2026-11-30",
-          "c": 152.31
+          "c": 354.0
         },
         {
           "d": "2026-12-01",
-          "c": 156.42
+          "c": 351.19
         },
         {
           "d": "2026-12-02",
-          "c": 151.72
+          "c": 350.95
         },
         {
           "d": "2026-12-03",
-          "c": 150.57
+          "c": 346.85
         },
         {
           "d": "2026-12-04",
-          "c": 138.81
+          "c": 345.87
         },
         {
           "d": "2026-12-07",
-          "c": 130.87
+          "c": 349.46
         },
         {
           "d": "2026-12-08",
-          "c": 129.86
+          "c": 354.05
         },
         {
           "d": "2026-12-09",
-          "c": 132.82
+          "c": 352.27
         },
         {
           "d": "2026-12-10",
-          "c": 125.57
+          "c": 341.43
         },
         {
           "d": "2026-12-11",
-          "c": 127.53
+          "c": 338.65
         },
         {
           "d": "2026-12-14",
-          "c": 123.62
+          "c": 332.67
         },
         {
           "d": "2026-12-15",
-          "c": 119.22
+          "c": 327.68
         },
         {
           "d": "2026-12-16",
-          "c": 123.28
+          "c": 326.57
         },
         {
           "d": "2026-12-17",
-          "c": 137.77
+          "c": 328.73
         },
         {
           "d": "2026-12-18",
-          "c": 141.22
+          "c": 337.76
         },
         {
           "d": "2026-12-21",
-          "c": 141.44
+          "c": 342.01
         },
         {
           "d": "2026-12-22",
-          "c": 134.93
+          "c": 341.54
         },
         {
           "d": "2026-12-23",
-          "c": 140.81
+          "c": 342.43
         },
         {
           "d": "2026-12-24",
-          "c": 141.83
-        }
-      ],
-      "earnings": null,
-      "headlines": [
-        {
-          "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
-          "source": "Hacker News",
-          "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
-          "published": "2026-12-27T13:29:24+00:00"
+          "c": 345.67
         },
         {
-          "title": "I Saw the Wacky Huawei AI Machine Taking on Nvidia. It Just Might (Eventually) Work",
-          "source": "Wired",
-          "url": "https://www.wired.com/story/huaweis-plan-to-beat-nvidia-atlas-950/",
-          "published": "2026-12-21T10:45:00+00:00"
+          "d": "2026-12-28",
+          "c": 343.76
         }
       ],
-      "score": 20.9,
+      "earnings": "2027-01-28",
+      "headlines": [
+        {
+          "title": "The Apple Watch Series 12 is back to its best price ahead of the new year",
+          "source": "The Verge",
+          "url": "https://www.theverge.com/gadgets/1062901/apple-watch-series-12-crunchyroll-deal-sale",
+          "published": "2026-12-28T17:16:06+00:00"
+        },
+        {
+          "title": "How to copy text from photos on your iPhone or Android",
+          "source": "Engadget",
+          "url": "https://www.engadget.com/2354292/copy-text-from-photos-on-iphone-and-android/",
+          "published": "2026-12-28T17:15:00+00:00"
+        },
+        {
+          "title": "7 things you can do with your iPhone while it's locked",
+          "source": "Engadget",
+          "url": "https://www.engadget.com/2354287/iphone-locked-screen-features-things-can-do/",
+          "published": "2026-12-28T15:45:00+00:00"
+        },
+        {
+          "title": "5 creative ways to use iOS Shortcuts on your iPhone",
+          "source": "Engadget",
+          "url": "https://www.engadget.com/2354141/creative-ways-to-use-ios-shortcuts-iphone/",
+          "published": "2026-12-28T00:30:00+00:00"
+        }
+      ],
+      "score": 23.6,
       "brief": {
-        "what": "2 recent headlines mention NVIDIA. Latest: Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
-        "why": "Signals: 3 headlines. The stock is up 2.9% this week and down 8.6% over the month.",
-        "watch": "No earnings date announced yet. Watch for follow-up coverage of the stories above.",
+        "what": "4 recent headlines mention Apple. Latest: The Apple Watch Series 12 is back to its best price ahead of the new year",
+        "why": "Signals: 4 headlines. The stock is up 1.8% this week and down 3.3% over the month.",
+        "watch": "Next earnings expected Thu Jan 28. Results and guidance usually move the stock most.",
+        "ai": false
+      }
+    },
+    {
+      "ticker": "GOOGL",
+      "name": "Alphabet",
+      "price": 290.16,
+      "changePct": 2.7,
+      "monthChangePct": 6.3,
+      "catalyst": "Don't throw away your old Fitbit: Here's what still works after the Google Health switch",
+      "when": "In the news",
+      "signals": [
+        "2 headlines"
+      ],
+      "spark": [
+        279.92,
+        282.49,
+        290.16,
+        289.92,
+        289.42,
+        292.91,
+        290.16
+      ],
+      "history": [
+        {
+          "d": "2026-11-25",
+          "c": 272.89
+        },
+        {
+          "d": "2026-11-27",
+          "c": 274.75
+        },
+        {
+          "d": "2026-11-30",
+          "c": 294.93
+        },
+        {
+          "d": "2026-12-01",
+          "c": 299.75
+        },
+        {
+          "d": "2026-12-02",
+          "c": 291.41
+        },
+        {
+          "d": "2026-12-03",
+          "c": 291.49
+        },
+        {
+          "d": "2026-12-04",
+          "c": 285.17
+        },
+        {
+          "d": "2026-12-07",
+          "c": 287.75
+        },
+        {
+          "d": "2026-12-08",
+          "c": 284.55
+        },
+        {
+          "d": "2026-12-09",
+          "c": 282.54
+        },
+        {
+          "d": "2026-12-10",
+          "c": 271.98
+        },
+        {
+          "d": "2026-12-11",
+          "c": 268.85
+        },
+        {
+          "d": "2026-12-14",
+          "c": 266.59
+        },
+        {
+          "d": "2026-12-15",
+          "c": 262.57
+        },
+        {
+          "d": "2026-12-16",
+          "c": 266.0
+        },
+        {
+          "d": "2026-12-17",
+          "c": 279.92
+        },
+        {
+          "d": "2026-12-18",
+          "c": 282.49
+        },
+        {
+          "d": "2026-12-21",
+          "c": 290.16
+        },
+        {
+          "d": "2026-12-22",
+          "c": 289.92
+        },
+        {
+          "d": "2026-12-23",
+          "c": 289.42
+        },
+        {
+          "d": "2026-12-24",
+          "c": 292.91
+        },
+        {
+          "d": "2026-12-28",
+          "c": 290.16
+        }
+      ],
+      "earnings": "2027-02-03",
+      "headlines": [
+        {
+          "title": "Don't throw away your old Fitbit: Here's what still works after the Google Health switch",
+          "source": "Engadget",
+          "url": "https://www.engadget.com/2354155/dont-throw-away-your-old-fitbit/",
+          "published": "2026-12-28T21:00:00+00:00"
+        },
+        {
+          "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+          "published": "2026-12-27T19:32:22+00:00"
+        }
+      ],
+      "score": 15.4,
+      "brief": {
+        "what": "2 recent headlines mention Alphabet. Latest: Don't throw away your old Fitbit: Here's what still works after the Google Health switch",
+        "why": "Signals: 2 headlines. The stock is up 2.7% this week and up 6.3% over the month.",
+        "watch": "Next earnings expected Wed Feb 3. Results and guidance usually move the stock most.",
         "ai": false
       }
     },
     {
       "ticker": "MU",
       "name": "Micron",
-      "price": 760.19,
-      "changePct": -11.6,
-      "monthChangePct": 20.7,
-      "catalyst": "Down 12% this week",
+      "price": 746.26,
+      "changePct": -7.5,
+      "monthChangePct": 24.1,
+      "catalyst": "Down 7% this week",
       "when": "Price",
       "signals": [
         "Big price move"
       ],
       "spark": [
-        801.79,
         859.81,
         806.37,
         800.0,
         773.92,
         771.03,
-        760.19
+        760.19,
+        746.26
       ],
       "history": [
-        {
-          "d": "2026-11-24",
-          "c": 629.79
-        },
         {
           "d": "2026-11-25",
           "c": 601.25
@@ -908,135 +882,139 @@
         {
           "d": "2026-12-24",
           "c": 760.19
+        },
+        {
+          "d": "2026-12-28",
+          "c": 746.26
         }
       ],
-      "earnings": null,
+      "earnings": "2027-03-24",
       "headlines": [],
-      "score": 20.0,
+      "score": 14.9,
       "brief": {
         "what": "No major headlines about Micron in the last two weeks.",
-        "why": "Signals: big price move. The stock is down 11.6% this week and up 20.7% over the month.",
-        "watch": "No earnings date announced yet. Watch for follow-up coverage of the stories above.",
+        "why": "Signals: big price move. The stock is down 7.5% this week and up 24.1% over the month.",
+        "watch": "Next earnings expected Wed Mar 24. Results and guidance usually move the stock most.",
         "ai": false
       }
     },
     {
-      "ticker": "COIN",
-      "name": "Coinbase",
-      "price": 101.72,
-      "changePct": 9.5,
-      "monthChangePct": -0.6,
-      "catalyst": "Up 10% this week",
+      "ticker": "SHOP",
+      "name": "Shopify",
+      "price": 175.07,
+      "changePct": 5.6,
+      "monthChangePct": 31.2,
+      "catalyst": "Up 6% this week",
       "when": "Price",
       "signals": [
         "Big price move"
       ],
       "spark": [
-        86.57,
-        92.87,
-        93.67,
-        96.83,
-        97.08,
-        98.23,
-        101.72
+        166.63,
+        165.71,
+        173.65,
+        176.01,
+        178.48,
+        179.99,
+        175.07
       ],
       "history": [
         {
-          "d": "2026-11-24",
-          "c": 102.35
-        },
-        {
           "d": "2026-11-25",
-          "c": 103.72
+          "c": 133.4
         },
         {
           "d": "2026-11-27",
-          "c": 107.04
+          "c": 141.78
         },
         {
           "d": "2026-11-30",
-          "c": 103.91
+          "c": 136.86
         },
         {
           "d": "2026-12-01",
-          "c": 109.59
+          "c": 140.88
         },
         {
           "d": "2026-12-02",
-          "c": 108.1
+          "c": 142.56
         },
         {
           "d": "2026-12-03",
-          "c": 97.38
+          "c": 140.92
         },
         {
           "d": "2026-12-04",
-          "c": 91.32
+          "c": 141.67
         },
         {
           "d": "2026-12-07",
-          "c": 98.55
+          "c": 147.02
         },
         {
           "d": "2026-12-08",
-          "c": 98.67
+          "c": 150.85
         },
         {
           "d": "2026-12-09",
-          "c": 107.39
+          "c": 154.08
         },
         {
           "d": "2026-12-10",
-          "c": 100.59
+          "c": 146.2
         },
         {
           "d": "2026-12-11",
-          "c": 97.53
+          "c": 161.28
         },
         {
           "d": "2026-12-14",
-          "c": 94.69
+          "c": 164.23
         },
         {
           "d": "2026-12-15",
-          "c": 90.3
+          "c": 168.52
         },
         {
           "d": "2026-12-16",
-          "c": 86.57
+          "c": 168.26
         },
         {
           "d": "2026-12-17",
-          "c": 92.87
+          "c": 166.63
         },
         {
           "d": "2026-12-18",
-          "c": 93.67
+          "c": 165.71
         },
         {
           "d": "2026-12-21",
-          "c": 96.83
+          "c": 173.65
         },
         {
           "d": "2026-12-22",
-          "c": 97.08
+          "c": 176.01
         },
         {
           "d": "2026-12-23",
-          "c": 98.23
+          "c": 178.48
         },
         {
           "d": "2026-12-24",
-          "c": 101.72
+          "c": 179.99
+        },
+        {
+          "d": "2026-12-28",
+          "c": 175.07
         }
       ],
-      "earnings": null,
+      "earnings": "2027-02-10",
       "headlines": [],
-      "score": 19.1,
+      "score": 11.3,
       "brief": {
-        "what": "No major headlines about Coinbase in the last two weeks.",
-        "why": "Signals: big price move. The stock is up 9.5% this week and down 0.6% over the month.",
-        "watch": "No earnings date announced yet. Watch for follow-up coverage of the stories above.",
+        "what": "No major headlines about Shopify in the last two weeks.",
+        "why": "Signals: big price move. The stock is up 5.6% this week and up 31.2% over the month.",
+        "watch": "Next earnings expected Wed Feb 10. Results and guidance usually move the stock most.",
         "ai": false
       }
     }
