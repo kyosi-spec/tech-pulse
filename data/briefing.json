@@ -1,317 +1,297 @@
 {
-  "weekOf": "2026-12-21",
-  "updated": "2026-12-27T17:22:47+00:00",
+  "weekOf": "2026-12-28",
+  "updated": "2026-12-28T02:08:15+00:00",
   "summary": [
-    "Tech leads the news with 11 of 25 stories. Top headline: Vodafone says cyberattack affected ‘limited information about some customers’",
-    "Biggest catalyst on the watchlist: AAPL, 5 ios 27 upgrades for older iphones that make updating worth it.",
-    "Strongest rumor: AI Insiders Want to Audit Frontier Labs Using—You Guessed It—More AI"
+    "Tech leads the news with 12 of 25 stories. Top headline: The One UI 9 features missing from the Samsung Galaxy S24 Ultra",
+    "Biggest catalyst on the watchlist: AAPL, 5 creative ways to use ios shortcuts on your iphone.",
+    "Strongest rumor: A Kill Switch for AI Chips Is a Security Nightmare"
   ],
   "stories": [
     {
-      "id": "02c5429fd4",
+      "id": "078995eb32",
+      "topic": "Devices",
+      "kind": "Company",
+      "source": "Engadget",
+      "published": "2026-12-28T01:30:00+00:00",
+      "title": "The One UI 9 features missing from the Samsung Galaxy S24 Ultra",
+      "summary": "Despite having the hardware capabilities, the S24 isn't getting several of the new features.",
+      "url": "https://www.engadget.com/2354146/one-ui-9-features-missing-samsung-galaxy-s24-ultra/",
+      "tickers": []
+    },
+    {
+      "id": "8c838c9b8a",
+      "topic": "Tech",
+      "kind": "Company",
+      "source": "Engadget",
+      "published": "2026-12-28T01:00:00+00:00",
+      "title": "The sound system setup mistakes you do not want to make",
+      "summary": "Spending more on gear won't fix a poor setup. Find out which common sound system mistakes could be hurting your music and how to correct them.",
+      "url": "https://www.engadget.com/2354144/sound-system-setup-mistakes/",
+      "tickers": []
+    },
+    {
+      "id": "011a546fd8",
+      "topic": "Devices",
+      "kind": "Company",
+      "source": "Engadget",
+      "published": "2026-12-28T00:30:00+00:00",
+      "title": "5 creative ways to use iOS Shortcuts on your iPhone",
+      "summary": "The Shortcuts app on iPhone is powerful but can be overwhelming. Try these practical workflows to put it to good use.",
+      "url": "https://www.engadget.com/2354141/creative-ways-to-use-ios-shortcuts-iphone/",
+      "tickers": [
+        "AAPL"
+      ]
+    },
+    {
+      "id": "b1f1ba13bb",
       "topic": "Tech",
       "kind": "Launch",
-      "source": "TechCrunch",
-      "published": "2026-12-27T17:18:49+00:00",
-      "title": "Vodafone says cyberattack affected ‘limited information about some customers’",
-      "summary": "Mobile carrier Vodafone announced that a cyberattack on December 22 compromised “limited information about some customers.\"",
-      "url": "https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers/",
+      "source": "Engadget",
+      "published": "2026-12-28T00:15:00+00:00",
+      "title": "The best small ereaders that aren't a Kindle",
+      "summary": "If you're looking to jump ship from the Kindle, here are the best small ereaders out there.",
+      "url": "https://www.engadget.com/2352447/best-small-ereaders/",
       "tickers": []
     },
     {
-      "id": "f515fc6851",
-      "topic": "Security",
-      "kind": "Company",
-      "source": "Engadget",
-      "published": "2026-12-27T17:15:00+00:00",
-      "title": "YouTube's new messaging feature can doxx you if you don't change this one setting",
-      "summary": "Messaging is back on YouTube, but Google's implementation comes with a generous helping of \"privacy nightmare\" on the side. Here's what to do.",
-      "url": "https://www.engadget.com/2353644/youtube-messaging-feature-doxxing-risk-change-channel-visibility-setting/",
-      "tickers": [
-        "GOOGL"
-      ]
-    },
-    {
-      "id": "af559cc15a",
+      "id": "b1a794eb6b",
       "topic": "Tech",
       "kind": "Company",
       "source": "Engadget",
-      "published": "2026-12-27T17:15:00+00:00",
-      "title": "The electronics you can (and can't) clean with isopropyl alcohol",
-      "summary": "Isopropyl alcohol should be part of your electronics cleaning kit, but don't use it on everything without thinking first.",
-      "url": "https://www.engadget.com/2352443/which-electronics-to-clean-with-isopropyl-alcohol/",
-      "tickers": []
-    },
-    {
-      "id": "a28a7e99d7",
-      "topic": "Devices",
-      "kind": "Company",
-      "source": "Engadget",
-      "published": "2026-12-27T17:02:00+00:00",
-      "title": "5 iOS 27 upgrades for older iPhones that make updating worth it",
-      "summary": "Think iOS 27 has little to offer your older iPhone? These five overlooked upgrades tackle everyday annoyances and might just change your mind.",
-      "url": "https://www.engadget.com/2353403/ios-27-upgrades-for-older-iphones/",
+      "published": "2026-12-28T00:00:00+00:00",
+      "title": "Your Apple AirPods can warn you when you leave them behind – here's how",
+      "summary": "AirPods are tiny, making them easy to leave behind. Thankfully, Apple has a feature that means the days of lost earbuds is coming to a close.",
+      "url": "https://www.engadget.com/2354129/apple-airpods-warn-you-before-leaving-them-behind/",
       "tickers": [
         "AAPL"
       ]
     },
     {
-      "id": "77d0b6b8f4",
-      "topic": "AI",
+      "id": "4ad62e5c78",
+      "topic": "Tech",
       "kind": "Company",
-      "source": "TechCrunch",
-      "published": "2026-12-27T17:00:00+00:00",
-      "title": "Asia-Pacific ends 2026 on high cyber alert",
-      "summary": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
-      "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+      "source": "Engadget",
+      "published": "2026-12-27T23:30:00+00:00",
+      "title": "The pros and cons of using dual SIM instead of two separate phones",
+      "summary": "Before you cancel that second phone plan, here's what daily life really looks like when two numbers have to share a pocket, a signal and a little patience.",
+      "url": "https://www.engadget.com/2354124/pros-cons-using-dual-sim-instead-two-separate-phones/",
       "tickers": []
     },
     {
-      "id": "ff0949b8d5",
+      "id": "835dcc0343",
+      "topic": "Tech",
+      "kind": "Company",
+      "source": "Engadget",
+      "published": "2026-12-27T23:00:00+00:00",
+      "title": "What is a SATA drive and how long do they typically last?",
+      "summary": "Whether you're connecting a SATA drive directly to your PC or inside a USB-connected enclosure, it's important to keep drive's average lifespan in mind.",
+      "url": "https://www.engadget.com/2353073/sata-hard-drive-what-is-why-outdated/",
+      "tickers": []
+    },
+    {
+      "id": "49c2bc091f",
       "topic": "Devices",
       "kind": "Company",
       "source": "Engadget",
-      "published": "2026-12-27T16:45:00+00:00",
-      "title": "Can iOS 27.3 accurately guess your age based on your health habits?",
-      "summary": "Apple's new Health Age measurement looks at data collected in the Health app and from your Apple Watch to determine how you're aging.",
-      "url": "https://www.engadget.com/2353380/can-ios-27-3-guess-age-based-on-health-habits/",
+      "published": "2026-12-27T23:00:00+00:00",
+      "title": "4 cool ways to use your Android phone with your Googlebook laptop",
+      "summary": "Googlebooks work best with an Android phone. Here's what they can do, together.",
+      "url": "https://www.engadget.com/2354121/cool-ways-use-android-phone-with-googlebook-laptop/",
+      "tickers": []
+    },
+    {
+      "id": "11eda3ce93",
+      "topic": "Devices",
+      "kind": "Company",
+      "source": "Engadget",
+      "published": "2026-12-27T22:30:00+00:00",
+      "title": "Why some TSA checkpoints make you take your laptop out of your bag",
+      "summary": "It all has to do with the type of scanners being used.",
+      "url": "https://www.engadget.com/2354120/tsa-checkpoint-laptop-out-of-bag-why/",
+      "tickers": []
+    },
+    {
+      "id": "54d71e007d",
+      "topic": "Chips",
+      "kind": "Company",
+      "source": "TechCrunch",
+      "published": "2026-12-27T22:15:00+00:00",
+      "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+      "summary": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
+      "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+      "tickers": []
+    },
+    {
+      "id": "a497dd7248",
+      "topic": "Tech",
+      "kind": "Company",
+      "source": "TechCrunch",
+      "published": "2026-12-27T22:00:00+00:00",
+      "title": "Tired of doomscrolling? Try these apps instead",
+      "summary": "It's hard to break the cycle of doomscrolling, but there are plenty of apps that can help you spend more time on content that’s engaging and productive.",
+      "url": "https://techcrunch.com/2026/12/27/apps-to-distract-you-from-the-endless-cycle-of-doomscrolling/",
+      "tickers": []
+    },
+    {
+      "id": "0e4f9e9890",
+      "topic": "AI",
+      "kind": "Company",
+      "source": "Engadget",
+      "published": "2026-12-27T22:00:00+00:00",
+      "title": "The pros and cons of buying an unlocked phone vs. one locked to a carrier",
+      "summary": "Deciding between an unlocked phone and a carrier-locked model? Weigh the pros and cons of upfront costs, carrier deals, travel freedom and resale value.",
+      "url": "https://www.engadget.com/2354119/pros-cons-unlocked-phones-vs-locked/",
+      "tickers": []
+    },
+    {
+      "id": "8908973a06",
+      "topic": "Devices",
+      "kind": "Company",
+      "source": "Engadget",
+      "published": "2026-12-27T21:30:00+00:00",
+      "title": "How to format a USB drive on your MacBook",
+      "summary": "You should also consider which file system is best for your needs.",
+      "url": "https://www.engadget.com/2354118/how-to-format-usb-drive-macbook/",
+      "tickers": []
+    },
+    {
+      "id": "35fd64ecbc",
+      "topic": "Devices",
+      "kind": "Company",
+      "source": "Engadget",
+      "published": "2026-12-27T21:15:00+00:00",
+      "title": "Every new iPhone expected in 2027",
+      "summary": "The iPhone is celebrating 20 years in 2027, and Apple has a lot planned for the big anniversary.",
+      "url": "https://www.engadget.com/2354325/every-new-iphone-expected-in-2027/",
       "tickers": [
         "AAPL"
       ]
     },
     {
-      "id": "b7d5eed87f",
+      "id": "da73eb6981",
       "topic": "Tech",
       "kind": "Company",
       "source": "Engadget",
-      "published": "2026-12-27T16:30:00+00:00",
-      "title": "What is NAS used for and is it worth having in your home?",
-      "summary": "A home NAS has multiple potential uses, but you have to consider the different types of network attached storage before you make a purchase.",
-      "url": "https://www.engadget.com/2353363/what-nas-used-for-worth-having-home-explained/",
+      "published": "2026-12-27T21:00:00+00:00",
+      "title": "What is an equalizer and how is it different from an amplifier for your audio settings?",
+      "summary": "If you're looking to maximize your music listening experience, an equalizer can give you much more fine-tuned control over your audio than an amp.",
+      "url": "https://www.engadget.com/2354117/equalizer-vs-amplifier-for-audio-settings/",
       "tickers": []
     },
     {
-      "id": "d10daebd4d",
-      "topic": "AI",
-      "kind": "Company",
-      "source": "Engadget",
-      "published": "2026-12-27T16:15:00+00:00",
-      "title": "Claude may seem a little meaner than ChatGPT, but it's for your own good",
-      "summary": "Would you rather have a nice chatbot or an accurate one?",
-      "url": "https://www.engadget.com/2353362/claude-meaner-than-chatgpt-for-own-good/",
-      "tickers": []
-    },
-    {
-      "id": "b009f3decf",
-      "topic": "Startups",
+      "id": "fac3fe250b",
+      "topic": "Tech",
       "kind": "Founder",
       "source": "TechCrunch",
-      "published": "2026-12-27T16:00:00+00:00",
-      "title": "The 21 top consumer, edtech, and social impact startups from Disrupt Startup Battlefield",
-      "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the consumer, edtech, and social impact Startup Battlefield 200 selectees, along with a note on what makes them special.",
-      "url": "https://techcrunch.com/2026/12/27/the-21-top-consumer-edtech-and-social-impact-startups-from-disrupt-startup-battlefield/",
+      "published": "2026-12-27T20:46:37+00:00",
+      "title": "Elizabeth Holmes has a new legal team",
+      "summary": "Elizabeth Holmes’ longtime law firm says it's withdrawing as the Theranos founder’s legal counsel.",
+      "url": "https://techcrunch.com/2026/12/27/elizabeth-holmes-has-a-new-legal-team/",
       "tickers": []
     },
     {
-      "id": "13cea85060",
+      "id": "4d53af3dc8",
       "topic": "Tech",
       "kind": "Company",
       "source": "Engadget",
-      "published": "2026-12-27T16:00:00+00:00",
-      "title": "Should you update your PC's BIOS? Here's when it's worth the risk",
-      "summary": "We update drivers and applications without a second thought, but BIOS updates can still feel intimidating due to the risks. It can be worth it, though.",
-      "url": "https://www.engadget.com/2353357/bios-pc-update-should-you-do-it-worth-the-risk/",
+      "published": "2026-12-27T20:30:00+00:00",
+      "title": "4 ways to help extend the life of your power banks",
+      "summary": "hat battery in your bag loses capacity every time you use it, and where it sits between trips matters more than most people think. Here's how to slow the wear.",
+      "url": "https://www.engadget.com/2354115/ways-extend-power-bank-life/",
       "tickers": []
     },
     {
-      "id": "ce8e9cb170",
-      "topic": "Tech",
-      "kind": "Company",
-      "source": "Engadget",
-      "published": "2026-12-27T15:45:00+00:00",
-      "title": "Why your phone's camera picks up the flicker of LED lights",
-      "summary": "Filming a TV, a monitor or party lights can ruin the shot, and for some people the same glow brings on headaches long before anyone ever presses record.",
-      "url": "https://www.engadget.com/2353356/why-phone-camera-sees-led-flicker/",
-      "tickers": []
-    },
-    {
-      "id": "359d031438",
+      "id": "09e13cd7ce",
       "topic": "Devices",
       "kind": "Company",
       "source": "Engadget",
-      "published": "2026-12-27T15:30:00+00:00",
-      "title": "How to block your Android from always scanning for Wi-Fi and Bluetooth",
-      "summary": "Idle Android phones keep checking nearby signals, which can drain battery and weaken privacy. Find out why it happens and which menus on your device control it.",
-      "url": "https://www.engadget.com/2353353/how-to-block-wifi-and-bluetooth-scanning-on-android/",
+      "published": "2026-12-27T20:00:00+00:00",
+      "title": "How to access your Galaxy phone notifications by swiping anywhere",
+      "summary": "Stop stretching your thumb to the top of your screen. Learn how to enable the Galaxy home screen swipe-down gesture for easier one-handed notifications.",
+      "url": "https://www.engadget.com/2354114/how-change-home-screen-notification-gesture-galaxy-phone/",
       "tickers": []
     },
     {
-      "id": "d215ac6f48",
+      "id": "090eed86bc",
       "topic": "Tech",
       "kind": "Company",
       "source": "Engadget",
-      "published": "2026-12-27T15:15:00+00:00",
-      "title": "What you need to know about selling solar power back to the grid",
-      "summary": "Thinking about roof panels? Before you count on checks from the utility, look at what it costs to plug in and how the evening price of electricity works.",
-      "url": "https://www.engadget.com/2353351/selling-solar-power-back-to-grid-explained/",
+      "published": "2026-12-27T19:45:00+00:00",
+      "title": "5 clever Raspberry Pi ideas for a better bedroom setup",
+      "summary": "Sleep more soundly with a white noise machine or sunrise alarm clock powered by Pi.",
+      "url": "https://www.engadget.com/2354112/clever-raspberry-pi-ideas-better-bedroom-setup/",
       "tickers": []
     },
     {
-      "id": "5dc4162e5d",
-      "topic": "Devices",
-      "kind": "Company",
-      "source": "Engadget",
-      "published": "2026-12-27T15:15:00+00:00",
-      "title": "5 iPhone Calendar pro tips to truly organize your life",
-      "summary": "Apple Calendar is great out of the box, but it really shines when you start utilizing Siri and adding more information to events.",
-      "url": "https://www.engadget.com/2352441/iphone-calendar-pro-tips-organize-life/",
-      "tickers": [
-        "AAPL"
-      ]
-    },
-    {
-      "id": "4c11f423a9",
-      "topic": "Devices",
-      "kind": "Company",
-      "source": "Engadget",
-      "published": "2026-12-27T15:00:00+00:00",
-      "title": "6 iPhone apps for managing your money like a pro",
-      "summary": "If you want to start saving your money or following a budget, these free and paid apps for iPhone make financial management a much simpler job.",
-      "url": "https://www.engadget.com/2353350/iphone-apps-managing-money-like-pro/",
-      "tickers": [
-        "AAPL"
-      ]
-    },
-    {
-      "id": "b195cbd3b9",
-      "topic": "Tech",
-      "kind": "Company",
-      "source": "Engadget",
-      "published": "2026-12-27T14:45:00+00:00",
-      "title": "The pros and cons of using Anker headphones",
-      "summary": "Looking for an affordable pair of ANC headphones? Anker's Soundcore products are worth considering, though you do have to make some sacrifices.",
-      "url": "https://www.engadget.com/2353349/using-anker-headphones-pros-cons/",
-      "tickers": []
-    },
-    {
-      "id": "5e1fadadb1",
-      "topic": "Devices",
-      "kind": "Company",
-      "source": "Engadget",
-      "published": "2026-12-27T14:30:00+00:00",
-      "title": "The effortless way to turn your Google Photos into stickers on Android",
-      "summary": "Everyone loves creating stickers, and thankfully, there are a bunch of ways to make them. Even Google Photos lets you turn photos into stickers. Here's how.",
-      "url": "https://www.engadget.com/2353339/turn-google-photos-into-stickers-android/",
-      "tickers": [
-        "GOOGL"
-      ]
-    },
-    {
-      "id": "045bf07438",
-      "topic": "Tech",
-      "kind": "Company",
-      "source": "The Verge",
-      "published": "2026-12-27T14:00:00+00:00",
-      "title": "The latest Yoto Mini is my kid’s favorite (and only) gadget",
-      "summary": "The Yoto Mini is one of those devices I wanted to have an excuse to try before I had a kid. I mean, just look at it. Well, I now have an almost-three-year-old who loves music. My son has been spending a lot of time with the latest generation of Yoto's music player since it […]",
-      "url": "https://www.theverge.com/tech/1059074/yoto-mini-4th-gen-kids-music-player-hands-on",
-      "tickers": []
-    },
-    {
-      "id": "e7deeb9dba",
+      "id": "c8bfdc736a",
       "topic": "AI",
       "kind": "Company",
-      "source": "Engadget",
-      "published": "2026-12-27T14:00:00+00:00",
-      "title": "Claude Or ChatGPT? Here's why you should actually use both",
-      "summary": "Still loyal to just one chatbot? Claude and ChatGPT each shine in different areas, and knowing where could change how you get your everyday work done.",
-      "url": "https://www.engadget.com/2353314/claude-chatgpt-why-you-should-use-both/",
-      "tickers": []
-    },
-    {
-      "id": "7b8e5a3be7",
-      "topic": "Devices",
-      "kind": "Company",
-      "source": "Engadget",
-      "published": "2026-12-27T13:45:00+00:00",
-      "title": "Android XR is more than just headsets and glasses",
-      "summary": "Google's Android XR comeback covers three very different devices. See how the Galaxy XR headset, Xreal Aura and intelligent eyewear stack up.",
-      "url": "https://www.engadget.com/2353313/android-xr-glasses-two-different-types-it-matters-which-you-buy/",
+      "source": "TechCrunch",
+      "published": "2026-12-27T19:32:22+00:00",
+      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+      "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
       "tickers": [
         "GOOGL"
       ]
     },
     {
-      "id": "b081b808a8",
-      "topic": "Devices",
-      "kind": "Company",
-      "source": "Engadget",
-      "published": "2026-12-27T13:30:00+00:00",
-      "title": "The hidden Android feature for when you're overwhelmed with notifications",
-      "summary": "You don't have to cede your focus to the apps vying for your attention. Use this hidden feature to cut the noise without missing out on important messages.",
-      "url": "https://www.engadget.com/2353302/hidden-android-notification-history-feature/",
-      "tickers": []
-    },
-    {
-      "id": "85629a8827",
+      "id": "a9a01807f4",
       "topic": "Tech",
       "kind": "Company",
       "source": "Engadget",
-      "published": "2026-12-27T13:15:00+00:00",
-      "title": "How to wall mount a TV without any wires showing",
-      "summary": "Mounting a TV on the wall is easier with the right bracket, a strong friend and a cable plan. Here's our step-by-step guide to a cleaner setup.",
-      "url": "https://www.engadget.com/2352439/how-to-wall-mount-tv-without-wires-showing/",
+      "published": "2026-12-27T19:30:00+00:00",
+      "title": "How long can you expect your EV charger to actually last?",
+      "summary": "A home EV charger should last a decade or more. Here's what affects longevity - location, heat, maintenance - and how to avoid an early replacement.",
+      "url": "https://www.engadget.com/2354111/how-long-ev-charger-lasts-lifespan/",
       "tickers": []
     },
     {
-      "id": "e26534107a",
-      "topic": "Tech",
-      "kind": "Company",
-      "source": "Engadget",
-      "published": "2026-12-27T13:15:00+00:00",
-      "title": "Keep getting emails after you've unsubscribed? Here's what to do",
-      "summary": "Marketing lists, scheduled blasts and shady senders all play a part in the extra mail. Get the background on each one, and how to tell them apart quickly.",
-      "url": "https://www.engadget.com/2353305/still-getting-emails-after-unsubscribing-what-to-do/",
-      "tickers": []
-    },
-    {
-      "id": "9c2bebe89e",
-      "topic": "Tech",
+      "id": "b156dbf540",
+      "topic": "AI",
       "kind": "Company",
       "source": "Hacker News",
-      "published": "2026-12-27T12:48:39+00:00",
-      "title": "Ask HN: What is your favorite deep, elegant, or beautiful explanation?",
-      "summary": "Intro: Every once in a while, you encounter an explanation that fundamentally changes how you see something. A seemingly complicated phenomenon suddenly makes sense, several unrelated observations fall into place, or something you've taken for granted becomes profoundly…",
-      "url": "https://news.ycombinator.com/item?id=51073273",
+      "published": "2026-12-27T19:28:49+00:00",
+      "title": "AI debt insurance cost surges to record level",
+      "summary": "Article URL: https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de Comments URL: https://news.ycombinator.com/item?id=51077249 Points: 178 # Comments: 113",
+      "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
       "tickers": []
     },
     {
-      "id": "4a99c996ca",
+      "id": "d166a190bc",
+      "topic": "Tech",
+      "kind": "Company",
+      "source": "Engadget",
+      "published": "2026-12-27T19:15:00+00:00",
+      "title": "3 tips to make your SSD perform better and extend its lifespan",
+      "summary": "Keep your SSD running at peak performance with our practical guide to storage management, thermal control, and essential maintenance tips.",
+      "url": "https://www.engadget.com/2354110/ssd-tips-perform-better-extend-lifespan/",
+      "tickers": []
+    },
+    {
+      "id": "2fa419ddc6",
       "topic": "Devices",
       "kind": "Company",
-      "source": "The Verge",
-      "published": "2026-12-27T12:00:00+00:00",
-      "title": "How China’s EVs became an existential threat to the US",
-      "summary": "Few people have watched the global auto industry transform from as close range as Michael Dunne. The son of legendary Popular Mechanics car spy Jim Dunne, Michael grew up in Detroit driving his father's getaway car as they hunted for camouflaged prototypes. After studying the…",
-      "url": "https://www.theverge.com/policy/1060125/michael-dunne-car-wars-china-ev-tsunami-detroit",
+      "source": "Engadget",
+      "published": "2026-12-27T19:15:00+00:00",
+      "title": "6 of the biggest issues with buying digital-only PS5 and Xbox consoles",
+      "summary": "A digital-only console locks you out of playing discs, so you should know what you're getting into to avoid regrets later.",
+      "url": "https://www.engadget.com/2354321/biggest-issues-buying-digital-ps5-xbox-consoles/",
+      "tickers": []
+    },
+    {
+      "id": "bb61e13e80",
+      "topic": "Devices",
+      "kind": "Company",
+      "source": "Engadget",
+      "published": "2026-12-27T19:00:00+00:00",
+      "title": "This annoying MacBook Pro desktop feature has an easy fix",
+      "summary": "By default, recent versions of macOS will hide all open windows when you click on the desktop. Not a fan? It's thankfully very easy to change.",
+      "url": "https://www.engadget.com/2353663/how-stop-macbook-pro-windows-disappearing-when-clicking-desktop/",
       "tickers": []
     }
   ],
   "rumors": [
-    {
-      "id": "682a6b04f1",
-      "topic": "AI",
-      "status": "Unconfirmed",
-      "title": "AI Insiders Want to Audit Frontier Labs Using—You Guessed It—More AI",
-      "detail": "The group, which includes staffers at OpenAI and Anthropic, wants to embed trusted AI agents within companies to make sure powerful models are behaving themselves.",
-      "url": "https://www.wired.com/story/automated-auditing-research-ai-agents-hall-monitors/",
-      "sources": 1,
-      "mentions": 1,
-      "credible": 1,
-      "days": 9,
-      "tickers": [],
-      "score": 15
-    },
     {
       "id": "f797b08ae6",
       "topic": "AI",
@@ -336,7 +316,7 @@
       "sources": 1,
       "mentions": 1,
       "credible": 1,
-      "days": 8,
+      "days": 9,
       "tickers": [],
       "score": 15
     },
@@ -378,23 +358,51 @@
       "sources": 1,
       "mentions": 1,
       "credible": 1,
-      "days": 0,
+      "days": 1,
       "tickers": [],
       "score": 15
     },
     {
-      "id": "b195cbd3b9",
-      "topic": "Tech",
+      "id": "54d71e007d",
+      "topic": "Chips",
       "status": "Just surfaced",
-      "title": "The pros and cons of using Anker headphones",
-      "detail": "Looking for an affordable pair of ANC headphones? Anker's Soundcore products are worth considering, though you do have to make some sacrifices.",
-      "url": "https://www.engadget.com/2353349/using-anker-headphones-pros-cons/",
+      "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+      "detail": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
+      "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
       "sources": 1,
       "mentions": 1,
       "credible": 1,
       "days": 0,
       "tickers": [],
       "score": 15
+    },
+    {
+      "id": "8c838c9b8a",
+      "topic": "Tech",
+      "status": "Just surfaced",
+      "title": "The sound system setup mistakes you do not want to make",
+      "detail": "Spending more on gear won't fix a poor setup. Find out which common sound system mistakes could be hurting your music and how to correct them.",
+      "url": "https://www.engadget.com/2354144/sound-system-setup-mistakes/",
+      "sources": 1,
+      "mentions": 1,
+      "credible": 1,
+      "days": 0,
+      "tickers": [],
+      "score": 15
+    },
+    {
+      "id": "3cbb2cb900",
+      "topic": "Tech",
+      "status": "Just surfaced",
+      "title": "Windows 3.1 source code leaked",
+      "detail": "Article URL: https://www.osnews.com/story/147188/windows-3-1-source-code-leaked/ Comments URL: https://news.ycombinator.com/item?id=51075782 Points: 155 # Comments: 32",
+      "url": "https://www.osnews.com/story/147188/windows-3-1-source-code-leaked/",
+      "sources": 1,
+      "mentions": 1,
+      "credible": 0,
+      "days": 0,
+      "tickers": [],
+      "score": 8
     }
   ],
   "watchlist": [
@@ -404,7 +412,7 @@
       "price": 345.67,
       "changePct": 5.2,
       "monthChangePct": -2.4,
-      "catalyst": "5 iOS 27 upgrades for older iPhones that make updating worth it",
+      "catalyst": "5 creative ways to use iOS Shortcuts on your iPhone",
       "when": "In the news",
       "signals": [
         "3 headlines",
@@ -509,32 +517,32 @@
           "c": 345.67
         }
       ],
-      "earnings": "2027-01-28",
+      "earnings": null,
       "headlines": [
         {
-          "title": "5 iOS 27 upgrades for older iPhones that make updating worth it",
+          "title": "5 creative ways to use iOS Shortcuts on your iPhone",
           "source": "Engadget",
-          "url": "https://www.engadget.com/2353403/ios-27-upgrades-for-older-iphones/",
-          "published": "2026-12-27T17:02:00+00:00"
+          "url": "https://www.engadget.com/2354141/creative-ways-to-use-ios-shortcuts-iphone/",
+          "published": "2026-12-28T00:30:00+00:00"
         },
         {
-          "title": "5 iPhone Calendar pro tips to truly organize your life",
+          "title": "Your Apple AirPods can warn you when you leave them behind – here's how",
           "source": "Engadget",
-          "url": "https://www.engadget.com/2352441/iphone-calendar-pro-tips-organize-life/",
-          "published": "2026-12-27T15:15:00+00:00"
+          "url": "https://www.engadget.com/2354129/apple-airpods-warn-you-before-leaving-them-behind/",
+          "published": "2026-12-28T00:00:00+00:00"
         },
         {
-          "title": "6 iPhone apps for managing your money like a pro",
+          "title": "Every new iPhone expected in 2027",
           "source": "Engadget",
-          "url": "https://www.engadget.com/2353350/iphone-apps-managing-money-like-pro/",
-          "published": "2026-12-27T15:00:00+00:00"
+          "url": "https://www.engadget.com/2354325/every-new-iphone-expected-in-2027/",
+          "published": "2026-12-27T21:15:00+00:00"
         }
       ],
       "score": 25.3,
       "brief": {
-        "what": "3 recent headlines mention Apple. Latest: 5 iOS 27 upgrades for older iPhones that make updating worth it",
+        "what": "3 recent headlines mention Apple. Latest: 5 creative ways to use iOS Shortcuts on your iPhone",
         "why": "Signals: 3 headlines, big price move. The stock is up 5.2% this week and down 2.4% over the month.",
-        "watch": "Next earnings expected Thu Jan 28. Results and guidance usually move the stock most.",
+        "watch": "No earnings date announced yet. Watch for follow-up coverage of the stories above.",
         "ai": false
       }
     },
@@ -649,13 +657,146 @@
           "c": 274.21
         }
       ],
-      "earnings": "2027-02-04",
+      "earnings": null,
       "headlines": [],
       "score": 21.4,
       "brief": {
         "what": "No major headlines about Amazon in the last two weeks.",
         "why": "Signals: 2 headlines, big price move. The stock is up 5.7% this week and up 8.7% over the month.",
-        "watch": "Next earnings expected Thu Feb 4. Results and guidance usually move the stock most.",
+        "watch": "No earnings date announced yet. Watch for follow-up coverage of the stories above.",
+        "ai": false
+      }
+    },
+    {
+      "ticker": "NVDA",
+      "name": "NVIDIA",
+      "price": 141.83,
+      "changePct": 2.9,
+      "monthChangePct": -8.6,
+      "catalyst": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+      "when": "In the news",
+      "signals": [
+        "3 headlines"
+      ],
+      "spark": [
+        123.28,
+        137.77,
+        141.22,
+        141.44,
+        134.93,
+        140.81,
+        141.83
+      ],
+      "history": [
+        {
+          "d": "2026-11-24",
+          "c": 155.13
+        },
+        {
+          "d": "2026-11-25",
+          "c": 149.06
+        },
+        {
+          "d": "2026-11-27",
+          "c": 150.25
+        },
+        {
+          "d": "2026-11-30",
+          "c": 152.31
+        },
+        {
+          "d": "2026-12-01",
+          "c": 156.42
+        },
+        {
+          "d": "2026-12-02",
+          "c": 151.72
+        },
+        {
+          "d": "2026-12-03",
+          "c": 150.57
+        },
+        {
+          "d": "2026-12-04",
+          "c": 138.81
+        },
+        {
+          "d": "2026-12-07",
+          "c": 130.87
+        },
+        {
+          "d": "2026-12-08",
+          "c": 129.86
+        },
+        {
+          "d": "2026-12-09",
+          "c": 132.82
+        },
+        {
+          "d": "2026-12-10",
+          "c": 125.57
+        },
+        {
+          "d": "2026-12-11",
+          "c": 127.53
+        },
+        {
+          "d": "2026-12-14",
+          "c": 123.62
+        },
+        {
+          "d": "2026-12-15",
+          "c": 119.22
+        },
+        {
+          "d": "2026-12-16",
+          "c": 123.28
+        },
+        {
+          "d": "2026-12-17",
+          "c": 137.77
+        },
+        {
+          "d": "2026-12-18",
+          "c": 141.22
+        },
+        {
+          "d": "2026-12-21",
+          "c": 141.44
+        },
+        {
+          "d": "2026-12-22",
+          "c": 134.93
+        },
+        {
+          "d": "2026-12-23",
+          "c": 140.81
+        },
+        {
+          "d": "2026-12-24",
+          "c": 141.83
+        }
+      ],
+      "earnings": null,
+      "headlines": [
+        {
+          "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+          "source": "Hacker News",
+          "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+          "published": "2026-12-27T13:29:24+00:00"
+        },
+        {
+          "title": "I Saw the Wacky Huawei AI Machine Taking on Nvidia. It Just Might (Eventually) Work",
+          "source": "Wired",
+          "url": "https://www.wired.com/story/huaweis-plan-to-beat-nvidia-atlas-950/",
+          "published": "2026-12-21T10:45:00+00:00"
+        }
+      ],
+      "score": 20.9,
+      "brief": {
+        "what": "2 recent headlines mention NVIDIA. Latest: Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+        "why": "Signals: 3 headlines. The stock is up 2.9% this week and down 8.6% over the month.",
+        "watch": "No earnings date announced yet. Watch for follow-up coverage of the stories above.",
         "ai": false
       }
     },
@@ -769,13 +910,13 @@
           "c": 760.19
         }
       ],
-      "earnings": "2027-03-24",
+      "earnings": null,
       "headlines": [],
       "score": 20.0,
       "brief": {
         "what": "No major headlines about Micron in the last two weeks.",
         "why": "Signals: big price move. The stock is down 11.6% this week and up 20.7% over the month.",
-        "watch": "Next earnings expected Wed Mar 24. Results and guidance usually move the stock most.",
+        "watch": "No earnings date announced yet. Watch for follow-up coverage of the stories above.",
         "ai": false
       }
     },
@@ -889,133 +1030,13 @@
           "c": 101.72
         }
       ],
-      "earnings": "2027-02-11",
+      "earnings": null,
       "headlines": [],
       "score": 19.1,
       "brief": {
         "what": "No major headlines about Coinbase in the last two weeks.",
         "why": "Signals: big price move. The stock is up 9.5% this week and down 0.6% over the month.",
-        "watch": "Next earnings expected Thu Feb 11. Results and guidance usually move the stock most.",
-        "ai": false
-      }
-    },
-    {
-      "ticker": "SMCI",
-      "name": "Supermicro",
-      "price": 27.68,
-      "changePct": 8.8,
-      "monthChangePct": 22.4,
-      "catalyst": "Up 9% this week",
-      "when": "Price",
-      "signals": [
-        "Big price move"
-      ],
-      "spark": [
-        23.04,
-        25.44,
-        26.06,
-        26.45,
-        25.98,
-        27.4,
-        27.68
-      ],
-      "history": [
-        {
-          "d": "2026-11-24",
-          "c": 22.62
-        },
-        {
-          "d": "2026-11-25",
-          "c": 23.31
-        },
-        {
-          "d": "2026-11-27",
-          "c": 23.76
-        },
-        {
-          "d": "2026-11-30",
-          "c": 23.78
-        },
-        {
-          "d": "2026-12-01",
-          "c": 25.63
-        },
-        {
-          "d": "2026-12-02",
-          "c": 25.58
-        },
-        {
-          "d": "2026-12-03",
-          "c": 25.93
-        },
-        {
-          "d": "2026-12-04",
-          "c": 24.53
-        },
-        {
-          "d": "2026-12-07",
-          "c": 23.08
-        },
-        {
-          "d": "2026-12-08",
-          "c": 22.34
-        },
-        {
-          "d": "2026-12-09",
-          "c": 23.87
-        },
-        {
-          "d": "2026-12-10",
-          "c": 22.37
-        },
-        {
-          "d": "2026-12-11",
-          "c": 21.58
-        },
-        {
-          "d": "2026-12-14",
-          "c": 21.2
-        },
-        {
-          "d": "2026-12-15",
-          "c": 21.09
-        },
-        {
-          "d": "2026-12-16",
-          "c": 23.04
-        },
-        {
-          "d": "2026-12-17",
-          "c": 25.44
-        },
-        {
-          "d": "2026-12-18",
-          "c": 26.06
-        },
-        {
-          "d": "2026-12-21",
-          "c": 26.45
-        },
-        {
-          "d": "2026-12-22",
-          "c": 25.98
-        },
-        {
-          "d": "2026-12-23",
-          "c": 27.4
-        },
-        {
-          "d": "2026-12-24",
-          "c": 27.68
-        }
-      ],
-      "earnings": "2027-02-02",
-      "headlines": [],
-      "score": 17.6,
-      "brief": {
-        "what": "No major headlines about Supermicro in the last two weeks.",
-        "why": "Signals: big price move. The stock is up 8.8% this week and up 22.4% over the month.",
-        "watch": "Next earnings expected Tue Feb 2. Results and guidance usually move the stock most.",
+        "watch": "No earnings date announced yet. Watch for follow-up coverage of the stories above.",
         "ai": false
       }
     }
