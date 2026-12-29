@@ -1,12 +1,69 @@
 {
   "weekOf": "2026-12-28",
-  "updated": "2026-12-28T21:29:11+00:00",
+  "updated": "2026-12-29T04:13:00+00:00",
   "summary": [
-    "Tech leads the news with 11 of 25 stories. Top headline: Can a word-guessing game keep AI under control?",
+    "Tech leads the news with 14 of 25 stories. Top headline: Pentagon removes Chinese RAM manufacturer CXMT from its blacklist",
     "Biggest catalyst on the watchlist: AMZN, with the echo show 16, amazon finally put a computer in my kitchen.",
     "Strongest rumor: Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’"
   ],
   "stories": [
+    {
+      "id": "5cd1784c0e",
+      "topic": "Chips",
+      "kind": "Company",
+      "source": "Engadget",
+      "published": "2026-12-29T02:51:38+00:00",
+      "title": "Pentagon removes Chinese RAM manufacturer CXMT from its blacklist",
+      "summary": "The US Defense Department has removed CXMT from the list of companies with ties to the Chinese military. Apple is reportedly looking to use its memory chips.",
+      "url": "https://www.engadget.com/2358525/pentagon-removes-cxmt-blacklist/",
+      "tickers": [
+        "AAPL"
+      ]
+    },
+    {
+      "id": "a7c2f701bd",
+      "topic": "Tech",
+      "kind": "Company",
+      "source": "Engadget",
+      "published": "2026-12-29T01:30:00+00:00",
+      "title": "Here's how much a cell phone plan cost in 2016 vs 2026",
+      "summary": "While almost everything else seems to skyrocket in price, the price of a cell phone plan has actually gone down over the last 10 years.",
+      "url": "https://www.engadget.com/2354122/how-much-cell-phone-plan-cost-2016-vs-2026/",
+      "tickers": []
+    },
+    {
+      "id": "dbcdb4651e",
+      "topic": "Tech",
+      "kind": "Company",
+      "source": "Engadget",
+      "published": "2026-12-29T00:30:00+00:00",
+      "title": "What actually happens when an EV runs out of battery power while you're driving?",
+      "summary": "Running out of juice in an EV is a very different can of worms than doing so in a gas car. Here's what actually happens when that battery reaches 0 percent.",
+      "url": "https://www.engadget.com/2354127/ev-runs-out-of-battery-power-while-driving-what-happens/",
+      "tickers": []
+    },
+    {
+      "id": "5561fb4f67",
+      "topic": "Tech",
+      "kind": "Company",
+      "source": "Engadget",
+      "published": "2026-12-29T00:00:00+00:00",
+      "title": "What causes your phone to get hot while charging and when should you be worried?",
+      "summary": "Smartphone batteries do some surprising physics once plugged in. Find out why warmth builds, which red flags matter, plus ways of cooling things off.",
+      "url": "https://www.engadget.com/2354132/causes-phone-hot-while-charging/",
+      "tickers": []
+    },
+    {
+      "id": "fb67e9b566",
+      "topic": "Tech",
+      "kind": "Company",
+      "source": "Engadget",
+      "published": "2026-12-28T23:30:00+00:00",
+      "title": "What is Sleep Mode on your Fitbit and when should you use it?",
+      "summary": "Keep your screen dim when you toss and turn.",
+      "url": "https://www.engadget.com/2354134/what-is-sleep-mode-on-fitbit/",
+      "tickers": []
+    },
     {
       "id": "427375e774",
       "topic": "AI",
@@ -45,13 +102,35 @@
       ]
     },
     {
+      "id": "267a9dc5d9",
+      "topic": "AI",
+      "kind": "Company",
+      "source": "Hacker News",
+      "published": "2026-12-28T20:39:57+00:00",
+      "title": "Fraude – Anthropic Wall of Shame",
+      "summary": "Article URL: https://edison-land.github.io/fraude/?lang=en Comments URL: https://news.ycombinator.com/item?id=51093899 Points: 454 # Comments: 93",
+      "url": "https://edison-land.github.io/fraude/?lang=en",
+      "tickers": []
+    },
+    {
+      "id": "7bbbb70ea8",
+      "topic": "Tech",
+      "kind": "Company",
+      "source": "Hacker News",
+      "published": "2026-12-28T20:36:56+00:00",
+      "title": "Check if Claude Desktop's hidden device check ran on your computer",
+      "summary": "Article URL: https://github.com/LayoutXML/Umber-Finch-check Comments URL: https://news.ycombinator.com/item?id=51093851 Points: 779 # Comments: 272",
+      "url": "https://github.com/LayoutXML/Umber-Finch-check",
+      "tickers": []
+    },
+    {
       "id": "394b7a233d",
       "topic": "Tech",
       "kind": "Company",
       "source": "Hacker News",
       "published": "2026-12-28T20:36:07+00:00",
       "title": "Time to DeClaude",
-      "summary": "Article URL: https://de-claude.net/ Comments URL: https://news.ycombinator.com/item?id=51093837 Points: 153 # Comments: 22",
+      "summary": "Article URL: https://de-claude.net/ Comments URL: https://news.ycombinator.com/item?id=51093837 Points: 1394 # Comments: 308",
       "url": "https://de-claude.net/",
       "tickers": []
     },
@@ -73,8 +152,19 @@
       "source": "Hacker News",
       "published": "2026-12-28T20:16:25+00:00",
       "title": "Linux man-pages are no longer maintained due to lack of funding",
-      "summary": "Article URL: https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/ Comments URL: https://news.ycombinator.com/item?id=51093501 Points: 195 # Comments: 99",
+      "summary": "Article URL: https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/ Comments URL: https://news.ycombinator.com/item?id=51093501 Points: 685 # Comments: 332",
       "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
+      "tickers": []
+    },
+    {
+      "id": "916e2d9546",
+      "topic": "Tech",
+      "kind": "Company",
+      "source": "Hacker News",
+      "published": "2026-12-28T19:51:59+00:00",
+      "title": "The Mind of a DeepSeek Engineer",
+      "summary": "Article URL: https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer Comments URL: https://news.ycombinator.com/item?id=51093131 Points: 361 # Comments: 197",
+      "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
       "tickers": []
     },
     {
@@ -86,6 +176,17 @@
       "title": "Talk softly and carry a smart ring? Six dictation gadgets for the new year",
       "summary": "Dictation gadgets are coming in different form factors, like rings, keypads, and earbuds.",
       "url": "https://techcrunch.com/2026/12/28/talk-softly-and-carry-a-smart-ring-six-dictation-gadgets-for-the-new-year/",
+      "tickers": []
+    },
+    {
+      "id": "c86b782625",
+      "topic": "Tech",
+      "kind": "Company",
+      "source": "Hacker News",
+      "published": "2026-12-28T19:39:32+00:00",
+      "title": "What will enter the public domain in 2027?",
+      "summary": "Article URL: https://publicdomainreview.org/features/entering-the-public-domain/2027/ Comments URL: https://news.ycombinator.com/item?id=51092981 Points: 346 # Comments: 111",
+      "url": "https://publicdomainreview.org/features/entering-the-public-domain/2027/",
       "tickers": []
     },
     {
@@ -188,109 +289,8 @@
       "source": "Hacker News",
       "published": "2026-12-28T17:00:54+00:00",
       "title": "Major breach of Ansible's official registry",
-      "summary": "Article URL: https://lava.security/blog/ansible-galaxy-compromise Comments URL: https://news.ycombinator.com/item?id=51090466 Points: 309 # Comments: 72",
+      "summary": "Article URL: https://lava.security/blog/ansible-galaxy-compromise Comments URL: https://news.ycombinator.com/item?id=51090466 Points: 485 # Comments: 118",
       "url": "https://lava.security/blog/ansible-galaxy-compromise",
-      "tickers": []
-    },
-    {
-      "id": "7b84f3001f",
-      "topic": "Tech",
-      "kind": "Company",
-      "source": "Hacker News",
-      "published": "2026-12-28T16:52:49+00:00",
-      "title": "Claymation with Three.js",
-      "summary": "Article URL: https://github.com/fournarin/claymation Comments URL: https://news.ycombinator.com/item?id=51090336 Points: 445 # Comments: 83",
-      "url": "https://github.com/fournarin/claymation",
-      "tickers": []
-    },
-    {
-      "id": "b281da00dc",
-      "topic": "AI",
-      "kind": "Company",
-      "source": "Hacker News",
-      "published": "2026-12-28T16:47:41+00:00",
-      "title": "Geoffrey Hinton wants open weights banned",
-      "summary": "Article URL: https://thenextweb.com/news/geoffrey-hinton-ai-chernobyl-2027-open-weights-ban Comments URL: https://news.ycombinator.com/item?id=51090253 Points: 206 # Comments: 288",
-      "url": "https://thenextweb.com/news/geoffrey-hinton-ai-chernobyl-2027-open-weights-ban",
-      "tickers": []
-    },
-    {
-      "id": "716231ed53",
-      "topic": "Tech",
-      "kind": "Company",
-      "source": "Engadget",
-      "published": "2026-12-28T16:45:00+00:00",
-      "title": "The pros and cons of enabling XMP or EXPO on your RAM",
-      "summary": "Speed up your RAM without having to shell out for an upgrade",
-      "url": "https://www.engadget.com/2354291/enabling-xmp-expo-ram-pros-and-cons/",
-      "tickers": []
-    },
-    {
-      "id": "dd240b64d7",
-      "topic": "Policy",
-      "kind": "Company",
-      "source": "Engadget",
-      "published": "2026-12-28T16:15:00+00:00",
-      "title": "This car gadget might be illegal to use in your state",
-      "summary": "Some states ban this speeding-related device, but fortunately, there's probably already an app on your phone that accomplishes a similar goal.",
-      "url": "https://www.engadget.com/2354288/car-gadget-laser-jammer-might-be-illegal-in-your-state/",
-      "tickers": []
-    },
-    {
-      "id": "ebe3cffddd",
-      "topic": "Startups",
-      "kind": "Founder",
-      "source": "TechCrunch",
-      "published": "2026-12-28T16:00:00+00:00",
-      "title": "The 16 top e-commerce, retail, marketing, advertising, entertainment, and media startups from Disrupt Startup Battlefield",
-      "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the e-commerce, retail, ad, and entertainment Startup Battlefield 200 selectees, along with a note on what makes them special.",
-      "url": "https://techcrunch.com/2026/12/28/the-16-top-e-commerce-retail-marketing-advertising-entertainment-and-media-startups-from-disrupt-startup-battlefield/",
-      "tickers": []
-    },
-    {
-      "id": "3e035cd26d",
-      "topic": "Tech",
-      "kind": "Company",
-      "source": "The Verge",
-      "published": "2026-12-28T15:46:39+00:00",
-      "title": "Springer Nature’s websites have been offline for days after a cyberattack",
-      "summary": "Nature, BioMed Central, and other websites from Springer Nature have been unavailable for three days after the publisher detected a cyberattack on December 24th, Bleeping Computer reports. Springer Nature said in a LinkedIn post on Friday that it had \"proactively suspended some…",
-      "url": "https://www.theverge.com/tech/1062898/springer-nature-outage-cyberattack",
-      "tickers": []
-    },
-    {
-      "id": "27c42aa69e",
-      "topic": "Devices",
-      "kind": "Company",
-      "source": "Engadget",
-      "published": "2026-12-28T15:45:00+00:00",
-      "title": "7 things you can do with your iPhone while it's locked",
-      "summary": "There are a surprisingly large number of things somebody could do and see on your iPhone without unlocking it. Some are helpful, but others not so much.",
-      "url": "https://www.engadget.com/2354287/iphone-locked-screen-features-things-can-do/",
-      "tickers": [
-        "AAPL"
-      ]
-    },
-    {
-      "id": "7bb97a49a7",
-      "topic": "Tech",
-      "kind": "Company",
-      "source": "Hacker News",
-      "published": "2026-12-28T15:40:59+00:00",
-      "title": "QBasically",
-      "summary": "Article URL: https://www.qbasically.com/ Comments URL: https://news.ycombinator.com/item?id=51089265 Points: 170 # Comments: 75",
-      "url": "https://www.qbasically.com/",
-      "tickers": []
-    },
-    {
-      "id": "024d15a9d9",
-      "topic": "AI",
-      "kind": "Company",
-      "source": "The Verge",
-      "published": "2026-12-28T15:13:10+00:00",
-      "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
-      "summary": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on Sunday, Trump writes that the new legislation is \"misguided\" and will do…",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
       "tickers": []
     }
   ],
@@ -305,23 +305,9 @@
       "sources": 1,
       "mentions": 2,
       "credible": 1,
-      "days": 0,
+      "days": 1,
       "tickers": [],
       "score": 18
-    },
-    {
-      "id": "aafb459dfc",
-      "topic": "Tech",
-      "status": "Unconfirmed",
-      "title": "Soldier Acquitted of Insider Trading Charges in Landmark Polymarket Case",
-      "detail": "The split verdict in the trial of a special forces soldier who made more than $400,000 betting on Nicolás Maduro’s capture is a setback for federal efforts to police insider trading on prediction markets",
-      "url": "https://www.wired.com/story/soldier-acquitted-of-insider-trading-charges-in-landmark-polymarket-case/",
-      "sources": 1,
-      "mentions": 1,
-      "credible": 1,
-      "days": 9,
-      "tickers": [],
-      "score": 15
     },
     {
       "id": "d255c958d9",
@@ -340,24 +326,24 @@
     {
       "id": "752972fba2",
       "topic": "AI",
-      "status": "Just surfaced",
+      "status": "Unconfirmed",
       "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
       "detail": "Even before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
       "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
       "sources": 1,
       "mentions": 1,
       "credible": 1,
-      "days": 1,
+      "days": 2,
       "tickers": [],
       "score": 15
     },
     {
-      "id": "8c838c9b8a",
-      "topic": "Tech",
+      "id": "fb1026753a",
+      "topic": "AI",
       "status": "Just surfaced",
-      "title": "The sound system setup mistakes you do not want to make",
-      "detail": "Spending more on gear won't fix a poor setup. Find out which common sound system mistakes could be hurting your music and how to correct them.",
-      "url": "https://www.engadget.com/2354144/sound-system-setup-mistakes/",
+      "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+      "detail": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
+      "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
       "sources": 1,
       "mentions": 1,
       "credible": 1,
@@ -509,7 +495,7 @@
       "catalyst": "The Apple Watch Series 12 is back to its best price ahead of the new year",
       "when": "In the news",
       "signals": [
-        "4 headlines"
+        "3 headlines"
       ],
       "spark": [
         328.73,
@@ -629,18 +615,12 @@
           "source": "Engadget",
           "url": "https://www.engadget.com/2354287/iphone-locked-screen-features-things-can-do/",
           "published": "2026-12-28T15:45:00+00:00"
-        },
-        {
-          "title": "5 creative ways to use iOS Shortcuts on your iPhone",
-          "source": "Engadget",
-          "url": "https://www.engadget.com/2354141/creative-ways-to-use-ios-shortcuts-iphone/",
-          "published": "2026-12-28T00:30:00+00:00"
         }
       ],
-      "score": 23.6,
+      "score": 18.6,
       "brief": {
-        "what": "4 recent headlines mention Apple. Latest: The Apple Watch Series 12 is back to its best price ahead of the new year",
-        "why": "Signals: 4 headlines. The stock is up 1.8% this week and down 3.3% over the month.",
+        "what": "3 recent headlines mention Apple. Latest: The Apple Watch Series 12 is back to its best price ahead of the new year",
+        "why": "Signals: 3 headlines. The stock is up 1.8% this week and down 3.3% over the month.",
         "watch": "Next earnings expected Thu Jan 28. Results and guidance usually move the stock most.",
         "ai": false
       }
@@ -782,7 +762,7 @@
       "ticker": "MU",
       "name": "Micron",
       "price": 746.26,
-      "changePct": -7.5,
+      "changePct": -7.4,
       "monthChangePct": 24.1,
       "catalyst": "Down 7% this week",
       "when": "Price",
@@ -790,98 +770,98 @@
         "Big price move"
       ],
       "spark": [
-        859.81,
-        806.37,
-        800.0,
-        773.92,
-        771.03,
-        760.19,
+        859.64,
+        806.21,
+        799.84,
+        773.77,
+        770.88,
+        760.04,
         746.26
       ],
       "history": [
         {
           "d": "2026-11-25",
-          "c": 601.25
+          "c": 601.13
         },
         {
           "d": "2026-11-27",
-          "c": 646.95
+          "c": 646.82
         },
         {
           "d": "2026-11-30",
-          "c": 690.46
+          "c": 690.32
         },
         {
           "d": "2026-12-01",
-          "c": 731.58
+          "c": 731.44
         },
         {
           "d": "2026-12-02",
-          "c": 719.51
+          "c": 719.37
         },
         {
           "d": "2026-12-03",
-          "c": 761.1
+          "c": 760.95
         },
         {
           "d": "2026-12-04",
-          "c": 727.08
+          "c": 726.94
         },
         {
           "d": "2026-12-07",
-          "c": 678.12
+          "c": 677.99
         },
         {
           "d": "2026-12-08",
-          "c": 665.15
+          "c": 665.02
         },
         {
           "d": "2026-12-09",
-          "c": 739.08
+          "c": 738.93
         },
         {
           "d": "2026-12-10",
-          "c": 709.77
+          "c": 709.63
         },
         {
           "d": "2026-12-11",
-          "c": 756.75
+          "c": 756.6
         },
         {
           "d": "2026-12-14",
-          "c": 739.65
+          "c": 739.5
         },
         {
           "d": "2026-12-15",
-          "c": 743.26
+          "c": 743.11
         },
         {
           "d": "2026-12-16",
-          "c": 801.79
+          "c": 801.63
         },
         {
           "d": "2026-12-17",
-          "c": 859.81
+          "c": 859.64
         },
         {
           "d": "2026-12-18",
-          "c": 806.37
+          "c": 806.21
         },
         {
           "d": "2026-12-21",
-          "c": 800.0
+          "c": 799.84
         },
         {
           "d": "2026-12-22",
-          "c": 773.92
+          "c": 773.77
         },
         {
           "d": "2026-12-23",
-          "c": 771.03
+          "c": 770.88
         },
         {
           "d": "2026-12-24",
-          "c": 760.19
+          "c": 760.04
         },
         {
           "d": "2026-12-28",
@@ -893,7 +873,7 @@
       "score": 14.9,
       "brief": {
         "what": "No major headlines about Micron in the last two weeks.",
-        "why": "Signals: big price move. The stock is down 7.5% this week and up 24.1% over the month.",
+        "why": "Signals: big price move. The stock is down 7.4% this week and up 24.1% over the month.",
         "watch": "Next earnings expected Wed Mar 24. Results and guidance usually move the stock most.",
         "ai": false
       }
