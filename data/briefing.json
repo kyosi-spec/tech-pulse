@@ -1,292 +1,295 @@
 {
   "weekOf": "2026-12-28",
-  "updated": "2026-12-30T02:41:03+00:00",
+  "updated": "2026-12-30T18:26:30+00:00",
   "summary": [
-    "Tech leads the news with 10 of 25 stories. Top headline: How to block any website on Chrome",
-    "Biggest catalyst on the watchlist: MU, down 11% this week.",
+    "Tech leads the news with 11 of 25 stories. Top headline: Trump signs ban on prediction market gambling involving war and death",
+    "Biggest catalyst on the watchlist: GOOGL, how to get the ai pop-ups in your google docs to go away.",
     "Strongest rumor: Meta AI chief says 'humans are so stupid' in leaked comments"
   ],
   "stories": [
     {
-      "id": "b60ef457eb",
-      "topic": "Tech",
-      "kind": "Company",
-      "source": "Engadget",
-      "published": "2026-12-30T01:00:00+00:00",
-      "title": "How to block any website on Chrome",
-      "summary": "The internet can be dangerous, and sometimes the only way to keep the threat at bay is to block certain sites outright. Here's how to do that in Chrome.",
-      "url": "https://www.engadget.com/2355973/how-to-block-websites-on-chrome/",
-      "tickers": []
-    },
-    {
-      "id": "e843399bad",
-      "topic": "AI",
-      "kind": "Company",
-      "source": "TechCrunch",
-      "published": "2026-12-30T00:02:26+00:00",
-      "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
-      "summary": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
-      "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
-      "tickers": []
-    },
-    {
-      "id": "a37bcdf687",
-      "topic": "Tech",
-      "kind": "Company",
-      "source": "Engadget",
-      "published": "2026-12-30T00:00:00+00:00",
-      "title": "The reason why some USB ports are white",
-      "summary": "Older USB hardware plays by different rules, and one clue on its connector reveals that. Learn to read the sign, where it misleads and how to confirm the rest.",
-      "url": "https://www.engadget.com/2354142/reason-why-usb-ports-white/",
-      "tickers": []
-    },
-    {
-      "id": "8361d7f89b",
-      "topic": "Security",
-      "kind": "Company",
+      "id": "2377ac9e96",
+      "topic": "Policy",
+      "kind": "Launch",
       "source": "The Verge",
-      "published": "2026-12-29T23:24:45+00:00",
-      "title": "Trump’s strikes on Cuba put key energy shipping routes at risk",
-      "summary": "The Trump administration's attacks on Cuban military facilities this week suddenly thrust the security of major oil and gas shipping lanes into question. The US is the world's biggest exporter of liquefied natural gas (LNG) used for electricity and heating, and nearly all of it…",
-      "url": "https://www.theverge.com/news/1063453/cuba-us-strikes-energy-gas-shipping-costs",
+      "published": "2026-12-30T18:25:25+00:00",
+      "title": "Trump signs ban on prediction market gambling involving war and death",
+      "summary": "On Tuesday night, the White House announced that the president has signed new legislation widening the bans on what contracts Commodity Futures Trading Commission (CFTC)-registered prediction markets like Kalshi and Polymarket can offer. The CFTC had the power to block wagers on…",
+      "url": "https://www.theverge.com/news/1063637/death-bets-prediction-market-law",
       "tickers": []
     },
     {
-      "id": "9a70caf03d",
-      "topic": "AI",
-      "kind": "Company",
-      "source": "TechCrunch",
-      "published": "2026-12-29T23:23:56+00:00",
-      "title": "We dug, we pestered, we published: our favorite scoops of 2026",
-      "summary": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
-      "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
-      "tickers": []
-    },
-    {
-      "id": "e10a0b8aa8",
-      "topic": "Security",
-      "kind": "Company",
-      "source": "Engadget",
-      "published": "2026-12-29T23:00:00+00:00",
-      "title": "What Apple's iCloud link checks could mean for your security",
-      "summary": "Apple will scan public iCloud links for harmful content starting with iOS 27.3. Here's what gets checked, and what it means for your privacy.",
-      "url": "https://www.engadget.com/2352889/what-apple-icloud-link-checks-mean/",
-      "tickers": [
-        "AAPL"
-      ]
-    },
-    {
-      "id": "faa12ac20e",
-      "topic": "AI",
-      "kind": "Founder",
-      "source": "The Verge",
-      "published": "2026-12-29T22:44:41+00:00",
-      "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
-      "summary": "Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would \"obviously\" outrun their capabilities at some point, reports The New York Times. In a recording obtained by the paper…",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
-      "tickers": []
-    },
-    {
-      "id": "a9d9717f28",
-      "topic": "Tech",
-      "kind": "Company",
-      "source": "Hacker News",
-      "published": "2026-12-29T22:09:08+00:00",
-      "title": "Why is everyone making the same game?",
-      "summary": "Article URL: https://hkattelu.com/blog/why-is-everyone-making-the-same-game/ Comments URL: https://news.ycombinator.com/item?id=51110905 Points: 327 # Comments: 230",
-      "url": "https://hkattelu.com/blog/why-is-everyone-making-the-same-game/",
-      "tickers": []
-    },
-    {
-      "id": "81f97a173e",
+      "id": "1befbb55c7",
       "topic": "Devices",
       "kind": "Company",
       "source": "Engadget",
-      "published": "2026-12-29T21:00:00+00:00",
-      "title": "How long is a new Samsung Galaxy phone actually supposed to last?",
-      "summary": "Before you buy a Samsung Galaxy phone, take a look at what the expected lifespan actually is, factoring in both software updates and hardware durability.",
-      "url": "https://www.engadget.com/2355966/how-long-should-samsung-galaxy-phone-last/",
+      "published": "2026-12-30T17:45:00+00:00",
+      "title": "Kindle Scribe vs. Onyx Boox Note: How do these writing tablets compare?",
+      "summary": "The Kindle Scribe and Onyx Boox Note are similar in some aspects, both being E Ink writing tablets, but they also differ in several key areas.",
+      "url": "https://www.engadget.com/2356098/kindle-scribe-vs-onyx-boox-note-writing-tablet-comparison/",
       "tickers": []
     },
     {
-      "id": "2d7a530501",
+      "id": "76249e925f",
       "topic": "Tech",
       "kind": "Company",
-      "source": "Hacker News",
-      "published": "2026-12-29T20:50:58+00:00",
-      "title": "Ask HN: Best short but information dense books?",
-      "summary": "For example one I came across that I found really great is called The Machinery of Life It basically explains how proteins are made and lots of different cellular machinery/processes in about 150 pages with a bunch of visualizations Any other books like this where it’s…",
-      "url": "https://news.ycombinator.com/item?id=51109767",
+      "source": "Engadget",
+      "published": "2026-12-30T17:24:54+00:00",
+      "title": "Snap has agreed to pay $350 million to settle suit involving underage social media addiction",
+      "summary": "It's also making some changes to the platform, like a default seven-day chat retention period for teens.",
+      "url": "https://www.engadget.com/2360127/snap-has-agreed-to-pay-350-million-to-settle-suit-involving-underage-social-media-addiction/",
       "tickers": []
     },
     {
-      "id": "0dc3fd2073",
+      "id": "8c4d7101b4",
       "topic": "Security",
       "kind": "Company",
-      "source": "Hacker News",
-      "published": "2026-12-29T20:17:47+00:00",
-      "title": "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
-      "summary": "Article URL: https://www.openwall.com/lists/oss-security/2026/12/29/9 Comments URL: https://news.ycombinator.com/item?id=51109304 Points: 165 # Comments: 28",
-      "url": "https://www.openwall.com/lists/oss-security/2026/12/29/9",
+      "source": "TechCrunch",
+      "published": "2026-12-30T17:05:00+00:00",
+      "title": "The worst hacks, breaches, and cyberattacks of 2026",
+      "summary": "From the massive DOGE data breach and the compromise of critical infrastructure to the hack of federal agencies, here are the most damaging security incidents and data breaches of 2026.",
+      "url": "https://techcrunch.com/2026/12/30/the-worst-hacks-breaches-and-cyberattacks-of-2026/",
       "tickers": []
     },
     {
-      "id": "fd637ded3c",
+      "id": "36a79a7183",
+      "topic": "Tech",
+      "kind": "Launch",
+      "source": "Hacker News",
+      "published": "2026-12-30T16:50:14+00:00",
+      "title": "Ladybird is now available for Windows",
+      "summary": "Article URL: https://ladybird.org/posts/windows-alpha/ Comments URL: https://news.ycombinator.com/item?id=51120999 Points: 341 # Comments: 131",
+      "url": "https://ladybird.org/posts/windows-alpha/",
+      "tickers": []
+    },
+    {
+      "id": "49fdfc0b7a",
       "topic": "Tech",
       "kind": "Company",
-      "source": "Hacker News",
-      "published": "2026-12-29T20:01:30+00:00",
-      "title": "A 26-year-old glibc bug that gives you root without a password",
-      "summary": "Article URL: https://wakefield.co/research/glibc-local-privilege-escalation Comments URL: https://news.ycombinator.com/item?id=51109070 Points: 781 # Comments: 306",
-      "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
+      "source": "TechCrunch",
+      "published": "2026-12-30T16:45:00+00:00",
+      "title": "Geothermal promises to start reshaping the grid in 2027",
+      "summary": "Geothermal power made big strides in the past year, setting it up for a big 2027.",
+      "url": "https://techcrunch.com/2026/12/30/geothermal-promises-to-start-reshaping-the-grid-in-2027/",
       "tickers": []
     },
     {
-      "id": "daa6974775",
+      "id": "006877a2cd",
+      "topic": "AI",
+      "kind": "Company",
+      "source": "Hacker News",
+      "published": "2026-12-30T16:38:29+00:00",
+      "title": "How LLMs work, an intuitive and visual guide",
+      "summary": "Article URL: https://www.jonathanlhuang.com/llms/ Comments URL: https://news.ycombinator.com/item?id=51120884 Points: 175 # Comments: 23",
+      "url": "https://www.jonathanlhuang.com/llms/",
+      "tickers": []
+    },
+    {
+      "id": "81ebc5ce6a",
+      "topic": "Tech",
+      "kind": "Company",
+      "source": "Engadget",
+      "published": "2026-12-30T15:45:00+00:00",
+      "title": "Why some of your sent emails keep going to spam",
+      "summary": "There are a few reasons why emails you send may end up in your recipients' spam folders.",
+      "url": "https://www.engadget.com/2350226/why-sent-emails-go-to-spam/",
+      "tickers": []
+    },
+    {
+      "id": "179c18e85c",
+      "topic": "Tech",
+      "kind": "Company",
+      "source": "TechCrunch",
+      "published": "2026-12-30T15:43:18+00:00",
+      "title": "Treating yourself after the holidays? How Oura Ring 5 and RingConn Gen 3 compare",
+      "summary": "While both have plenty to offer, there are differences that could make one a better fit than the other for you.",
+      "url": "https://techcrunch.com/2026/12/30/treating-yourself-after-the-holidays-how-oura-ring-5-and-ringconn-gen-3-compare/",
+      "tickers": []
+    },
+    {
+      "id": "d63787d201",
+      "topic": "AI",
+      "kind": "Company",
+      "source": "TechCrunch",
+      "published": "2026-12-30T15:27:00+00:00",
+      "title": "How to get the AI pop-ups in your Google Docs to go away",
+      "summary": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
+      "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+      "tickers": [
+        "GOOGL"
+      ]
+    },
+    {
+      "id": "ac687ab840",
+      "topic": "Tech",
+      "kind": "Company",
+      "source": "The Verge",
+      "published": "2026-12-30T15:23:46+00:00",
+      "title": "Snapchat will add a 90-minute time limit for teens as part of child safety settlement",
+      "summary": "Snapchat has agreed to implement a 90-minute daily time limit for teens, nighttime restrictions, and new controls over its algorithmic feed as part of the child safety settlement it reached with states across the US. In an announcement on Wednesday, Snapchat says it will pay…",
+      "url": "https://www.theverge.com/tech/1063552/snapchat-child-safety-lawsuit-settlement",
+      "tickers": []
+    },
+    {
+      "id": "f956131d38",
       "topic": "Startups",
-      "kind": "Company",
-      "source": "TechCrunch",
-      "published": "2026-12-29T19:44:30+00:00",
-      "title": "SpaceX made Future Ventures’ investors a lot of money. Now they want more.",
-      "summary": "Steve Jurvetson and Maryanna Saenko have made their Future Ventures investors a lot of money, largely thanks to SpaceX. And although plenty more people now want in, the two are keeping their new fund small and pouring it into big swings like chips made with atoms and a universal…",
-      "url": "https://techcrunch.com/2026/12/29/spacex-made-future-ventures-investors-a-lot-of-money-now-they-want-more/",
-      "tickers": []
-    },
-    {
-      "id": "a59dbfe16e",
-      "topic": "Security",
-      "kind": "Company",
-      "source": "Hacker News",
-      "published": "2026-12-29T19:14:09+00:00",
-      "title": "We have forgotten that privacy is a means, not a goal [video]",
-      "summary": "Article URL: https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal Comments URL: https://news.ycombinator.com/item?id=51108394 Points: 155 # Comments: 76",
-      "url": "https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal",
-      "tickers": []
-    },
-    {
-      "id": "6ab434de1e",
-      "topic": "Devices",
-      "kind": "Company",
-      "source": "Engadget",
-      "published": "2026-12-29T19:00:00+00:00",
-      "title": "These 5 MacBook Pro settings can help boost your productivity",
-      "summary": "If you're a power user with a MacBook Pro, it's time to make the most of the latest version of macOS.",
-      "url": "https://www.engadget.com/2355965/macbook-pro-settings-help-boost-productivity/",
-      "tickers": []
-    },
-    {
-      "id": "6938997f49",
-      "topic": "AI",
       "kind": "Founder",
-      "source": "Engadget",
-      "published": "2026-12-29T18:23:59+00:00",
-      "title": "Elon Musk, Mark Zuckerberg and Sam Altman will testify in Congress about AI safety",
-      "summary": "Anthropic CEO Dario Amodei and Google CEO Sundar Pichai will also attend the Feb 9 hearing.",
-      "url": "https://www.engadget.com/2359174/elon-musk-mark-zuckerberg-and-sam-altman-will-testify-in-congress-about-ai-safety/",
-      "tickers": [
-        "GOOGL",
-        "META"
-      ]
-    },
-    {
-      "id": "22fe4030a3",
-      "topic": "Tech",
-      "kind": "Company",
-      "source": "Engadget",
-      "published": "2026-12-29T18:00:00+00:00",
-      "title": "Why your GoPro Webcam app won't open and how to fix it",
-      "summary": "These fixes can prod GoPro's Webcam app into working again when it won't open. The camera app has some inherent limitations to know about, though.",
-      "url": "https://www.engadget.com/2349461/why-gopro-webcam-app-wont-open-fixes/",
+      "source": "TechCrunch",
+      "published": "2026-12-30T15:00:00+00:00",
+      "title": "The 21 top fintech, proptech, smart cities startups from Disrupt Startup Battlefield",
+      "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the 21 fintech, proptech, smart cities Startup Battlefield 200 selectees, along with a note on what makes them special.",
+      "url": "https://techcrunch.com/2026/12/30/the-21-top-fintech-proptech-smart-cities-startups-from-disrupt-startup-battlefield/",
       "tickers": []
     },
     {
-      "id": "a1b95b29da",
-      "topic": "Devices",
-      "kind": "Company",
-      "source": "Engadget",
-      "published": "2026-12-29T17:45:00+00:00",
-      "title": "The meaning behind the little arrow icons on your Android phone",
-      "summary": "Understanding the up and down arrows on your Android phone, or an arrow with a phone symbol in the status bar, is easy with a few simple tips",
-      "url": "https://www.engadget.com/2355523/little-arrow-icons-meaning-android-phone/",
-      "tickers": []
-    },
-    {
-      "id": "0723c2fd56",
+      "id": "1252d00982",
       "topic": "AI",
       "kind": "Launch",
-      "source": "Engadget",
-      "published": "2026-12-29T17:28:22+00:00",
-      "title": "Samsung adds hearing aid features to some Galaxy Buds models in the US",
-      "summary": "The company announced FDA approval for the software earlier this year.",
-      "url": "https://www.engadget.com/2359069/samsung-adds-hearing-aid-features-to-some-galaxy-buds-models-in-the-us/",
-      "tickers": []
+      "source": "The Verge",
+      "published": "2026-12-30T14:28:47+00:00",
+      "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+      "summary": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the Financial Times reports that Google is working with the agency to resolve the…",
+      "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+      "tickers": [
+        "GOOGL"
+      ]
     },
     {
-      "id": "d305ab4314",
-      "topic": "Tech",
-      "kind": "Company",
-      "source": "Engadget",
-      "published": "2026-12-29T17:15:00+00:00",
-      "title": "What is considered a mid-range CPU?",
-      "summary": "If you're in the market for a new CPU and want something more mid-range than high-end, you can identify a good option by checking these specs.",
-      "url": "https://www.engadget.com/2355260/what-is-considered-mid-range-cpu/",
-      "tickers": []
-    },
-    {
-      "id": "e60bd0934b",
+      "id": "098f30bf65",
       "topic": "Tech",
       "kind": "Company",
       "source": "Hacker News",
-      "published": "2026-12-29T17:06:32+00:00",
-      "title": "Japan engineer behind QR code drew inspiration from Go board games with father",
-      "summary": "Article URL: https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c Comments URL: https://news.ycombinator.com/item?id=51106581 Points: 182 # Comments: 19",
-      "url": "https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c",
+      "published": "2026-12-30T14:15:09+00:00",
+      "title": "'I'd like to speak to a human.' In California, that will soon be a right",
+      "summary": "Article URL: https://www.washingtonpost.com/nation/2026/12/30/california-is-giving-customers-right-speak-human/ Comments URL: https://news.ycombinator.com/item?id=51119124 Points: 273 # Comments: 155",
+      "url": "https://www.washingtonpost.com/nation/2026/12/30/california-is-giving-customers-right-speak-human/",
       "tickers": []
     },
     {
-      "id": "8c546dd64d",
+      "id": "838e519bd2",
+      "topic": "AI",
+      "kind": "Company",
+      "source": "The Verge",
+      "published": "2026-12-30T14:00:00+00:00",
+      "title": "SwitchBot’s new AI Art Frame made me rethink color E Ink",
+      "summary": "Ihave never been a big fan of color E Ink displays. I love artwork and photographs with rich, vibrant colors, and E Ink's muted palette has never appealed to me. But after spending some time with SwitchBot's second-generation Art Frame, I'm slowly coming around. Not only was I…",
+      "url": "https://www.theverge.com/tech/1056125/switchbot-e-ink-ai-art-frame-2-hands-on",
+      "tickers": []
+    },
+    {
+      "id": "51f7ed3001",
       "topic": "Devices",
       "kind": "Company",
       "source": "Engadget",
-      "published": "2026-12-29T17:00:00+00:00",
-      "title": "Polymega Remix review: Retro console emulation made easy",
-      "summary": "Polymega's latest system isn't a console, but it makes playing your old games easy, and potentially even legal, if you play by the rules.",
-      "url": "https://www.engadget.com/2358912/polymega-remix-review/",
-      "tickers": []
-    },
-    {
-      "id": "6ff940fec0",
-      "topic": "Tech",
-      "kind": "Company",
-      "source": "Hacker News",
-      "published": "2026-12-29T16:56:17+00:00",
-      "title": "Europe's Electricity, Live",
-      "summary": "Article URL: https://380kv.eu/ Comments URL: https://news.ycombinator.com/item?id=51106419 Points: 605 # Comments: 244",
-      "url": "https://380kv.eu/",
-      "tickers": []
-    },
-    {
-      "id": "cb33599077",
-      "topic": "Tech",
-      "kind": "Company",
-      "source": "Engadget",
-      "published": "2026-12-29T16:45:00+00:00",
-      "title": "Here's the real reason why Apple CarPlay cuts out in some areas",
-      "summary": "As annoying as it is when wireless Apple CarPlay suddenly disconnects, it isn't without explanation. Several culprits can cause disruption.",
-      "url": "https://www.engadget.com/2354861/why-apple-carplay-disconnects-in-some-areas/",
+      "published": "2026-12-30T13:15:00+00:00",
+      "title": "Will Face ID ever be available on Mac? (And why it isn't already)",
+      "summary": "Ever wondered why most iPhones support logging in with Face ID, but the feature is missing on MacBooks with built-in webcams? This is why.",
+      "url": "https://www.engadget.com/2355997/will-face-id-ever-be-on-mac/",
       "tickers": [
         "AAPL"
       ]
     },
     {
-      "id": "dd5148e71b",
-      "topic": "AI",
+      "id": "9eb4ed0568",
+      "topic": "Policy",
       "kind": "Company",
       "source": "Engadget",
-      "published": "2026-12-29T16:40:41+00:00",
-      "title": "Anthropic removes device fingerprinting code from Claude apps following public backlash",
-      "summary": "The company says fewer than 10 percent of Claude Desktop users on personal plans were enrolled in the test.",
-      "url": "https://www.engadget.com/2358950/anthropic-removes-device-fingerprinting-code-from-claude-apps/",
+      "published": "2026-12-30T13:00:53+00:00",
+      "title": "If Congress wants to take on tech in 2027, it has plenty of homework to copy",
+      "summary": "There's no shame in borrowing Europe's legislative roadmap.",
+      "url": "https://www.engadget.com/2359799/if-congress-wants-to-take-on-tech-in-2027-it-has-plenty-of-homework-to-copy/",
+      "tickers": []
+    },
+    {
+      "id": "336911b129",
+      "topic": "Chips",
+      "kind": "Company",
+      "source": "The Verge",
+      "published": "2026-12-30T13:00:00+00:00",
+      "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+      "summary": "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027. The industry was built with a great deal of support from Nvidia. The chipmaker has invested in neoclouds such as CoreWeave…",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+      "tickers": [
+        "NVDA"
+      ]
+    },
+    {
+      "id": "25a3e4a4ab",
+      "topic": "Tech",
+      "kind": "Company",
+      "source": "Engadget",
+      "published": "2026-12-30T13:00:00+00:00",
+      "title": "Grado GW200 review: Open-back sound that sizzles, with the usual caveats",
+      "summary": "The GW200's open-back design delivers a rare \"in the room\" feel without wires, as long as you don't mind everyone else hearing it too.",
+      "url": "https://www.engadget.com/2359214/grado-gw200-review/",
+      "tickers": []
+    },
+    {
+      "id": "5f1bf577e1",
+      "topic": "AI",
+      "kind": "Company",
+      "source": "The Verge",
+      "published": "2026-12-30T12:00:00+00:00",
+      "title": "The year AI hacked it all",
+      "summary": "2026 was the year of fibermaxxing, Robert Pattinson's omnipresence, and the Knicks' historic championship run. It was also, undoubtedly, the year of AI security disasters - and the people trying to stop them. Starting in April, AI cybersecurity hiccups came fast and furious…",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
+      "tickers": []
+    },
+    {
+      "id": "8323d91bb3",
+      "topic": "Devices",
+      "kind": "Launch",
+      "source": "The Verge",
+      "published": "2026-12-30T11:00:48+00:00",
+      "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
+      "summary": "After making its debut on the Pixel 10 last year, Google is now scrapping the Camera Coach feature that's designed to help you take better photos. In an email sent to Pixel users, Google says Camera Coach will be automatically removed from the Camera app on Pixel 10 and Pixel 11…",
+      "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+      "tickers": [
+        "GOOGL"
+      ]
+    },
+    {
+      "id": "5b4af4a09e",
+      "topic": "Security",
+      "kind": "Company",
+      "source": "Hacker News",
+      "published": "2026-12-30T10:37:45+00:00",
+      "title": "Show HN: Websites that closed for the holidays for security reasons",
+      "summary": "Article URL: https://www.adriankrebs.ch/blog/holiday-shutdowns/ Comments URL: https://news.ycombinator.com/item?id=51117176 Points: 295 # Comments: 182",
+      "url": "https://www.adriankrebs.ch/blog/holiday-shutdowns/",
+      "tickers": []
+    },
+    {
+      "id": "a79114c48a",
+      "topic": "Tech",
+      "kind": "Company",
+      "source": "Hacker News",
+      "published": "2026-12-30T07:55:12+00:00",
+      "title": "A fast, formally verified, and trustworthy Wasm compiler",
+      "summary": "Article URL: https://arxiv.org/abs/2612.42643 Comments URL: https://news.ycombinator.com/item?id=51115843 Points: 175 # Comments: 59",
+      "url": "https://arxiv.org/abs/2612.42643",
+      "tickers": []
+    },
+    {
+      "id": "ccc45ad8d1",
+      "topic": "Tech",
+      "kind": "Company",
+      "source": "Hacker News",
+      "published": "2026-12-30T06:35:19+00:00",
+      "title": "Beating Neural Nets with Code",
+      "summary": "Article URL: https://trinkle23897.github.io/beating-neural-nets/ Comments URL: https://news.ycombinator.com/item?id=51115249 Points: 263 # Comments: 85",
+      "url": "https://trinkle23897.github.io/beating-neural-nets/",
+      "tickers": []
+    },
+    {
+      "id": "32ef6f5fa9",
+      "topic": "Tech",
+      "kind": "Company",
+      "source": "Hacker News",
+      "published": "2026-12-30T04:39:27+00:00",
+      "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+      "summary": "Article URL: https://twitter.com/GeorgeLubaretsi/status/2138044288638337072 Comments URL: https://news.ycombinator.com/item?id=51114459 Points: 1207 # Comments: 519",
+      "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
       "tickers": []
     }
   ],
@@ -315,21 +318,7 @@
       "sources": 1,
       "mentions": 1,
       "credible": 1,
-      "days": 3,
-      "tickers": [],
-      "score": 15
-    },
-    {
-      "id": "54d71e007d",
-      "topic": "Chips",
-      "status": "Unconfirmed",
-      "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
-      "detail": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
-      "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
-      "sources": 1,
-      "mentions": 1,
-      "credible": 1,
-      "days": 2,
+      "days": 4,
       "tickers": [],
       "score": 15
     },
@@ -360,34 +349,199 @@
       "days": 0,
       "tickers": [],
       "score": 15
+    },
+    {
+      "id": "71f814626d",
+      "topic": "Tech",
+      "status": "Just surfaced",
+      "title": "Trump's paid access to Truth Social posts could be unconstitutional, judge says",
+      "detail": "Trump may not be able to sell early access to his Truth Social posts for much longer.",
+      "url": "https://www.engadget.com/2359775/truth-social-federal-court-ruling-likely-violates-constitution/",
+      "sources": 1,
+      "mentions": 1,
+      "credible": 1,
+      "days": 0,
+      "tickers": [],
+      "score": 15
+    },
+    {
+      "id": "1252d00982",
+      "topic": "AI",
+      "status": "Just surfaced",
+      "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+      "detail": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the Financial Times reports that Google is working with the agency to resolve the…",
+      "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+      "sources": 1,
+      "mentions": 1,
+      "credible": 1,
+      "days": 0,
+      "tickers": [
+        "GOOGL"
+      ],
+      "score": 15
     }
   ],
   "watchlist": [
     {
+      "ticker": "GOOGL",
+      "name": "Alphabet",
+      "price": 281.07,
+      "changePct": -3.1,
+      "monthChangePct": -4.7,
+      "catalyst": "How to get the AI pop-ups in your Google Docs to go away",
+      "when": "In the news",
+      "signals": [
+        "3 headlines"
+      ],
+      "spark": [
+        290.16,
+        289.92,
+        289.42,
+        292.91,
+        290.16,
+        285.55,
+        281.07
+      ],
+      "history": [
+        {
+          "d": "2026-11-30",
+          "c": 294.93
+        },
+        {
+          "d": "2026-12-01",
+          "c": 299.75
+        },
+        {
+          "d": "2026-12-02",
+          "c": 291.41
+        },
+        {
+          "d": "2026-12-03",
+          "c": 291.49
+        },
+        {
+          "d": "2026-12-04",
+          "c": 285.17
+        },
+        {
+          "d": "2026-12-07",
+          "c": 287.75
+        },
+        {
+          "d": "2026-12-08",
+          "c": 284.55
+        },
+        {
+          "d": "2026-12-09",
+          "c": 282.54
+        },
+        {
+          "d": "2026-12-10",
+          "c": 271.98
+        },
+        {
+          "d": "2026-12-11",
+          "c": 268.85
+        },
+        {
+          "d": "2026-12-14",
+          "c": 266.59
+        },
+        {
+          "d": "2026-12-15",
+          "c": 262.57
+        },
+        {
+          "d": "2026-12-16",
+          "c": 266.0
+        },
+        {
+          "d": "2026-12-17",
+          "c": 279.92
+        },
+        {
+          "d": "2026-12-18",
+          "c": 282.49
+        },
+        {
+          "d": "2026-12-21",
+          "c": 290.16
+        },
+        {
+          "d": "2026-12-22",
+          "c": 289.92
+        },
+        {
+          "d": "2026-12-23",
+          "c": 289.42
+        },
+        {
+          "d": "2026-12-24",
+          "c": 292.91
+        },
+        {
+          "d": "2026-12-28",
+          "c": 290.16
+        },
+        {
+          "d": "2026-12-29",
+          "c": 285.55
+        },
+        {
+          "d": "2026-12-30",
+          "c": 281.07
+        }
+      ],
+      "earnings": null,
+      "headlines": [
+        {
+          "title": "How to get the AI pop-ups in your Google Docs to go away",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+          "published": "2026-12-30T15:27:00+00:00"
+        },
+        {
+          "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+          "source": "The Verge",
+          "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+          "published": "2026-12-30T14:28:47+00:00"
+        },
+        {
+          "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
+          "source": "The Verge",
+          "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+          "published": "2026-12-30T11:00:48+00:00"
+        }
+      ],
+      "score": 21.1,
+      "brief": {
+        "what": "3 recent headlines mention Alphabet. Latest: How to get the AI pop-ups in your Google Docs to go away There is also a rumor making the rounds: Google’s Gemini AI code breach is being investigated by the FBI",
+        "why": "Signals: 3 headlines. The stock is down 3.1% this week and down 4.7% over the month.",
+        "watch": "No earnings date announced yet. Watch for follow-up coverage of the stories above.",
+        "ai": false
+      }
+    },
+    {
       "ticker": "MU",
       "name": "Micron",
-      "price": 712.35,
-      "changePct": -10.9,
-      "monthChangePct": 10.1,
-      "catalyst": "Down 11% this week",
+      "price": 697.16,
+      "changePct": -9.9,
+      "monthChangePct": 1.0,
+      "catalyst": "Down 10% this week",
       "when": "Price",
       "signals": [
         "Big price move"
       ],
       "spark": [
-        806.21,
         799.84,
         773.77,
         770.88,
         760.04,
         746.26,
-        712.35
+        712.35,
+        697.16
       ],
       "history": [
-        {
-          "d": "2026-11-27",
-          "c": 646.82
-        },
         {
           "d": "2026-11-30",
           "c": 690.32
@@ -471,422 +625,163 @@
         {
           "d": "2026-12-29",
           "c": 712.35
+        },
+        {
+          "d": "2026-12-30",
+          "c": 697.16
         }
       ],
-      "earnings": "2027-03-24",
+      "earnings": null,
       "headlines": [],
-      "score": 20.0,
+      "score": 19.8,
       "brief": {
         "what": "No major headlines about Micron in the last two weeks.",
-        "why": "Signals: big price move. The stock is down 10.9% this week and up 10.1% over the month.",
-        "watch": "Next earnings expected Wed Mar 24. Results and guidance usually move the stock most.",
+        "why": "Signals: big price move. The stock is down 9.9% this week and up 1.0% over the month.",
+        "watch": "No earnings date announced yet. Watch for follow-up coverage of the stories above.",
         "ai": false
       }
     },
     {
-      "ticker": "ARM",
-      "name": "Arm Holdings",
-      "price": 179.79,
-      "changePct": -8.8,
-      "monthChangePct": 4.8,
-      "catalyst": "Down 9% this week",
+      "ticker": "CRWD",
+      "name": "CrowdStrike",
+      "price": 276.3,
+      "changePct": 9.0,
+      "monthChangePct": 17.5,
+      "catalyst": "Up 9% this week",
       "when": "Price",
       "signals": [
         "Big price move"
       ],
       "spark": [
-        195.25,
-        197.2,
-        187.13,
-        187.6,
-        184.79,
-        187.12,
-        179.79
+        256.12,
+        253.46,
+        257.07,
+        259.64,
+        259.28,
+        263.13,
+        276.3
       ],
       "history": [
         {
-          "d": "2026-11-27",
-          "c": 171.55
-        },
-        {
           "d": "2026-11-30",
-          "c": 171.32
+          "c": 235.24
         },
         {
           "d": "2026-12-01",
-          "c": 179.48
+          "c": 232.97
         },
         {
           "d": "2026-12-02",
-          "c": 173.82
+          "c": 239.25
         },
         {
           "d": "2026-12-03",
-          "c": 179.63
+          "c": 271.62
         },
         {
           "d": "2026-12-04",
-          "c": 161.39
+          "c": 267.31
         },
         {
           "d": "2026-12-07",
-          "c": 153.85
+          "c": 245.47
         },
         {
           "d": "2026-12-08",
-          "c": 153.43
+          "c": 257.23
         },
         {
           "d": "2026-12-09",
-          "c": 161.14
+          "c": 246.37
         },
         {
           "d": "2026-12-10",
-          "c": 152.12
+          "c": 234.57
         },
         {
           "d": "2026-12-11",
-          "c": 156.95
+          "c": 231.4
         },
         {
           "d": "2026-12-14",
-          "c": 151.9
+          "c": 227.34
         },
         {
           "d": "2026-12-15",
-          "c": 156.44
+          "c": 231.75
         },
         {
           "d": "2026-12-16",
-          "c": 170.79
+          "c": 235.13
         },
         {
           "d": "2026-12-17",
-          "c": 192.6
+          "c": 241.1
         },
         {
           "d": "2026-12-18",
-          "c": 195.25
+          "c": 255.14
         },
         {
           "d": "2026-12-21",
-          "c": 197.2
+          "c": 256.12
         },
         {
           "d": "2026-12-22",
-          "c": 187.13
+          "c": 253.46
         },
         {
           "d": "2026-12-23",
-          "c": 187.6
+          "c": 257.07
         },
         {
           "d": "2026-12-24",
-          "c": 184.79
+          "c": 259.64
         },
         {
           "d": "2026-12-28",
-          "c": 187.12
+          "c": 259.28
         },
         {
           "d": "2026-12-29",
-          "c": 179.79
+          "c": 263.13
+        },
+        {
+          "d": "2026-12-30",
+          "c": 276.3
         }
       ],
-      "earnings": "2027-02-03",
+      "earnings": null,
       "headlines": [],
-      "score": 17.7,
+      "score": 18.0,
       "brief": {
-        "what": "No major headlines about Arm Holdings in the last two weeks.",
-        "why": "Signals: big price move. The stock is down 8.8% this week and up 4.8% over the month.",
-        "watch": "Next earnings expected Wed Feb 3. Results and guidance usually move the stock most.",
-        "ai": false
-      }
-    },
-    {
-      "ticker": "AAPL",
-      "name": "Apple",
-      "price": 343.4,
-      "changePct": 0.4,
-      "monthChangePct": -4.2,
-      "catalyst": "What Apple's iCloud link checks could mean for your security",
-      "when": "In the news",
-      "signals": [
-        "3 headlines"
-      ],
-      "spark": [
-        337.76,
-        342.01,
-        341.54,
-        342.43,
-        345.67,
-        343.76,
-        343.4
-      ],
-      "history": [
-        {
-          "d": "2026-11-27",
-          "c": 358.54
-        },
-        {
-          "d": "2026-11-30",
-          "c": 354.0
-        },
-        {
-          "d": "2026-12-01",
-          "c": 351.19
-        },
-        {
-          "d": "2026-12-02",
-          "c": 350.95
-        },
-        {
-          "d": "2026-12-03",
-          "c": 346.85
-        },
-        {
-          "d": "2026-12-04",
-          "c": 345.87
-        },
-        {
-          "d": "2026-12-07",
-          "c": 349.46
-        },
-        {
-          "d": "2026-12-08",
-          "c": 354.05
-        },
-        {
-          "d": "2026-12-09",
-          "c": 352.27
-        },
-        {
-          "d": "2026-12-10",
-          "c": 341.43
-        },
-        {
-          "d": "2026-12-11",
-          "c": 338.65
-        },
-        {
-          "d": "2026-12-14",
-          "c": 332.67
-        },
-        {
-          "d": "2026-12-15",
-          "c": 327.68
-        },
-        {
-          "d": "2026-12-16",
-          "c": 326.57
-        },
-        {
-          "d": "2026-12-17",
-          "c": 328.73
-        },
-        {
-          "d": "2026-12-18",
-          "c": 337.76
-        },
-        {
-          "d": "2026-12-21",
-          "c": 342.01
-        },
-        {
-          "d": "2026-12-22",
-          "c": 341.54
-        },
-        {
-          "d": "2026-12-23",
-          "c": 342.43
-        },
-        {
-          "d": "2026-12-24",
-          "c": 345.67
-        },
-        {
-          "d": "2026-12-28",
-          "c": 343.76
-        },
-        {
-          "d": "2026-12-29",
-          "c": 343.4
-        }
-      ],
-      "earnings": "2027-01-28",
-      "headlines": [
-        {
-          "title": "What Apple's iCloud link checks could mean for your security",
-          "source": "Engadget",
-          "url": "https://www.engadget.com/2352889/what-apple-icloud-link-checks-mean/",
-          "published": "2026-12-29T23:00:00+00:00"
-        },
-        {
-          "title": "Here's the real reason why Apple CarPlay cuts out in some areas",
-          "source": "Engadget",
-          "url": "https://www.engadget.com/2354861/why-apple-carplay-disconnects-in-some-areas/",
-          "published": "2026-12-29T16:45:00+00:00"
-        },
-        {
-          "title": "The best AirTag alternative that still uses Apple's Find My network",
-          "source": "Engadget",
-          "url": "https://www.engadget.com/2354675/best-airtag-alternatives-uses-apple-find-my-network/",
-          "published": "2026-12-29T15:45:00+00:00"
-        }
-      ],
-      "score": 15.8,
-      "brief": {
-        "what": "3 recent headlines mention Apple. Latest: What Apple's iCloud link checks could mean for your security",
-        "why": "Signals: 3 headlines. The stock is up 0.4% this week and down 4.2% over the month.",
-        "watch": "Next earnings expected Thu Jan 28. Results and guidance usually move the stock most.",
-        "ai": false
-      }
-    },
-    {
-      "ticker": "AMZN",
-      "name": "Amazon",
-      "price": 273.99,
-      "changePct": 1.6,
-      "monthChangePct": 7.8,
-      "catalyst": "Amazon takes another shot at productivity software, this time with AI agents",
-      "when": "In the news",
-      "signals": [
-        "2 headlines"
-      ],
-      "spark": [
-        264.38,
-        269.62,
-        272.83,
-        273.24,
-        274.21,
-        274.04,
-        273.99
-      ],
-      "history": [
-        {
-          "d": "2026-11-27",
-          "c": 254.12
-        },
-        {
-          "d": "2026-11-30",
-          "c": 258.74
-        },
-        {
-          "d": "2026-12-01",
-          "c": 262.48
-        },
-        {
-          "d": "2026-12-02",
-          "c": 262.47
-        },
-        {
-          "d": "2026-12-03",
-          "c": 258.78
-        },
-        {
-          "d": "2026-12-04",
-          "c": 254.52
-        },
-        {
-          "d": "2026-12-07",
-          "c": 255.26
-        },
-        {
-          "d": "2026-12-08",
-          "c": 259.43
-        },
-        {
-          "d": "2026-12-09",
-          "c": 257.55
-        },
-        {
-          "d": "2026-12-10",
-          "c": 249.89
-        },
-        {
-          "d": "2026-12-11",
-          "c": 252.39
-        },
-        {
-          "d": "2026-12-14",
-          "c": 253.28
-        },
-        {
-          "d": "2026-12-15",
-          "c": 250.87
-        },
-        {
-          "d": "2026-12-16",
-          "c": 250.29
-        },
-        {
-          "d": "2026-12-17",
-          "c": 259.43
-        },
-        {
-          "d": "2026-12-18",
-          "c": 264.38
-        },
-        {
-          "d": "2026-12-21",
-          "c": 269.62
-        },
-        {
-          "d": "2026-12-22",
-          "c": 272.83
-        },
-        {
-          "d": "2026-12-23",
-          "c": 273.24
-        },
-        {
-          "d": "2026-12-24",
-          "c": 274.21
-        },
-        {
-          "d": "2026-12-28",
-          "c": 274.04
-        },
-        {
-          "d": "2026-12-29",
-          "c": 273.99
-        }
-      ],
-      "earnings": "2027-02-04",
-      "headlines": [],
-      "score": 13.2,
-      "brief": {
-        "what": "No major headlines about Amazon in the last two weeks.",
-        "why": "Signals: 2 headlines. The stock is up 1.6% this week and up 7.8% over the month.",
-        "watch": "Next earnings expected Thu Feb 4. Results and guidance usually move the stock most.",
+        "what": "No major headlines about CrowdStrike in the last two weeks.",
+        "why": "Signals: big price move. The stock is up 9.0% this week and up 17.5% over the month.",
+        "watch": "No earnings date announced yet. Watch for follow-up coverage of the stories above.",
         "ai": false
       }
     },
     {
       "ticker": "NVDA",
       "name": "NVIDIA",
-      "price": 140.11,
-      "changePct": -0.9,
-      "monthChangePct": -6.7,
-      "catalyst": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+      "price": 136.79,
+      "changePct": 1.4,
+      "monthChangePct": -10.2,
+      "catalyst": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
       "when": "In the news",
       "signals": [
-        "2 headlines"
+        "3 headlines"
       ],
       "spark": [
-        141.22,
         141.44,
         134.93,
         140.81,
         141.83,
         141.85,
-        140.11
+        140.11,
+        136.79
       ],
       "history": [
-        {
-          "d": "2026-11-27",
-          "c": 150.25
-        },
         {
           "d": "2026-11-30",
           "c": 152.31
@@ -970,10 +865,20 @@
         {
           "d": "2026-12-29",
           "c": 140.11
+        },
+        {
+          "d": "2026-12-30",
+          "c": 136.79
         }
       ],
-      "earnings": "2027-02-24",
+      "earnings": null,
       "headlines": [
+        {
+          "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+          "source": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+          "published": "2026-12-30T13:00:00+00:00"
+        },
         {
           "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
           "source": "TechCrunch",
@@ -987,11 +892,138 @@
           "published": "2026-12-21T10:45:00+00:00"
         }
       ],
-      "score": 11.9,
+      "score": 17.8,
       "brief": {
-        "what": "2 recent headlines mention NVIDIA. Latest: Nvidia’s biggest startup bets since 2023, from AI labs to robots",
-        "why": "Signals: 2 headlines. The stock is down 0.9% this week and down 6.7% over the month.",
-        "watch": "Next earnings expected Wed Feb 24. Results and guidance usually move the stock most.",
+        "what": "3 recent headlines mention NVIDIA. Latest: Nvidia funded an explosion of AI companies — now it might leave them hanging",
+        "why": "Signals: 3 headlines. The stock is up 1.4% this week and down 10.2% over the month.",
+        "watch": "No earnings date announced yet. Watch for follow-up coverage of the stories above.",
+        "ai": false
+      }
+    },
+    {
+      "ticker": "META",
+      "name": "Meta",
+      "price": 703.92,
+      "changePct": -3.8,
+      "monthChangePct": 11.2,
+      "catalyst": "I Can't Afford to Quit Facebook",
+      "when": "In the news",
+      "signals": [
+        "2 headlines"
+      ],
+      "spark": [
+        722.49,
+        732.04,
+        730.22,
+        736.89,
+        729.11,
+        722.07,
+        703.92
+      ],
+      "history": [
+        {
+          "d": "2026-11-30",
+          "c": 632.99
+        },
+        {
+          "d": "2026-12-01",
+          "c": 647.48
+        },
+        {
+          "d": "2026-12-02",
+          "c": 645.81
+        },
+        {
+          "d": "2026-12-03",
+          "c": 627.03
+        },
+        {
+          "d": "2026-12-04",
+          "c": 625.22
+        },
+        {
+          "d": "2026-12-07",
+          "c": 650.1
+        },
+        {
+          "d": "2026-12-08",
+          "c": 660.12
+        },
+        {
+          "d": "2026-12-09",
+          "c": 650.67
+        },
+        {
+          "d": "2026-12-10",
+          "c": 648.84
+        },
+        {
+          "d": "2026-12-11",
+          "c": 686.82
+        },
+        {
+          "d": "2026-12-14",
+          "c": 659.14
+        },
+        {
+          "d": "2026-12-15",
+          "c": 657.72
+        },
+        {
+          "d": "2026-12-16",
+          "c": 677.91
+        },
+        {
+          "d": "2026-12-17",
+          "c": 703.8
+        },
+        {
+          "d": "2026-12-18",
+          "c": 712.46
+        },
+        {
+          "d": "2026-12-21",
+          "c": 722.49
+        },
+        {
+          "d": "2026-12-22",
+          "c": 732.04
+        },
+        {
+          "d": "2026-12-23",
+          "c": 730.22
+        },
+        {
+          "d": "2026-12-24",
+          "c": 736.89
+        },
+        {
+          "d": "2026-12-28",
+          "c": 729.11
+        },
+        {
+          "d": "2026-12-29",
+          "c": 722.07
+        },
+        {
+          "d": "2026-12-30",
+          "c": 703.92
+        }
+      ],
+      "earnings": null,
+      "headlines": [
+        {
+          "title": "Elon Musk, Mark Zuckerberg and Sam Altman will testify in Congress about AI safety",
+          "source": "Engadget",
+          "url": "https://www.engadget.com/2359174/elon-musk-mark-zuckerberg-and-sam-altman-will-testify-in-congress-about-ai-safety/",
+          "published": "2026-12-29T18:23:59+00:00"
+        }
+      ],
+      "score": 17.7,
+      "brief": {
+        "what": "1 recent headline mentions Meta. Latest: Elon Musk, Mark Zuckerberg and Sam Altman will testify in Congress about AI safety",
+        "why": "Signals: 2 headlines. The stock is down 3.8% this week and up 11.2% over the month.",
+        "watch": "No earnings date announced yet. Watch for follow-up coverage of the stories above.",
         "ai": false
       }
     }
