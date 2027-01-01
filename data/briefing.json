@@ -1,12 +1,111 @@
 {
   "weekOf": "2026-12-28",
-  "updated": "2026-12-31T18:43:23+00:00",
+  "updated": "2027-01-01T02:43:41+00:00",
   "summary": [
-    "Tech leads the news with 15 of 25 stories. Top headline: The AI graveyard: a running list of projects and startups that didn’t make it",
-    "Biggest catalyst on the watchlist: GOOGL, google glasses.",
+    "Tech leads the news with 12 of 25 stories. Top headline: The government squeezes in one more startup stake before 2027",
+    "Biggest catalyst on the watchlist: GOOGL, google treated consent as a 'speed bump' in the ai race – a $1b miscalculation.",
     "Strongest rumor: Prediction Markets Are Ruining Reality TV"
   ],
   "stories": [
+    {
+      "id": "1242978fb7",
+      "topic": "Startups",
+      "kind": "Founder",
+      "source": "TechCrunch",
+      "published": "2027-01-01T00:27:13+00:00",
+      "title": "The government squeezes in one more startup stake before 2027",
+      "summary": "The FAA is already paying this AI startup to help untangle air traffic, and now it has a shot at owning up to 10% of it, too.",
+      "url": "https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027/",
+      "tickers": []
+    },
+    {
+      "id": "0f7352db10",
+      "topic": "Tech",
+      "kind": "Company",
+      "source": "Hacker News",
+      "published": "2026-12-31T23:45:18+00:00",
+      "title": "What Do People Do All Day?",
+      "summary": "Article URL: https://bcantrill.dtrace.org/2026/12/31/what-do-people-do-all-day/ Comments URL: https://news.ycombinator.com/item?id=51140369 Points: 213 # Comments: 170",
+      "url": "https://bcantrill.dtrace.org/2026/12/31/what-do-people-do-all-day/",
+      "tickers": []
+    },
+    {
+      "id": "8cd6b04301",
+      "topic": "Tech",
+      "kind": "Company",
+      "source": "Hacker News",
+      "published": "2026-12-31T22:33:02+00:00",
+      "title": "Tattle HN: Opus 5.5 is aggressivly checking licenses",
+      "summary": "Suddenly Opus 5.5 is aggressively checking licenses and refuses to violate any licenses. For example it refuses to touch minimax h3 since its license states its not allowed in the USA. I removed any potential steering that might be causing this but it still happens and code and…",
+      "url": "https://news.ycombinator.com/item?id=51139671",
+      "tickers": []
+    },
+    {
+      "id": "d0085a6a4e",
+      "topic": "Tech",
+      "kind": "Company",
+      "source": "Hacker News",
+      "published": "2026-12-31T22:05:00+00:00",
+      "title": "Ask HN: Good Alternatives to Claude?",
+      "summary": "OK, after recent events, I guess I'm going to deClaude. Unfortunate, as I really liked Opus 5.5 in the first month or two when it came out, but it's now borderline unusable; it makes too many weird changes on its own, for \"safety\" or just for the sake of what it considers…",
+      "url": "https://news.ycombinator.com/item?id=51139409",
+      "tickers": []
+    },
+    {
+      "id": "87e8378e72",
+      "topic": "Devices",
+      "kind": "Launch",
+      "source": "Engadget",
+      "published": "2026-12-31T21:00:00+00:00",
+      "title": "Are Googlebooks powerful enough to replace your daily laptop?",
+      "summary": "Googlebooks launched with much fanfare in late 2026, but are these Android-based laptops really ready to replace your Windows laptop or MacBook?",
+      "url": "https://www.engadget.com/2356529/are-googlebooks-powerful-enough-replace-daily-laptop/",
+      "tickers": []
+    },
+    {
+      "id": "ba40d5841b",
+      "topic": "Tech",
+      "kind": "Company",
+      "source": "Hacker News",
+      "published": "2026-12-31T20:43:39+00:00",
+      "title": "Grok 5",
+      "summary": "Article URL: https://spacexsi.com/news/grok-5 Comments URL: https://news.ycombinator.com/item?id=51138528 Points: 726 # Comments: 523",
+      "url": "https://spacexsi.com/news/grok-5",
+      "tickers": []
+    },
+    {
+      "id": "c48b9bc3f1",
+      "topic": "AI",
+      "kind": "Company",
+      "source": "TechCrunch",
+      "published": "2026-12-31T19:27:58+00:00",
+      "title": "AI is coming up with math that even experts find strange",
+      "summary": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
+      "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+      "tickers": []
+    },
+    {
+      "id": "900b27338d",
+      "topic": "Tech",
+      "kind": "Founder",
+      "source": "The Verge",
+      "published": "2026-12-31T19:24:54+00:00",
+      "title": "What made California storms bad enough to postpone the Rose Parade",
+      "summary": "California is reeling from unrelenting rain with a series of storms battering the state through New Years' Day. With the National Weather Service (NWS) forecasting \"extreme rainfall amounts potentially bring[ing] life-threathening flash flooding for coastal southern California,\"…",
+      "url": "https://www.theverge.com/news/1063877/california-storms-el-nino-rose-parade-new-year",
+      "tickers": []
+    },
+    {
+      "id": "1a1eec3b07",
+      "topic": "AI",
+      "kind": "Company",
+      "source": "Hacker News",
+      "published": "2026-12-31T18:35:42+00:00",
+      "title": "River-1-Base: 2.66T-parameter open-weight model",
+      "summary": "Article URL: https://river.ai/river-1-base Comments URL: https://news.ycombinator.com/item?id=51136885 Points: 610 # Comments: 150",
+      "url": "https://river.ai/river-1-base",
+      "tickers": []
+    },
     {
       "id": "139d29b568",
       "topic": "AI",
@@ -43,23 +142,34 @@
       "tickers": []
     },
     {
-      "id": "1a0cbf7b0c",
+      "id": "6006d0dd74",
       "topic": "Tech",
       "kind": "Company",
       "source": "Hacker News",
-      "published": "2026-12-31T17:22:05+00:00",
-      "title": "Most frontier labs are tracking you, and you cannot stop them",
-      "summary": "Article URL: https://awfulaitools.com/blog Comments URL: https://news.ycombinator.com/item?id=51135759 Points: 204 # Comments: 95",
-      "url": "https://awfulaitools.com/blog",
+      "published": "2026-12-31T16:39:45+00:00",
+      "title": "Nimony 6.0.0 – The final evolution of Nim",
+      "summary": "Article URL: https://nimony.org/version_6_0_0.html Comments URL: https://news.ycombinator.com/item?id=51135159 Points: 155 # Comments: 48",
+      "url": "https://nimony.org/version_6_0_0.html",
       "tickers": []
     },
     {
-      "id": "331b9169f6",
+      "id": "0564db5efc",
+      "topic": "Security",
+      "kind": "Company",
+      "source": "Hacker News",
+      "published": "2026-12-31T16:22:24+00:00",
+      "title": "Claude Sift Beacon Evidence",
+      "summary": "https://x.com/DavidRBellamy/status/2138458339247833340 Claude Desktop sent plaintext chat titles to third-party tracker Sift through a cloaked subdomain : https://www.tomshardware.com/tech-industry/cyber-security/cl... Comments URL: https://news.ycombinator.com/item?id=51134890…",
+      "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+      "tickers": []
+    },
+    {
+      "id": "9461e13b4b",
       "topic": "Startups",
       "kind": "Founder",
       "source": "TechCrunch",
       "published": "2026-12-31T16:10:00+00:00",
-      "title": "The next wave of fusion power startups promise to do it cheaper and faster",
+      "title": "The next wave of fusion power startups promises to do it cheaper and faster",
       "summary": "AI promises to enable a new wave of fusion startups to make rapid progress on their plans to make commercial power plants.",
       "url": "https://techcrunch.com/2026/12/31/the-next-wave-of-fusion-power-startups-promise-to-do-it-cheaper-and-faster/",
       "tickers": []
@@ -87,36 +197,25 @@
       "tickers": []
     },
     {
-      "id": "69d9d67962",
-      "topic": "AI",
-      "kind": "Company",
-      "source": "Hacker News",
-      "published": "2026-12-31T15:09:24+00:00",
-      "title": "OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History",
-      "summary": "Article URL: https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/ Comments URL: https://news.ycombinator.com/item?id=51133791 Points: 158 # Comments: 159",
-      "url": "https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/",
-      "tickers": []
-    },
-    {
       "id": "d26b49d7f2",
       "topic": "AI",
       "kind": "Company",
       "source": "Hacker News",
       "published": "2026-12-31T15:01:25+00:00",
       "title": "ChatGPT Desktop uploads local code with training and analytics off",
-      "summary": "Article URL: https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass Comments URL: https://news.ycombinator.com/item?id=51133672 Points: 854 # Comments: 323",
+      "summary": "https://github.com/openai/codex/issues/71902 https://x.com/thsottiaux/status/2138705110570336332 Comments URL: https://news.ycombinator.com/item?id=51133672 Points: 1324 # Comments: 473",
       "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
       "tickers": []
     },
     {
-      "id": "d9e547ec26",
+      "id": "c6184d4873",
       "topic": "Tech",
-      "kind": "Company",
+      "kind": "Launch",
       "source": "Hacker News",
-      "published": "2026-12-31T14:48:13+00:00",
-      "title": "US enacts first law banning prediction market contracts tied to war, terrorism",
-      "summary": "Article URL: https://finance.yahoo.com/markets/article/us-enacts-first-law-regulating-prediction-market-bets-banning-contracts-tied-to-war-terrorism-203922227.html Comments URL: https://news.ycombinator.com/item?id=51133483 Points: 207 # Comments: 146",
-      "url": "https://finance.yahoo.com/markets/article/us-enacts-first-law-regulating-prediction-market-bets-banning-contracts-tied-to-war-terrorism-203922227.html",
+      "published": "2026-12-31T14:58:42+00:00",
+      "title": "Niri 26.12 Released",
+      "summary": "Article URL: https://lwn.net/Articles/1117144/ Comments URL: https://news.ycombinator.com/item?id=51133629 Points: 180 # Comments: 80",
+      "url": "https://lwn.net/Articles/1117144/",
       "tickers": []
     },
     {
@@ -126,7 +225,7 @@
       "source": "Hacker News",
       "published": "2026-12-31T14:04:36+00:00",
       "title": "\"Good Enough\" Local Inference on Mac",
-      "summary": "Article URL: https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/ Comments URL: https://news.ycombinator.com/item?id=51132881 Points: 151 # Comments: 96",
+      "summary": "Article URL: https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/ Comments URL: https://news.ycombinator.com/item?id=51132881 Points: 252 # Comments: 148",
       "url": "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/",
       "tickers": []
     },
@@ -174,7 +273,7 @@
       "source": "Hacker News",
       "published": "2026-12-31T12:15:39+00:00",
       "title": "Performance Prompts",
-      "summary": "Article URL: https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html Comments URL: https://news.ycombinator.com/item?id=51131787 Points: 196 # Comments: 34",
+      "summary": "Article URL: https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html Comments URL: https://news.ycombinator.com/item?id=51131787 Points: 319 # Comments: 56",
       "url": "https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html",
       "tickers": []
     },
@@ -187,109 +286,6 @@
       "title": "2026’s biggest power play",
       "summary": "At the start of the year, Meta's new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually that the City of New Orleans uses. Local utility Entergy intended to build three new gas plants to meet the energy demands of the $27 billion…",
       "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
-      "tickers": []
-    },
-    {
-      "id": "5807f931ae",
-      "topic": "Tech",
-      "kind": "Launch",
-      "source": "The Verge",
-      "published": "2026-12-31T12:00:00+00:00",
-      "title": "Mercedes-AMG GT 55 sounds like a V8, shifts like a supercar, and burns zero gas",
-      "summary": "At Formula 1's Circuit of the Americas track in Austin, Texas, the 2027 Mercedes-AMG GT 55 4-Door Coupe throbs with the unmistakable menace of AMG's famous 4.0-liter V8. Dialed into its rear-wheel-drive Drift Mode, the Mercedes launches from a start line, laying down stripes of…",
-      "url": "https://www.theverge.com/transportation/1062000/mercedes-amg-gt-55-sounds-like-a-v8-shifts-like-a-supercar-and-burns-zero-gas",
-      "tickers": []
-    },
-    {
-      "id": "548568a5f6",
-      "topic": "Tech",
-      "kind": "Company",
-      "source": "Engadget",
-      "published": "2026-12-31T11:38:47+00:00",
-      "title": "Google, Meta and TikTok fail to block California social media law intended to protect kids",
-      "summary": "A judge has denied the companies' request to block the California law, which prohibits them from offering kids features that could lead to compulsive use.",
-      "url": "https://www.engadget.com/2360828/google-meta-and-tiktok-fail-to-block-california-social-media-law-intended-to-protect-kids/",
-      "tickers": [
-        "GOOGL"
-      ]
-    },
-    {
-      "id": "4a363fa198",
-      "topic": "Tech",
-      "kind": "Company",
-      "source": "Wired",
-      "published": "2026-12-31T11:00:00+00:00",
-      "title": "The Biggest Bet in Prediction Markets Isn’t Sports. It’s ‘Perps’",
-      "summary": "Want to short a stock while avoiding brokerages? “Perpetual futures” let you do so on prediction markets. Seems fine.",
-      "url": "https://www.wired.com/story/expired-tired-wired-prediction-markets-perps/",
-      "tickers": []
-    },
-    {
-      "id": "83c20ef0b6",
-      "topic": "AI",
-      "kind": "Company",
-      "source": "Engadget",
-      "published": "2026-12-31T10:42:58+00:00",
-      "title": "US lists which cybersecurity standards are most at risk from AI cracking",
-      "summary": "At the start of December, the US warned about how AI threatens cybersecurity, now it's listing the most at-risk protocols.",
-      "url": "https://www.engadget.com/2360813/us-lists-cybersecurity-standards-ai-risk/",
-      "tickers": []
-    },
-    {
-      "id": "9eed4d73b0",
-      "topic": "Tech",
-      "kind": "Company",
-      "source": "Hacker News",
-      "published": "2026-12-31T10:11:24+00:00",
-      "title": "Tell HN: Happy New Year",
-      "summary": "from sympy import nextprime print(nextprime(2017)) Comments URL: https://news.ycombinator.com/item?id=51130763 Points: 515 # Comments: 185",
-      "url": "https://news.ycombinator.com/item?id=51130763",
-      "tickers": []
-    },
-    {
-      "id": "0564db5efc",
-      "topic": "Tech",
-      "kind": "Company",
-      "source": "Hacker News",
-      "published": "2026-12-31T08:50:46+00:00",
-      "title": "Claude Sift Beacon Evidence",
-      "summary": "Article URL: https://github.com/DavidBellamy/claude-sift-beacon-evidence Comments URL: https://news.ycombinator.com/item?id=51130170 Points: 1226 # Comments: 412",
-      "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
-      "tickers": []
-    },
-    {
-      "id": "7acc71ce6c",
-      "topic": "Tech",
-      "kind": "Company",
-      "source": "Hacker News",
-      "published": "2026-12-31T07:55:34+00:00",
-      "title": "Show HN: Picgrep – ripgrep for images: cat{2} on sofa -dog, OCR, CLIP",
-      "summary": "Article URL: https://github.com/sunmodza/picgrep Comments URL: https://news.ycombinator.com/item?id=51129845 Points: 166 # Comments: 37",
-      "url": "https://github.com/sunmodza/picgrep",
-      "tickers": []
-    },
-    {
-      "id": "e24b0cc9f8",
-      "topic": "Tech",
-      "kind": "Company",
-      "source": "Hacker News",
-      "published": "2026-12-31T07:49:12+00:00",
-      "title": "Chromium, The open-source web browser Google Chrome is built from, is in F-Droid",
-      "summary": "Article URL: https://f-droid.org/packages/org.chromium.chrome.fdroid/ Comments URL: https://news.ycombinator.com/item?id=51129807 Points: 215 # Comments: 65",
-      "url": "https://f-droid.org/packages/org.chromium.chrome.fdroid/",
-      "tickers": [
-        "GOOGL"
-      ]
-    },
-    {
-      "id": "63cfe7fb4f",
-      "topic": "Tech",
-      "kind": "Company",
-      "source": "Engadget",
-      "published": "2026-12-31T05:06:20+00:00",
-      "title": "Trump signs Death Bets Act banning prediction market wagers on wars and death",
-      "summary": "The The Death Bets Act has been signed into law.",
-      "url": "https://www.engadget.com/2360764/trump-signs-death-bets-act/",
       "tickers": []
     }
   ],
@@ -309,30 +305,16 @@
       "score": 15
     },
     {
-      "id": "fb1026753a",
-      "topic": "AI",
-      "status": "Unconfirmed",
-      "title": "AI’s gift to workers in 2027 could be more security holes to patch",
-      "detail": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
-      "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
-      "sources": 1,
-      "mentions": 1,
-      "credible": 1,
-      "days": 2,
-      "tickers": [],
-      "score": 15
-    },
-    {
       "id": "b66f7eb211",
       "topic": "Tech",
-      "status": "Just surfaced",
+      "status": "Unconfirmed",
       "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
       "detail": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.",
       "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
       "sources": 1,
       "mentions": 1,
       "credible": 1,
-      "days": 1,
+      "days": 2,
       "tickers": [],
       "score": 15
     },
@@ -376,15 +358,15 @@
       "sources": 1,
       "mentions": 1,
       "credible": 1,
-      "days": 0,
+      "days": 1,
       "tickers": [],
       "score": 15
     },
     {
-      "id": "331b9169f6",
+      "id": "9461e13b4b",
       "topic": "Startups",
       "status": "Just surfaced",
-      "title": "The next wave of fusion power startups promise to do it cheaper and faster",
+      "title": "The next wave of fusion power startups promises to do it cheaper and faster",
       "detail": "AI promises to enable a new wave of fusion startups to make rapid progress on their plans to make commercial power plants.",
       "url": "https://techcrunch.com/2026/12/31/the-next-wave-of-fusion-power-startups-promise-to-do-it-cheaper-and-faster/",
       "sources": 1,
@@ -393,19 +375,33 @@
       "days": 0,
       "tickers": [],
       "score": 15
+    },
+    {
+      "id": "1eaf3d7e09",
+      "topic": "Tech",
+      "status": "Just surfaced",
+      "title": "Satoshi's miner, the PS3, and a 17-year-old memory leak",
+      "detail": "Article URL: https://bitslog.com/2026/12/30/satoshis-miner-the-ps3-and-a-17-year-old-memory-leak/ Comments URL: https://news.ycombinator.com/item?id=51139488 Points: 71 # Comments: 9",
+      "url": "https://bitslog.com/2026/12/30/satoshis-miner-the-ps3-and-a-17-year-old-memory-leak/",
+      "sources": 1,
+      "mentions": 1,
+      "credible": 0,
+      "days": 0,
+      "tickers": [],
+      "score": 8
     }
   ],
   "watchlist": [
     {
       "ticker": "GOOGL",
       "name": "Alphabet",
-      "price": 279.04,
-      "changePct": -3.6,
-      "monthChangePct": -6.9,
-      "catalyst": "Google Glasses",
+      "price": 281.25,
+      "changePct": -2.8,
+      "monthChangePct": -6.2,
+      "catalyst": "Google treated consent as a 'speed bump' in the AI race – a $1B miscalculation",
       "when": "In the news",
       "signals": [
-        "6 headlines"
+        "5 headlines"
       ],
       "spark": [
         289.92,
@@ -414,7 +410,7 @@
         290.16,
         285.55,
         282.05,
-        279.04
+        281.25
       ],
       "history": [
         {
@@ -503,7 +499,7 @@
         },
         {
           "d": "2026-12-31",
-          "c": 279.04
+          "c": 281.25
         }
       ],
       "earnings": "2027-02-03",
@@ -521,12 +517,6 @@
           "published": "2026-12-31T11:38:47+00:00"
         },
         {
-          "title": "Chromium, The open-source web browser Google Chrome is built from, is in F-Droid",
-          "source": "Hacker News",
-          "url": "https://f-droid.org/packages/org.chromium.chrome.fdroid/",
-          "published": "2026-12-31T07:49:12+00:00"
-        },
-        {
           "title": "How to get the AI pop-ups in your Google Docs to go away",
           "source": "TechCrunch",
           "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
@@ -539,157 +529,18 @@
           "published": "2026-12-30T14:28:47+00:00"
         }
       ],
-      "score": 37.2,
+      "score": 30.6,
       "brief": {
-        "what": "5 recent headlines mention Alphabet. Latest: Google picked the wrong year to try premium laptops again There is also a rumor making the rounds: Google’s Gemini AI code breach is being investigated by the FBI",
-        "why": "Signals: 6 headlines. The stock is down 3.6% this week and down 6.9% over the month.",
+        "what": "4 recent headlines mention Alphabet. Latest: Google picked the wrong year to try premium laptops again There is also a rumor making the rounds: Google’s Gemini AI code breach is being investigated by the FBI",
+        "why": "Signals: 5 headlines. The stock is down 2.8% this week and down 6.2% over the month.",
         "watch": "Next earnings expected Wed Feb 3. Results and guidance usually move the stock most.",
-        "ai": false
-      }
-    },
-    {
-      "ticker": "NVDA",
-      "name": "NVIDIA",
-      "price": 134.43,
-      "changePct": -4.5,
-      "monthChangePct": -14.1,
-      "catalyst": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
-      "when": "In the news",
-      "signals": [
-        "3 headlines"
-      ],
-      "spark": [
-        134.93,
-        140.81,
-        141.83,
-        141.85,
-        140.11,
-        136.67,
-        134.43
-      ],
-      "history": [
-        {
-          "d": "2026-12-01",
-          "c": 156.42
-        },
-        {
-          "d": "2026-12-02",
-          "c": 151.72
-        },
-        {
-          "d": "2026-12-03",
-          "c": 150.57
-        },
-        {
-          "d": "2026-12-04",
-          "c": 138.81
-        },
-        {
-          "d": "2026-12-07",
-          "c": 130.87
-        },
-        {
-          "d": "2026-12-08",
-          "c": 129.86
-        },
-        {
-          "d": "2026-12-09",
-          "c": 132.82
-        },
-        {
-          "d": "2026-12-10",
-          "c": 125.57
-        },
-        {
-          "d": "2026-12-11",
-          "c": 127.53
-        },
-        {
-          "d": "2026-12-14",
-          "c": 123.62
-        },
-        {
-          "d": "2026-12-15",
-          "c": 119.22
-        },
-        {
-          "d": "2026-12-16",
-          "c": 123.28
-        },
-        {
-          "d": "2026-12-17",
-          "c": 137.77
-        },
-        {
-          "d": "2026-12-18",
-          "c": 141.22
-        },
-        {
-          "d": "2026-12-21",
-          "c": 141.44
-        },
-        {
-          "d": "2026-12-22",
-          "c": 134.93
-        },
-        {
-          "d": "2026-12-23",
-          "c": 140.81
-        },
-        {
-          "d": "2026-12-24",
-          "c": 141.83
-        },
-        {
-          "d": "2026-12-28",
-          "c": 141.85
-        },
-        {
-          "d": "2026-12-29",
-          "c": 140.11
-        },
-        {
-          "d": "2026-12-30",
-          "c": 136.67
-        },
-        {
-          "d": "2026-12-31",
-          "c": 134.43
-        }
-      ],
-      "earnings": "2027-02-24",
-      "headlines": [
-        {
-          "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
-          "source": "The Verge",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
-          "published": "2026-12-30T13:00:00+00:00"
-        },
-        {
-          "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
-          "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
-          "published": "2026-12-29T16:05:00+00:00"
-        },
-        {
-          "title": "I Saw the Wacky Huawei AI Machine Taking on Nvidia. It Just Might (Eventually) Work",
-          "source": "Wired",
-          "url": "https://www.wired.com/story/huaweis-plan-to-beat-nvidia-atlas-950/",
-          "published": "2026-12-21T10:45:00+00:00"
-        }
-      ],
-      "score": 24.1,
-      "brief": {
-        "what": "3 recent headlines mention NVIDIA. Latest: Nvidia funded an explosion of AI companies — now it might leave them hanging",
-        "why": "Signals: 3 headlines. The stock is down 4.5% this week and down 14.1% over the month.",
-        "watch": "Next earnings expected Wed Feb 24. Results and guidance usually move the stock most.",
         "ai": false
       }
     },
     {
       "ticker": "MU",
       "name": "Micron",
-      "price": 680.24,
+      "price": 680.03,
       "changePct": -11.8,
       "monthChangePct": -7.0,
       "catalyst": "Down 12% this week",
@@ -704,7 +555,7 @@
         746.26,
         712.35,
         698.22,
-        680.24
+        680.03
       ],
       "history": [
         {
@@ -793,7 +644,7 @@
         },
         {
           "d": "2026-12-31",
-          "c": 680.24
+          "c": 680.03
         }
       ],
       "earnings": "2027-03-24",
@@ -809,9 +660,9 @@
     {
       "ticker": "ARM",
       "name": "Arm Holdings",
-      "price": 170.84,
-      "changePct": -8.9,
-      "monthChangePct": -4.8,
+      "price": 171.56,
+      "changePct": -8.6,
+      "monthChangePct": -4.4,
       "catalyst": "Down 9% this week",
       "when": "Price",
       "signals": [
@@ -824,7 +675,7 @@
         187.12,
         179.79,
         175.4,
-        170.84
+        171.56
       ],
       "history": [
         {
@@ -913,136 +764,256 @@
         },
         {
           "d": "2026-12-31",
-          "c": 170.84
+          "c": 171.56
         }
       ],
       "earnings": "2027-02-03",
       "headlines": [],
-      "score": 17.9,
+      "score": 17.1,
       "brief": {
         "what": "No major headlines about Arm Holdings in the last two weeks.",
-        "why": "Signals: big price move. The stock is down 8.9% this week and down 4.8% over the month.",
+        "why": "Signals: big price move. The stock is down 8.6% this week and down 4.4% over the month.",
         "watch": "Next earnings expected Wed Feb 3. Results and guidance usually move the stock most.",
         "ai": false
       }
     },
     {
-      "ticker": "SMCI",
-      "name": "Supermicro",
-      "price": 25.38,
-      "changePct": -7.4,
-      "monthChangePct": -1.0,
-      "catalyst": "Down 7% this week",
+      "ticker": "INTC",
+      "name": "Intel",
+      "price": 55.52,
+      "changePct": -4.3,
+      "monthChangePct": -11.2,
+      "catalyst": "Shareholders sue Intel, its CEO, and CFO after stock drops 28.6 percent in one day",
+      "when": "In the news",
+      "signals": [
+        "Steady"
+      ],
+      "spark": [
+        56.87,
+        58.0,
+        57.07,
+        58.44,
+        57.5,
+        56.57,
+        55.52
+      ],
+      "history": [
+        {
+          "d": "2026-12-01",
+          "c": 62.54
+        },
+        {
+          "d": "2026-12-02",
+          "c": 60.5
+        },
+        {
+          "d": "2026-12-03",
+          "c": 63.06
+        },
+        {
+          "d": "2026-12-04",
+          "c": 58.51
+        },
+        {
+          "d": "2026-12-07",
+          "c": 55.64
+        },
+        {
+          "d": "2026-12-08",
+          "c": 55.35
+        },
+        {
+          "d": "2026-12-09",
+          "c": 57.55
+        },
+        {
+          "d": "2026-12-10",
+          "c": 53.28
+        },
+        {
+          "d": "2026-12-11",
+          "c": 54.65
+        },
+        {
+          "d": "2026-12-14",
+          "c": 51.86
+        },
+        {
+          "d": "2026-12-15",
+          "c": 51.32
+        },
+        {
+          "d": "2026-12-16",
+          "c": 53.65
+        },
+        {
+          "d": "2026-12-17",
+          "c": 58.59
+        },
+        {
+          "d": "2026-12-18",
+          "c": 58.8
+        },
+        {
+          "d": "2026-12-21",
+          "c": 59.2
+        },
+        {
+          "d": "2026-12-22",
+          "c": 56.87
+        },
+        {
+          "d": "2026-12-23",
+          "c": 58.0
+        },
+        {
+          "d": "2026-12-24",
+          "c": 57.07
+        },
+        {
+          "d": "2026-12-28",
+          "c": 58.44
+        },
+        {
+          "d": "2026-12-29",
+          "c": 57.5
+        },
+        {
+          "d": "2026-12-30",
+          "c": 56.57
+        },
+        {
+          "d": "2026-12-31",
+          "c": 55.52
+        }
+      ],
+      "earnings": "2027-01-28",
+      "headlines": [],
+      "score": 13.6,
+      "brief": {
+        "what": "No major headlines about Intel in the last two weeks.",
+        "why": "Signals: steady. The stock is down 4.3% this week and down 11.2% over the month.",
+        "watch": "Next earnings expected Thu Jan 28. Results and guidance usually move the stock most.",
+        "ai": false
+      }
+    },
+    {
+      "ticker": "SNOW",
+      "name": "Snowflake",
+      "price": 312.8,
+      "changePct": 6.8,
+      "monthChangePct": 4.4,
+      "catalyst": "Up 7% this week",
       "when": "Price",
       "signals": [
         "Big price move"
       ],
       "spark": [
-        25.98,
-        27.4,
-        27.68,
-        26.73,
-        26.34,
-        26.07,
-        25.38
+        294.59,
+        292.95,
+        298.45,
+        302.31,
+        303.62,
+        306.89,
+        312.8
       ],
       "history": [
         {
           "d": "2026-12-01",
-          "c": 25.63
+          "c": 299.72
         },
         {
           "d": "2026-12-02",
-          "c": 25.58
+          "c": 298.75
         },
         {
           "d": "2026-12-03",
-          "c": 25.93
+          "c": 283.61
         },
         {
           "d": "2026-12-04",
-          "c": 24.53
+          "c": 293.19
         },
         {
           "d": "2026-12-07",
-          "c": 23.08
+          "c": 282.53
         },
         {
           "d": "2026-12-08",
-          "c": 22.34
+          "c": 298.28
         },
         {
           "d": "2026-12-09",
-          "c": 23.87
+          "c": 292.24
         },
         {
           "d": "2026-12-10",
-          "c": 22.37
+          "c": 279.39
         },
         {
           "d": "2026-12-11",
-          "c": 21.58
+          "c": 265.0
         },
         {
           "d": "2026-12-14",
-          "c": 21.2
+          "c": 278.1
         },
         {
           "d": "2026-12-15",
-          "c": 21.09
+          "c": 281.93
         },
         {
           "d": "2026-12-16",
-          "c": 23.04
+          "c": 280.84
         },
         {
           "d": "2026-12-17",
-          "c": 25.44
+          "c": 285.05
         },
         {
           "d": "2026-12-18",
-          "c": 26.06
+          "c": 294.88
         },
         {
           "d": "2026-12-21",
-          "c": 26.45
+          "c": 296.92
         },
         {
           "d": "2026-12-22",
-          "c": 25.98
+          "c": 294.59
         },
         {
           "d": "2026-12-23",
-          "c": 27.4
+          "c": 292.95
         },
         {
           "d": "2026-12-24",
-          "c": 27.68
+          "c": 298.45
         },
         {
           "d": "2026-12-28",
-          "c": 26.73
+          "c": 302.31
         },
         {
           "d": "2026-12-29",
-          "c": 26.34
+          "c": 303.62
         },
         {
           "d": "2026-12-30",
-          "c": 26.07
+          "c": 306.89
         },
         {
           "d": "2026-12-31",
-          "c": 25.38
+          "c": 312.8
         }
       ],
-      "earnings": "2027-02-02",
+      "earnings": "2027-02-24",
       "headlines": [],
-      "score": 14.7,
+      "score": 13.6,
       "brief": {
-        "what": "No major headlines about Supermicro in the last two weeks.",
-        "why": "Signals: big price move. The stock is down 7.4% this week and down 1.0% over the month.",
-        "watch": "Next earnings expected Tue Feb 2. Results and guidance usually move the stock most.",
+        "what": "No major headlines about Snowflake in the last two weeks.",
+        "why": "Signals: big price move. The stock is up 6.8% this week and up 4.4% over the month.",
+        "watch": "Next earnings expected Wed Feb 24. Results and guidance usually move the stock most.",
         "ai": false
       }
     }
