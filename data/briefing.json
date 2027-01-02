@@ -1,289 +1,294 @@
 {
   "weekOf": "2026-12-28",
-  "updated": "2027-01-02T02:41:30+00:00",
+  "updated": "2027-01-02T17:24:24+00:00",
   "summary": [
-    "Tech leads the news with 12 of 25 stories. Top headline: Snap's $350 million settlement includes increased protections from online predators",
-    "Biggest catalyst on the watchlist: GOOGL, google raises pixel 11 prices by up to $350.",
+    "Tech leads the news with 16 of 25 stories. Top headline: You can delete your personal data from the internet — here's how",
+    "Biggest catalyst on the watchlist: MU, down 12% this week.",
     "Strongest rumor: Prediction Markets Are Ruining Reality TV"
   ],
   "stories": [
     {
-      "id": "37ba045234",
-      "topic": "Tech",
-      "kind": "Company",
-      "source": "Engadget",
-      "published": "2027-01-02T01:39:00+00:00",
-      "title": "Snap's $350 million settlement includes increased protections from online predators",
-      "summary": "NC Attorney General Jeff Jackson provided more info on the various changes Snap will make for teen users.",
-      "url": "https://www.engadget.com/2361769/snaps-350-million-settlement-includes-increased-protections-from-online-predators/",
-      "tickers": []
-    },
-    {
-      "id": "07881bdd11",
-      "topic": "AI",
-      "kind": "Company",
-      "source": "Engadget",
-      "published": "2027-01-01T22:36:00+00:00",
-      "title": "Anthropic says some Claude user data was 'unintentionally' sent to a fraud detection vendor",
-      "summary": "Anthropic said the data includes chat titles, page addresses and device locations from various Claude apps.",
-      "url": "https://www.engadget.com/2361715/anthropic-claude-user-data-unintentionally-sent-to-a-fraud-detection-vendor/",
-      "tickers": []
-    },
-    {
-      "id": "bdce7efaaa",
-      "topic": "AI",
-      "kind": "Launch",
-      "source": "The Verge",
-      "published": "2027-01-01T21:08:31+00:00",
-      "title": "Plaud says a hacker may have accessed your private recordings and conversations",
-      "summary": "Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said. Plaud just announced a data breach, one where a hacker actually accessed the data. Plaud is one of the…",
-      "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
-      "tickers": []
-    },
-    {
-      "id": "73aaf79502",
-      "topic": "AI",
-      "kind": "Company",
-      "source": "Hacker News",
-      "published": "2027-01-01T20:54:03+00:00",
-      "title": "Detecting speech without AI in just 18 KiB of C",
-      "summary": "Article URL: https://arxiv.org/abs/2612.49265 Comments URL: https://news.ycombinator.com/item?id=51152038 Points: 154 # Comments: 29",
-      "url": "https://arxiv.org/abs/2612.49265",
-      "tickers": []
-    },
-    {
-      "id": "5d90a256f4",
-      "topic": "Tech",
-      "kind": "Company",
-      "source": "Hacker News",
-      "published": "2027-01-01T20:14:16+00:00",
-      "title": "The 1931 Joy of Cooking’s ePub is ready for your phone or e-reader",
-      "summary": "Article URL: https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/ Comments URL: https://news.ycombinator.com/item?id=51151577 Points: 163 # Comments: 52",
-      "url": "https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/",
-      "tickers": []
-    },
-    {
-      "id": "ce23eaae5a",
-      "topic": "Tech",
-      "kind": "Company",
-      "source": "Hacker News",
-      "published": "2027-01-01T18:48:35+00:00",
-      "title": "Tell HN: Travis CI shutting down by July 2027",
-      "summary": "I've been using Travis CI for a while now. Yesterday I got this notification: Dear Customer, First, thank you for your continued support over the years. The Travis CI team has cherished the opportunity to work with our developer community and deliver innovative CI/CD solutions.…",
-      "url": "https://news.ycombinator.com/item?id=51150413",
-      "tickers": []
-    },
-    {
-      "id": "894b289680",
-      "topic": "Devices",
-      "kind": "Founder",
-      "source": "The Verge",
-      "published": "2027-01-01T18:03:32+00:00",
-      "title": "Google raises Pixel 11 prices by up to $350",
-      "summary": "Google has raised prices across its Pixel 11 lineup, with the 512GB model going from $1,019 to $1,099, as spotted earlier by Tom's Guide and Droid Life. The price increases impact the Pixel 11 Pro models the most, as the price of the base Pixel 11 Pro with 256GB of storage has…",
-      "url": "https://www.theverge.com/tech/1063999/google-pixel-11-price-hike",
-      "tickers": [
-        "GOOGL"
-      ]
-    },
-    {
-      "id": "fa2ec3a289",
-      "topic": "Tech",
-      "kind": "Company",
-      "source": "TechCrunch",
-      "published": "2027-01-01T18:00:00+00:00",
-      "title": "How to regain control of your feed if you’re sticking with social media",
-      "summary": "Quitting social media is easier said than done. But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps to reclaim your feed and make it work for you again.",
-      "url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
-      "tickers": []
-    },
-    {
-      "id": "977ff66578",
-      "topic": "Tech",
-      "kind": "Company",
-      "source": "Hacker News",
-      "published": "2027-01-01T17:06:58+00:00",
-      "title": "TRELLIS.3",
-      "summary": "Article URL: https://microsoft.github.io/TRELLIS.3/ Comments URL: https://news.ycombinator.com/item?id=51148915 Points: 700 # Comments: 235",
-      "url": "https://microsoft.github.io/TRELLIS.3/",
-      "tickers": [
-        "MSFT"
-      ]
-    },
-    {
-      "id": "18ba882070",
-      "topic": "Startups",
-      "kind": "Company",
-      "source": "TechCrunch",
-      "published": "2027-01-01T17:00:00+00:00",
-      "title": "SPACs are back, and robot makers are lining up to use them",
-      "summary": "Mergers with special purpose acquisition companies were a favored route to the public markets in 2026.",
-      "url": "https://techcrunch.com/2027/01/01/spacs-are-back-and-robot-makers-are-lining-up-to-use-them/",
-      "tickers": []
-    },
-    {
-      "id": "2f135a6bb2",
-      "topic": "AI",
-      "kind": "Company",
-      "source": "The Verge",
-      "published": "2027-01-01T16:56:47+00:00",
-      "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
-      "summary": "Anthropic said it \"unintentionally\" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years. In an update on Friday, Anthropic wrote that \"Sift doesn't need all this data, and we shouldn't have sent it,\" as reported…",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
-      "tickers": []
-    },
-    {
-      "id": "e25b04f039",
+      "id": "3b60f4e182",
       "topic": "Security",
       "kind": "Company",
       "source": "Engadget",
-      "published": "2027-01-01T16:50:29+00:00",
-      "title": "Plaud users' recordings, transcriptions and AI summaries were accessed in a recent breach",
-      "summary": "The breach was discovered on December 15.",
-      "url": "https://www.engadget.com/2361670/plaud-users-recordings-transcriptions-and-ai-summaries-were-accessed-in-cybersecurity-incident/",
+      "published": "2027-01-02T17:00:00+00:00",
+      "title": "You can delete your personal data from the internet — here's how",
+      "summary": "If you've been part of a data breach or signed up for online accounts, your data is out there. Here are some steps you can take.",
+      "url": "https://www.engadget.com/2357742/how-to-delete-personal-data-internet-guide/",
       "tickers": []
     },
     {
-      "id": "39b6e1268f",
+      "id": "14376097ba",
       "topic": "Tech",
       "kind": "Company",
-      "source": "Hacker News",
-      "published": "2027-01-01T16:38:30+00:00",
-      "title": "Newer Claude seems more willing to implement user tracking",
-      "summary": "Article URL: https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking Comments URL: https://news.ycombinator.com/item?id=51148557 Points: 264 # Comments: 95",
-      "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+      "source": "Engadget",
+      "published": "2027-01-02T16:45:00+00:00",
+      "title": "Does the color of your Ethernet cable really matter?",
+      "summary": "You can get Ethernet cables in a bunch of colors, and not all cables are created the same. But does color have anything to do with performance?",
+      "url": "https://www.engadget.com/2357740/does-ethernet-cable-color-matter/",
       "tickers": []
     },
     {
-      "id": "d2912b03f2",
+      "id": "a0fd8567fd",
+      "topic": "Devices",
+      "kind": "Company",
+      "source": "Engadget",
+      "published": "2027-01-02T16:30:00+00:00",
+      "title": "Why you should never save passwords and personal info in your iPhone's Notes app",
+      "summary": "You can lock Apple Notes that store your passwords, but even there are far safer options for keeping track of your logins.",
+      "url": "https://www.engadget.com/2357728/why-you-should-never-save-passwords-personal-info-iphone-notes-app/",
+      "tickers": [
+        "AAPL"
+      ]
+    },
+    {
+      "id": "d66d8cdfd7",
       "topic": "Tech",
       "kind": "Company",
-      "source": "Hacker News",
-      "published": "2027-01-01T16:32:13+00:00",
-      "title": "Chongqing on Cyberpunk 35mm",
-      "summary": "Article URL: https://shellzine.net/chongqing-on-cyberpunk-35mm/ Comments URL: https://news.ycombinator.com/item?id=51148479 Points: 210 # Comments: 54",
-      "url": "https://shellzine.net/chongqing-on-cyberpunk-35mm/",
+      "source": "Engadget",
+      "published": "2027-01-02T16:15:00+00:00",
+      "title": "4 accessories for adding extra USB ports to your PC",
+      "summary": "Your PC ran out of USB ports? Before you buy another accessory, see how USB hubs, docking stations and PCIe cards compare on price, speed and power.",
+      "url": "https://www.engadget.com/2359142/add-extra-usb-ports-pc-accessories/",
       "tickers": []
     },
     {
-      "id": "fbf6113690",
-      "topic": "Tech",
-      "kind": "Company",
-      "source": "Hacker News",
-      "published": "2027-01-01T15:43:02+00:00",
-      "title": "What if the bottleneck is software demand, not supply?",
-      "summary": "Article URL: https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/ Comments URL: https://news.ycombinator.com/item?id=51147917 Points: 487 # Comments: 462",
-      "url": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/",
-      "tickers": []
-    },
-    {
-      "id": "c60e02809e",
+      "id": "17281d268e",
       "topic": "AI",
       "kind": "Company",
-      "source": "Hacker News",
-      "published": "2027-01-01T15:42:20+00:00",
-      "title": "The frustrations of Show HN in the AI age",
-      "summary": "Article URL: https://timjansen.id/p/feed/post/21 Comments URL: https://news.ycombinator.com/item?id=51147905 Points: 299 # Comments: 191",
-      "url": "https://timjansen.id/p/feed/post/21",
+      "source": "Engadget",
+      "published": "2027-01-02T16:15:00+00:00",
+      "title": "How much does it cost to replace your Kindle's battery?",
+      "summary": "Whether it's worth replacing your old Kindle's dead battery depends on the model. Some are cheap and easy, but others are a bit more complicated.",
+      "url": "https://www.engadget.com/2357726/kindle-battery-replacement-cost/",
       "tickers": []
     },
     {
-      "id": "59bd71ec10",
+      "id": "84e4e0aece",
       "topic": "Tech",
       "kind": "Company",
-      "source": "Hacker News",
-      "published": "2027-01-01T15:09:29+00:00",
-      "title": "Public Domain Day 2027 in Literature",
-      "summary": "Article URL: https://standardebooks.org/blog/public-domain-day-2027 Comments URL: https://news.ycombinator.com/item?id=51147592 Points: 177 # Comments: 33",
-      "url": "https://standardebooks.org/blog/public-domain-day-2027",
-      "tickers": []
+      "source": "Engadget",
+      "published": "2027-01-02T16:00:00+00:00",
+      "title": "Is your Amazon Fire TV Stick running out of storage? Here's what you should do",
+      "summary": "A full Fire TV Stick can freeze apps and block updates. Here's what to do when your streaming device runs out of room and starts acting up on you.",
+      "url": "https://www.engadget.com/2357700/amazon-fire-tv-stick-storage-full-what-to-do/",
+      "tickers": [
+        "AMZN"
+      ]
     },
     {
-      "id": "7c326aa9a9",
-      "topic": "AI",
-      "kind": "Company",
-      "source": "Hacker News",
-      "published": "2027-01-01T14:12:19+00:00",
-      "title": "Ask HN: What tools are you using to avoid AI lock in?",
-      "summary": "If 2026 has taught us anything, it's that AI coding agents have become an irreplaceable critical piece of business infrastructure and that they will only become more important moving forward. With Anthropic's recent fall from grace people are also re-learning that relying on a…",
-      "url": "https://news.ycombinator.com/item?id=51147014",
-      "tickers": []
-    },
-    {
-      "id": "78aabf1401",
+      "id": "77b448ec09",
       "topic": "Tech",
       "kind": "Company",
-      "source": "The Verge",
-      "published": "2027-01-01T14:00:00+00:00",
-      "title": "Bela Lugosi’s Dracula and Boris Karloff’s Frankenstein are now in the public domain",
-      "summary": "The new year marks a new beginning - not only for you and me, but also for the trove of copyrighted works entering the public domain. This year, several notable films, books, songs, and artworks from 1931, in addition to sound recordings from 1926, are free to reuse and…",
-      "url": "https://www.theverge.com/policy/1063572/public-domain-2027-dracula-frankenstein",
-      "tickers": []
+      "source": "Engadget",
+      "published": "2027-01-02T15:45:00+00:00",
+      "title": "The snowflake icon on your CarPlay screen doesn't mean what you might think",
+      "summary": "Many modern cars have a little snowflake light that tells you when it's cold outside and the roads may be icy. The snowflake in Apple CarPlay isn't that.",
+      "url": "https://www.engadget.com/2357697/carplay-snowflake-icon-meaning/",
+      "tickers": [
+        "AAPL",
+        "SNOW"
+      ]
     },
     {
-      "id": "bd7923c94e",
-      "topic": "AI",
+      "id": "6c981adc54",
+      "topic": "Security",
       "kind": "Company",
       "source": "Hacker News",
-      "published": "2027-01-01T13:29:19+00:00",
-      "title": "Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer",
-      "summary": "A visualiser for all the cool things that CPUs do, and a large selection of different types of CPUs to experiment with. The culmination of my \"retirement plan\" except I was able to do it before I retired... AI Disclaimer: site was written with heavy AI assistance (…",
-      "url": "https://ooopsie.dev/",
+      "published": "2027-01-02T15:42:35+00:00",
+      "title": "France Wants More ID Checks. Its ID Agency Just Got Hacked. Again",
+      "summary": "Article URL: https://reclaimthenet.org/france-ants-id-agency-hacked-again-social-media-id-checks Comments URL: https://news.ycombinator.com/item?id=51161166 Points: 185 # Comments: 42",
+      "url": "https://reclaimthenet.org/france-ants-id-agency-hacked-again-social-media-id-checks",
       "tickers": []
     },
     {
-      "id": "88f39c3a9a",
-      "topic": "AI",
-      "kind": "Company",
-      "source": "Hacker News",
-      "published": "2027-01-01T13:04:49+00:00",
-      "title": "Ask HN: What career will you switch to when AI replaces developers?",
-      "summary": "Last time I posted this, 11 months ago: https://news.ycombinator.com/item?id=46796779 Comments URL: https://news.ycombinator.com/item?id=51146328 Points: 424 # Comments: 897",
-      "url": "https://news.ycombinator.com/item?id=51146328",
-      "tickers": []
-    },
-    {
-      "id": "101b3eb95b",
-      "topic": "AI",
-      "kind": "Company",
-      "source": "The Verge",
-      "published": "2027-01-01T13:00:00+00:00",
-      "title": "Meet the new tech laws of 2027",
-      "summary": "As of today, AI and social media users in many states are living under new rules meant to limit online mental health hazards, rising energy costs, undisclosed AI deepfakes, and more. The laws include bans on algorithmic social media feeds for kids, demands for transparency for…",
-      "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
-      "tickers": []
-    },
-    {
-      "id": "2c7104b42e",
+      "id": "652d72a7c8",
       "topic": "Tech",
       "kind": "Company",
-      "source": "The Verge",
-      "published": "2027-01-01T13:00:00+00:00",
-      "title": "What to expect at CES 2027",
-      "summary": "The biggest tech show of the year gets rolling next week, bringing the main players in the industry to Las Vegas. We'll be on-site to catch the best product demos, the most unique new gadgets, and the most confounding flops. It's the best place you can be to preview the…",
-      "url": "https://www.theverge.com/tech/1063871/ces-2027-what-to-expect",
+      "source": "Engadget",
+      "published": "2027-01-02T15:30:00+00:00",
+      "title": "The benefits of e-bikes that come with Bluetooth connectivity",
+      "summary": "From error codes to anti-theft tracking, Bluetooth is showing up on more e-bikes. Here's how to tell which features matter and which are just for show.",
+      "url": "https://www.engadget.com/2357692/ebike-bluetooth-connectivity-benefits/",
       "tickers": []
     },
     {
-      "id": "c7ac27562a",
+      "id": "7c990dfe6e",
       "topic": "Tech",
       "kind": "Company",
-      "source": "Hacker News",
-      "published": "2027-01-01T12:46:10+00:00",
-      "title": "localhost has automatic subdomains",
-      "summary": "Article URL: https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/ Comments URL: https://news.ycombinator.com/item?id=51146184 Points: 893 # Comments: 200",
-      "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
+      "source": "Engadget",
+      "published": "2027-01-02T15:15:00+00:00",
+      "title": "5 cool smart home gadgets worth looking into in 2027",
+      "summary": "There are many more smart devices than the usual categories that come to mind, and some of them are more helpful than you might think.",
+      "url": "https://www.engadget.com/2358776/cool-smart-home-gadgets-worth-looking-into-2027/",
       "tickers": []
     },
     {
-      "id": "10c5dfb9ff",
+      "id": "dc0906f2fa",
       "topic": "AI",
+      "kind": "Company",
+      "source": "Engadget",
+      "published": "2027-01-02T15:15:00+00:00",
+      "title": "ChatGPT could negatively affect your brain, groundbreaking MIT study suggests",
+      "summary": "Is ChatGPT changing how your brain works? A preliminary MIT study offers some clues, plus a few simple ways to keep your thinking skills sharp.",
+      "url": "https://www.engadget.com/2357690/groundbreaking-mit-study-using-chatgpt-does-brain/",
+      "tickers": []
+    },
+    {
+      "id": "e6d18ea565",
+      "topic": "Tech",
       "kind": "Launch",
       "source": "Engadget",
-      "published": "2027-01-01T03:39:33+00:00",
-      "title": "FCC grants second approval for an orbital AI data center",
-      "summary": "The company, which received the FCC's second approval for an AI data center, got permission to launch 88,000 satellites.",
-      "url": "https://www.engadget.com/2361524/fcc-grants-second-approval-orbital-ai-data-center/",
+      "published": "2027-01-02T15:00:00+00:00",
+      "title": "How to turn on Safari's new vertical tabs in iOS 27.3",
+      "summary": "If you get overwhelmed with your open tabs, they might be more manageable when you enable the vertical tab bar in Safari, a feature that debuted in iOS 27.3.",
+      "url": "https://www.engadget.com/2357655/ios-27-how-to-turn-on-safari-vertical-tabs/",
+      "tickers": []
+    },
+    {
+      "id": "5dfae991aa",
+      "topic": "Tech",
+      "kind": "Company",
+      "source": "Engadget",
+      "published": "2027-01-02T14:45:00+00:00",
+      "title": "Everything we know so far about Sony's PlayStation 6",
+      "summary": "Sony's prospective PS6 might be upon us sooner than you think.",
+      "url": "https://www.engadget.com/2357683/everything-we-know-so-far-sony-playstation-6/",
+      "tickers": []
+    },
+    {
+      "id": "2fe3d6ba89",
+      "topic": "Tech",
+      "kind": "Company",
+      "source": "Engadget",
+      "published": "2027-01-02T14:30:00+00:00",
+      "title": "You can boost YouTube TV's audio quality with just a few setting changes",
+      "summary": "Muffled dialogue, out-of-sync voices and silent channels can ruin a whole night of YouTube TV. Here's what to look at before you blame the streaming service.",
+      "url": "https://www.engadget.com/2348063/boost-youtube-tv-audio-quality-settings/",
+      "tickers": []
+    },
+    {
+      "id": "5b07f067d5",
+      "topic": "Devices",
+      "kind": "Company",
+      "source": "Engadget",
+      "published": "2027-01-02T14:15:00+00:00",
+      "title": "How to turn off Siri on your Apple Watch",
+      "summary": "Siri is helpful on the Apple Watch, but if it chimes in when you don't need it, you can make it less invasive.",
+      "url": "https://www.engadget.com/2357670/how-to-turn-off-siri-on-apple-watch/",
+      "tickers": [
+        "AAPL"
+      ]
+    },
+    {
+      "id": "5f24944e10",
+      "topic": "Tech",
+      "kind": "Company",
+      "source": "Engadget",
+      "published": "2027-01-02T14:00:00+00:00",
+      "title": "The zero-RPM mode on your graphics card is nothing to worry about",
+      "summary": "A graphics card's zero-RPM mode will stop the fans from spinning when the card is idle. That may seem alarming, but it's how they're supposed to work.",
+      "url": "https://www.engadget.com/2357559/zero-rpm-mode-graphics-card-nothing-to-worry-about/",
+      "tickers": []
+    },
+    {
+      "id": "ba67f59513",
+      "topic": "Devices",
+      "kind": "Company",
+      "source": "Engadget",
+      "published": "2027-01-02T13:45:00+00:00",
+      "title": "You can watch over 1,000 free live channels on your Roku TV — here's how",
+      "summary": "Just by doing this, you can avoid keeping your cable or satellite subscription but still watch live TV while also streaming with a Roku device.",
+      "url": "https://www.engadget.com/2357558/roku-tv-watch-over-1000-free-live-channels/",
+      "tickers": []
+    },
+    {
+      "id": "4e2b21cf78",
+      "topic": "Tech",
+      "kind": "Company",
+      "source": "Engadget",
+      "published": "2027-01-02T13:30:00+00:00",
+      "title": "The meaning of the leaf and lightning bolt symbol on your PlayStation 5",
+      "summary": "The symbol indicates that the game can be set to consume less power. Here's how it will affect gameplay and whether it even matters.",
+      "url": "https://www.engadget.com/2357573/meaning-of-playstation-5-leaf-lightning-bolt-symbols/",
+      "tickers": []
+    },
+    {
+      "id": "8a4e8e33df",
+      "topic": "Tech",
+      "kind": "Launch",
+      "source": "Hacker News",
+      "published": "2027-01-02T13:29:44+00:00",
+      "title": "CoMaps release 2026.12.27 – Indoor maps",
+      "summary": "Article URL: https://www.comaps.app/news/2026-12-27/Release-2026.12.27-release-notes/ Comments URL: https://news.ycombinator.com/item?id=51159838 Points: 241 # Comments: 64",
+      "url": "https://www.comaps.app/news/2026-12-27/Release-2026.12.27-release-notes/",
+      "tickers": []
+    },
+    {
+      "id": "9fd5edd902",
+      "topic": "Tech",
+      "kind": "Company",
+      "source": "Engadget",
+      "published": "2027-01-02T13:15:00+00:00",
+      "title": "5 of the best smartphones we reviewed in 2026",
+      "summary": "Six phones defined 2026, and one of them outscored its own Pro sibling. See how our editors scored the year's best smartphones, drawbacks and all.",
+      "url": "https://www.engadget.com/2357228/best-smartphones-engadget-reviewed-2026/",
+      "tickers": []
+    },
+    {
+      "id": "b07139cee6",
+      "topic": "AI",
+      "kind": "Company",
+      "source": "Engadget",
+      "published": "2027-01-02T13:15:00+00:00",
+      "title": "4 unique Claude AI features you should be using",
+      "summary": "Claude's latest update adds custom phone widgets, desktop apps built from Artifacts, a new voice mode and Quick Write dictation. Here's the rundown.",
+      "url": "https://www.engadget.com/2357370/unique-claude-ai-features-should-be-using/",
+      "tickers": []
+    },
+    {
+      "id": "55a0b0e652",
+      "topic": "Tech",
+      "kind": "Company",
+      "source": "Hacker News",
+      "published": "2027-01-02T12:08:03+00:00",
+      "title": "3D cutaway of the USS Enterprise (NCC-1701-D)",
+      "summary": "Article URL: https://42-decks.vercel.app/ Comments URL: https://news.ycombinator.com/item?id=51159201 Points: 323 # Comments: 114",
+      "url": "https://42-decks.vercel.app/",
+      "tickers": []
+    },
+    {
+      "id": "d89dd0aa86",
+      "topic": "Tech",
+      "kind": "Company",
+      "source": "Hacker News",
+      "published": "2027-01-02T08:15:53+00:00",
+      "title": "Maple Mono 8: open-source rounded monospace font with variable weight",
+      "summary": "Article URL: https://font.subf.dev/?v=8 Comments URL: https://news.ycombinator.com/item?id=51157653 Points: 215 # Comments: 63",
+      "url": "https://font.subf.dev/?v=8",
+      "tickers": []
+    },
+    {
+      "id": "ca7285faf0",
+      "topic": "Tech",
+      "kind": "Company",
+      "source": "Hacker News",
+      "published": "2027-01-02T05:49:21+00:00",
+      "title": "Blood language: More sweat and tears than proper benchmarking",
+      "summary": "Article URL: https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1 Comments URL: https://news.ycombinator.com/item?id=51156787 Points: 657 # Comments: 254",
+      "url": "https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1",
+      "tickers": []
+    },
+    {
+      "id": "484a580c93",
+      "topic": "Security",
+      "kind": "Company",
+      "source": "Hacker News",
+      "published": "2027-01-02T04:13:42+00:00",
+      "title": "StarCraft Ghost Full Game Restored (Mostly)",
+      "summary": "Article URL: https://ghost.hack.build Comments URL: https://news.ycombinator.com/item?id=51156201 Points: 297 # Comments: 102",
+      "url": "https://ghost.hack.build",
       "tickers": []
     }
   ],
@@ -298,7 +303,7 @@
       "sources": 1,
       "mentions": 1,
       "credible": 1,
-      "days": 6,
+      "days": 7,
       "tickers": [],
       "score": 15
     },
@@ -317,180 +322,21 @@
       "score": 15
     },
     {
-      "id": "c95e5ac3be",
-      "topic": "AI",
-      "status": "Unconfirmed",
-      "title": "SpaceX reportedly used Anthropic's AI models to train Grok",
-      "detail": "Anthropic has yet to publicly comment on the allegations.",
-      "url": "https://www.engadget.com/2360256/spacex-reportedly-used-anthropics-ai-models-to-train-grok/",
-      "sources": 1,
-      "mentions": 1,
-      "credible": 1,
-      "days": 2,
-      "tickers": [],
-      "score": 15
-    },
-    {
       "id": "9461e13b4b",
       "topic": "Startups",
-      "status": "Just surfaced",
+      "status": "Unconfirmed",
       "title": "The next wave of fusion power startups promises to do it cheaper and faster",
       "detail": "AI promises to enable a new wave of fusion startups to make rapid progress on their plans to make commercial power plants.",
       "url": "https://techcrunch.com/2026/12/31/the-next-wave-of-fusion-power-startups-promise-to-do-it-cheaper-and-faster/",
       "sources": 1,
       "mentions": 1,
       "credible": 1,
-      "days": 1,
+      "days": 2,
       "tickers": [],
       "score": 15
     }
   ],
   "watchlist": [
-    {
-      "ticker": "GOOGL",
-      "name": "Alphabet",
-      "price": 281.25,
-      "changePct": -2.8,
-      "monthChangePct": -6.2,
-      "catalyst": "Google raises Pixel 11 prices by up to $350",
-      "when": "In the news",
-      "signals": [
-        "4 headlines"
-      ],
-      "spark": [
-        289.92,
-        289.42,
-        292.91,
-        290.16,
-        285.55,
-        282.05,
-        281.25
-      ],
-      "history": [
-        {
-          "d": "2026-12-01",
-          "c": 299.75
-        },
-        {
-          "d": "2026-12-02",
-          "c": 291.41
-        },
-        {
-          "d": "2026-12-03",
-          "c": 291.49
-        },
-        {
-          "d": "2026-12-04",
-          "c": 285.17
-        },
-        {
-          "d": "2026-12-07",
-          "c": 287.75
-        },
-        {
-          "d": "2026-12-08",
-          "c": 284.55
-        },
-        {
-          "d": "2026-12-09",
-          "c": 282.54
-        },
-        {
-          "d": "2026-12-10",
-          "c": 271.98
-        },
-        {
-          "d": "2026-12-11",
-          "c": 268.85
-        },
-        {
-          "d": "2026-12-14",
-          "c": 266.59
-        },
-        {
-          "d": "2026-12-15",
-          "c": 262.57
-        },
-        {
-          "d": "2026-12-16",
-          "c": 266.0
-        },
-        {
-          "d": "2026-12-17",
-          "c": 279.92
-        },
-        {
-          "d": "2026-12-18",
-          "c": 282.49
-        },
-        {
-          "d": "2026-12-21",
-          "c": 290.16
-        },
-        {
-          "d": "2026-12-22",
-          "c": 289.92
-        },
-        {
-          "d": "2026-12-23",
-          "c": 289.42
-        },
-        {
-          "d": "2026-12-24",
-          "c": 292.91
-        },
-        {
-          "d": "2026-12-28",
-          "c": 290.16
-        },
-        {
-          "d": "2026-12-29",
-          "c": 285.55
-        },
-        {
-          "d": "2026-12-30",
-          "c": 282.05
-        },
-        {
-          "d": "2026-12-31",
-          "c": 281.25
-        }
-      ],
-      "earnings": "2027-02-03",
-      "headlines": [
-        {
-          "title": "Google raises Pixel 11 prices by up to $350",
-          "source": "The Verge",
-          "url": "https://www.theverge.com/tech/1063999/google-pixel-11-price-hike",
-          "published": "2027-01-01T18:03:32+00:00"
-        },
-        {
-          "title": "Google picked the wrong year to try premium laptops again",
-          "source": "Engadget",
-          "url": "https://www.engadget.com/2360448/google-shouldnt-have-launched-googlebooks-in-2026/",
-          "published": "2026-12-31T13:00:00+00:00"
-        },
-        {
-          "title": "Google, Meta and TikTok fail to block California social media law intended to protect kids",
-          "source": "Engadget",
-          "url": "https://www.engadget.com/2360828/google-meta-and-tiktok-fail-to-block-california-social-media-law-intended-to-protect-kids/",
-          "published": "2026-12-31T11:38:47+00:00"
-        },
-        {
-          "title": "How to get the AI pop-ups in your Google Docs to go away",
-          "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
-          "published": "2026-12-30T15:27:00+00:00"
-        }
-      ],
-      "score": 25.6,
-      "brief": {
-        "what": "4 recent headlines mention Alphabet. Latest: Google raises Pixel 11 prices by up to $350",
-        "why": "Signals: 4 headlines. The stock is down 2.8% this week and down 6.2% over the month.",
-        "watch": "Next earnings expected Wed Feb 3. Results and guidance usually move the stock most.",
-        "ai": false
-      }
-    },
     {
       "ticker": "MU",
       "name": "Micron",
@@ -608,6 +454,133 @@
         "what": "No major headlines about Micron in the last two weeks.",
         "why": "Signals: big price move. The stock is down 11.8% this week and down 7.0% over the month.",
         "watch": "Next earnings expected Wed Mar 24. Results and guidance usually move the stock most.",
+        "ai": false
+      }
+    },
+    {
+      "ticker": "SNOW",
+      "name": "Snowflake",
+      "price": 312.8,
+      "changePct": 6.8,
+      "monthChangePct": 4.4,
+      "catalyst": "The snowflake icon on your CarPlay screen doesn't mean what you might think",
+      "when": "In the news",
+      "signals": [
+        "Big price move"
+      ],
+      "spark": [
+        294.59,
+        292.95,
+        298.45,
+        302.31,
+        303.62,
+        306.89,
+        312.8
+      ],
+      "history": [
+        {
+          "d": "2026-12-01",
+          "c": 299.72
+        },
+        {
+          "d": "2026-12-02",
+          "c": 298.75
+        },
+        {
+          "d": "2026-12-03",
+          "c": 283.61
+        },
+        {
+          "d": "2026-12-04",
+          "c": 293.19
+        },
+        {
+          "d": "2026-12-07",
+          "c": 282.53
+        },
+        {
+          "d": "2026-12-08",
+          "c": 298.28
+        },
+        {
+          "d": "2026-12-09",
+          "c": 292.24
+        },
+        {
+          "d": "2026-12-10",
+          "c": 279.39
+        },
+        {
+          "d": "2026-12-11",
+          "c": 265.0
+        },
+        {
+          "d": "2026-12-14",
+          "c": 278.1
+        },
+        {
+          "d": "2026-12-15",
+          "c": 281.93
+        },
+        {
+          "d": "2026-12-16",
+          "c": 280.84
+        },
+        {
+          "d": "2026-12-17",
+          "c": 285.05
+        },
+        {
+          "d": "2026-12-18",
+          "c": 294.88
+        },
+        {
+          "d": "2026-12-21",
+          "c": 296.92
+        },
+        {
+          "d": "2026-12-22",
+          "c": 294.59
+        },
+        {
+          "d": "2026-12-23",
+          "c": 292.95
+        },
+        {
+          "d": "2026-12-24",
+          "c": 298.45
+        },
+        {
+          "d": "2026-12-28",
+          "c": 302.31
+        },
+        {
+          "d": "2026-12-29",
+          "c": 303.62
+        },
+        {
+          "d": "2026-12-30",
+          "c": 306.89
+        },
+        {
+          "d": "2026-12-31",
+          "c": 312.8
+        }
+      ],
+      "earnings": "2027-02-24",
+      "headlines": [
+        {
+          "title": "The snowflake icon on your CarPlay screen doesn't mean what you might think",
+          "source": "Engadget",
+          "url": "https://www.engadget.com/2357697/carplay-snowflake-icon-meaning/",
+          "published": "2027-01-02T15:45:00+00:00"
+        }
+      ],
+      "score": 18.6,
+      "brief": {
+        "what": "1 recent headline mentions Snowflake. Latest: The snowflake icon on your CarPlay screen doesn't mean what you might think",
+        "why": "Signals: big price move. The stock is up 6.8% this week and up 4.4% over the month.",
+        "watch": "Next earnings expected Wed Feb 24. Results and guidance usually move the stock most.",
         "ai": false
       }
     },
@@ -745,6 +718,133 @@
       }
     },
     {
+      "ticker": "AMZN",
+      "name": "Amazon",
+      "price": 270.02,
+      "changePct": -1.2,
+      "monthChangePct": 2.9,
+      "catalyst": "Is your Amazon Fire TV Stick running out of storage? Here's what you should do",
+      "when": "In the news",
+      "signals": [
+        "3 headlines"
+      ],
+      "spark": [
+        272.83,
+        273.24,
+        274.21,
+        274.04,
+        273.99,
+        271.84,
+        270.02
+      ],
+      "history": [
+        {
+          "d": "2026-12-01",
+          "c": 262.48
+        },
+        {
+          "d": "2026-12-02",
+          "c": 262.47
+        },
+        {
+          "d": "2026-12-03",
+          "c": 258.78
+        },
+        {
+          "d": "2026-12-04",
+          "c": 254.52
+        },
+        {
+          "d": "2026-12-07",
+          "c": 255.26
+        },
+        {
+          "d": "2026-12-08",
+          "c": 259.43
+        },
+        {
+          "d": "2026-12-09",
+          "c": 257.55
+        },
+        {
+          "d": "2026-12-10",
+          "c": 249.89
+        },
+        {
+          "d": "2026-12-11",
+          "c": 252.39
+        },
+        {
+          "d": "2026-12-14",
+          "c": 253.28
+        },
+        {
+          "d": "2026-12-15",
+          "c": 250.87
+        },
+        {
+          "d": "2026-12-16",
+          "c": 250.29
+        },
+        {
+          "d": "2026-12-17",
+          "c": 259.43
+        },
+        {
+          "d": "2026-12-18",
+          "c": 264.38
+        },
+        {
+          "d": "2026-12-21",
+          "c": 269.62
+        },
+        {
+          "d": "2026-12-22",
+          "c": 272.83
+        },
+        {
+          "d": "2026-12-23",
+          "c": 273.24
+        },
+        {
+          "d": "2026-12-24",
+          "c": 274.21
+        },
+        {
+          "d": "2026-12-28",
+          "c": 274.04
+        },
+        {
+          "d": "2026-12-29",
+          "c": 273.99
+        },
+        {
+          "d": "2026-12-30",
+          "c": 271.84
+        },
+        {
+          "d": "2026-12-31",
+          "c": 270.02
+        }
+      ],
+      "earnings": "2027-02-04",
+      "headlines": [
+        {
+          "title": "Is your Amazon Fire TV Stick running out of storage? Here's what you should do",
+          "source": "Engadget",
+          "url": "https://www.engadget.com/2357700/amazon-fire-tv-stick-storage-full-what-to-do/",
+          "published": "2027-01-02T16:00:00+00:00"
+        }
+      ],
+      "score": 17.4,
+      "brief": {
+        "what": "1 recent headline mentions Amazon. Latest: Is your Amazon Fire TV Stick running out of storage? Here's what you should do",
+        "why": "Signals: 3 headlines. The stock is down 1.2% this week and up 2.9% over the month.",
+        "watch": "Next earnings expected Thu Feb 4. Results and guidance usually move the stock most.",
+        "ai": false
+      }
+    },
+    {
       "ticker": "ARM",
       "name": "Arm Holdings",
       "price": 171.56,
@@ -861,126 +961,6 @@
         "what": "No major headlines about Arm Holdings in the last two weeks.",
         "why": "Signals: big price move. The stock is down 8.6% this week and down 4.4% over the month.",
         "watch": "Next earnings expected Wed Feb 3. Results and guidance usually move the stock most.",
-        "ai": false
-      }
-    },
-    {
-      "ticker": "INTC",
-      "name": "Intel",
-      "price": 55.52,
-      "changePct": -4.3,
-      "monthChangePct": -11.2,
-      "catalyst": "Shareholders sue Intel, its CEO, and CFO after stock drops 28.6 percent in one day",
-      "when": "In the news",
-      "signals": [
-        "Steady"
-      ],
-      "spark": [
-        56.87,
-        58.0,
-        57.07,
-        58.44,
-        57.5,
-        56.57,
-        55.52
-      ],
-      "history": [
-        {
-          "d": "2026-12-01",
-          "c": 62.54
-        },
-        {
-          "d": "2026-12-02",
-          "c": 60.5
-        },
-        {
-          "d": "2026-12-03",
-          "c": 63.06
-        },
-        {
-          "d": "2026-12-04",
-          "c": 58.51
-        },
-        {
-          "d": "2026-12-07",
-          "c": 55.64
-        },
-        {
-          "d": "2026-12-08",
-          "c": 55.35
-        },
-        {
-          "d": "2026-12-09",
-          "c": 57.55
-        },
-        {
-          "d": "2026-12-10",
-          "c": 53.28
-        },
-        {
-          "d": "2026-12-11",
-          "c": 54.65
-        },
-        {
-          "d": "2026-12-14",
-          "c": 51.86
-        },
-        {
-          "d": "2026-12-15",
-          "c": 51.32
-        },
-        {
-          "d": "2026-12-16",
-          "c": 53.65
-        },
-        {
-          "d": "2026-12-17",
-          "c": 58.59
-        },
-        {
-          "d": "2026-12-18",
-          "c": 58.8
-        },
-        {
-          "d": "2026-12-21",
-          "c": 59.2
-        },
-        {
-          "d": "2026-12-22",
-          "c": 56.87
-        },
-        {
-          "d": "2026-12-23",
-          "c": 58.0
-        },
-        {
-          "d": "2026-12-24",
-          "c": 57.07
-        },
-        {
-          "d": "2026-12-28",
-          "c": 58.44
-        },
-        {
-          "d": "2026-12-29",
-          "c": 57.5
-        },
-        {
-          "d": "2026-12-30",
-          "c": 56.57
-        },
-        {
-          "d": "2026-12-31",
-          "c": 55.52
-        }
-      ],
-      "earnings": "2027-01-28",
-      "headlines": [],
-      "score": 13.6,
-      "brief": {
-        "what": "No major headlines about Intel in the last two weeks.",
-        "why": "Signals: steady. The stock is down 4.3% this week and down 11.2% over the month.",
-        "watch": "Next earnings expected Thu Jan 28. Results and guidance usually move the stock most.",
         "ai": false
       }
     }
