@@ -1,12 +1,78 @@
 {
   "weekOf": "2026-12-28",
-  "updated": "2027-01-01T18:51:19+00:00",
+  "updated": "2027-01-02T02:41:30+00:00",
   "summary": [
-    "Tech leads the news with 11 of 25 stories. Top headline: Google raises Pixel 11 prices by up to $350",
+    "Tech leads the news with 12 of 25 stories. Top headline: Snap's $350 million settlement includes increased protections from online predators",
     "Biggest catalyst on the watchlist: GOOGL, google raises pixel 11 prices by up to $350.",
     "Strongest rumor: Prediction Markets Are Ruining Reality TV"
   ],
   "stories": [
+    {
+      "id": "37ba045234",
+      "topic": "Tech",
+      "kind": "Company",
+      "source": "Engadget",
+      "published": "2027-01-02T01:39:00+00:00",
+      "title": "Snap's $350 million settlement includes increased protections from online predators",
+      "summary": "NC Attorney General Jeff Jackson provided more info on the various changes Snap will make for teen users.",
+      "url": "https://www.engadget.com/2361769/snaps-350-million-settlement-includes-increased-protections-from-online-predators/",
+      "tickers": []
+    },
+    {
+      "id": "07881bdd11",
+      "topic": "AI",
+      "kind": "Company",
+      "source": "Engadget",
+      "published": "2027-01-01T22:36:00+00:00",
+      "title": "Anthropic says some Claude user data was 'unintentionally' sent to a fraud detection vendor",
+      "summary": "Anthropic said the data includes chat titles, page addresses and device locations from various Claude apps.",
+      "url": "https://www.engadget.com/2361715/anthropic-claude-user-data-unintentionally-sent-to-a-fraud-detection-vendor/",
+      "tickers": []
+    },
+    {
+      "id": "bdce7efaaa",
+      "topic": "AI",
+      "kind": "Launch",
+      "source": "The Verge",
+      "published": "2027-01-01T21:08:31+00:00",
+      "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+      "summary": "Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said. Plaud just announced a data breach, one where a hacker actually accessed the data. Plaud is one of the…",
+      "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+      "tickers": []
+    },
+    {
+      "id": "73aaf79502",
+      "topic": "AI",
+      "kind": "Company",
+      "source": "Hacker News",
+      "published": "2027-01-01T20:54:03+00:00",
+      "title": "Detecting speech without AI in just 18 KiB of C",
+      "summary": "Article URL: https://arxiv.org/abs/2612.49265 Comments URL: https://news.ycombinator.com/item?id=51152038 Points: 154 # Comments: 29",
+      "url": "https://arxiv.org/abs/2612.49265",
+      "tickers": []
+    },
+    {
+      "id": "5d90a256f4",
+      "topic": "Tech",
+      "kind": "Company",
+      "source": "Hacker News",
+      "published": "2027-01-01T20:14:16+00:00",
+      "title": "The 1931 Joy of Cooking’s ePub is ready for your phone or e-reader",
+      "summary": "Article URL: https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/ Comments URL: https://news.ycombinator.com/item?id=51151577 Points: 163 # Comments: 52",
+      "url": "https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/",
+      "tickers": []
+    },
+    {
+      "id": "ce23eaae5a",
+      "topic": "Tech",
+      "kind": "Company",
+      "source": "Hacker News",
+      "published": "2027-01-01T18:48:35+00:00",
+      "title": "Tell HN: Travis CI shutting down by July 2027",
+      "summary": "I've been using Travis CI for a while now. Yesterday I got this notification: Dear Customer, First, thank you for your continued support over the years. The Travis CI team has cherished the opportunity to work with our developer community and deliver innovative CI/CD solutions.…",
+      "url": "https://news.ycombinator.com/item?id=51150413",
+      "tickers": []
+    },
     {
       "id": "894b289680",
       "topic": "Devices",
@@ -38,7 +104,7 @@
       "source": "Hacker News",
       "published": "2027-01-01T17:06:58+00:00",
       "title": "TRELLIS.3",
-      "summary": "Article URL: https://microsoft.github.io/TRELLIS.3/ Comments URL: https://news.ycombinator.com/item?id=51148915 Points: 195 # Comments: 69",
+      "summary": "Article URL: https://microsoft.github.io/TRELLIS.3/ Comments URL: https://news.ycombinator.com/item?id=51148915 Points: 700 # Comments: 235",
       "url": "https://microsoft.github.io/TRELLIS.3/",
       "tickers": [
         "MSFT"
@@ -78,25 +144,69 @@
       "tickers": []
     },
     {
+      "id": "39b6e1268f",
+      "topic": "Tech",
+      "kind": "Company",
+      "source": "Hacker News",
+      "published": "2027-01-01T16:38:30+00:00",
+      "title": "Newer Claude seems more willing to implement user tracking",
+      "summary": "Article URL: https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking Comments URL: https://news.ycombinator.com/item?id=51148557 Points: 264 # Comments: 95",
+      "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+      "tickers": []
+    },
+    {
+      "id": "d2912b03f2",
+      "topic": "Tech",
+      "kind": "Company",
+      "source": "Hacker News",
+      "published": "2027-01-01T16:32:13+00:00",
+      "title": "Chongqing on Cyberpunk 35mm",
+      "summary": "Article URL: https://shellzine.net/chongqing-on-cyberpunk-35mm/ Comments URL: https://news.ycombinator.com/item?id=51148479 Points: 210 # Comments: 54",
+      "url": "https://shellzine.net/chongqing-on-cyberpunk-35mm/",
+      "tickers": []
+    },
+    {
+      "id": "fbf6113690",
+      "topic": "Tech",
+      "kind": "Company",
+      "source": "Hacker News",
+      "published": "2027-01-01T15:43:02+00:00",
+      "title": "What if the bottleneck is software demand, not supply?",
+      "summary": "Article URL: https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/ Comments URL: https://news.ycombinator.com/item?id=51147917 Points: 487 # Comments: 462",
+      "url": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/",
+      "tickers": []
+    },
+    {
       "id": "c60e02809e",
       "topic": "AI",
       "kind": "Company",
       "source": "Hacker News",
       "published": "2027-01-01T15:42:20+00:00",
       "title": "The frustrations of Show HN in the AI age",
-      "summary": "Article URL: https://timjansen.id/p/feed/post/21 Comments URL: https://news.ycombinator.com/item?id=51147905 Points: 165 # Comments: 115",
+      "summary": "Article URL: https://timjansen.id/p/feed/post/21 Comments URL: https://news.ycombinator.com/item?id=51147905 Points: 299 # Comments: 191",
       "url": "https://timjansen.id/p/feed/post/21",
       "tickers": []
     },
     {
-      "id": "46b3b1b846",
+      "id": "59bd71ec10",
+      "topic": "Tech",
+      "kind": "Company",
+      "source": "Hacker News",
+      "published": "2027-01-01T15:09:29+00:00",
+      "title": "Public Domain Day 2027 in Literature",
+      "summary": "Article URL: https://standardebooks.org/blog/public-domain-day-2027 Comments URL: https://news.ycombinator.com/item?id=51147592 Points: 177 # Comments: 33",
+      "url": "https://standardebooks.org/blog/public-domain-day-2027",
+      "tickers": []
+    },
+    {
+      "id": "7c326aa9a9",
       "topic": "AI",
       "kind": "Company",
       "source": "Hacker News",
-      "published": "2027-01-01T15:04:49+00:00",
-      "title": "Silicon Valley's obsession with AI looks a lot like religion (2024)",
-      "summary": "Article URL: https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/ Comments URL: https://news.ycombinator.com/item?id=51147543 Points: 330 # Comments: 250",
-      "url": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/",
+      "published": "2027-01-01T14:12:19+00:00",
+      "title": "Ask HN: What tools are you using to avoid AI lock in?",
+      "summary": "If 2026 has taught us anything, it's that AI coding agents have become an irreplaceable critical piece of business infrastructure and that they will only become more important moving forward. With Anthropic's recent fall from grace people are also re-learning that relying on a…",
+      "url": "https://news.ycombinator.com/item?id=51147014",
       "tickers": []
     },
     {
@@ -108,6 +218,28 @@
       "title": "Bela Lugosi’s Dracula and Boris Karloff’s Frankenstein are now in the public domain",
       "summary": "The new year marks a new beginning - not only for you and me, but also for the trove of copyrighted works entering the public domain. This year, several notable films, books, songs, and artworks from 1931, in addition to sound recordings from 1926, are free to reuse and…",
       "url": "https://www.theverge.com/policy/1063572/public-domain-2027-dracula-frankenstein",
+      "tickers": []
+    },
+    {
+      "id": "bd7923c94e",
+      "topic": "AI",
+      "kind": "Company",
+      "source": "Hacker News",
+      "published": "2027-01-01T13:29:19+00:00",
+      "title": "Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer",
+      "summary": "A visualiser for all the cool things that CPUs do, and a large selection of different types of CPUs to experiment with. The culmination of my \"retirement plan\" except I was able to do it before I retired... AI Disclaimer: site was written with heavy AI assistance (…",
+      "url": "https://ooopsie.dev/",
+      "tickers": []
+    },
+    {
+      "id": "88f39c3a9a",
+      "topic": "AI",
+      "kind": "Company",
+      "source": "Hacker News",
+      "published": "2027-01-01T13:04:49+00:00",
+      "title": "Ask HN: What career will you switch to when AI replaces developers?",
+      "summary": "Last time I posted this, 11 months ago: https://news.ycombinator.com/item?id=46796779 Comments URL: https://news.ycombinator.com/item?id=51146328 Points: 424 # Comments: 897",
+      "url": "https://news.ycombinator.com/item?id=51146328",
       "tickers": []
     },
     {
@@ -139,43 +271,8 @@
       "source": "Hacker News",
       "published": "2027-01-01T12:46:10+00:00",
       "title": "localhost has automatic subdomains",
-      "summary": "Article URL: https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/ Comments URL: https://news.ycombinator.com/item?id=51146184 Points: 629 # Comments: 133",
+      "summary": "Article URL: https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/ Comments URL: https://news.ycombinator.com/item?id=51146184 Points: 893 # Comments: 200",
       "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
-      "tickers": []
-    },
-    {
-      "id": "d0ef10e72a",
-      "topic": "AI",
-      "kind": "Company",
-      "source": "Hacker News",
-      "published": "2027-01-01T12:02:37+00:00",
-      "title": "Tell HN: You can't ever change your Anthropic email",
-      "summary": "I am sure this \"isn't news\" to many of you, but until my partner's mail provider locked her out of her account this morning I didn't realise that you cannot ever change your email associated with your Anthropic personal account. She has an active subscription with Claude and…",
-      "url": "https://news.ycombinator.com/item?id=51145835",
-      "tickers": []
-    },
-    {
-      "id": "b412d7d9ec",
-      "topic": "Tech",
-      "kind": "Company",
-      "source": "Hacker News",
-      "published": "2027-01-01T08:13:18+00:00",
-      "title": "A toy phone sold on Amazon had a hidden program in it to check in and send texts",
-      "summary": "Article URL: https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home Comments URL: https://news.ycombinator.com/item?id=51144190 Points: 274 # Comments: 96",
-      "url": "https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home",
-      "tickers": [
-        "AMZN"
-      ]
-    },
-    {
-      "id": "9dfe9cb926",
-      "topic": "Tech",
-      "kind": "Company",
-      "source": "Hacker News",
-      "published": "2027-01-01T05:54:22+00:00",
-      "title": "Dow dumped record amount of likely cancer-causing toxin into Mississippi River",
-      "summary": "Article URL: https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/ Comments URL: https://news.ycombinator.com/item?id=51143406 Points: 522 # Comments: 171",
-      "url": "https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/",
       "tickers": []
     },
     {
@@ -187,107 +284,6 @@
       "title": "FCC grants second approval for an orbital AI data center",
       "summary": "The company, which received the FCC's second approval for an AI data center, got permission to launch 88,000 satellites.",
       "url": "https://www.engadget.com/2361524/fcc-grants-second-approval-orbital-ai-data-center/",
-      "tickers": []
-    },
-    {
-      "id": "1242978fb7",
-      "topic": "Startups",
-      "kind": "Founder",
-      "source": "TechCrunch",
-      "published": "2027-01-01T00:27:13+00:00",
-      "title": "The government squeezes in one more startup stake before 2027",
-      "summary": "The FAA is already paying this AI startup to help untangle air traffic, and now it has a shot at owning up to 10% of it, too.",
-      "url": "https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027/",
-      "tickers": []
-    },
-    {
-      "id": "87e8378e72",
-      "topic": "Devices",
-      "kind": "Launch",
-      "source": "Engadget",
-      "published": "2026-12-31T21:00:00+00:00",
-      "title": "Are Googlebooks powerful enough to replace your daily laptop?",
-      "summary": "Googlebooks launched with much fanfare in late 2026, but are these Android-based laptops really ready to replace your Windows laptop or MacBook?",
-      "url": "https://www.engadget.com/2356529/are-googlebooks-powerful-enough-replace-daily-laptop/",
-      "tickers": []
-    },
-    {
-      "id": "c48b9bc3f1",
-      "topic": "AI",
-      "kind": "Company",
-      "source": "TechCrunch",
-      "published": "2026-12-31T19:27:58+00:00",
-      "title": "AI is coming up with math that even experts find strange",
-      "summary": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
-      "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
-      "tickers": []
-    },
-    {
-      "id": "900b27338d",
-      "topic": "Tech",
-      "kind": "Founder",
-      "source": "The Verge",
-      "published": "2026-12-31T19:24:54+00:00",
-      "title": "What made California storms bad enough to postpone the Rose Parade",
-      "summary": "California is reeling from unrelenting rain with a series of storms battering the state through New Years' Day. With the National Weather Service (NWS) forecasting \"extreme rainfall amounts potentially bring[ing] life-threathening flash flooding for coastal southern California,\"…",
-      "url": "https://www.theverge.com/news/1063877/california-storms-el-nino-rose-parade-new-year",
-      "tickers": []
-    },
-    {
-      "id": "7f8f77b5f3",
-      "topic": "Tech",
-      "kind": "Company",
-      "source": "Hacker News",
-      "published": "2026-12-31T19:19:02+00:00",
-      "title": "The Last Shelf – A Project to Decentralize Anna's Archive",
-      "summary": "Article URL: https://thelastshelf.org/ Comments URL: https://news.ycombinator.com/item?id=51137492 Points: 964 # Comments: 212",
-      "url": "https://thelastshelf.org/",
-      "tickers": []
-    },
-    {
-      "id": "1a1eec3b07",
-      "topic": "AI",
-      "kind": "Company",
-      "source": "Hacker News",
-      "published": "2026-12-31T18:35:42+00:00",
-      "title": "River-1-Base: 2.66T-parameter open-weight model",
-      "summary": "https://x.com/river_ai_inc/status/2138699338805301254 Comments URL: https://news.ycombinator.com/item?id=51136885 Points: 1026 # Comments: 258",
-      "url": "https://river.ai/river-1-base",
-      "tickers": []
-    },
-    {
-      "id": "139d29b568",
-      "topic": "AI",
-      "kind": "Launch",
-      "source": "TechCrunch",
-      "published": "2026-12-31T18:30:00+00:00",
-      "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
-      "summary": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
-      "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
-      "tickers": [
-        "AAPL"
-      ]
-    },
-    {
-      "id": "0ae29c72cb",
-      "topic": "Tech",
-      "kind": "Company",
-      "source": "TechCrunch",
-      "published": "2026-12-31T18:13:23+00:00",
-      "title": "Elizabeth Holmes heads into 2027 still fighting her conviction",
-      "summary": "Elizabeth Holmes wants a do-over, but she'll have to wait until the new year to find out if she gets one.",
-      "url": "https://techcrunch.com/2026/12/31/elizabeth-holmes-heads-into-2027-still-fighting-her-conviction/",
-      "tickers": []
-    },
-    {
-      "id": "77b2da2b21",
-      "topic": "Tech",
-      "kind": "Company",
-      "source": "Engadget",
-      "published": "2026-12-31T17:45:00+00:00",
-      "title": "5 free diagnostic apps any PC owner can use",
-      "summary": "Our PCs don't provide much information about what's going on behind the scenes, which is why diagnostic apps are so useful - especially when they're free.",
-      "url": "https://www.engadget.com/2356541/free-diagnostic-apps-pc-owners-can-use/",
       "tickers": []
     }
   ],
@@ -316,21 +312,21 @@
       "sources": 1,
       "mentions": 1,
       "credible": 1,
-      "days": 2,
+      "days": 3,
       "tickers": [],
       "score": 15
     },
     {
       "id": "c95e5ac3be",
       "topic": "AI",
-      "status": "Just surfaced",
+      "status": "Unconfirmed",
       "title": "SpaceX reportedly used Anthropic's AI models to train Grok",
       "detail": "Anthropic has yet to publicly comment on the allegations.",
       "url": "https://www.engadget.com/2360256/spacex-reportedly-used-anthropics-ai-models-to-train-grok/",
       "sources": 1,
       "mentions": 1,
       "credible": 1,
-      "days": 1,
+      "days": 2,
       "tickers": [],
       "score": 15
     },
@@ -492,133 +488,6 @@
         "what": "4 recent headlines mention Alphabet. Latest: Google raises Pixel 11 prices by up to $350",
         "why": "Signals: 4 headlines. The stock is down 2.8% this week and down 6.2% over the month.",
         "watch": "Next earnings expected Wed Feb 3. Results and guidance usually move the stock most.",
-        "ai": false
-      }
-    },
-    {
-      "ticker": "AMZN",
-      "name": "Amazon",
-      "price": 270.02,
-      "changePct": -1.2,
-      "monthChangePct": 2.9,
-      "catalyst": "A toy phone sold on Amazon had a hidden program in it to check in and send texts",
-      "when": "In the news",
-      "signals": [
-        "4 headlines"
-      ],
-      "spark": [
-        272.83,
-        273.24,
-        274.21,
-        274.04,
-        273.99,
-        271.84,
-        270.02
-      ],
-      "history": [
-        {
-          "d": "2026-12-01",
-          "c": 262.48
-        },
-        {
-          "d": "2026-12-02",
-          "c": 262.47
-        },
-        {
-          "d": "2026-12-03",
-          "c": 258.78
-        },
-        {
-          "d": "2026-12-04",
-          "c": 254.52
-        },
-        {
-          "d": "2026-12-07",
-          "c": 255.26
-        },
-        {
-          "d": "2026-12-08",
-          "c": 259.43
-        },
-        {
-          "d": "2026-12-09",
-          "c": 257.55
-        },
-        {
-          "d": "2026-12-10",
-          "c": 249.89
-        },
-        {
-          "d": "2026-12-11",
-          "c": 252.39
-        },
-        {
-          "d": "2026-12-14",
-          "c": 253.28
-        },
-        {
-          "d": "2026-12-15",
-          "c": 250.87
-        },
-        {
-          "d": "2026-12-16",
-          "c": 250.29
-        },
-        {
-          "d": "2026-12-17",
-          "c": 259.43
-        },
-        {
-          "d": "2026-12-18",
-          "c": 264.38
-        },
-        {
-          "d": "2026-12-21",
-          "c": 269.62
-        },
-        {
-          "d": "2026-12-22",
-          "c": 272.83
-        },
-        {
-          "d": "2026-12-23",
-          "c": 273.24
-        },
-        {
-          "d": "2026-12-24",
-          "c": 274.21
-        },
-        {
-          "d": "2026-12-28",
-          "c": 274.04
-        },
-        {
-          "d": "2026-12-29",
-          "c": 273.99
-        },
-        {
-          "d": "2026-12-30",
-          "c": 271.84
-        },
-        {
-          "d": "2026-12-31",
-          "c": 270.02
-        }
-      ],
-      "earnings": "2027-02-04",
-      "headlines": [
-        {
-          "title": "A toy phone sold on Amazon had a hidden program in it to check in and send texts",
-          "source": "Hacker News",
-          "url": "https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home",
-          "published": "2027-01-01T08:13:18+00:00"
-        }
-      ],
-      "score": 22.4,
-      "brief": {
-        "what": "1 recent headline mentions Amazon. Latest: A toy phone sold on Amazon had a hidden program in it to check in and send texts",
-        "why": "Signals: 4 headlines. The stock is down 1.2% this week and up 2.9% over the month.",
-        "watch": "Next earnings expected Thu Feb 4. Results and guidance usually move the stock most.",
         "ai": false
       }
     },
@@ -992,6 +861,126 @@
         "what": "No major headlines about Arm Holdings in the last two weeks.",
         "why": "Signals: big price move. The stock is down 8.6% this week and down 4.4% over the month.",
         "watch": "Next earnings expected Wed Feb 3. Results and guidance usually move the stock most.",
+        "ai": false
+      }
+    },
+    {
+      "ticker": "INTC",
+      "name": "Intel",
+      "price": 55.52,
+      "changePct": -4.3,
+      "monthChangePct": -11.2,
+      "catalyst": "Shareholders sue Intel, its CEO, and CFO after stock drops 28.6 percent in one day",
+      "when": "In the news",
+      "signals": [
+        "Steady"
+      ],
+      "spark": [
+        56.87,
+        58.0,
+        57.07,
+        58.44,
+        57.5,
+        56.57,
+        55.52
+      ],
+      "history": [
+        {
+          "d": "2026-12-01",
+          "c": 62.54
+        },
+        {
+          "d": "2026-12-02",
+          "c": 60.5
+        },
+        {
+          "d": "2026-12-03",
+          "c": 63.06
+        },
+        {
+          "d": "2026-12-04",
+          "c": 58.51
+        },
+        {
+          "d": "2026-12-07",
+          "c": 55.64
+        },
+        {
+          "d": "2026-12-08",
+          "c": 55.35
+        },
+        {
+          "d": "2026-12-09",
+          "c": 57.55
+        },
+        {
+          "d": "2026-12-10",
+          "c": 53.28
+        },
+        {
+          "d": "2026-12-11",
+          "c": 54.65
+        },
+        {
+          "d": "2026-12-14",
+          "c": 51.86
+        },
+        {
+          "d": "2026-12-15",
+          "c": 51.32
+        },
+        {
+          "d": "2026-12-16",
+          "c": 53.65
+        },
+        {
+          "d": "2026-12-17",
+          "c": 58.59
+        },
+        {
+          "d": "2026-12-18",
+          "c": 58.8
+        },
+        {
+          "d": "2026-12-21",
+          "c": 59.2
+        },
+        {
+          "d": "2026-12-22",
+          "c": 56.87
+        },
+        {
+          "d": "2026-12-23",
+          "c": 58.0
+        },
+        {
+          "d": "2026-12-24",
+          "c": 57.07
+        },
+        {
+          "d": "2026-12-28",
+          "c": 58.44
+        },
+        {
+          "d": "2026-12-29",
+          "c": 57.5
+        },
+        {
+          "d": "2026-12-30",
+          "c": 56.57
+        },
+        {
+          "d": "2026-12-31",
+          "c": 55.52
+        }
+      ],
+      "earnings": "2027-01-28",
+      "headlines": [],
+      "score": 13.6,
+      "brief": {
+        "what": "No major headlines about Intel in the last two weeks.",
+        "why": "Signals: steady. The stock is down 4.3% this week and down 11.2% over the month.",
+        "watch": "Next earnings expected Thu Jan 28. Results and guidance usually move the stock most.",
         "ai": false
       }
     }
